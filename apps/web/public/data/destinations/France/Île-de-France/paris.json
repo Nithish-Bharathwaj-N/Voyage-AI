@@ -1,0 +1,415 @@
+{
+  "id": "paris-01",
+  "slug": "paris",
+  "name": "Paris",
+  "state": "\u00cele-de-France",
+  "country": "France",
+  "category": "City",
+  "budget": "Luxury",
+  "rating": 4.7,
+  "reviewCount": 2450000,
+  "coordinates": {
+    "lat": 48.8566,
+    "lng": 2.3522
+  },
+  "altitude": 35,
+  "coverImage": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Paris \u2014 the 'City of Light' \u2014 is the world's most visited city. Eiffel Tower, Louvre, Notre-Dame, Montmartre, Seine river cruises, world-class cuisine, and an unmatched sense of art and culture make Paris an eternal dream destination.",
+  "history": "Paris has been continuously inhabited for over 2,000 years (originally a Celtic settlement called Lutetia). It became France's capital in the 10th century and shaped Western art, literature, fashion, cuisine, and philosophy for centuries. The French Revolution (1789) and Napoleon transformed the modern world from here.",
+  "bestSeason": "Apr\u2013Jun & Sep\u2013Oct",
+  "idealDuration": "5\u20137 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Charles de Gaulle Airport (CDG) \u2014 25 km from city centre (RER B train: 45 min, \u20ac11)",
+  "nearestRailwayStation": "Gare du Nord (Eurostar from London), Gare de Lyon (TGV to south France), all major stations",
+  "nearestBusStand": "Bercy Seine Bus Station (FlixBus/Eurolines \u2014 cheaper European connections)",
+  "tags": [
+    "Eiffel Tower",
+    "Louvre",
+    "Fashion",
+    "Cuisine",
+    "Art",
+    "Romantic",
+    "Museums",
+    "UNESCO"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 3,
+  "luxuryScore": 10,
+  "budgetScore": 2,
+  "topAttractions": [
+    {
+      "name": "Eiffel Tower",
+      "description": "The world's most visited monument (7 million/year). 330m iron lattice tower built in 1889. Summit (\u20b92,200 INR equivalent) gives unparalleled Paris views. Dinner at 58 Tour Eiffel restaurant is magical. Sparkling light show every hour after dark.",
+      "location": "Champ de Mars, 7th arr."
+    },
+    {
+      "name": "Louvre Museum",
+      "description": "World's largest art museum (73,000 works). Mona Lisa, Venus de Milo, Winged Victory. Plan 4\u20136 hours. Buy tickets online (\u20ac22). The glass pyramid entrance is iconic. Free on first Sunday of every month.",
+      "location": "1st arr. (Palais Royal)"
+    },
+    {
+      "name": "Montmartre & Sacr\u00e9-C\u0153ur",
+      "description": "Paris's bohemian hilltop village \u2014 artists' studios, Place du Tertre, the white-domed Sacr\u00e9-C\u0153ur basilica (free entry), and sweeping Paris views. Best explored on foot early morning before tourists arrive.",
+      "location": "18th arr."
+    },
+    {
+      "name": "Notre-Dame Cathedral",
+      "description": "The medieval Gothic masterpiece (under restoration post-2019 fire \u2014 reopening Dec 2024). The restored exterior and stained glass make it unmissable. Free entry when open. Island location on \u00cele de la Cit\u00e9.",
+      "location": "4th arr., \u00cele de la Cit\u00e9"
+    },
+    {
+      "name": "Versailles Palace & Gardens",
+      "description": "The Sun King's (Louis XIV) opulent palace 20 km from Paris \u2014 gilded Hall of Mirrors, 800-hectare formal gardens, grand fountains (show: Tue/Sat/Sun). Entry \u20ac18\u201320. RER C from Paris (35 min).",
+      "location": "Versailles, 20 km from Paris"
+    }
+  ],
+  "activities": [
+    "Seine river cruise (Bateaux Mouches \u2014 \u20b91,200)",
+    "Paris bike rental and ride (\u20b9500/day)",
+    "Mus\u00e9e d'Orsay (Impressionists \u2014 \u20ac16)",
+    "Cooking class in Marais (\u20b95,000)",
+    "Wine tasting tour (\u20b93,500)",
+    "Day trip to Champagne region",
+    "Shopping on Champs-\u00c9lys\u00e9es"
+  ],
+  "localFood": [
+    "Croissant and caf\u00e9 au lait (breakfast \u2014 \u20ac3\u20135)",
+    "Steak frites (classic brasserie \u2014 \u20ac18\u201325)",
+    "Escargots (snails in garlic butter \u2014 \u20ac12\u201318)",
+    "Cr\u00eapes (sweet or savory \u2014 \u20ac5\u20138)",
+    "Coq au vin (\u20ac20\u201328 at bistro)",
+    "Macarons from Ladur\u00e9e (\u20ac1.70 each)",
+    "Cr\u00e8me br\u00fbl\u00e9e (\u20ac7\u201310)"
+  ],
+  "shopping": [
+    "Champs-\u00c9lys\u00e9es flagship stores",
+    "Galeries Lafayette (department store)",
+    "Le Marais vintage shops",
+    "Saint-Germain antiques",
+    "Mus\u00e9e du Louvre boutique (art prints, jewelry)"
+  ],
+  "hotels": [
+    {
+      "name": "Ritz Paris",
+      "tier": "Luxury",
+      "pricePerNight": 85000,
+      "rating": 4.9
+    },
+    {
+      "name": "Hotel des Grands Boulevards",
+      "tier": "Mid-range",
+      "pricePerNight": 18000,
+      "rating": 4.5
+    },
+    {
+      "name": "Generator Paris (hostel)",
+      "tier": "Budget",
+      "pricePerNight": 3500,
+      "rating": 4.2
+    }
+  ],
+  "travelTips": [
+    "Buy a Paris Visite card (metro + bus + RER \u2014 1 day \u20ac13, 3 days \u20ac28)",
+    "Book Eiffel Tower summit 2+ weeks in advance",
+    "Restaurants close 2\u20137 PM \u2014 don't try to have lunch at 3 PM"
+  ],
+  "packingTips": [
+    "Comfortable walking shoes (you walk 15+ km/day)",
+    "Layer clothes \u2014 weather changes fast",
+    "Pickpocket awareness (crowded tourist spots)"
+  ],
+  "culture": "Paris is the world capital of art, fashion, gastronomy, and intellectual life. French culture values quality of life (joie de vivre), aesthetic beauty, culinary excellence, and philosophical debate. Museums are treated as temples here.",
+  "festivals": [
+    "Bastille Day (Jul 14 \u2014 fireworks at Eiffel Tower)",
+    "Paris Fashion Week (Sep & Feb)",
+    "Nuit Blanche (Oct \u2014 all-night art event)",
+    "F\u00eate de la Musique (Jun 21 \u2014 free music everywhere)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 6587,
+      "flight": {
+        "priceMin": 29639,
+        "priceMax": 32755,
+        "duration": "8.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7903,
+        "priceMax": 18442,
+        "duration": "82h 19m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5269,
+        "priceMax": 11855,
+        "duration": "109h 46m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 79038,
+        "priceMax": 118557,
+        "duration": "94h 5m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 7009,
+      "flight": {
+        "priceMin": 31541,
+        "priceMax": 34082,
+        "duration": "8.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8411,
+        "priceMax": 19626,
+        "duration": "87h 36m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5607,
+        "priceMax": 12616,
+        "duration": "116h 49m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 84111,
+        "priceMax": 126167,
+        "duration": "100h 7m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 7849,
+      "flight": {
+        "priceMin": 35320,
+        "priceMax": 42513,
+        "duration": "9.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9418,
+        "priceMax": 21977,
+        "duration": "98h 6m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6279,
+        "priceMax": 14128,
+        "duration": "130h 49m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 94188,
+        "priceMax": 141282,
+        "duration": "112h 7m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 8036,
+      "flight": {
+        "priceMin": 36160,
+        "priceMax": 42751,
+        "duration": "10.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9642,
+        "priceMax": 22499,
+        "duration": "100h 26m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6428,
+        "priceMax": 14464,
+        "duration": "133h 55m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 96427,
+        "priceMax": 144641,
+        "duration": "114h 47m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 7856,
+      "flight": {
+        "priceMin": 35352,
+        "priceMax": 41238,
+        "duration": "9.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9427,
+        "priceMax": 21996,
+        "duration": "98h 12m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6284,
+        "priceMax": 14140,
+        "duration": "130h 56m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 94272,
+        "priceMax": 141408,
+        "duration": "112h 13m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 7555,
+      "flight": {
+        "priceMin": 33998,
+        "priceMax": 39639,
+        "duration": "9.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9066,
+        "priceMax": 21154,
+        "duration": "94h 26m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6044,
+        "priceMax": 13599,
+        "duration": "125h 55m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 90663,
+        "priceMax": 135994,
+        "duration": "107h 55m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 6676,
+      "flight": {
+        "priceMin": 30040,
+        "priceMax": 37095,
+        "duration": "8.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8010,
+        "priceMax": 18692,
+        "duration": "83h 26m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5340,
+        "priceMax": 12016,
+        "duration": "111h 15m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 80109,
+        "priceMax": 120163,
+        "duration": "95h 22m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 7125,
+      "flight": {
+        "priceMin": 32064,
+        "priceMax": 39136,
+        "duration": "8.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8550,
+        "priceMax": 19951,
+        "duration": "89h 4m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5700,
+        "priceMax": 12825,
+        "duration": "118h 45m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 85504,
+        "priceMax": 128256,
+        "duration": "101h 47m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

@@ -31,7 +31,7 @@ export const CopilotPanel = () => {
       // The backend returns { response: "..." }
       const text = res.response || "I couldn't process that request.";
       // addMessage directly adds to store, streaming visual effect is handled by StreamingMessage component
-      addMessage({ role: 'assistant', content: text, isStreaming: true });
+      addMessage({ role: 'assistant', content: text });
     })
     .catch((err) => {
       console.error('AI chat failed:', err);

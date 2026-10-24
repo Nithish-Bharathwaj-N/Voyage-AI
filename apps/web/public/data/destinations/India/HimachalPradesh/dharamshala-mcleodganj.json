@@ -13,15 +13,15 @@
     "lng": 77
   },
   "altitude": 1457,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg/1280px-McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/44/McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg/1280px-McLeod_Ganj_Dharamkot_Dharmsala_Himachal_Pradesh_India_April_2014.jpg"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "Home of the Dalai Lama, Tibetan government-in-exile. Features Namgyal Monastery, HPCA Cricket Stadium (highest ICC-approved cricket ground 1457m), Bhagsu Waterfall (2km trek), Triund Trek (9km, 2875m), Dal Lake (Dharamshala), Tibet Museum, Library of Tibetan Works and Archives.",
   "history": "Dharamshala/McLeodganj has a rich and vibrant history spanning centuries.",
   "bestSeason": "October to March",
   "idealDuration": "3-4 days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": {
     "code": "DHM",
     "name": "Kangra Airport",
@@ -187,37 +187,37 @@
     {
       "name": "Luxury Palace",
       "type": "Luxury",
-      "priceRange": "₹15000+",
+      "priceRange": "\u20b915000+",
       "description": "Premium stay."
     },
     {
       "name": "Boutique Inn",
       "type": "Mid-Range",
-      "priceRange": "₹5000-8000",
+      "priceRange": "\u20b95000-8000",
       "description": "Cozy stay."
     },
     {
       "name": "Heritage Hotel",
       "type": "Mid-Range",
-      "priceRange": "₹4000-7000",
+      "priceRange": "\u20b94000-7000",
       "description": "Stay with a historical vibe."
     },
     {
       "name": "City Center Hotel",
       "type": "Mid-Range",
-      "priceRange": "₹3000-6000",
+      "priceRange": "\u20b93000-6000",
       "description": "Conveniently located."
     },
     {
       "name": "Budget Stay",
       "type": "Budget",
-      "priceRange": "₹1500-3000",
+      "priceRange": "\u20b91500-3000",
       "description": "Affordable and clean."
     },
     {
       "name": "Backpacker Hostel",
       "type": "Budget",
-      "priceRange": "₹500-1500",
+      "priceRange": "\u20b9500-1500",
       "description": "Great for solo travelers."
     }
   ],
@@ -225,31 +225,31 @@
     {
       "name": "Fine Dining Spot",
       "cuisine": "Multi-cuisine",
-      "priceRange": "₹1500-3000",
+      "priceRange": "\u20b91500-3000",
       "description": "Upscale restaurant."
     },
     {
       "name": "Local Eatery",
       "cuisine": "Local",
-      "priceRange": "₹300-600",
+      "priceRange": "\u20b9300-600",
       "description": "Authentic local food."
     },
     {
       "name": "Cafe Central",
       "cuisine": "Cafe",
-      "priceRange": "₹400-800",
+      "priceRange": "\u20b9400-800",
       "description": "Great coffee and snacks."
     },
     {
       "name": "Street Food Corner",
       "cuisine": "Street Food",
-      "priceRange": "₹100-300",
+      "priceRange": "\u20b9100-300",
       "description": "Best street food."
     },
     {
       "name": "Rooftop Restaurant",
       "cuisine": "Continental",
-      "priceRange": "₹800-1500",
+      "priceRange": "\u20b9800-1500",
       "description": "Dinner with a view."
     }
   ],
@@ -305,7 +305,7 @@
     {
       "type": "Weekend Getaway",
       "durationDays": 2,
-      "estimatedCost": "₹5000",
+      "estimatedCost": "\u20b95000",
       "days": [
         {
           "day": 1,

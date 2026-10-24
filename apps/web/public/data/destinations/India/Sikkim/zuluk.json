@@ -1,0 +1,380 @@
+{
+  "id": "zuluk-01",
+  "slug": "zuluk",
+  "name": "Zuluk",
+  "state": "Sikkim",
+  "country": "India",
+  "category": "Nature",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 8500,
+  "coordinates": {
+    "lat": 27.1667,
+    "lng": 88.7833
+  },
+  "altitude": 3430,
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Zuluk is Sikkim's best-kept secret \u2014 a tiny hamlet on the ancient Silk Route at 3,430m. The 32-hairpin Zuluk zigzag (seen from above) is one of the most jaw-dropping roads in India. Kanchenjunga and sunrise views here rival Darjeeling's Tiger Hill at a fraction of the crowd.",
+  "history": "Zuluk sits on the Old Silk Route between India and Tibet, used by Tibetan mule caravans until 1962. The Indo-China war closed this route. In recent years, Sikkim has opened it for eco-tourism under strict visitor limits.",
+  "bestSeason": "Oct\u2013Dec & Mar\u2013May",
+  "idealDuration": "2\u20133 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Bagdogra (IXB) \u2014 130 km",
+  "nearestRailwayStation": "New Jalpaiguri (NJP) \u2014 130 km",
+  "nearestBusStand": "Gangtok (55 km) \u2014 then shared jeep to Zuluk",
+  "tags": [
+    "Silk Route",
+    "Sunrise",
+    "Hairpin Bend",
+    "Hidden Gem",
+    "Kanchenjunga",
+    "Ancient Route",
+    "Offbeat"
+  ],
+  "familyFriendly": false,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 8,
+  "luxuryScore": 3,
+  "budgetScore": 9,
+  "topAttractions": [
+    {
+      "name": "32 Hairpin Zuluk Zigzag",
+      "description": "One of the most dramatic mountain roads in the world \u2014 32 hairpin bends stacked on top of each other, visible as a stunning zigzag from the valley floor. Best photographed from Thambi View Point above.",
+      "location": "Zuluk approach road"
+    },
+    {
+      "name": "Thambi View Point (3,968m)",
+      "description": "The most spectacular viewpoint on the Silk Route \u2014 360\u00b0 Himalayan panorama including Kanchenjunga, Mt. Makalu, and Tibet. Sunrise here (4:30 AM) is transcendental.",
+      "location": "16 km from Zuluk"
+    },
+    {
+      "name": "Nathang Valley (4,175m)",
+      "description": "A high-altitude plateau above the snowline with yak herds, wildflowers, and one of Sikkim's most isolated army posts. Snow-covered Oct\u2013Feb \u2014 accessible by 4WD only.",
+      "location": "25 km from Zuluk"
+    }
+  ],
+  "activities": [
+    "Silk Route jeep safari (\u20b95,000/day)",
+    "Sunrise viewing at Thambi VP",
+    "Nathang Valley snowfield exploration",
+    "Bird watching (high-altitude species)",
+    "Camping at Zuluk"
+  ],
+  "localFood": [
+    "Thukpa",
+    "Butter tea",
+    "Momos",
+    "Army canteen food (surprisingly good)",
+    "Buckwheat pancakes"
+  ],
+  "shopping": [
+    "Hand-knitted woolen caps from locals (\u20b9100\u2013300)"
+  ],
+  "hotels": [
+    {
+      "name": "Silk Route Paradise Homestay",
+      "tier": "Budget",
+      "pricePerNight": 1500,
+      "rating": 4.6
+    }
+  ],
+  "travelTips": [
+    "Inner Line Permit required (get in Gangtok \u2014 \u20b9100, 1-day process)",
+    "Only allowed in organized tour groups (no solo travel)",
+    "Carry own food \u2014 limited options"
+  ],
+  "packingTips": [
+    "Extreme cold gear",
+    "4WD vehicles only \u2014 mandatory"
+  ],
+  "culture": "Zuluk is home to Lepcha and Bhutia communities. The ancient Silk Route trade culture is preserved in oral traditions.",
+  "festivals": [
+    "Losar (Feb)",
+    "Saga Dawa (Buddhist festival \u2014 Jun)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1148,
+      "flight": {
+        "priceMin": 5167,
+        "priceMax": 7338,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1378,
+        "priceMax": 3215,
+        "duration": "14h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 918,
+        "priceMax": 2067,
+        "duration": "19h 8m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13780,
+        "priceMax": 20670,
+        "duration": "16h 24m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1856,
+      "flight": {
+        "priceMin": 8353,
+        "priceMax": 15086,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2227,
+        "priceMax": 5197,
+        "duration": "23h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1484,
+        "priceMax": 3341,
+        "duration": "30h 56m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 22274,
+        "priceMax": 33412,
+        "duration": "26h 31m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1961,
+      "flight": {
+        "priceMin": 8825,
+        "priceMax": 11447,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2353,
+        "priceMax": 5491,
+        "duration": "24h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1569,
+        "priceMax": 3530,
+        "duration": "32h 41m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23535,
+        "priceMax": 35303,
+        "duration": "28h 1m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1799,
+      "flight": {
+        "priceMin": 8095,
+        "priceMax": 14497,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2158,
+        "priceMax": 5037,
+        "duration": "22h 29m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1439,
+        "priceMax": 3238,
+        "duration": "29h 59m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21589,
+        "priceMax": 32383,
+        "duration": "25h 42m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 513,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 9232,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 615,
+        "priceMax": 1435,
+        "duration": "6h 24m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 410,
+        "priceMax": 922,
+        "duration": "8h 32m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6151,
+        "priceMax": 9226,
+        "duration": "7h 19m",
+        "available": true
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1517,
+      "flight": {
+        "priceMin": 6826,
+        "priceMax": 11049,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1820,
+        "priceMax": 4247,
+        "duration": "18h 57m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1213,
+        "priceMax": 2730,
+        "duration": "25h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18202,
+        "priceMax": 27304,
+        "duration": "21h 40m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1695,
+      "flight": {
+        "priceMin": 7626,
+        "priceMax": 12535,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2033,
+        "priceMax": 4745,
+        "duration": "21h 11m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1355,
+        "priceMax": 3050,
+        "duration": "28h 14m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20337,
+        "priceMax": 30506,
+        "duration": "24h 12m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1804,
+      "flight": {
+        "priceMin": 8118,
+        "priceMax": 13280,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2165,
+        "priceMax": 5051,
+        "duration": "22h 33m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1443,
+        "priceMax": 3247,
+        "duration": "30h 4m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21650,
+        "priceMax": 32475,
+        "duration": "25h 46m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

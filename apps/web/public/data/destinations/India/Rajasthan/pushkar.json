@@ -4,219 +4,328 @@
   "name": "Pushkar",
   "state": "Rajasthan",
   "country": "India",
-  "category": "Popular",
-  "budget": "Mid-range",
+  "category": "Pilgrimage",
+  "budget": "Budget",
   "rating": 4.5,
-  "reviewCount": 7400,
+  "reviewCount": 58000,
   "coordinates": {
-    "lat": 22.4,
-    "lng": 79.4
+    "lat": 26.4898,
+    "lng": 74.5511
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Pushkar.jpg/1280px-Pushkar.jpg",
+  "altitude": 510,
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/d/d0/Pushkar.jpg"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
-  "description": "Pushkar is a magnificent destination in Rajasthan, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Pushkar offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Pushkar boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Pushkar Junction",
-  "nearestBusStand": "Pushkar Central Bus Stand",
+  "description": "One of India's most sacred cities \u2014 a Hindu pilgrimage center around Pushkar Lake. The only Brahma temple in the world. The Pushkar Camel Fair (Nov) is India's most dramatic festival.",
+  "history": "Pushkar has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Holy Lake",
-    "Brahma",
-    "Camels",
-    "Hippies"
+    "Brahma Temple",
+    "Pushkar Lake",
+    "Camel Fair",
+    "Pilgrimage",
+    "Sacred"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
   "adventureScore": 5,
-  "luxuryScore": 6,
+  "luxuryScore": 5,
   "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Brahma Temple",
-      "description": "One of the very few temples in the world dedicated to Brahma the Creator (other major Brahma temples are at Khokhan in HP and Asotra in Rajasthan). The 14th-century marble temple with a distinctive red shikara is in the center of Pushkar town. Non-Hindus are permitted. Entry: Free. Strict rules: no leather products, no photography inside.",
-      "location": "Central Pushkar"
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Pushkar has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 353,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 423,
+        "priceMax": 987,
+        "duration": "4h 24m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 282,
+        "priceMax": 634,
+        "duration": "5h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4232,
+        "priceMax": 6349,
+        "duration": "5h",
+        "available": true
+      }
     },
-    {
-      "name": "Pushkar Lake (52 Ghats)",
-      "description": "A sacred lake believed to have formed from a lotus petal dropped by Brahma. 52 bathing ghats (stone steps) line the lake — Brahma Ghat (most sacred), Gau Ghat, VIP Ghat. Bathing is believed to wash away sins. Sunset and sunrise on the ghats are profoundly beautiful. No non-vegetarian food and no alcohol are served anywhere near the lake.",
-      "location": "Central Pushkar"
+    "Mumbai": {
+      "distanceKm": 842,
+      "flight": {
+        "priceMin": 3789,
+        "priceMax": 5894,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1010,
+        "priceMax": 2357,
+        "duration": "10h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 673,
+        "priceMax": 1515,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10104,
+        "priceMax": 15156,
+        "duration": "12h",
+        "available": false
+      }
     },
-    {
-      "name": "Savitri Temple",
-      "description": "A hilltop temple dedicated to Brahma's wife Savitri — the reason Brahma has few temples (she cursed him for using Gayatri in her place at the Pushkar yajna). The 3km climb up Ratnagiri Hill (1.5 hrs or ropeway ₹150 return) rewards with panoramic views of the lake, town, and Thar Desert. Best at sunset.",
-      "location": "Ratnagiri Hill, 3km from Pushkar"
+    "Bengaluru": {
+      "distanceKm": 1536,
+      "flight": {
+        "priceMin": 6913,
+        "priceMax": 10754,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1843,
+        "priceMax": 4301,
+        "duration": "19h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1229,
+        "priceMax": 2765,
+        "duration": "25h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18435,
+        "priceMax": 27653,
+        "duration": "21h",
+        "available": false
+      }
     },
-    {
-      "name": "Pushkar Camel Fair (November)",
-      "description": "Asia's largest camel fair — held on the Kartik Purnima full moon (November). 200,000+ visitors, 50,000+ camels and livestock traded. Camel races, folk performances, turban-tying contests. The sand dunes fill with colourful tents. Book accommodation 6 months ahead. 5-day event.",
-      "location": "Pushkar fair grounds (1km from town)"
+    "Chennai": {
+      "distanceKm": 1606,
+      "flight": {
+        "priceMin": 7225,
+        "priceMax": 11239,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1926,
+        "priceMax": 4495,
+        "duration": "20h 4m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1284,
+        "priceMax": 2890,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19268,
+        "priceMax": 28902,
+        "duration": "22h",
+        "available": false
+      }
     },
-    {
-      "name": "Rangji Temple",
-      "description": "A colorful South Indian-style Vaishnava temple (Pushkar has a large South Indian pilgrim community) with a 24m tall gopuram tower — unusual in Rajasthan. Entry: Free. Interesting contrast to the predominantly North Indian temple architecture.",
-      "location": "Central Pushkar, near bus stand"
+    "Kolkata": {
+      "distanceKm": 1463,
+      "flight": {
+        "priceMin": 6581,
+        "priceMax": 10238,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1755,
+        "priceMax": 4095,
+        "duration": "18h 16m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1170,
+        "priceMax": 2632,
+        "duration": "24h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17551,
+        "priceMax": 26326,
+        "duration": "20h",
+        "available": false
+      }
     },
-    {
-      "name": "Camel, Horse & Desert Safari",
-      "description": "Pushkar is a base for exploring the Thar Desert fringes. Camel rides around the lake and to the desert dunes (₹300-500/1 hr). Overnight desert camps (15km from Pushkar, ₹2000-5000 with folk music and dinner). Horse safaris are also available through equestrian centers in town.",
-      "location": "Various operators in Pushkar town"
+    "Hyderabad": {
+      "distanceKm": 1091,
+      "flight": {
+        "priceMin": 4907,
+        "priceMax": 7633,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1308,
+        "priceMax": 3053,
+        "duration": "13h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 872,
+        "priceMax": 1962,
+        "duration": "18h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13086,
+        "priceMax": 19629,
+        "duration": "15h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 434,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 521,
+        "priceMax": 1215,
+        "duration": "5h 25m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 347,
+        "priceMax": 781,
+        "duration": "7h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5211,
+        "priceMax": 7816,
+        "duration": "6h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 889,
+      "flight": {
+        "priceMin": 4000,
+        "priceMax": 6223,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1066,
+        "priceMax": 2489,
+        "duration": "11h 6m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 711,
+        "priceMax": 1600,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10668,
+        "priceMax": 16002,
+        "duration": "12h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Malpua",
-    "Falafel",
-    "Kachori",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Pushkar is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

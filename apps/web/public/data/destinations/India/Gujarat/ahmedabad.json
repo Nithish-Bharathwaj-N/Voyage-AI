@@ -13,16 +13,15 @@
     "lng": 78.4
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Sabarmati_riverside.jpg/1280px-Sabarmati_riverside.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Sabarmati_riverside.jpg/3840px-Sabarmati_riverside.jpg",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
   "description": "Ahmedabad is a magnificent destination in Gujarat, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Ahmedabad offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Ahmedabad boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Ahmedabad Junction",
   "nearestBusStand": "Ahmedabad Central Bus Stand",
@@ -52,7 +51,7 @@
     },
     {
       "name": "Sidi Saiyyed Mosque (Jali Windows)",
-      "description": "A 1573 mosque famous for its extraordinary stone jali (lattice) windows depicting the Tree of Life — intertwining branches and leaves in detailed stone carving. The image of these windows became the logo of the Indian Institute of Management Ahmedabad. One of the finest examples of stone lattice work in the world.",
+      "description": "A 1573 mosque famous for its extraordinary stone jali (lattice) windows depicting the Tree of Life \u2014 intertwining branches and leaves in detailed stone carving. The image of these windows became the logo of the Indian Institute of Management Ahmedabad. One of the finest examples of stone lattice work in the world.",
       "location": "Lal Darwaza, Central Ahmedabad"
     },
     {
@@ -62,7 +61,7 @@
     },
     {
       "name": "Calico Museum of Textiles",
-      "description": "One of the finest textile museums in the world — housing 6 centuries of Indian textiles including Mughal royal fabrics, temple textiles, and regional weaving traditions. By appointment only (morning and afternoon sessions). Entry: Free by appointment. Considered the most important textile collection in Asia.",
+      "description": "One of the finest textile museums in the world \u2014 housing 6 centuries of Indian textiles including Mughal royal fabrics, temple textiles, and regional weaving traditions. By appointment only (morning and afternoon sessions). Entry: Free by appointment. Considered the most important textile collection in Asia.",
       "location": "Shahibaug, North Ahmedabad"
     },
     {
@@ -191,9 +190,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

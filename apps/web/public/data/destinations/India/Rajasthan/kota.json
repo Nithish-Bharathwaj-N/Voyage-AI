@@ -1,0 +1,331 @@
+{
+  "id": "kota-01",
+  "slug": "kota",
+  "name": "Kota & Garadia Mahadev",
+  "state": "Rajasthan",
+  "country": "India",
+  "category": "Nature",
+  "budget": "Budget",
+  "rating": 4.5,
+  "reviewCount": 18000,
+  "coordinates": {
+    "lat": 25.2138,
+    "lng": 75.8648
+  },
+  "altitude": 264,
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Kota's hidden gem is Garadia Mahadev \u2014 a dramatic Chambal River gorge viewpoint 34 km from Kota, rivaling the Grand Canyon on a small scale. Almost no tourists.",
+  "history": "Kota & Garadia Mahadev has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Chambal Gorge",
+    "Hidden Gem",
+    "Garadia",
+    "River",
+    "Nature"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 5,
+  "luxuryScore": 8,
+  "budgetScore": 6,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Kota & Garadia Mahadev has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 401,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 481,
+        "priceMax": 1122,
+        "duration": "5h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 320,
+        "priceMax": 721,
+        "duration": "6h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4810,
+        "priceMax": 7215,
+        "duration": "5h",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 749,
+      "flight": {
+        "priceMin": 3368,
+        "priceMax": 5239,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 898,
+        "priceMax": 2095,
+        "duration": "9h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 598,
+        "priceMax": 1347,
+        "duration": "12h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8982,
+        "priceMax": 13473,
+        "duration": "10h",
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1373,
+      "flight": {
+        "priceMin": 6179,
+        "priceMax": 9613,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1647,
+        "priceMax": 3845,
+        "duration": "17h 9m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1098,
+        "priceMax": 2471,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16479,
+        "priceMax": 24719,
+        "duration": "19h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1426,
+      "flight": {
+        "priceMin": 6415,
+        "priceMax": 9980,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1710,
+        "priceMax": 3992,
+        "duration": "17h 49m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1140,
+        "priceMax": 2566,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17108,
+        "priceMax": 25662,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1304,
+      "flight": {
+        "priceMin": 5866,
+        "priceMax": 9125,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1564,
+        "priceMax": 3650,
+        "duration": "16h 17m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1042,
+        "priceMax": 2346,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15643,
+        "priceMax": 23465,
+        "duration": "18h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 912,
+      "flight": {
+        "priceMin": 4103,
+        "priceMax": 6382,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1094,
+        "priceMax": 2553,
+        "duration": "11h 23m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 729,
+        "priceMax": 1641,
+        "duration": "15h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10941,
+        "priceMax": 16412,
+        "duration": "13h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 414,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 496,
+        "priceMax": 1158,
+        "duration": "5h 10m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 330,
+        "priceMax": 744,
+        "duration": "6h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4963,
+        "priceMax": 7444,
+        "duration": "5h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 773,
+      "flight": {
+        "priceMin": 3476,
+        "priceMax": 5407,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 927,
+        "priceMax": 2163,
+        "duration": "9h 39m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 618,
+        "priceMax": 1390,
+        "duration": "12h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9270,
+        "priceMax": 13905,
+        "duration": "11h",
+        "available": true
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

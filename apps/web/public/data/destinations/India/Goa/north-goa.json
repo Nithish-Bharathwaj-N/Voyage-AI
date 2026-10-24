@@ -1,0 +1,424 @@
+{
+  "id": "north-goa-01",
+  "slug": "north-goa",
+  "name": "North Goa",
+  "state": "Goa",
+  "country": "India",
+  "category": "Beach",
+  "budget": "Mid-range",
+  "rating": 4.5,
+  "reviewCount": 198000,
+  "coordinates": {
+    "lat": 15.5523,
+    "lng": 73.7771
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1509233725247-49e657c54213?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop"
+  ],
+  "description": "North Goa is India's most vibrant beach destination \u2014 a heady mix of sun-drenched beaches (Calangute, Baga, Anjuna, Vagator), Portugese-era churches, spice plantations, wild beach parties, water sports, and flea markets. The hippie spirit lives on in Anjuna and Arambol.",
+  "history": "Goa was a Portuguese colony for 451 years (1510\u20131961) until India's liberation (Operation Vijay). This long colonial period left churches, cuisine (vindaloo!), architecture, and language (Konkani mixed with Portuguese words) that make Goa unlike any other Indian state.",
+  "bestSeason": "Nov\u2013Feb",
+  "idealDuration": "4\u20136 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Goa International Airport (Dabolim/GOI) \u2014 45 km from North Goa beaches",
+  "nearestRailwayStation": "Thivim (15 km) or Karmali (20 km) for North Goa",
+  "nearestBusStand": "Panaji KTC Bus Stand (Kadamba) \u2014 connects all Goa",
+  "tags": [
+    "Beach",
+    "Party",
+    "Water Sports",
+    "Church",
+    "Flea Market",
+    "Portuguese",
+    "Seafood",
+    "Nightlife"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 6,
+  "luxuryScore": 7,
+  "budgetScore": 5,
+  "topAttractions": [
+    {
+      "name": "Calangute & Baga Beaches",
+      "description": "Goa's most popular beaches \u2014 long stretches of golden sand with water sports galore (parasailing \u20b9800, jet ski \u20b9600, banana boat \u20b9300), shacks, beach parties, and a lively boardwalk. Best for first-timers to Goa.",
+      "location": "40 km from Dabolim Airport"
+    },
+    {
+      "name": "Anjuna Flea Market (Wednesdays)",
+      "description": "A legendary weekly market since the 1970s hippie era. Tibetan traders, Rajasthani jewelers, backpackers, and locals sell everything from silver to electronics. Wednesday noon\u2013sunset.",
+      "location": "Anjuna Beach"
+    },
+    {
+      "name": "Basilica of Bom Jesus (UNESCO)",
+      "description": "One of the best examples of Baroque architecture in India (1605 AD). Contains the mortal remains of St. Francis Xavier. UNESCO World Heritage Site. Fascinating and atmospheric.",
+      "location": "Old Goa (25 km from Panaji)"
+    },
+    {
+      "name": "Chapora Fort & Vagator",
+      "description": "The ruined Portuguese-era fort offers sweeping views of Vagator and Ozran beaches. Famous as the filming location for Dil Chahta Hai. Vagator's Little and Big beaches below are rocky and dramatic.",
+      "location": "10 km north of Calangute"
+    },
+    {
+      "name": "Arambol Beach \u2014 Hippie Heaven",
+      "description": "The last holdout of Goa's hippie era \u2014 a long, calm beach with a freshwater lake, yoga studios, drum circles at sunset, and an international backpacker vibe. The least commercialized of North Goa's beaches.",
+      "location": "35 km north of Calangute"
+    }
+  ],
+  "activities": [
+    "Parasailing (\u20b9800)",
+    "Jet skiing (\u20b9600/15 min)",
+    "Scuba diving at Grand Island (\u20b93,000)",
+    "Bioluminescent kayaking at night (\u20b91,500)",
+    "Casino cruise (\u20b92,500+)",
+    "Cooking class (Goan cuisine \u2014 \u20b91,500)",
+    "Spice plantation tour (\u20b9400)"
+  ],
+  "localFood": [
+    "Fish thali (fresh fish + rice + curry \u2014 \u20b9150\u2013300 at local joints)",
+    "Goan prawn balch\u00e3o (fiery pickled prawns)",
+    "Pork vindaloo (Portuguese-Indian fusion)",
+    "Bebinca (multi-layered Goan sweet)",
+    "Feni (cashew/coconut liquor \u2014 \u20b980/glass)",
+    "Goan sausage choriz",
+    "Ros omelette"
+  ],
+  "shopping": [
+    "Flea market finds (Anjuna \u2014 Wed)",
+    "Mapusa Friday Market (local produce, spices)",
+    "Cashew nuts and feni (\u20b9400\u2013800)",
+    "Azulejos (Portuguese tiles)",
+    "Brass church-style decor items"
+  ],
+  "hotels": [
+    {
+      "name": "W Goa (Vagator)",
+      "tier": "Luxury",
+      "pricePerNight": 22000,
+      "rating": 4.6
+    },
+    {
+      "name": "Park Hyatt Goa",
+      "tier": "Luxury",
+      "pricePerNight": 18000,
+      "rating": 4.7
+    },
+    {
+      "name": "Pousada Tauma",
+      "tier": "Mid-range",
+      "pricePerNight": 7000,
+      "rating": 4.4
+    },
+    {
+      "name": "Zostel Goa (Panjim)",
+      "tier": "Budget",
+      "pricePerNight": 600,
+      "rating": 4.2
+    }
+  ],
+  "travelTips": [
+    "Rent a scooter/bike (\u20b9300\u2013500/day) \u2014 best way to explore North Goa",
+    "Avoid peak Christmas/New Year (prices triple, beaches packed)",
+    "Best deals: November and early December"
+  ],
+  "packingTips": [
+    "Lightweight beach wear",
+    "Sunscreen SPF 50+",
+    "Waterproof bag for water sports",
+    "Mosquito repellent (evenings)"
+  ],
+  "culture": "Goa's culture is a unique fusion of Hindu and Portuguese Catholic traditions. Konkani is the official language. Goans are known for their hospitality, love of music (particularly tiatr \u2014 Konkani theater), and laid-back lifestyle (susegad).",
+  "festivals": [
+    "Sunburn Festival (Dec \u2014 Asia's biggest EDM festival)",
+    "Shigmotsav (Goa's Holi \u2014 Feb/Mar)",
+    "Feast of St. Francis Xavier (Dec 3)",
+    "Carnival (Feb/Mar)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1495,
+      "flight": {
+        "priceMin": 6725,
+        "priceMax": 12342,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1793,
+        "priceMax": 4184,
+        "duration": "18h 40m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1195,
+        "priceMax": 2690,
+        "duration": "24h 54m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17934,
+        "priceMax": 26901,
+        "duration": "21h 21m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 403,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5998,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 483,
+        "priceMax": 1129,
+        "duration": "5h 2m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 322,
+        "priceMax": 725,
+        "duration": "6h 43m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4839,
+        "priceMax": 7259,
+        "duration": "5h 45m",
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 502,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 8921,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 601,
+        "priceMax": 1404,
+        "duration": "6h 16m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 401,
+        "priceMax": 902,
+        "duration": "8h 21m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6018,
+        "priceMax": 9028,
+        "duration": "7h 9m",
+        "available": true
+      }
+    },
+    "Chennai": {
+      "distanceKm": 752,
+      "flight": {
+        "priceMin": 3381,
+        "priceMax": 8423,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 901,
+        "priceMax": 2104,
+        "duration": "9h 23m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 601,
+        "priceMax": 1352,
+        "duration": "12h 31m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9018,
+        "priceMax": 13527,
+        "duration": "10h 44m",
+        "available": true
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1719,
+      "flight": {
+        "priceMin": 7734,
+        "priceMax": 13218,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2062,
+        "priceMax": 4812,
+        "duration": "21h 29m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1375,
+        "priceMax": 3093,
+        "duration": "28h 38m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20625,
+        "priceMax": 30938,
+        "duration": "24h 33m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 542,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 9515,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 650,
+        "priceMax": 1517,
+        "duration": "6h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 433,
+        "priceMax": 975,
+        "duration": "9h 1m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6503,
+        "priceMax": 9754,
+        "duration": "7h 44m",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 840,
+      "flight": {
+        "priceMin": 3780,
+        "priceMax": 6039,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1008,
+        "priceMax": 2352,
+        "duration": "10h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 672,
+        "priceMax": 1512,
+        "duration": "14h 0m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10082,
+        "priceMax": 15123,
+        "duration": "12h 0m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 330,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 396,
+        "priceMax": 924,
+        "duration": "4h 7m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 264,
+        "priceMax": 600,
+        "duration": "5h 30m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3961,
+        "priceMax": 5942,
+        "duration": "4h 42m",
+        "available": true
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

@@ -13,16 +13,15 @@
     "lng": 78.9059
   },
   "altitude": 920,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Delhi_gate_-_river_side_view.jpg/1280px-Delhi_gate_-_river_side_view.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Delhi_gate_-_river_side_view.jpg/1280px-Delhi_gate_-_river_side_view.jpg",
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "Javadi Hills is an extension of the Eastern Ghats known for sandalwood.",
   "history": "Inhabited by Malayali tribes.",
   "bestSeason": "October to March",
   "idealDuration": "1-2 days",
-  "temperature": "18°C - 32°C",
+  "temperature": "18\u00b0C - 32\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical",
   "nearestAirport": "Chennai (200 km)",

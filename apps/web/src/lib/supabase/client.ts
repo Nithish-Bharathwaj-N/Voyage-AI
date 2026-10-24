@@ -1,9 +1,24 @@
-/* eslint-disable @typescript-eslint/no-explicit-any */
 import { createBrowserClient } from '@supabase/ssr';
+
+const DEFAULT_MOCK_USER = {
+  id: 'demo-user-id',
+  email: 'demo@voyageai.com',
+  user_metadata: { full_name: 'Demo Explorer' },
+};
+
 
 function createMockSupabaseClient() {
   return {
     auth: {
+      onAuthStateChange(callback: any) {
+        return {
+          data: {
+            subscription: {
+              unsubscribe() {},
+            },
+          },
+        };
+      },
       async signUp({ email, password, options }: any) {
         const user = {
           id: 'mock-user-id-' + Math.random().toString(36).substr(2, 9),
@@ -57,7 +72,7 @@ function createMockSupabaseClient() {
             return { data: { user: JSON.parse(stored) }, error: null };
           }
         }
-        return { data: { user: null }, error: null };
+        return { data: { user: DEFAULT_MOCK_USER }, error: null };
       },
       async getSession() {
         if (typeof window !== 'undefined') {
@@ -66,6 +81,15 @@ function createMockSupabaseClient() {
             return { data: { session: { user: JSON.parse(stored) } }, error: null };
           }
         }
+        return { data: { session: { user: DEFAULT_MOCK_USER } }, error: null };
+      },
+      async resetPasswordForEmail() {
+        return { data: {}, error: null };
+      },
+      async updateUser() {
+        return { data: {}, error: null };
+      },
+      async exchangeCodeForSession() {
         return { data: { session: null }, error: null };
       },
     },

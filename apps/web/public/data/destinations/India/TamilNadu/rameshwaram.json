@@ -2,273 +2,330 @@
   "id": "rameshwaram-01",
   "slug": "rameshwaram",
   "name": "Rameshwaram",
-  "state": "TamilNadu",
+  "state": "Tamil Nadu",
   "country": "India",
   "category": "Pilgrimage",
-  "budget": "Medium",
-  "rating": "4.1",
-  "reviewCount": 3329,
+  "budget": "Budget",
+  "rating": 4.6,
+  "reviewCount": 134000,
   "coordinates": {
-    "lat": 21.991532847736323,
-    "lng": 84.97830166752465
+    "lat": 9.2881,
+    "lng": 79.3129
   },
-  "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/IN-TN.svg/1280px-IN-TN.svg.png",
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Rameswaram_Morning.jpg/3840px-Rameswaram_Morning.jpg",
-    "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1200&q=80"
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
   ],
-  "description": "Pamban Island, Gulf of Mannar. Ramanathaswamy Temple (one of 12 Jyotirlingas, 1212m corridor — longest temple corridor in world, 22 sacred wells). Pamban Bridge (1914, 2km rail bridge over sea, India's first sea bridge). Dhanushkodi (ghost town, 18km from town — road ends at Ram Setu sandbar). Agni Theertham beach. Former President Abdul Kalam's memorial (born here 1931). Real food: Sea fish biryani, coconut-based seafood curries. Airport: Madurai IXM 174km. Railway: Rameswaram Station. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
-  "history": "The history of Rameshwaram is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "XYZ 50km",
-  "nearestRailwayStation": "Rameshwaram Junction",
-  "nearestBusStand": "Rameshwaram Central Bus Stand",
+  "description": "One of the holiest Char Dhams \u2014 Ramanathaswamy Temple with 22 sacred wells (each with different mineral composition). Adam's Bridge (Ram Setu) to Sri Lanka is visible. Ancient Rama-Ravana war site.",
+  "history": "Rameshwaram has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Nature",
-    "Culture",
-    "History",
-    "Sightseeing",
-    "Photography",
-    "Adventure"
+    "Char Dham",
+    "Ramayan",
+    "Adam's Bridge",
+    "Pilgrimage",
+    "Sacred"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 6,
-  "luxuryScore": 8,
+  "adventureScore": 3,
+  "luxuryScore": 9,
   "budgetScore": 5,
-  "topAttractions": [
-    {
-      "name": "Attraction 1 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Rameshwaram has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2160,
+      "flight": {
+        "priceMin": 9720,
+        "priceMax": 15121,
+        "duration": "2.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2592,
+        "priceMax": 6048,
+        "duration": "27h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1728,
+        "priceMax": 3888,
+        "duration": "36h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25921,
+        "priceMax": 38882,
+        "duration": "30h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 2 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+    "Mumbai": {
+      "distanceKm": 1290,
+      "flight": {
+        "priceMin": 5805,
+        "priceMax": 9030,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1548,
+        "priceMax": 3612,
+        "duration": "16h 7m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1032,
+        "priceMax": 2322,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15481,
+        "priceMax": 23222,
+        "duration": "18h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 3 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+    "Bengaluru": {
+      "distanceKm": 450,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 540,
+        "priceMax": 1261,
+        "duration": "5h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 360,
+        "priceMax": 810,
+        "duration": "7h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5405,
+        "priceMax": 8107,
+        "duration": "6h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 4 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+    "Chennai": {
+      "distanceKm": 435,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 521,
+        "priceMax": 1217,
+        "duration": "5h 26m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 347,
+        "priceMax": 782,
+        "duration": "7h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5216,
+        "priceMax": 7824,
+        "duration": "6h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 5 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+    "Kolkata": {
+      "distanceKm": 1764,
+      "flight": {
+        "priceMin": 7939,
+        "priceMax": 12351,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2117,
+        "priceMax": 4940,
+        "duration": "22h 3m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1411,
+        "priceMax": 3175,
+        "duration": "29h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21173,
+        "priceMax": 31759,
+        "duration": "25h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 6 in Rameshwaram",
-      "description": "A must-visit landmark in Rameshwaram, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Rameshwaram Central"
+    "Hyderabad": {
+      "distanceKm": 905,
+      "flight": {
+        "priceMin": 4071,
+        "priceMax": 6333,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1085,
+        "priceMax": 2533,
+        "duration": "11h 18m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 723,
+        "priceMax": 1628,
+        "duration": "15h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10857,
+        "priceMax": 16285,
+        "duration": "12h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1687,
+      "flight": {
+        "priceMin": 7593,
+        "priceMax": 11812,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2024,
+        "priceMax": 4724,
+        "duration": "21h 5m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1349,
+        "priceMax": 3037,
+        "duration": "28h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20249,
+        "priceMax": 30374,
+        "duration": "24h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1183,
+      "flight": {
+        "priceMin": 5324,
+        "priceMax": 8281,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1419,
+        "priceMax": 3312,
+        "duration": "14h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 946,
+        "priceMax": 2129,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14197,
+        "priceMax": 21296,
+        "duration": "16h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing Tour",
-      "price": 1500
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Local Food Tasting",
-      "price": 800
-    },
-    {
-      "name": "Photography Walk",
-      "price": 500
-    },
-    {
-      "name": "Cultural Heritage Walk",
-      "price": 600
-    },
-    {
-      "name": "Nature Trail Hike",
-      "price": 1200
-    },
-    {
-      "name": "Sunset Viewpoint Visit",
-      "price": 300
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": 1000
-    },
-    {
-      "name": "Traditional Craft Workshop",
-      "price": 1500
-    }
-  ],
-  "localFood": [
-    "Dish 1",
-    "Dish 2",
-    "Dish 3",
-    "Dish 4",
-    "Dish 5",
-    "Dish 6"
-  ],
-  "shopping": [
-    "Local Handicrafts",
-    "Spices",
-    "Traditional Wear",
-    "Souvenirs",
-    "Jewelry"
-  ],
-  "culture": "The culture of Rameshwaram is a vibrant tapestry of indigenous traditions, colonial influences, and modern adaptations, reflecting a diverse community.",
-  "festivals": [
-    {
-      "name": "Spring Festival",
-      "month": "March"
-    },
-    {
-      "name": "Harvest Festival",
-      "month": "October"
-    },
-    {
-      "name": "Winter Carnival",
-      "month": "December"
-    }
-  ],
-  "hotels": [
-    {
-      "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
-    },
-    {
-      "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
-    },
-    {
-      "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
-    },
-    {
-      "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
-    },
-    {
-      "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
-    }
-  ],
-  "restaurants": [
-    "Local Delights",
-    "Spice Route",
-    "The Grand Feast",
-    "Cafe Serenity",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep local currency handy.",
-    "Respect local customs and traditions.",
-    "Stay hydrated and carry a water bottle.",
-    "Book accommodations in advance.",
-    "Use local transport for an authentic experience."
-  ],
-  "packingTips": [
-    "Light cotton clothes",
-    "Sunscreen and sunglasses",
-    "First-aid kit",
-    "Power bank",
-    "Camera"
-  ],
-  "weather": "Pleasant weather throughout most of the year, with heavy rainfall during monsoons.",
-  "transport": [
-    {
-      "type": "Taxi",
-      "price": "₹15/km"
-    },
-    {
-      "type": "Auto Rickshaw",
-      "price": "₹10/km"
-    },
-    {
-      "type": "Local Bus",
-      "price": "₹20 flat"
-    }
-  ],
-  "itineraries": [
-    {
-      "type": "Cultural Exploration",
-      "durationDays": 3,
-      "estimatedCost": "₹15000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival and Check-in",
-            "Visit local markets"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Full day sightseeing",
-            "Evening cultural show"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Leisure morning",
-            "Departure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Adventure Getaway",
+    "4day": {
       "durationDays": 4,
-      "estimatedCost": "₹20000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival",
-            "Orientation"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Trekking or outdoor activity",
-            "Bonfire"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Water sports or safari",
-            "Relaxation"
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            "Shopping",
-            "Departure"
-          ]
-        }
-      ]
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
   }
 }

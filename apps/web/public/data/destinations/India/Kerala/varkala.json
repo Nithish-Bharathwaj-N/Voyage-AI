@@ -5,264 +5,330 @@
   "state": "Kerala",
   "country": "India",
   "category": "Beach",
-  "budget": "Low",
-  "rating": "4.7",
-  "reviewCount": 3889,
+  "budget": "Budget",
+  "rating": 4.5,
+  "reviewCount": 54000,
   "coordinates": {
-    "lat": 27.81835306311784,
-    "lng": 77.23662718508162
+    "lat": 8.734,
+    "lng": 76.7139
   },
-  "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/4/49/Varkala_Beach%2C_Varkala%2C_Kerala.jpg",
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/49/Varkala_Beach%2C_Varkala%2C_Kerala.jpg",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop"
   ],
-  "description": "Dramatic 15-30m red laterite cliffs (Varkala Cliff) above Arabian Sea at Papanasam Beach. North Cliff area has restaurants/guesthouses on the clifftop. Papanasam Beach below is sacred — bathing here believed to wash away sins. Janardhana Swami Temple (2000-year-old cliff-top Vishnu temple). Sivagiri Mutt (3km — mausoleum of social reformer Sree Narayana Guru). Kappil Beach (8km north). Airport: Trivandrum TRV 51km. Railway: Varkala Sivagiri (3km). This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
-  "history": "The history of Varkala is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "XYZ 50km",
-  "nearestRailwayStation": "Varkala Junction",
-  "nearestBusStand": "Varkala Central Bus Stand",
+  "description": "Kerala's alternative to Goa \u2014 a stunning clifftop beach town with a natural spring flowing down the red laterite cliffs onto the beach. Papanasam beach, Janardhana Swamy Temple, ayurvedic massages.",
+  "history": "Varkala has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Mar",
+  "idealDuration": "Nov\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Nature",
-    "Culture",
-    "History",
-    "Sightseeing",
-    "Photography",
-    "Adventure"
+    "Clifftop",
+    "Spring",
+    "Kerala Beach",
+    "Hidden Gem",
+    "Ayurveda"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "hiddenGem": false,
+  "hiddenGem": true,
   "adventureScore": 5,
-  "luxuryScore": 7,
-  "budgetScore": 8,
-  "topAttractions": [
-    {
-      "name": "Attraction 1 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+  "luxuryScore": 5,
+  "budgetScore": 9,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Varkala has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2211,
+      "flight": {
+        "priceMin": 9950,
+        "priceMax": 15478,
+        "duration": "2.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2653,
+        "priceMax": 6191,
+        "duration": "27h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1768,
+        "priceMax": 3980,
+        "duration": "36h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 26533,
+        "priceMax": 39800,
+        "duration": "31h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 2 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+    "Mumbai": {
+      "distanceKm": 1222,
+      "flight": {
+        "priceMin": 5499,
+        "priceMax": 8554,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1466,
+        "priceMax": 3421,
+        "duration": "15h 16m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 977,
+        "priceMax": 2199,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14664,
+        "priceMax": 21996,
+        "duration": "17h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 3 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+    "Bengaluru": {
+      "distanceKm": 481,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 577,
+        "priceMax": 1346,
+        "duration": "6h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 384,
+        "priceMax": 865,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5770,
+        "priceMax": 8656,
+        "duration": "6h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 4 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+    "Chennai": {
+      "distanceKm": 620,
+      "flight": {
+        "priceMin": 2790,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 744,
+        "priceMax": 1736,
+        "duration": "7h 45m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 496,
+        "priceMax": 1116,
+        "duration": "10h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7441,
+        "priceMax": 11162,
+        "duration": "8h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 5 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+    "Kolkata": {
+      "distanceKm": 1978,
+      "flight": {
+        "priceMin": 8902,
+        "priceMax": 13848,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2374,
+        "priceMax": 5539,
+        "duration": "24h 43m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1582,
+        "priceMax": 3561,
+        "duration": "32h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23740,
+        "priceMax": 35611,
+        "duration": "28h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 6 in Varkala",
-      "description": "A must-visit landmark in Varkala, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Varkala Central"
+    "Hyderabad": {
+      "distanceKm": 981,
+      "flight": {
+        "priceMin": 4413,
+        "priceMax": 6866,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1177,
+        "priceMax": 2746,
+        "duration": "12h 15m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 784,
+        "priceMax": 1765,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11770,
+        "priceMax": 17655,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1649,
+      "flight": {
+        "priceMin": 7420,
+        "priceMax": 11543,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1978,
+        "priceMax": 4617,
+        "duration": "20h 36m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1319,
+        "priceMax": 2968,
+        "duration": "27h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19788,
+        "priceMax": 29682,
+        "duration": "23h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1131,
+      "flight": {
+        "priceMin": 5089,
+        "priceMax": 7917,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1357,
+        "priceMax": 3166,
+        "duration": "14h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 904,
+        "priceMax": 2035,
+        "duration": "18h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13572,
+        "priceMax": 20358,
+        "duration": "16h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing Tour",
-      "price": 1500
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Local Food Tasting",
-      "price": 800
-    },
-    {
-      "name": "Photography Walk",
-      "price": 500
-    },
-    {
-      "name": "Cultural Heritage Walk",
-      "price": 600
-    },
-    {
-      "name": "Nature Trail Hike",
-      "price": 1200
-    },
-    {
-      "name": "Sunset Viewpoint Visit",
-      "price": 300
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": 1000
-    },
-    {
-      "name": "Traditional Craft Workshop",
-      "price": 1500
-    }
-  ],
-  "localFood": [
-    "Dish 1",
-    "Dish 2",
-    "Dish 3",
-    "Dish 4",
-    "Dish 5",
-    "Dish 6"
-  ],
-  "shopping": [
-    "Local Handicrafts",
-    "Spices",
-    "Traditional Wear",
-    "Souvenirs",
-    "Jewelry"
-  ],
-  "culture": "The culture of Varkala is a vibrant tapestry of indigenous traditions, colonial influences, and modern adaptations, reflecting a diverse community.",
-  "festivals": [
-    {
-      "name": "Spring Festival",
-      "month": "March"
-    },
-    {
-      "name": "Harvest Festival",
-      "month": "October"
-    },
-    {
-      "name": "Winter Carnival",
-      "month": "December"
-    }
-  ],
-  "hotels": [
-    {
-      "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
-    },
-    {
-      "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
-    },
-    {
-      "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
-    },
-    {
-      "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
-    },
-    {
-      "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
-    }
-  ],
-  "restaurants": [
-    "Local Delights",
-    "Spice Route",
-    "The Grand Feast",
-    "Cafe Serenity",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep local currency handy.",
-    "Respect local customs and traditions.",
-    "Stay hydrated and carry a water bottle.",
-    "Book accommodations in advance.",
-    "Use local transport for an authentic experience."
-  ],
-  "packingTips": [
-    "Light cotton clothes",
-    "Sunscreen and sunglasses",
-    "First-aid kit",
-    "Power bank",
-    "Camera"
-  ],
-  "weather": "Pleasant weather throughout most of the year, with heavy rainfall during monsoons.",
-  "transport": [
-    {
-      "type": "Taxi",
-      "price": "₹15/km"
-    },
-    {
-      "type": "Auto Rickshaw",
-      "price": "₹10/km"
-    },
-    {
-      "type": "Local Bus",
-      "price": "₹20 flat"
-    }
-  ],
-  "itineraries": [
-    {
-      "type": "Cultural Exploration",
-      "durationDays": 3,
-      "estimatedCost": "₹15000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival and Check-in",
-            "Visit local markets"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Full day sightseeing",
-            "Evening cultural show"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Leisure morning",
-            "Departure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Adventure Getaway",
+    "4day": {
       "durationDays": 4,
-      "estimatedCost": "₹20000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival",
-            "Orientation"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Trekking or outdoor activity",
-            "Bonfire"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Water sports or safari",
-            "Relaxation"
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            "Shopping",
-            "Departure"
-          ]
-        }
-      ]
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

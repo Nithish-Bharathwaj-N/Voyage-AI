@@ -13,18 +13,17 @@
     "lng": 74.7973
   },
   "altitude": 1585,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Srinagar_vande_Bharat.jpg/1280px-Srinagar_vande_Bharat.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/a/ad/Red_and_Yellow_Tulips.JPG",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Srinagar, the summer capital of Jammu & Kashmir, is one of India's most scenically beautiful cities — set in the Vale of Kashmir, surrounded by snow-capped Himalayas and centered on the shimmering Dal Lake. Famous for its ornate houseboats, floating gardens, Mughal garden terraces, saffron fields, hand-knotted carpets, and the stunning Shankaracharya Temple. Often called \"Paradise on Earth\" (Jannatu'l-Firdaus), it is the gateway to Gulmarg, Pahalgam, Sonamarg, and the Amarnath pilgrimage.",
-  "history": "Srinagar has a recorded history spanning over 2,000 years. Founded by Emperor Ashoka in the 3rd century BCE, it became the jewel of the Mughal Empire — Mughal emperors Jahangir, Shah Jahan, and Akbar built their famous gardens (Shalimar, Nishat, Chashme Shahi) here. The Dal Lake houseboats originated in the British era when the Dogra ruler forbade British residents from owning land in Kashmir, so they built elaborate houseboats instead.",
-  "bestSeason": "March to October. Tulip season (March–April), summer (May–June), autumn (September–October). Winter (Dec–Feb) brings snowfall.",
-  "idealDuration": "4–5 days",
-  "temperature": "−7°C (winter) to 35°C (summer)",
-  "nearestAirport": "Sheikh ul-Alam International Airport, Srinagar (SXR) — 14 km from city",
-  "nearestRailwayStation": "Banihal Railway Station (118 km — the Kashmir Rail project is under construction; Jammu Tawi is the major station at 290 km)",
+  "description": "Srinagar, the summer capital of Jammu & Kashmir, is one of India's most scenically beautiful cities \u2014 set in the Vale of Kashmir, surrounded by snow-capped Himalayas and centered on the shimmering Dal Lake. Famous for its ornate houseboats, floating gardens, Mughal garden terraces, saffron fields, hand-knotted carpets, and the stunning Shankaracharya Temple. Often called \"Paradise on Earth\" (Jannatu'l-Firdaus), it is the gateway to Gulmarg, Pahalgam, Sonamarg, and the Amarnath pilgrimage.",
+  "history": "Srinagar has a recorded history spanning over 2,000 years. Founded by Emperor Ashoka in the 3rd century BCE, it became the jewel of the Mughal Empire \u2014 Mughal emperors Jahangir, Shah Jahan, and Akbar built their famous gardens (Shalimar, Nishat, Chashme Shahi) here. The Dal Lake houseboats originated in the British era when the Dogra ruler forbade British residents from owning land in Kashmir, so they built elaborate houseboats instead.",
+  "bestSeason": "March to October. Tulip season (March\u2013April), summer (May\u2013June), autumn (September\u2013October). Winter (Dec\u2013Feb) brings snowfall.",
+  "idealDuration": "4\u20135 days",
+  "temperature": "\u22127\u00b0C (winter) to 35\u00b0C (summer)",
+  "nearestAirport": "Sheikh ul-Alam International Airport, Srinagar (SXR) \u2014 14 km from city",
+  "nearestRailwayStation": "Banihal Railway Station (118 km \u2014 the Kashmir Rail project is under construction; Jammu Tawi is the major station at 290 km)",
   "nearestBusStand": "Tourist Reception Center (TRC), Srinagar",
   "tags": [
     "Dal Lake",
@@ -44,17 +43,17 @@
   "topAttractions": [
     {
       "name": "Dal Lake & Shikara Ride",
-      "description": "The iconic 18 sq km lake in the heart of Srinagar, home to floating gardens (rad), vegetable markets, lotus gardens, and 1,000+ houseboats. A shikara (wooden gondola) ride at sunrise (₹400–600/hr) is one of India's most beautiful experiences. The floating market starts at 5 AM.",
+      "description": "The iconic 18 sq km lake in the heart of Srinagar, home to floating gardens (rad), vegetable markets, lotus gardens, and 1,000+ houseboats. A shikara (wooden gondola) ride at sunrise (\u20b9400\u2013600/hr) is one of India's most beautiful experiences. The floating market starts at 5 AM.",
       "location": "Central Srinagar"
     },
     {
       "name": "Mughal Gardens (Shalimar, Nishat, Chashme Shahi)",
-      "description": "Three terraced Mughal gardens along the eastern shores of Dal Lake. Shalimar Bagh (1619, Jahangir's \"Abode of Love\") has 4 terraces and century-old Chinar trees. Nishat Bagh (1633) has 12 terraces symbolizing the zodiac signs. Chashme Shahi (1632) has a natural spring. Entry: ₹24 each. Open sunrise to sunset.",
+      "description": "Three terraced Mughal gardens along the eastern shores of Dal Lake. Shalimar Bagh (1619, Jahangir's \"Abode of Love\") has 4 terraces and century-old Chinar trees. Nishat Bagh (1633) has 12 terraces symbolizing the zodiac signs. Chashme Shahi (1632) has a natural spring. Entry: \u20b924 each. Open sunrise to sunset.",
       "location": "Dal Lake eastern shore"
     },
     {
       "name": "Shankaracharya Temple",
-      "description": "A Shiva temple at 1,100 ft on Shankaracharya Hill, reachable by 246 steps or car up to halfway. The temple was visited by Adi Shankaracharya in the 9th century. Spectacular 360-degree panorama of Dal Lake, the city, and Himalayan peaks. Entry: Free. Open 7 AM–7 PM (winter 5 PM).",
+      "description": "A Shiva temple at 1,100 ft on Shankaracharya Hill, reachable by 246 steps or car up to halfway. The temple was visited by Adi Shankaracharya in the 9th century. Spectacular 360-degree panorama of Dal Lake, the city, and Himalayan peaks. Entry: Free. Open 7 AM\u20137 PM (winter 5 PM).",
       "location": "Shankaracharya Hill, Srinagar"
     },
     {
@@ -69,14 +68,14 @@
     },
     {
       "name": "Tulip Garden (Indira Gandhi Memorial)",
-      "description": "Asia's largest tulip garden (30 hectares, 1.5 million tulips) blooms spectacularly for 3–4 weeks in March–April with the Zabarwan Mountains as backdrop. Over 60 varieties of tulips. Entry: ₹75. Only open during tulip season.",
+      "description": "Asia's largest tulip garden (30 hectares, 1.5 million tulips) blooms spectacularly for 3\u20134 weeks in March\u2013April with the Zabarwan Mountains as backdrop. Over 60 varieties of tulips. Entry: \u20b975. Only open during tulip season.",
       "location": "Zabarwan foothills, near Nishat"
     }
   ],
   "activities": [
-    "Shikara ride at sunrise (₹400–600/hr, book at Boulevard)",
-    "Overnight houseboat stay on Dal Lake (₹3,000–15,000)",
-    "Day trip to Gulmarg (skiing/gondola, 56 km, ₹3,500 cab)",
+    "Shikara ride at sunrise (\u20b9400\u2013600/hr, book at Boulevard)",
+    "Overnight houseboat stay on Dal Lake (\u20b93,000\u201315,000)",
+    "Day trip to Gulmarg (skiing/gondola, 56 km, \u20b93,500 cab)",
     "Day trip to Pahalgam (Aru Valley, 96 km)",
     "Day trip to Sonamarg (meadow of gold, 80 km)",
     "Saffron field visit at Pampore (October/November harvest)",
@@ -84,50 +83,50 @@
     "Wular Lake boat trip (55 km)"
   ],
   "localFood": [
-    "Wazwan feast (30+ course traditional Kashmiri royal meal — try at Mughal Darbar or Adhoos)",
-    "Rogan Josh (slow-cooked lamb in Kashmiri spices — the most famous Kashmiri dish)",
+    "Wazwan feast (30+ course traditional Kashmiri royal meal \u2014 try at Mughal Darbar or Adhoos)",
+    "Rogan Josh (slow-cooked lamb in Kashmiri spices \u2014 the most famous Kashmiri dish)",
     "Yakhni (lamb in yogurt gravy)",
-    "Gushtaba (minced lamb koftas in yogurt sauce — Wazwan finale dish)",
-    "Kashmiri Kahwa (green tea with saffron, cardamom, cinnamon, almonds — essential)",
+    "Gushtaba (minced lamb koftas in yogurt sauce \u2014 Wazwan finale dish)",
+    "Kashmiri Kahwa (green tea with saffron, cardamom, cinnamon, almonds \u2014 essential)",
     "Dum Aloo (baby potatoes in Kashmiri gravy)",
-    "Harissa (slow-cooked wheat and meat porridge — winter morning dish)"
+    "Harissa (slow-cooked wheat and meat porridge \u2014 winter morning dish)"
   ],
   "shopping": [
-    "Kashmiri Pashmina shawls (₹3,000–50,000 — buy from certified J&K Emporium or reputed shops to avoid acrylic fakes)",
-    "Hand-knotted Kashmiri carpets (₹5,000–2,00,000+)",
-    "Papier-mâché items and boxes (₹200–5,000)",
-    "Kashmiri saffron from Pampore (₹300–500/gram — world's finest)",
+    "Kashmiri Pashmina shawls (\u20b93,000\u201350,000 \u2014 buy from certified J&K Emporium or reputed shops to avoid acrylic fakes)",
+    "Hand-knotted Kashmiri carpets (\u20b95,000\u20132,00,000+)",
+    "Papier-m\u00e2ch\u00e9 items and boxes (\u20b9200\u20135,000)",
+    "Kashmiri saffron from Pampore (\u20b9300\u2013500/gram \u2014 world's finest)",
     "Walnut wood furniture and carvings",
     "Sozni-embroidered shawls and sarees"
   ],
-  "culture": "Srinagar is the cultural capital of Kashmiriyat — the syncretic culture unique to the Kashmir Valley that blends Shaivite Hinduism, Sufi Islam, Buddhism, and Central Asian traditions. Kashmiri artisanal crafts — carpet weaving, papier-mâché, pashmina, wood carving, sozni embroidery — are centuries-old traditions threatened by modernization.",
+  "culture": "Srinagar is the cultural capital of Kashmiriyat \u2014 the syncretic culture unique to the Kashmir Valley that blends Shaivite Hinduism, Sufi Islam, Buddhism, and Central Asian traditions. Kashmiri artisanal crafts \u2014 carpet weaving, papier-m\u00e2ch\u00e9, pashmina, wood carving, sozni embroidery \u2014 are centuries-old traditions threatened by modernization.",
   "festivals": [
-    "Tulip Festival (March/April — Asia's largest tulip garden bloom)",
-    "Shikara Festival (October — houseboat and shikara competitions on Dal Lake)",
+    "Tulip Festival (March/April \u2014 Asia's largest tulip garden bloom)",
+    "Shikara Festival (October \u2014 houseboat and shikara competitions on Dal Lake)",
     "Eid celebrations (mosque illuminations, special Wazwan feasts)",
     "Herath/Shivratri (Kashmiri Pandit community celebrations in February)"
   ],
   "hotels": [
-    "The Lalit Grand Palace Srinagar (5-star, ₹15,000–35,000 — former Maharaja's palace)",
-    "Vivanta Dal View (Taj Hotels, ₹10,000–22,000)",
-    "Houseboat New Bombay (Heritage houseboat, ₹3,000–8,000 — authentic Dal Lake stay)",
-    "Grand Mumtaz Hotels (3-star, ₹3,000–6,000, Dal Lake view)",
-    "DK Guest House (Budget, ₹1,000–2,500, near Dal Lake Boulevard)"
+    "The Lalit Grand Palace Srinagar (5-star, \u20b915,000\u201335,000 \u2014 former Maharaja's palace)",
+    "Vivanta Dal View (Taj Hotels, \u20b910,000\u201322,000)",
+    "Houseboat New Bombay (Heritage houseboat, \u20b93,000\u20138,000 \u2014 authentic Dal Lake stay)",
+    "Grand Mumtaz Hotels (3-star, \u20b93,000\u20136,000, Dal Lake view)",
+    "DK Guest House (Budget, \u20b91,000\u20132,500, near Dal Lake Boulevard)"
   ],
   "restaurants": [
-    "Mughal Darbar (Best Wazwan and Kashmiri cuisine, ₹400–1,200, Residency Road)",
-    "Adhoos Restaurant (Oldest restaurant in Srinagar, 1947, ₹300–800)",
-    "Ahdoos Restaurant (Famous for mutton dishes, ₹400–900)",
-    "Stream Restaurant (Dal Lake view, ₹500–1,200)",
-    "Chai Jaai (Traditional Kashmiri breakfast, Kahwa, ₹100–300)"
+    "Mughal Darbar (Best Wazwan and Kashmiri cuisine, \u20b9400\u20131,200, Residency Road)",
+    "Adhoos Restaurant (Oldest restaurant in Srinagar, 1947, \u20b9300\u2013800)",
+    "Ahdoos Restaurant (Famous for mutton dishes, \u20b9400\u2013900)",
+    "Stream Restaurant (Dal Lake view, \u20b9500\u20131,200)",
+    "Chai Jaai (Traditional Kashmiri breakfast, Kahwa, \u20b9100\u2013300)"
   ],
   "travelTips": [
-    "Check J&K Tourism advisories before travel — situation can change.",
+    "Check J&K Tourism advisories before travel \u2014 situation can change.",
     "BSNL works best in rural areas; Airtel and Jio in Srinagar city.",
-    "Pashmina authentication: rub between palms — genuine pashmina generates warmth and is extremely soft.",
-    "Bargain firmly at carpet and shawl shops — starting prices are often 3–5x real price.",
-    "Don't exchange money from unauthorized dealers — use SBI or government exchange.",
-    "Houseboat owners will offer many paid activities — negotiate package prices."
+    "Pashmina authentication: rub between palms \u2014 genuine pashmina generates warmth and is extremely soft.",
+    "Bargain firmly at carpet and shawl shops \u2014 starting prices are often 3\u20135x real price.",
+    "Don't exchange money from unauthorized dealers \u2014 use SBI or government exchange.",
+    "Houseboat owners will offer many paid activities \u2014 negotiate package prices."
   ],
   "packingTips": [
     "Heavy jacket (spring/autumn)",
@@ -136,8 +135,8 @@
     "Scarf for mosque visits",
     "Cash in Indian Rupees (many shops cash-only)"
   ],
-  "weather": "Spring (Mar–Apr): 5–20°C — tulips bloom, beautiful. Summer (May–Jun): 15–30°C — peak season. Autumn (Sep–Oct): 10–25°C — autumn foliage of Chinar trees, stunning. Winter (Nov–Feb): −7 to 8°C, snowfall, some roads blocked but beautiful Dal Lake fog.",
-  "transport": "By Air: Sheikh ul-Alam Airport — daily flights from Delhi (1.5 hrs), Mumbai, Chandigarh. By Bus/Car: Jammu–Srinagar Highway (300 km, 7 hrs via Jawahar Tunnel). Within Srinagar: Autos (₹50–200), app-based taxis, hired cars for day trips (₹2,500–4,000).",
+  "weather": "Spring (Mar\u2013Apr): 5\u201320\u00b0C \u2014 tulips bloom, beautiful. Summer (May\u2013Jun): 15\u201330\u00b0C \u2014 peak season. Autumn (Sep\u2013Oct): 10\u201325\u00b0C \u2014 autumn foliage of Chinar trees, stunning. Winter (Nov\u2013Feb): \u22127 to 8\u00b0C, snowfall, some roads blocked but beautiful Dal Lake fog.",
+  "transport": "By Air: Sheikh ul-Alam Airport \u2014 daily flights from Delhi (1.5 hrs), Mumbai, Chandigarh. By Bus/Car: Jammu\u2013Srinagar Highway (300 km, 7 hrs via Jawahar Tunnel). Within Srinagar: Autos (\u20b950\u2013200), app-based taxis, hired cars for day trips (\u20b92,500\u20134,000).",
   "itineraries": [
     {
       "type": "4 Day",
@@ -168,7 +167,7 @@
             {
               "time": "08:00 PM",
               "activity": "Wazwan dinner at Mughal Darbar",
-              "description": "Traditional Kashmiri royal feast — rogan josh, yakhni, gushtaba, haaq.",
+              "description": "Traditional Kashmiri royal feast \u2014 rogan josh, yakhni, gushtaba, haaq.",
               "costEstimate": 900
             }
           ]
@@ -185,7 +184,7 @@
             {
               "time": "09:00 AM",
               "activity": "Shankaracharya Temple",
-              "description": "246 steps to the hilltop Shiva temple. 360° panorama of the entire Vale of Kashmir.",
+              "description": "246 steps to the hilltop Shiva temple. 360\u00b0 panorama of the entire Vale of Kashmir.",
               "costEstimate": 100
             },
             {
@@ -231,7 +230,7 @@
             {
               "time": "09:00 AM",
               "activity": "Tulip Garden / Hazratbal Mosque",
-              "description": "Season-dependent: Tulip Garden (March–April) or Hazratbal mosque visit.",
+              "description": "Season-dependent: Tulip Garden (March\u2013April) or Hazratbal mosque visit.",
               "costEstimate": 75
             },
             {

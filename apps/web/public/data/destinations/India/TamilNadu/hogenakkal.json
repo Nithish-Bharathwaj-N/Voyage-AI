@@ -13,16 +13,15 @@
     "lng": 77.7788
   },
   "altitude": 250,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Mamallapuram_view.jpg/1280px-Mamallapuram_view.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Mamallapuram_view.jpg/1280px-Mamallapuram_view.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
   "description": "Hogenakkal, often referred to as the 'Niagara of India', is a stunning waterfall on the Kaveri river in the Dharmapuri district of Tamil Nadu. Known for its therapeutic baths and coracle rides, it's a popular weekend getaway.",
   "history": "The name Hogenakkal is derived from Kannada, meaning 'Smoky Rocks', referring to the mist created by the water plunging on the rocks.",
   "bestSeason": "October to March",
   "idealDuration": "1-2 days",
-  "temperature": "20°C - 35°C",
+  "temperature": "20\u00b0C - 35\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical",
   "nearestAirport": "Kempegowda International Airport, Bengaluru (150 km)",

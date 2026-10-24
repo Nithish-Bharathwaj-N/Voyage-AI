@@ -13,16 +13,16 @@
     "lng": 78.7844
   },
   "altitude": 15,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg/1280px-The_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/The_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg/1280px-The_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop"
   ],
   "description": "Famous for its fortress-like mansions and spicy culinary heritage.",
   "history": "Home to the Nattukottai Chettiars, a prosperous banking community.",
   "bestSeason": "October to March",
   "idealDuration": "1-2 Days",
-  "temperature": "24-34°C",
+  "temperature": "24-34\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical savanna",
   "nearestAirport": "Madurai/Trichy Airport",

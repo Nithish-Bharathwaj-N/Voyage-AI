@@ -1,0 +1,334 @@
+{
+  "id": "patagonia-01",
+  "slug": "torres-del-paine",
+  "name": "Torres del Paine",
+  "state": "Magallanes",
+  "country": "Chile",
+  "category": "Adventure",
+  "budget": "Luxury",
+  "rating": 4.9,
+  "reviewCount": 234000,
+  "coordinates": {
+    "lat": -51.1,
+    "lng": -73.0
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop"
+  ],
+  "description": "The world's finest trekking destination \u2014 a UNESCO Biosphere Reserve in southern Patagonia. Granite towers (3 peaks rising 2,500m from the steppe), glaciers, condors, and pumas.",
+  "history": "Torres del Paine has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Mar",
+  "idealDuration": "Nov\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Trekking",
+    "Patagonia",
+    "Condor",
+    "Glacier",
+    "World's Best Hike"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 10,
+  "luxuryScore": 7,
+  "budgetScore": 6,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Torres del Paine has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 16494,
+      "flight": {
+        "priceMin": 74222,
+        "priceMax": 115457,
+        "duration": "20.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 19792,
+        "priceMax": 46183,
+        "duration": "206h 10m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 13195,
+        "priceMax": 29689,
+        "duration": "274h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 197927,
+        "priceMax": 296890,
+        "duration": "235h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 15369,
+      "flight": {
+        "priceMin": 69159,
+        "priceMax": 107581,
+        "duration": "19.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18442,
+        "priceMax": 43032,
+        "duration": "192h 6m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12295,
+        "priceMax": 27663,
+        "duration": "256h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 184426,
+        "priceMax": 276639,
+        "duration": "219h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 15017,
+      "flight": {
+        "priceMin": 67578,
+        "priceMax": 105122,
+        "duration": "18.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18020,
+        "priceMax": 42048,
+        "duration": "187h 43m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12013,
+        "priceMax": 27031,
+        "duration": "250h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 180209,
+        "priceMax": 270314,
+        "duration": "214h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 15151,
+      "flight": {
+        "priceMin": 68180,
+        "priceMax": 106058,
+        "duration": "18.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18181,
+        "priceMax": 42423,
+        "duration": "189h 23m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12120,
+        "priceMax": 27272,
+        "duration": "252h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 181814,
+        "priceMax": 272722,
+        "duration": "216h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 16458,
+      "flight": {
+        "priceMin": 74063,
+        "priceMax": 115209,
+        "duration": "20.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 19750,
+        "priceMax": 46083,
+        "duration": "205h 43m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 13166,
+        "priceMax": 29625,
+        "duration": "274h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 197501,
+        "priceMax": 296252,
+        "duration": "235h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 15499,
+      "flight": {
+        "priceMin": 69745,
+        "priceMax": 108493,
+        "duration": "19.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18598,
+        "priceMax": 43397,
+        "duration": "193h 44m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12399,
+        "priceMax": 27898,
+        "duration": "258h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 185989,
+        "priceMax": 278983,
+        "duration": "221h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 15718,
+      "flight": {
+        "priceMin": 70732,
+        "priceMax": 110028,
+        "duration": "19.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18862,
+        "priceMax": 44011,
+        "duration": "196h 28m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12574,
+        "priceMax": 28293,
+        "duration": "261h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 188620,
+        "priceMax": 282931,
+        "duration": "224h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 15370,
+      "flight": {
+        "priceMin": 69164,
+        "priceMax": 107589,
+        "duration": "19.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 18443,
+        "priceMax": 43035,
+        "duration": "192h 7m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 12295,
+        "priceMax": 27665,
+        "duration": "256h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 184439,
+        "priceMax": 276658,
+        "duration": "219h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

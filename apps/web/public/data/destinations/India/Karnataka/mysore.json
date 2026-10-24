@@ -1,221 +1,332 @@
 {
   "id": "mysore-01",
   "slug": "mysore",
-  "name": "Mysore",
+  "name": "Mysore (Mysuru)",
   "state": "Karnataka",
   "country": "India",
-  "category": "Culture",
+  "category": "Heritage",
   "budget": "Mid-range",
   "rating": 4.6,
-  "reviewCount": 65000,
+  "reviewCount": 134000,
   "coordinates": {
     "lat": 12.2958,
     "lng": 76.6394
   },
   "altitude": 763,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/5/56/Mysuru_Montage.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/5/56/Mysuru_Montage.jpg",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=1200&auto=format&fit=crop"
   ],
-  "description": "Mysore (officially Mysuru) is Karnataka's cultural capital and India's most celebrated royal city, home to the magnificent Mysore Palace — one of the largest palaces in India and the second most visited monument in India after the Taj Mahal. The city is renowned for its silk, sandalwood, incense, ivory, and the spectacular Dasara festival when the palace is illuminated with 97,000 light bulbs. Clean, well-planned, and manageable in size, Mysore offers a perfect combination of royal history, cultural depth, and modern amenities.",
-  "history": "Mysore was the capital of the Wadiyar dynasty from 1399. In 1761 Hyder Ali overthrew the Wadiyars and his son Tipu Sultan (the Tiger of Mysore) resisted British expansion until his death at the Battle of Seringapatam in 1799. The British restored the Wadiyars to the throne, and they built the current Mysore Palace (1912) after the original was destroyed by fire. The Wadiyars were known as enlightened rulers — they introduced electricity, the University of Mysore (1916), and various institutions.",
-  "bestSeason": "October to March. Dasara (September/October) is the best time — 10 days of festivities.",
-  "idealDuration": "2-3 days",
-  "temperature": "14°C (winter) to 35°C (summer)",
-  "nearestAirport": "Mysore Airport (MYQ) 12km (limited flights); Bengaluru Kempegowda (BLR) 145km",
-  "nearestRailwayStation": "Mysore Junction (MYS) — trains from Bengaluru (2 hrs Shatabdi), Chennai",
-  "nearestBusStand": "Mysore Central Bus Stand (KSRTC, near town)",
+  "description": "The 'City of Palaces' \u2014 the opulent Mysore Palace (one of India's grandest), Chamundeshwari Temple, Brindavan Gardens (illuminated at night), and the spectacular Mysore Dasara.",
+  "history": "Mysore (Mysuru) has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Palace",
-    "Royalty",
-    "Silk",
-    "Sandalwood",
+    "Mysore Palace",
     "Dasara",
-    "Heritage"
+    "Heritage",
+    "Gardens",
+    "Silk"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 3,
-  "luxuryScore": 7,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Mysore Palace (Amba Vilas)",
-      "description": "India's second most visited monument — a colossal 14-story Indo-Saracenic palace built in 1912 by Wadiyar ruler Krishna Raja Wadiyar IV. The Durbar Hall, golden throne, and stained-glass ceilings are extraordinary. Illuminated with 97,000 light bulbs every Sunday (7-7:45PM) and during Dasara — a sight of extraordinary beauty. Entry: ₹70 (Indian), ₹500 (foreign). Open 10AM-5:30PM.",
-      "location": "Mysore city center"
+  "adventureScore": 5,
+  "luxuryScore": 6,
+  "budgetScore": 9,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Mysore (Mysuru) has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1815,
+      "flight": {
+        "priceMin": 8169,
+        "priceMax": 12708,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2178,
+        "priceMax": 5083,
+        "duration": "22h 41m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1452,
+        "priceMax": 3267,
+        "duration": "30h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21785,
+        "priceMax": 32678,
+        "duration": "25h",
+        "available": false
+      }
     },
-    {
-      "name": "Chamundi Hill & Temple",
-      "description": "A 1062m hill 12km from the city, crowned by the Chamundeshwari Temple (1000-year-old, dedicated to the goddess who killed the buffalo demon Mahishasura, giving Mysore its name). 1,000 stone steps to the top (or drive). Magnificent views of Mysore city and the Deccan plateau. 5m Nandi bull statue midway on the steps.",
-      "location": "12km from Mysore city center"
+    "Mumbai": {
+      "distanceKm": 855,
+      "flight": {
+        "priceMin": 3845,
+        "priceMax": 5982,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1025,
+        "priceMax": 2392,
+        "duration": "10h 40m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 683,
+        "priceMax": 1538,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10255,
+        "priceMax": 15382,
+        "duration": "12h",
+        "available": false
+      }
     },
-    {
-      "name": "Brindavan Gardens & KRS Dam",
-      "description": "India's most famous musical fountain garden — 60 acres of terraced Mughal-style gardens at the base of the Krishnaraja Sagara (KRS) Dam, 19km from Mysore. The illuminated musical fountain show (6:30-8PM, ₹20-25) is spectacular — highly recommended.",
-      "location": "19km from Mysore, Mandya"
+    "Bengaluru": {
+      "distanceKm": 128,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "1h 36m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "2h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1536,
+        "priceMax": 3000,
+        "duration": "1h",
+        "available": true
+      }
     },
-    {
-      "name": "Mysore Zoo (Sri Chamarajendra Zoological Gardens)",
-      "description": "One of India's oldest (1892) and best-maintained zoos — 157 species on 245 acres, including white tigers, gorillas, and Komodo dragons. Very well-maintained. Entry: ₹80 (Indian). Open 8:30AM-5:30PM, closed Tuesdays.",
-      "location": "Adjacent to Mysore Palace"
+    "Chennai": {
+      "distanceKm": 404,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 484,
+        "priceMax": 1129,
+        "duration": "5h 2m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 322,
+        "priceMax": 726,
+        "duration": "6h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4842,
+        "priceMax": 7263,
+        "duration": "5h",
+        "available": true
+      }
     },
-    {
-      "name": "Devaraja Market",
-      "description": "A vibrant 18th-century market selling Mysore's iconic products: jasmine garlands, Mysore silk sarees (₹1000-50,000), sandalwood carvings, traditional agarbatti (incense), and fresh produce. One of South India's most photogenic markets. Open 8AM-8PM.",
-      "location": "Sayaji Rao Road, near Palace"
+    "Kolkata": {
+      "distanceKm": 1687,
+      "flight": {
+        "priceMin": 7592,
+        "priceMax": 11811,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2024,
+        "priceMax": 4724,
+        "duration": "21h 5m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1349,
+        "priceMax": 3037,
+        "duration": "28h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20247,
+        "priceMax": 30371,
+        "duration": "24h",
+        "available": false
+      }
     },
-    {
-      "name": "St. Philomena's Church",
-      "description": "A towering Neo-Gothic Catholic church (1936) modeled on the Cologne Cathedral, with twin 54m spires. The cathedral's interior stained glass and the 100-year-old crypt are stunning. Open daily, free entry.",
-      "location": "Ashoka Road, Mysore"
+    "Hyderabad": {
+      "distanceKm": 600,
+      "flight": {
+        "priceMin": 2698,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 719,
+        "priceMax": 1679,
+        "duration": "7h 29m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 479,
+        "priceMax": 1079,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7196,
+        "priceMax": 10794,
+        "duration": "8h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1268,
+      "flight": {
+        "priceMin": 5705,
+        "priceMax": 8875,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1521,
+        "priceMax": 3550,
+        "duration": "15h 50m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1014,
+        "priceMax": 2282,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15215,
+        "priceMax": 22823,
+        "duration": "18h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 754,
+      "flight": {
+        "priceMin": 3391,
+        "priceMax": 5275,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 904,
+        "priceMax": 2110,
+        "duration": "9h 25m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 602,
+        "priceMax": 1356,
+        "duration": "12h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9043,
+        "priceMax": 13565,
+        "duration": "10h",
+        "available": true
+      }
     }
-  ],
-  "activities": [
-    "Mysore Palace night illumination (Sunday 7-7:45PM — free from outside)",
-    "Brindavan Gardens musical fountain (₹20-25, evening)",
-    "Silk weaving center visit (Cauvery Silk Factory, government-run, Mananthody Road)",
-    "Sandalwood products shopping (Government Sandalwood Oil Factory)",
-    "Day trip to Srirangapatna (16km, Tipu Sultan's capital, ₹1000 auto return)",
-    "Mysore cooking class (₹1500-2500, learn Mysore Pak making)",
-    "Chamundi Hill trek (1000 steps)",
-    "Dasara procession (October — if visiting)"
-  ],
-  "localFood": [
-    "Mysore Pak (the dense, ghee-rich sweet created in the Mysore Palace royal kitchen in 1935 — buy at Guru Sweet Mart or Sri Rama Sweet Mart)",
-    "Mysore Masala Dosa (a spicier version of the dosa with red chutney inside, different from Udupi dosa)",
-    "Idli-Vada-Sambar (South Indian staple at any local darshini restaurant)",
-    "Bisi Bele Bath (rice-lentil preparation)",
-    "Mysore Pak at palace-area sweet shops (₹30-60 per piece)",
-    "Mysore Coffee (famous filter coffee)"
-  ],
-  "shopping": [
-    "Mysore Silk (Cauvery Handicrafts Emporium and private showrooms — ₹1000-50,000 for sarees)",
-    "Sandalwood products (Government Sandalwood Oil Factory: soaps, oils, carvings — ₹100-5000)",
-    "Agarbatti (sandalwood incense, Mysore is India's incense capital)",
-    "Rosewood and sandalwood carvings",
-    "Mysore Pak and local sweets to take home"
-  ],
-  "culture": "Mysore is the cultural capital of Karnataka — the birthplace of Karnataka Sangita (Carnatic classical music), the saree weaving tradition, and Mysore style of painting. The Dasara festival here is one of India's grandest royal celebrations — the Maharaja of Mysore still leads the procession on the royal elephant (Arjuna) from the palace to the Bannimantap ground.",
-  "festivals": [
-    "Dasara / Navarathri (September/October — 10 days, palace illuminations, elephant procession, cultural programs — the biggest event in Karnataka)",
-    "Vairamudi Festival (at Cheluvanarayana Swamy Temple, Melkote, 52km — March/April)",
-    "Mysore Utsav (January — classical music and dance festival at Palace)"
-  ],
-  "hotels": [
-    "Lalitha Mahal Palace Hotel (Heritage 5-star, ₹6000-15000 — former Viceroy's Guest House on a hilltop)",
-    "The Windflower Resort & Spa (4-star, ₹5000-9000)",
-    "Hotel Radisson Blu (4-star, ₹4000-8000)",
-    "Hotel Indra Bhavan (Budget, ₹1500-3000, near palace)",
-    "KSTDC Hotel Mayura Hoysala (Government, ₹1200-2500)"
-  ],
-  "restaurants": [
-    "Hotel RRR (Mysore thali and South Indian meals, ₹150-400, Gandhi Square)",
-    "Vinayaka Mylari (Best Mysore masala dosa, ₹50-150, Nazarbad)",
-    "The Green Hotel Restaurant (Multi-cuisine, sustainable, ₹400-900)",
-    "Hotel Dasaprakash (South Indian veg, ₹200-500)",
-    "Hotel Hanumanthu Mane (Local darshini, ₹50-200)"
-  ],
-  "travelTips": [
-    "Visit the palace Sunday evening for the free illumination (97,000 bulbs) — extraordinary.",
-    "Book train from Bengaluru 2-3 days in advance — Shatabdi sells out quickly.",
-    "Dasara week (September/October): Mysore fills up completely — book hotels 2-3 months ahead.",
-    "Government Cauvery Emporium silk is certified quality — private showrooms often show inferior Bangalore silk as Mysore silk.",
-    "Sandalwood Oil Factory visit is free and worthwhile — the factory has operated since 1916."
-  ],
-  "packingTips": [
-    "Light cotton (warm city)",
-    "Comfortable walking shoes (palace has lots of walking)",
-    "Modest clothing for temple (Chamundi)",
-    "Camera (palace photography prohibited inside but allowed outside)"
-  ],
-  "weather": "Winter (Nov-Feb): 14-28°C, pleasant. Spring (Mar-May): 22-35°C. Monsoon (Jun-Sep): 20-28°C, moderate rain. Autumn (Oct): 22-30°C, Dasara season.",
-  "transport": "By Rail: Mysore Junction — Shatabdi Express from Bengaluru (2 hrs, ₹350-700). By Bus: KSRTC from Bengaluru (3 hrs, ₹150-300). By Air: Mysore Airport (12km, limited). Within Mysore: KSRTC city buses (₹10-20), autos (₹30-200), cycle rickshaws near palace, Ola/Uber.",
-  "itineraries": [
-    {
-      "type": "2 Day",
+  },
+  "tripBudgetEstimates": {
+    "2day": {
       "durationDays": 2,
-      "estimatedCost": 5000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "09:30 AM",
-              "activity": "Mysore Palace morning visit",
-              "description": "Explore the palace with audio guide. Less crowded in the morning.",
-              "costEstimate": 70
-            },
-            {
-              "time": "12:30 PM",
-              "activity": "Devaraja Market",
-              "description": "Jasmine, silk, sandalwood shopping. Photogenic and fragrant.",
-              "costEstimate": 500
-            },
-            {
-              "time": "02:00 PM",
-              "activity": "Lunch at Hotel RRR",
-              "description": "Full Mysore thali with rasam, sambar, 5 vegetables.",
-              "costEstimate": 200
-            },
-            {
-              "time": "04:00 PM",
-              "activity": "Mysore Zoo",
-              "description": "One of India's best zoos. 157 species.",
-              "costEstimate": 80
-            },
-            {
-              "time": "07:00 PM",
-              "activity": "Palace illumination (Sunday)",
-              "description": "5000 watts of brilliance — best viewed from Jayalakshmi Vilas square.",
-              "costEstimate": 0
-            },
-            {
-              "time": "08:00 PM",
-              "activity": "Dinner at The Green Hotel",
-              "description": "In a heritage building with a garden restaurant.",
-              "costEstimate": 600
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Chamundi Hill (1000 steps)",
-              "description": "Trek up for the goddess temple and Mysore city views. Sunrise is stunning.",
-              "costEstimate": 0
-            },
-            {
-              "time": "10:00 AM",
-              "activity": "Sandalwood Oil Factory + Government Silk Weaving",
-              "description": "See sandalwood products made, buy incense and oil directly.",
-              "costEstimate": 500
-            },
-            {
-              "time": "01:00 PM",
-              "activity": "Lunch at Vinayaka Mylari",
-              "description": "Best Mysore masala dosa in the world at this tiny, packed eatery.",
-              "costEstimate": 100
-            },
-            {
-              "time": "02:30 PM",
-              "activity": "Brindavan Gardens (19km)",
-              "description": "Drive to KRS Dam gardens for the evening musical fountain show.",
-              "costEstimate": 300
-            },
-            {
-              "time": "07:00 PM",
-              "activity": "Musical Fountain Show",
-              "description": "Illuminated Brindavan Gardens with musical fountains. Book dinner at garden restaurant.",
-              "costEstimate": 200
-            }
-          ]
-        }
-      ]
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
     }
-  ]
+  }
 }

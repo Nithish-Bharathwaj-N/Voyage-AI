@@ -35,33 +35,30 @@ async function withFallback<T>(
 
 class PlannerRepository {
   async getTrip(tripId: string): Promise<Trip> {
-    if (tripId === 't-1') {
-      return { 
-        id: 't-1', 
-        title: 'New Trip', 
-        destination: 'Unknown', 
-        startDate: new Date().toISOString(), 
-        endDate: new Date().toISOString(), 
-        status: 'draft' 
-      };
-    }
-    return apiClient
-      .get(`/planner/${tripId}`)
-      .then((r) => r as unknown as Trip);
+    const fallback: Trip = {
+      id: tripId,
+      title: 'My Trip',
+      destination: 'Unknown',
+      startDate: new Date().toISOString(),
+      endDate: new Date().toISOString(),
+      status: 'planning',
+    };
+    if (tripId === 't-1') return fallback;
+    return withFallback(
+      () => apiClient.get(`/planner/${tripId}`).then((r) => r as unknown as Trip),
+      fallback
+    );
   }
 
   async getItinerary(tripId: string): Promise<Itinerary> {
-    if (tripId === 't-1') {
-      return { id: 'itinerary-t-1', tripId: 't-1', days: [] };
-    }
-    return apiClient
-      .get(`/planner/${tripId}`)
-      .then((r: any) => {
-        // Map backend response to Itinerary shape
-        return {
+    const fallback: Itinerary = { id: `itinerary-${tripId}`, tripId, days: [] };
+    if (tripId === 't-1') return fallback;
+    return withFallback(
+      () =>
+        apiClient.get(`/planner/${tripId}`).then((r: any) => ({
           id: `itinerary-${tripId}`,
           tripId,
-          days: r.dayPlans.map((dp: any) => ({
+          days: (r.dayPlans || []).map((dp: any) => ({
             id: dp.id,
             tripId,
             date: dp.date,
@@ -71,12 +68,13 @@ class PlannerRepository {
                 id: `sec-${dp.id}-main`,
                 dayId: dp.id,
                 timeOfDay: 'all-day',
-                activities: dp.activities || []
-              }
-            ]
-          }))
-        };
-      });
+                activities: dp.activities || [],
+              },
+            ],
+          })),
+        })),
+      fallback
+    );
   }
 
   async getActivities(dayId: string): Promise<PlannerActivity[]> {

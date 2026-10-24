@@ -1,0 +1,334 @@
+{
+  "id": "bandhavgarh-01",
+  "slug": "bandhavgarh",
+  "name": "Bandhavgarh National Park",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "category": "Wildlife",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 28000,
+  "coordinates": {
+    "lat": 23.7167,
+    "lng": 81.0333
+  },
+  "altitude": 440,
+  "coverImage": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop"
+  ],
+  "description": "India's highest density of Bengal Tigers \u2014 one per 5 sq km. Near-guaranteed tiger sightings. Ancient Bandhavgarh Fort (2,000 years old, abandoned) inside the park.",
+  "history": "Bandhavgarh National Park has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Jun",
+  "idealDuration": "Oct\u2013Jun",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Tiger",
+    "Highest Tiger Density",
+    "Safari",
+    "Wildlife",
+    "MP"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 9,
+  "luxuryScore": 7,
+  "budgetScore": 8,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Bandhavgarh National Park has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 665,
+      "flight": {
+        "priceMin": 2991,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 797,
+        "priceMax": 1861,
+        "duration": "8h 18m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 531,
+        "priceMax": 1196,
+        "duration": "11h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7978,
+        "priceMax": 11967,
+        "duration": "9h",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 989,
+      "flight": {
+        "priceMin": 4451,
+        "priceMax": 6924,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1187,
+        "priceMax": 2769,
+        "duration": "12h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 791,
+        "priceMax": 1780,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11870,
+        "priceMax": 17805,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1249,
+      "flight": {
+        "priceMin": 5618,
+        "priceMax": 8739,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1498,
+        "priceMax": 3495,
+        "duration": "15h 36m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 998,
+        "priceMax": 2247,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14982,
+        "priceMax": 22473,
+        "duration": "17h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1185,
+      "flight": {
+        "priceMin": 5333,
+        "priceMax": 8296,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1422,
+        "priceMax": 3318,
+        "duration": "14h 48m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 948,
+        "priceMax": 2133,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14222,
+        "priceMax": 21333,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 760,
+      "flight": {
+        "priceMin": 3420,
+        "priceMax": 5321,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 912,
+        "priceMax": 2128,
+        "duration": "9h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 608,
+        "priceMax": 1368,
+        "duration": "12h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9121,
+        "priceMax": 13682,
+        "duration": "10h",
+        "available": true
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 752,
+      "flight": {
+        "priceMin": 3385,
+        "priceMax": 5265,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 902,
+        "priceMax": 2106,
+        "duration": "9h 24m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 601,
+        "priceMax": 1354,
+        "duration": "12h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9027,
+        "priceMax": 13540,
+        "duration": "10h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 867,
+      "flight": {
+        "priceMin": 3901,
+        "priceMax": 6069,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1040,
+        "priceMax": 2427,
+        "duration": "10h 50m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 693,
+        "priceMax": 1560,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10404,
+        "priceMax": 15606,
+        "duration": "12h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 942,
+      "flight": {
+        "priceMin": 4238,
+        "priceMax": 6593,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1130,
+        "priceMax": 2637,
+        "duration": "11h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 753,
+        "priceMax": 1695,
+        "duration": "15h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11303,
+        "priceMax": 16955,
+        "duration": "13h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

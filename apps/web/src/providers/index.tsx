@@ -15,15 +15,36 @@ const queryClient = new QueryClient({
   },
 });
 
+function SafeThemeProvider({ children }: { children: React.ReactNode }) {
+  const [mounted, setMounted] = React.useState(false);
+
+  React.useEffect(() => {
+    setMounted(true);
+  }, []);
+
+  // Render children immediately but only apply theme after mount
+  // This prevents hydration mismatch from next-themes injecting class/style tags
+  return (
+    <NextThemesProvider
+      attribute="class"
+      defaultTheme="dark"
+      enableSystem
+      disableTransitionOnChange
+    >
+      {mounted ? children : <div style={{ visibility: 'hidden' }}>{children}</div>}
+    </NextThemesProvider>
+  );
+}
+
 export function Providers({ children }: { children: React.ReactNode }) {
   return (
-    <NextThemesProvider attribute="class" defaultTheme="dark" enableSystem disableTransitionOnChange>
+    <SafeThemeProvider>
       <QueryClientProvider client={queryClient}>
         <AuthProvider>
           {children}
           <Toaster position="bottom-right" />
         </AuthProvider>
       </QueryClientProvider>
-    </NextThemesProvider>
+    </SafeThemeProvider>
   );
 }

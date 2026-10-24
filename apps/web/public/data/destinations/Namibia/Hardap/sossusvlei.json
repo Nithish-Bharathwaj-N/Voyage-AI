@@ -1,0 +1,331 @@
+{
+  "id": "namibia-01",
+  "slug": "sossusvlei",
+  "name": "Sossusvlei (Namibia)",
+  "state": "Hardap",
+  "country": "Namibia",
+  "category": "Nature",
+  "budget": "Mid-range",
+  "rating": 4.9,
+  "reviewCount": 123000,
+  "coordinates": {
+    "lat": -24.7324,
+    "lng": 15.3448
+  },
+  "altitude": 1000,
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+  ],
+  "description": "The world's highest sand dunes (Big Daddy \u2014 325m) in the Namib Desert. Dead Vlei \u2014 a surreal white salt pan with 700-year-old dead camelthorn trees against blood-red dunes.",
+  "history": "Sossusvlei (Namibia) has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "May\u2013Sep",
+  "idealDuration": "May\u2013Sep",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Highest Dunes",
+    "Dead Vlei",
+    "Desert",
+    "Namibia",
+    "Otherworldly"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 8,
+  "luxuryScore": 6,
+  "budgetScore": 3,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Sossusvlei (Namibia) has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 8883,
+      "flight": {
+        "priceMin": 39972,
+        "priceMax": 62179,
+        "duration": "11.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 10659,
+        "priceMax": 24871,
+        "duration": "111h 2m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 7106,
+        "priceMax": 15988,
+        "duration": "148h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 106593,
+        "priceMax": 159889,
+        "duration": "126h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 7905,
+      "flight": {
+        "priceMin": 35572,
+        "priceMax": 55334,
+        "duration": "9.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9485,
+        "priceMax": 22133,
+        "duration": "98h 48m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6323,
+        "priceMax": 14228,
+        "duration": "131h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 94859,
+        "priceMax": 142289,
+        "duration": "112h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 7944,
+      "flight": {
+        "priceMin": 35749,
+        "priceMax": 55610,
+        "duration": "9.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9533,
+        "priceMax": 22244,
+        "duration": "99h 18m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6355,
+        "priceMax": 14299,
+        "duration": "132h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 95332,
+        "priceMax": 142999,
+        "duration": "113h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 8198,
+      "flight": {
+        "priceMin": 36891,
+        "priceMax": 57386,
+        "duration": "10.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9837,
+        "priceMax": 22954,
+        "duration": "102h 28m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6558,
+        "priceMax": 14756,
+        "duration": "136h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 98376,
+        "priceMax": 147564,
+        "duration": "117h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 9470,
+      "flight": {
+        "priceMin": 42612,
+        "priceMax": 66286,
+        "duration": "11.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 11363,
+        "priceMax": 26514,
+        "duration": "118h 22m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 7575,
+        "priceMax": 17045,
+        "duration": "157h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 113634,
+        "priceMax": 170451,
+        "duration": "135h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 8288,
+      "flight": {
+        "priceMin": 37297,
+        "priceMax": 58018,
+        "duration": "10.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9945,
+        "priceMax": 23207,
+        "duration": "103h 36m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6630,
+        "priceMax": 14918,
+        "duration": "138h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 99459,
+        "priceMax": 149189,
+        "duration": "118h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 8140,
+      "flight": {
+        "priceMin": 36632,
+        "priceMax": 56983,
+        "duration": "10.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9768,
+        "priceMax": 22793,
+        "duration": "101h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6512,
+        "priceMax": 14652,
+        "duration": "135h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 97685,
+        "priceMax": 146528,
+        "duration": "116h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 7953,
+      "flight": {
+        "priceMin": 35787,
+        "priceMax": 55669,
+        "duration": "9.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9543,
+        "priceMax": 22267,
+        "duration": "99h 24m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6362,
+        "priceMax": 14315,
+        "duration": "132h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 95434,
+        "priceMax": 143151,
+        "duration": "113h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

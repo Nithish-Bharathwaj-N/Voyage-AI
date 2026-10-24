@@ -13,16 +13,15 @@
     "lng": 80.1917
   },
   "altitude": 0,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/India_-_Pulicat_Lake_-_023_-_lake_landscape.jpg/1280px-India_-_Pulicat_Lake_-_023_-_lake_landscape.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/India_-_Pulicat_Lake_-_023_-_lake_landscape.jpg/1280px-India_-_Pulicat_Lake_-_023_-_lake_landscape.jpg",
-    "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Pulicat Lake is the second largest brackish water lagoon in India, spanning across Tamil Nadu and Andhra Pradesh. Famous for its bird sanctuary, it hosts thousands of migratory flamingos during the winter months.",
   "history": "Historically an important port city under the Dutch East India Company. Remnants of a Dutch fort and cemetery can still be found in Pulicat town.",
   "bestSeason": "October to March",
   "idealDuration": "1 day",
-  "temperature": "22°C - 34°C",
+  "temperature": "22\u00b0C - 34\u00b0C",
   "rainfall": "Moderate to High during NE Monsoon",
   "climate": "Tropical Coastal",
   "nearestAirport": "Chennai International Airport (85 km)",

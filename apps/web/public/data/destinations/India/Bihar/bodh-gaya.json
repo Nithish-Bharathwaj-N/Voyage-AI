@@ -13,18 +13,17 @@
     "lng": 84.9914
   },
   "altitude": 112,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg/1280px-Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg/3840px-Mahabodhi_temple_at_Bodhgaya_in_Bihar_21.jpg",
-    "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1200&q=80"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
-  "description": "Bodh Gaya is the most sacred site in Buddhism — the place where Siddhartha Gautama (later the Buddha) attained enlightenment under the Bodhi Tree around 528 BCE. Located on the banks of the Falgu River in Bihar, this UNESCO World Heritage Site draws over 1 million pilgrims and tourists annually from every Buddhist nation in the world. The Mahabodhi Temple (55m, built 3rd century BCE, current structure 5th-7th century CE) and the sacred Bodhi Tree (a direct descendant of the original) are Buddhism's most revered monuments.",
+  "description": "Bodh Gaya is the most sacred site in Buddhism \u2014 the place where Siddhartha Gautama (later the Buddha) attained enlightenment under the Bodhi Tree around 528 BCE. Located on the banks of the Falgu River in Bihar, this UNESCO World Heritage Site draws over 1 million pilgrims and tourists annually from every Buddhist nation in the world. The Mahabodhi Temple (55m, built 3rd century BCE, current structure 5th-7th century CE) and the sacred Bodhi Tree (a direct descendant of the original) are Buddhism's most revered monuments.",
   "history": "The historical Buddha, Siddhartha Gautama, meditated under a Peepal tree (now known as the Bodhi Tree) here until he attained Nirvana. Emperor Ashoka (3rd century BCE) made the first pilgrimage to Bodh Gaya and built the original Mahabodhi shrine. The Chinese pilgrim Xuanzang visited in 637 CE and left detailed accounts. The site was restored from neglect in the 19th century through the efforts of Anagarika Dharmapala, a Sri Lankan Buddhist reformer. It was inscribed as a UNESCO World Heritage Site in 2002.",
-  "bestSeason": "October to March. Avoid April-June (extreme heat, 44°C+).",
+  "bestSeason": "October to March. Avoid April-June (extreme heat, 44\u00b0C+).",
   "idealDuration": "2 days",
-  "temperature": "8°C (winter nights) to 44°C (summer)",
-  "nearestAirport": "Gaya Airport (GAY) 17km from Bodh Gaya — flights from Delhi, Kolkata, and international Buddhist-nation flights (Sri Lanka, Thailand, Bhutan)",
-  "nearestRailwayStation": "Gaya Junction (GAYA) 16km — trains from Delhi (14 hrs), Kolkata (7 hrs)",
+  "temperature": "8\u00b0C (winter nights) to 44\u00b0C (summer)",
+  "nearestAirport": "Gaya Airport (GAY) 17km from Bodh Gaya \u2014 flights from Delhi, Kolkata, and international Buddhist-nation flights (Sri Lanka, Thailand, Bhutan)",
+  "nearestRailwayStation": "Gaya Junction (GAYA) 16km \u2014 trains from Delhi (14 hrs), Kolkata (7 hrs)",
   "nearestBusStand": "Bodh Gaya Bus Stand (near Mahabodhi Temple)",
   "tags": [
     "Buddhism",
@@ -44,7 +43,7 @@
   "topAttractions": [
     {
       "name": "Mahabodhi Temple Complex (UNESCO)",
-      "description": "The pinnacled 55-metre temple marking the site of the Buddha's enlightenment. Built in the 5th-7th century CE on the site of Ashoka's original shrine, it is surrounded by votive stupas, stone railings (2nd century BCE), and the sacred Bodhi Tree. Entry: ₹50 (Indian), ₹200 (foreign). Open 5AM-9PM. Meditation inside the sanctum sanctorum is permitted.",
+      "description": "The pinnacled 55-metre temple marking the site of the Buddha's enlightenment. Built in the 5th-7th century CE on the site of Ashoka's original shrine, it is surrounded by votive stupas, stone railings (2nd century BCE), and the sacred Bodhi Tree. Entry: \u20b950 (Indian), \u20b9200 (foreign). Open 5AM-9PM. Meditation inside the sanctum sanctorum is permitted.",
       "location": "Bodh Gaya center"
     },
     {
@@ -59,7 +58,7 @@
     },
     {
       "name": "International Buddhist Monasteries",
-      "description": "Bodh Gaya has monasteries from virtually every Buddhist nation — Thai Temple (1957), Japanese Temple (1972), Tibetan Monastery (Tergar Monastery), Bhutanese Monastery, Chinese Buddhist Temple, Sri Lankan Monastery, Korean Temple, Vietnamese Temple. Each is architecturally distinct and represents its nation's Buddhist tradition. All are open to visitors.",
+      "description": "Bodh Gaya has monasteries from virtually every Buddhist nation \u2014 Thai Temple (1957), Japanese Temple (1972), Tibetan Monastery (Tergar Monastery), Bhutanese Monastery, Chinese Buddhist Temple, Sri Lankan Monastery, Korean Temple, Vietnamese Temple. Each is architecturally distinct and represents its nation's Buddhist tradition. All are open to visitors.",
       "location": "Various locations around Mahabodhi Temple"
     },
     {
@@ -79,10 +78,10 @@
   ],
   "localFood": [
     "Simple vegetarian meals at monastery dining halls (often free for pilgrims)",
-    "Tibetan food at cafes near the Tergar Monastery (momos, thukpa, ₹80-200)",
-    "Bihar Litti Chokha (roasted wheat balls with mashed spiced vegetables — Bihar's definitive dish)",
-    "Sattu Paratha (gram flour flatbread — a Bihar staple)",
-    "Khichdi (simple rice and lentil porridge — served at ashrams)",
+    "Tibetan food at cafes near the Tergar Monastery (momos, thukpa, \u20b980-200)",
+    "Bihar Litti Chokha (roasted wheat balls with mashed spiced vegetables \u2014 Bihar's definitive dish)",
+    "Sattu Paratha (gram flour flatbread \u2014 a Bihar staple)",
+    "Khichdi (simple rice and lentil porridge \u2014 served at ashrams)",
     "Chaat at the bazaar near bus stand"
   ],
   "shopping": [
@@ -92,28 +91,28 @@
     "Tibetan crafts from Tibetan refugee sellers",
     "Bihar Madhubani painting handicrafts"
   ],
-  "culture": "Bodh Gaya is a microcosm of world Buddhism — every Asian Buddhist tradition (Theravada, Mahayana, Vajrayana) is represented. The daily circumambulation of the Mahabodhi Temple by thousands of monks in saffron, maroon, and grey robes creates an atmosphere of profound peace.",
+  "culture": "Bodh Gaya is a microcosm of world Buddhism \u2014 every Asian Buddhist tradition (Theravada, Mahayana, Vajrayana) is represented. The daily circumambulation of the Mahabodhi Temple by thousands of monks in saffron, maroon, and grey robes creates an atmosphere of profound peace.",
   "festivals": [
-    "Buddha Purnima/Vesak (April/May — the Buddha's birthday, enlightenment, and death all on this full moon; the most important Buddhist festival; Bodh Gaya becomes overwhelming with pilgrims)",
+    "Buddha Purnima/Vesak (April/May \u2014 the Buddha's birthday, enlightenment, and death all on this full moon; the most important Buddhist festival; Bodh Gaya becomes overwhelming with pilgrims)",
     "Mahabodhi Society Annual Festival (October/November)",
     "Tibetan New Year Losar (February/March at Tergar Monastery)"
   ],
   "hotels": [
-    "Tergar Monastery Guest House (3-star, ₹2000-5000, peaceful, run by monastery)",
-    "Bodh Gaya Regency (3-star, ₹2500-5000)",
-    "Hotel Bodh Gaya Ashok (Government ITDC, ₹2000-4000)",
-    "Om Guest House (Budget, ₹600-1500, basic)",
-    "Royal Residency (Mid-range, ₹1500-3000)"
+    "Tergar Monastery Guest House (3-star, \u20b92000-5000, peaceful, run by monastery)",
+    "Bodh Gaya Regency (3-star, \u20b92500-5000)",
+    "Hotel Bodh Gaya Ashok (Government ITDC, \u20b92000-4000)",
+    "Om Guest House (Budget, \u20b9600-1500, basic)",
+    "Royal Residency (Mid-range, \u20b91500-3000)"
   ],
   "restaurants": [
-    "Sujata Restaurant (Best food in Bodh Gaya, multicuisine, ₹200-500)",
-    "Be Happy Café (Vegetarian, ₹150-350, Tibetan)",
-    "Pole to Pole (International café, ₹200-500)",
+    "Sujata Restaurant (Best food in Bodh Gaya, multicuisine, \u20b9200-500)",
+    "Be Happy Caf\u00e9 (Vegetarian, \u20b9150-350, Tibetan)",
+    "Pole to Pole (International caf\u00e9, \u20b9200-500)",
     "Monastery dining halls (free or very cheap for pilgrims)"
   ],
   "travelTips": [
     "Arrive before 6AM for the magical atmosphere at the Bodhi Tree with monks beginning morning meditation.",
-    "Dress modestly — both temples and the surrounding area require conservative clothing.",
+    "Dress modestly \u2014 both temples and the surrounding area require conservative clothing.",
     "Photography inside the main sanctum is not permitted. Outside is allowed.",
     "The area around the temple can be very crowded in December-January with international pilgrims.",
     "Combine with Nalanda University ruins (95km) and Rajgir (80km) for a Buddhist circuit."
@@ -124,8 +123,8 @@
     "Mosquito repellent (evenings)",
     "Shawl for cold winter evenings"
   ],
-  "weather": "Winter (Oct-Feb): 8-22°C, excellent. Spring (Mar-Apr): 25-38°C. Summer (May-Jun): 35-44°C — avoid. Monsoon (Jul-Sep): 28-35°C, hot and humid.",
-  "transport": "By Air: Gaya Airport (17km) — direct flights from Delhi, Kolkata, and Buddhist countries. By Rail: Gaya Junction (16km) — auto-rickshaw to Bodh Gaya ₹100-150. By Bus: State buses from Gaya (₹20). Within Bodh Gaya: Walk (compact area), cycle rickshaws (₹20-50), autos.",
+  "weather": "Winter (Oct-Feb): 8-22\u00b0C, excellent. Spring (Mar-Apr): 25-38\u00b0C. Summer (May-Jun): 35-44\u00b0C \u2014 avoid. Monsoon (Jul-Sep): 28-35\u00b0C, hot and humid.",
+  "transport": "By Air: Gaya Airport (17km) \u2014 direct flights from Delhi, Kolkata, and Buddhist countries. By Rail: Gaya Junction (16km) \u2014 auto-rickshaw to Bodh Gaya \u20b9100-150. By Bus: State buses from Gaya (\u20b920). Within Bodh Gaya: Walk (compact area), cycle rickshaws (\u20b920-50), autos.",
   "itineraries": [
     {
       "type": "2 Day",
@@ -138,7 +137,7 @@
             {
               "time": "05:00 AM",
               "activity": "Dawn at Mahabodhi Temple",
-              "description": "The most peaceful time — monks chanting, oil lamps, the Bodhi Tree in morning mist.",
+              "description": "The most peaceful time \u2014 monks chanting, oil lamps, the Bodhi Tree in morning mist.",
               "costEstimate": 50
             },
             {
@@ -156,7 +155,7 @@
             {
               "time": "10:00 AM",
               "activity": "International monasteries tour",
-              "description": "Thai, Japanese, Tibetan, Bhutanese, Sri Lankan — spend 30 min at each.",
+              "description": "Thai, Japanese, Tibetan, Bhutanese, Sri Lankan \u2014 spend 30 min at each.",
               "costEstimate": 0
             },
             {

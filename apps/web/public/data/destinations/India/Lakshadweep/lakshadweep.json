@@ -13,16 +13,15 @@
     "lng": 72.6167
   },
   "altitude": "2m",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/7/72/A_beach_side_resort_at_Kadmat_Island%2C_Lakshadweep.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/7/72/A_beach_side_resort_at_Kadmat_Island%2C_Lakshadweep.jpg",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "A breathtaking archipelago of 36 coral islands in the Arabian Sea, Lakshadweep is India's smallest Union Territory. Known for its pristine, uncrowded beaches, stunning coral reefs, and tranquil lagoons. Tourism is highly regulated to preserve the delicate ecology, offering an exclusive and secluded tropical experience.",
   "history": "Inhabited for centuries, heavily influenced by Arab traders. Ruled by the Arakkal kingdom of Kannur before British administration. The Minicoy lighthouse was built in 1885.",
   "bestSeason": "October to mid-May",
   "idealDuration": "4-5 days",
-  "temperature": "27°C to 32°C",
+  "temperature": "27\u00b0C to 32\u00b0C",
   "nearestAirport": "Agatti Airport (AGX) - 1.5 hr flight from Kochi",
   "nearestRailwayStation": "None",
   "nearestBusStand": "None",
@@ -125,23 +124,23 @@
   "hotels": [
     {
       "name": "Bangaram Island Resort (CGH Earth)",
-      "priceRange": "₹15,000 - ₹30,000+"
+      "priceRange": "\u20b915,000 - \u20b930,000+"
     },
     {
       "name": "Agatti Island Beach Resort",
-      "priceRange": "₹10,000 - ₹20,000"
+      "priceRange": "\u20b910,000 - \u20b920,000"
     },
     {
       "name": "Kadmat Beach Resort",
-      "priceRange": "₹8,000 - ₹15,000"
+      "priceRange": "\u20b98,000 - \u20b915,000"
     },
     {
       "name": "Kavaratti Island Beach Resort",
-      "priceRange": "₹7,000 - ₹12,000"
+      "priceRange": "\u20b97,000 - \u20b912,000"
     },
     {
       "name": "Minicoy Resort",
-      "priceRange": "₹8,000 - ₹14,000"
+      "priceRange": "\u20b98,000 - \u20b914,000"
     }
   ],
   "restaurants": [
@@ -174,22 +173,22 @@
     "Underwater camera/GoPro"
   ],
   "weather": {
-    "January": "Perfect, 26-30°C",
-    "May": "Warm, 28-33°C",
-    "August": "Monsoon, flights/ships often cancelled, 26-30°C"
+    "January": "Perfect, 26-30\u00b0C",
+    "May": "Warm, 28-33\u00b0C",
+    "August": "Monsoon, flights/ships often cancelled, 26-30\u00b0C"
   },
   "transport": [
     {
       "mode": "Helicopter (between islands)",
-      "price": "₹4000 - ₹6000"
+      "price": "\u20b94000 - \u20b96000"
     },
     {
       "mode": "Speedboat (between islands)",
-      "price": "₹1500 - ₹3000"
+      "price": "\u20b91500 - \u20b93000"
     },
     {
       "mode": "Bicycle on islands",
-      "price": "₹200 per day"
+      "price": "\u20b9200 per day"
     }
   ],
   "itineraries": [

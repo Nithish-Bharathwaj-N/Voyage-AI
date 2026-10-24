@@ -13,16 +13,15 @@
     "lng": 79.8083
   },
   "altitude": 5,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Pondicherry-Rock_beach_aerial_view.jpg/1280px-Pondicherry-Rock_beach_aerial_view.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Pondicherry-Rock_beach_aerial_view.jpg/1280px-Pondicherry-Rock_beach_aerial_view.jpg",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
-  "description": "Pondicherry (officially Puducherry) is a Union Territory on the Coromandel Coast of Tamil Nadu, preserving a unique French colonial legacy from 300 years of French rule (1674-1954). The White Town (French Quarter) — with its yellow-washed colonial mansions, bougainvillea-draped streets, French-named boulevards, and a beachside promenade — feels extraordinarily like a piece of French Riviera transported to southern India. The Sri Aurobindo Ashram (1926) and the experimental township of Auroville (8km) add a spiritual dimension unique in the world.",
+  "description": "Pondicherry (officially Puducherry) is a Union Territory on the Coromandel Coast of Tamil Nadu, preserving a unique French colonial legacy from 300 years of French rule (1674-1954). The White Town (French Quarter) \u2014 with its yellow-washed colonial mansions, bougainvillea-draped streets, French-named boulevards, and a beachside promenade \u2014 feels extraordinarily like a piece of French Riviera transported to southern India. The Sri Aurobindo Ashram (1926) and the experimental township of Auroville (8km) add a spiritual dimension unique in the world.",
   "history": "Pondicherry was France's most important colonial possession in India. The French first established a trading post here in 1674. It changed hands between France, Britain, and the Netherlands multiple times, with the French definitively holding it until 1954 when it was handed over to India. The French Quarter retains its grid layout, French-named streets (Rue de la Paix, Rue Suffren), and Indo-French architecture. The Sri Aurobindo Ashram was established in 1926 by Sri Aurobindo and The Mother (Mirra Alfassa, French), who later founded Auroville.",
   "bestSeason": "October to March. Cyclone risk: October-December (North-East Monsoon brings heavy rain).",
   "idealDuration": "2-3 days",
-  "temperature": "20°C to 38°C",
+  "temperature": "20\u00b0C to 38\u00b0C",
   "nearestAirport": "Chennai International (MAA) 162km (2.5 hrs); Pondicherry Airport has some limited connections",
   "nearestRailwayStation": "Pondicherry Railway Station (on a branch line from Villupuram, 38km)",
   "nearestBusStand": "Pondicherry New Bus Stand",
@@ -44,7 +43,7 @@
   "topAttractions": [
     {
       "name": "French Quarter (White Town)",
-      "description": "The French colonial area south of the canal — pastel-colored 18th and 19th century mansions with terracotta-tiled roofs, bougainvillea walls, and French-named streets. The best of Pondicherry is found simply by walking: Rue de la Paix, Rue Suffren, Rue Dumas, and the beachside Promenade (Goubert Avenue).",
+      "description": "The French colonial area south of the canal \u2014 pastel-colored 18th and 19th century mansions with terracotta-tiled roofs, bougainvillea walls, and French-named streets. The best of Pondicherry is found simply by walking: Rue de la Paix, Rue Suffren, Rue Dumas, and the beachside Promenade (Goubert Avenue).",
       "location": "South of Sardar Vallabhbhai Patel Road (canal)"
     },
     {
@@ -54,7 +53,7 @@
     },
     {
       "name": "Auroville (City of Dawn)",
-      "description": "An experimental international township 8km from Pondicherry, conceived by The Mother in 1968 as a universal city beyond nationality and religion. Home to 3,000+ residents from 60 countries. The Matrimandir — a golden sphere meditation center — is the soul of Auroville. Tours: Book at Auroville Visitors Centre (₹50 for Matrimandir inner chamber viewing, advance booking required).",
+      "description": "An experimental international township 8km from Pondicherry, conceived by The Mother in 1968 as a universal city beyond nationality and religion. Home to 3,000+ residents from 60 countries. The Matrimandir \u2014 a golden sphere meditation center \u2014 is the soul of Auroville. Tours: Book at Auroville Visitors Centre (\u20b950 for Matrimandir inner chamber viewing, advance booking required).",
       "location": "8km north of Pondicherry"
     },
     {
@@ -64,7 +63,7 @@
     },
     {
       "name": "Paradis Beach (Serenity Beach)",
-      "description": "A quieter, more laid-back beach 8km north of Pondicherry near Auroville, accessible by bicycle. Better for swimming than the rocky city beach. Several beach shacks and surf schools (₹1000 for 1-hour lesson). The best beach experience near Pondicherry.",
+      "description": "A quieter, more laid-back beach 8km north of Pondicherry near Auroville, accessible by bicycle. Better for swimming than the rocky city beach. Several beach shacks and surf schools (\u20b91000 for 1-hour lesson). The best beach experience near Pondicherry.",
       "location": "8km north of Pondicherry (Auroville road)"
     },
     {
@@ -74,61 +73,61 @@
     }
   ],
   "activities": [
-    "Bicycle tour of White Town (rent at ₹100-150/day)",
-    "Auroville Matrimandir meditation session (advance booking ₹50)",
-    "Scuba diving (Temple Adventures, ₹3500-5000 for 2 dives)",
-    "Surfing at Serenity Beach (₹1000/lesson)",
-    "Cooking class: Tamil-French fusion (₹1500-2500)",
+    "Bicycle tour of White Town (rent at \u20b9100-150/day)",
+    "Auroville Matrimandir meditation session (advance booking \u20b950)",
+    "Scuba diving (Temple Adventures, \u20b93500-5000 for 2 dives)",
+    "Surfing at Serenity Beach (\u20b91000/lesson)",
+    "Cooking class: Tamil-French fusion (\u20b91500-2500)",
     "Kayaking in backwaters at Cuddalore",
     "Yoga retreat (multiple ashram options, 1-week programs)",
     "French Quarter photography walk at dawn"
   ],
   "localFood": [
-    "French-Tamil fusion cuisine at Villa Shanti (₹500-1500)",
-    "Pondicherry crepes and galettes at Le Café (on promenade)",
-    "Filter coffee at local Brahmin-run mess halls (₹10)",
-    "Fish curry with rice at Tamil roadside restaurants (₹50-150)",
-    "French bread from Baker Street Bakery (₹30-100)",
-    "Auroville handmade chocolates from AV bakery (₹200-500)",
-    "Lassi and Tamil sweets at ashram dining hall (simple, ₹50-100)"
+    "French-Tamil fusion cuisine at Villa Shanti (\u20b9500-1500)",
+    "Pondicherry crepes and galettes at Le Caf\u00e9 (on promenade)",
+    "Filter coffee at local Brahmin-run mess halls (\u20b910)",
+    "Fish curry with rice at Tamil roadside restaurants (\u20b950-150)",
+    "French bread from Baker Street Bakery (\u20b930-100)",
+    "Auroville handmade chocolates from AV bakery (\u20b9200-500)",
+    "Lassi and Tamil sweets at ashram dining hall (simple, \u20b950-100)"
   ],
   "shopping": [
     "Auroville crafts: handmade paper, incense, organic products, natural cosmetics at Auroville boutiques",
-    "Boutique clothing at White Town designer shops (₹500-5000)",
+    "Boutique clothing at White Town designer shops (\u20b9500-5000)",
     "Pondicherry pottery from local workshops",
     "Handwoven cotton fabric from Pondy boutiques",
     "Sri Aurobindo Ashram publications and books",
-    "French biscuits and jams from Alliance Française shop"
+    "French biscuits and jams from Alliance Fran\u00e7aise shop"
   ],
-  "culture": "Pondicherry's culture is the most unique in India — a living fusion of French and Tamil Dravidian civilization. Tamil is the local language, but French is still taught in schools, used in street names, and spoken at the Consulate. The Alliance Française is very active. The unique Indo-French architecture and the continued ashram communities make Pondicherry feel like no other place in India.",
+  "culture": "Pondicherry's culture is the most unique in India \u2014 a living fusion of French and Tamil Dravidian civilization. Tamil is the local language, but French is still taught in schools, used in street names, and spoken at the Consulate. The Alliance Fran\u00e7aise is very active. The unique Indo-French architecture and the continued ashram communities make Pondicherry feel like no other place in India.",
   "festivals": [
-    "Bastille Day (July 14 — French national day, celebrated with ceremony at French Consulate)",
+    "Bastille Day (July 14 \u2014 French national day, celebrated with ceremony at French Consulate)",
     "International Yoga Festival (January)",
-    "Sri Aurobindo's Birthday (August 15 — Ashram centenary)",
-    "Tamil festivals: Pongal (January), Thaipusam (January/February — kavadi processions)"
+    "Sri Aurobindo's Birthday (August 15 \u2014 Ashram centenary)",
+    "Tamil festivals: Pongal (January), Thaipusam (January/February \u2014 kavadi processions)"
   ],
   "hotels": [
-    "The Promenade (4-star, ₹7000-14000, seafront)",
-    "Villa Shanti (Boutique, ₹5000-10000, White Town)",
-    "Le Duplex (Heritage, ₹4000-8000, French Quarter)",
-    "Palais de Mahé (Heritage, ₹3500-7000)",
-    "Le Pondy (Budget, ₹1500-3000)",
-    "Zostel Pondicherry (Hostel, ₹400-700)"
+    "The Promenade (4-star, \u20b97000-14000, seafront)",
+    "Villa Shanti (Boutique, \u20b95000-10000, White Town)",
+    "Le Duplex (Heritage, \u20b94000-8000, French Quarter)",
+    "Palais de Mah\u00e9 (Heritage, \u20b93500-7000)",
+    "Le Pondy (Budget, \u20b91500-3000)",
+    "Zostel Pondicherry (Hostel, \u20b9400-700)"
   ],
   "restaurants": [
-    "Le Café (On the promenade, French ambience, ₹400-900)",
-    "Villa Shanti Restaurant (Best in Pondicherry, Franco-Tamil, ₹600-1500)",
-    "Baker Street (French bakery + café, ₹200-600)",
-    "Satsanga (Vegetarian, relaxed, ₹300-700)",
-    "Le Club (Steak and French food, ₹600-1400)",
-    "Surguru (Traditional Tamil meals, ₹80-200)"
+    "Le Caf\u00e9 (On the promenade, French ambience, \u20b9400-900)",
+    "Villa Shanti Restaurant (Best in Pondicherry, Franco-Tamil, \u20b9600-1500)",
+    "Baker Street (French bakery + caf\u00e9, \u20b9200-600)",
+    "Satsanga (Vegetarian, relaxed, \u20b9300-700)",
+    "Le Club (Steak and French food, \u20b9600-1400)",
+    "Surguru (Traditional Tamil meals, \u20b980-200)"
   ],
   "travelTips": [
-    "Bicycles are the perfect way to explore — rent at White Town hotels (₹100-150/day).",
+    "Bicycles are the perfect way to explore \u2014 rent at White Town hotels (\u20b9100-150/day).",
     "Auroville: book Matrimandir inner chamber visit 1 day in advance at the Visitors Centre.",
-    "The promenade is best early morning before 8 AM — cars are restricted.",
-    "October: northeast monsoon brings cyclone risk — check weather before traveling.",
-    "Alcohol is cheaper in Pondicherry than Tamil Nadu (lower excise taxes) — craft beer and wine available at La Villa."
+    "The promenade is best early morning before 8 AM \u2014 cars are restricted.",
+    "October: northeast monsoon brings cyclone risk \u2014 check weather before traveling.",
+    "Alcohol is cheaper in Pondicherry than Tamil Nadu (lower excise taxes) \u2014 craft beer and wine available at La Villa."
   ],
   "packingTips": [
     "Light cotton (hot and humid)",
@@ -137,8 +136,8 @@
     "Modest clothing for ashram",
     "Rain jacket (Oct-Dec)"
   ],
-  "weather": "Winter (Nov-Feb): 20-28°C, low humidity, best. Spring (Mar-May): 28-38°C, hot. Monsoon (Oct-Dec, North-East Monsoon): 25-32°C, heavy rain. Summer (Jun-Sep): 28-35°C.",
-  "transport": "By Bus: TNSTC from Chennai (3 hrs, ₹150); from Mahabalipuram (2 hrs). By Rail: Pondicherry Station branch line from Villupuram. Cabs from Chennai ₹2500-3500. Within Pondicherry: Bicycle rental (₹100-150/day) — best way. Autos (₹30-100), scooter rental (₹400/day).",
+  "weather": "Winter (Nov-Feb): 20-28\u00b0C, low humidity, best. Spring (Mar-May): 28-38\u00b0C, hot. Monsoon (Oct-Dec, North-East Monsoon): 25-32\u00b0C, heavy rain. Summer (Jun-Sep): 28-35\u00b0C.",
+  "transport": "By Bus: TNSTC from Chennai (3 hrs, \u20b9150); from Mahabalipuram (2 hrs). By Rail: Pondicherry Station branch line from Villupuram. Cabs from Chennai \u20b92500-3500. Within Pondicherry: Bicycle rental (\u20b9100-150/day) \u2014 best way. Autos (\u20b930-100), scooter rental (\u20b9400/day).",
   "itineraries": [
     {
       "type": "2 Day",
@@ -151,7 +150,7 @@
             {
               "time": "06:30 AM",
               "activity": "Sunrise at Promenade",
-              "description": "Walk the seafront at dawn — fishermen, joggers, golden light on colonial buildings.",
+              "description": "Walk the seafront at dawn \u2014 fishermen, joggers, golden light on colonial buildings.",
               "costEstimate": 0
             },
             {
@@ -169,7 +168,7 @@
             {
               "time": "01:00 PM",
               "activity": "Lunch at Villa Shanti",
-              "description": "Franco-Tamil fusion — try the grilled fish and crème brulée.",
+              "description": "Franco-Tamil fusion \u2014 try the grilled fish and cr\u00e8me brul\u00e9e.",
               "costEstimate": 900
             },
             {
@@ -198,13 +197,13 @@
             {
               "time": "09:00 AM",
               "activity": "Auroville visit",
-              "description": "Take auto to Visitors Centre (₹100 return). Book Matrimandir session. Explore cafes and boutiques.",
+              "description": "Take auto to Visitors Centre (\u20b9100 return). Book Matrimandir session. Explore cafes and boutiques.",
               "costEstimate": 350
             },
             {
               "time": "01:00 PM",
               "activity": "Serenity Beach",
-              "description": "8km north of Pondicherry. Surfing lesson (₹1000) or simply relax on the sand.",
+              "description": "8km north of Pondicherry. Surfing lesson (\u20b91000) or simply relax on the sand.",
               "costEstimate": 1000
             },
             {
@@ -215,7 +214,7 @@
             },
             {
               "time": "07:00 PM",
-              "activity": "Farewell dinner at Le Café",
+              "activity": "Farewell dinner at Le Caf\u00e9",
               "description": "On the promenade. French-style dinner with sea breeze.",
               "costEstimate": 700
             }

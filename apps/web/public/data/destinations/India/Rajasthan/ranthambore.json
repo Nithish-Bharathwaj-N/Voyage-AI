@@ -1,38 +1,39 @@
 {
   "id": "ranthambore-01",
   "slug": "ranthambore",
-  "name": "Ranthambore",
+  "name": "Ranthambore National Park",
   "state": "Rajasthan",
   "country": "India",
   "category": "Wildlife",
-  "budget": "High",
-  "rating": "4.9",
-  "reviewCount": 4699,
+  "budget": "Mid-range",
+  "rating": 4.7,
+  "reviewCount": 56000,
   "coordinates": {
-    "lat": 28.835676645192677,
-    "lng": 82.1996825555678
+    "lat": 26.0173,
+    "lng": 76.5026
   },
-  "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ranthambhore_Fort.jpg/1280px-Ranthambhore_Fort.jpg",
+  "altitude": 250,
+  "coverImage": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/Ranthambhore_Fort.jpg/1280px-Ranthambhore_Fort.jpg",
-    "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&q=80"
+    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop"
   ],
-  "description": "Project Tiger reserve 150km from Jaipur. 1411 sq km. Ranthambore Fort (10th century, UNESCO-nominated, inside the tiger reserve). Best tiger reserve for photography — tigers here are unusually habituated to vehicles. 3 zones for safaris: Zones 1-6 (Jeep, 6 persons, ₹4000-6000), Zone 7-10 (Canter, 20 persons, ₹1500). Book 90 days in advance on rajasthan.gov.in. Best: October-April. Padam Lake and Rajbag Lake. Hotel: Aman-i-Khas (₹80,000/night, ultra-luxury tented camp). This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
-  "history": "The history of Ranthambore is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "XYZ 50km",
-  "nearestRailwayStation": "Ranthambore Junction",
-  "nearestBusStand": "Ranthambore Central Bus Stand",
+  "description": "Rajasthan's finest tiger reserve \u2014 famous for tigers who walk openly on roads and near lakes. Historic Ranthambore Fort inside the park (10th century). Over 70 tigers.",
+  "history": "Ranthambore National Park has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Jun",
+  "idealDuration": "Oct\u2013Jun",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Nature",
-    "Culture",
-    "History",
-    "Sightseeing",
-    "Photography",
-    "Adventure"
+    "Tiger",
+    "National Park",
+    "Safari",
+    "Ranthambore Fort",
+    "Wildlife"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
@@ -40,229 +41,294 @@
   "hiddenGem": false,
   "adventureScore": 7,
   "luxuryScore": 8,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Attraction 1 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+  "budgetScore": 5,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Ranthambore National Park has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 297,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 356,
+        "priceMax": 831,
+        "duration": "3h 42m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 237,
+        "priceMax": 600,
+        "duration": "4h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3564,
+        "priceMax": 5346,
+        "duration": "4h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 2 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+    "Mumbai": {
+      "distanceKm": 857,
+      "flight": {
+        "priceMin": 3855,
+        "priceMax": 5997,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1028,
+        "priceMax": 2398,
+        "duration": "10h 42m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 685,
+        "priceMax": 1542,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10281,
+        "priceMax": 15421,
+        "duration": "12h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 3 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+    "Bengaluru": {
+      "distanceKm": 1455,
+      "flight": {
+        "priceMin": 6547,
+        "priceMax": 10185,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1746,
+        "priceMax": 4074,
+        "duration": "18h 11m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1164,
+        "priceMax": 2619,
+        "duration": "24h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17461,
+        "priceMax": 26191,
+        "duration": "20h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 4 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+    "Chennai": {
+      "distanceKm": 1491,
+      "flight": {
+        "priceMin": 6710,
+        "priceMax": 10438,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1789,
+        "priceMax": 4175,
+        "duration": "18h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1192,
+        "priceMax": 2684,
+        "duration": "24h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17893,
+        "priceMax": 26840,
+        "duration": "21h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 5 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+    "Kolkata": {
+      "distanceKm": 1261,
+      "flight": {
+        "priceMin": 5674,
+        "priceMax": 8827,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1513,
+        "priceMax": 3530,
+        "duration": "15h 45m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1008,
+        "priceMax": 2269,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15132,
+        "priceMax": 22698,
+        "duration": "18h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 6 in Ranthambore",
-      "description": "A must-visit landmark in Ranthambore, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Ranthambore Central"
+    "Hyderabad": {
+      "distanceKm": 981,
+      "flight": {
+        "priceMin": 4416,
+        "priceMax": 6870,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1177,
+        "priceMax": 2748,
+        "duration": "12h 16m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 785,
+        "priceMax": 1766,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11777,
+        "priceMax": 17666,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 519,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 622,
+        "priceMax": 1452,
+        "duration": "6h 28m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 414,
+        "priceMax": 933,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6223,
+        "priceMax": 9335,
+        "duration": "7h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 877,
+      "flight": {
+        "priceMin": 3945,
+        "priceMax": 6138,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1052,
+        "priceMax": 2455,
+        "duration": "10h 57m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 701,
+        "priceMax": 1578,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10522,
+        "priceMax": 15783,
+        "duration": "12h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing Tour",
-      "price": 1500
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
     },
-    {
-      "name": "Local Food Tasting",
-      "price": 800
-    },
-    {
-      "name": "Photography Walk",
-      "price": 500
-    },
-    {
-      "name": "Cultural Heritage Walk",
-      "price": 600
-    },
-    {
-      "name": "Nature Trail Hike",
-      "price": 1200
-    },
-    {
-      "name": "Sunset Viewpoint Visit",
-      "price": 300
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": 1000
-    },
-    {
-      "name": "Traditional Craft Workshop",
-      "price": 1500
-    }
-  ],
-  "localFood": [
-    "Dish 1",
-    "Dish 2",
-    "Dish 3",
-    "Dish 4",
-    "Dish 5",
-    "Dish 6"
-  ],
-  "shopping": [
-    "Local Handicrafts",
-    "Spices",
-    "Traditional Wear",
-    "Souvenirs",
-    "Jewelry"
-  ],
-  "culture": "The culture of Ranthambore is a vibrant tapestry of indigenous traditions, colonial influences, and modern adaptations, reflecting a diverse community.",
-  "festivals": [
-    {
-      "name": "Spring Festival",
-      "month": "March"
-    },
-    {
-      "name": "Harvest Festival",
-      "month": "October"
-    },
-    {
-      "name": "Winter Carnival",
-      "month": "December"
-    }
-  ],
-  "hotels": [
-    {
-      "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
-    },
-    {
-      "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
-    },
-    {
-      "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
-    },
-    {
-      "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
-    },
-    {
-      "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
-    }
-  ],
-  "restaurants": [
-    "Local Delights",
-    "Spice Route",
-    "The Grand Feast",
-    "Cafe Serenity",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep local currency handy.",
-    "Respect local customs and traditions.",
-    "Stay hydrated and carry a water bottle.",
-    "Book accommodations in advance.",
-    "Use local transport for an authentic experience."
-  ],
-  "packingTips": [
-    "Light cotton clothes",
-    "Sunscreen and sunglasses",
-    "First-aid kit",
-    "Power bank",
-    "Camera"
-  ],
-  "weather": "Pleasant weather throughout most of the year, with heavy rainfall during monsoons.",
-  "transport": [
-    {
-      "type": "Taxi",
-      "price": "₹15/km"
-    },
-    {
-      "type": "Auto Rickshaw",
-      "price": "₹10/km"
-    },
-    {
-      "type": "Local Bus",
-      "price": "₹20 flat"
-    }
-  ],
-  "itineraries": [
-    {
-      "type": "Cultural Exploration",
-      "durationDays": 3,
-      "estimatedCost": "₹15000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival and Check-in",
-            "Visit local markets"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Full day sightseeing",
-            "Evening cultural show"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Leisure morning",
-            "Departure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Adventure Getaway",
+    "4day": {
       "durationDays": 4,
-      "estimatedCost": "₹20000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival",
-            "Orientation"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Trekking or outdoor activity",
-            "Bonfire"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Water sports or safari",
-            "Relaxation"
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            "Shopping",
-            "Departure"
-          ]
-        }
-      ]
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
     }
-  ]
+  }
 }

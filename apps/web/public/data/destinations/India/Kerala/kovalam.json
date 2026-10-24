@@ -13,16 +13,15 @@
     "lng": 78.1
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kovalam_beach_trivandrum_kerala.jpg/1280px-Kovalam_beach_trivandrum_kerala.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Kovalam_beach_trivandrum_kerala.jpg/3840px-Kovalam_beach_trivandrum_kerala.jpg",
-    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Kovalam is a magnificent destination in Kerala, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Kovalam offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Kovalam boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Kovalam Junction",
   "nearestBusStand": "Kovalam Central Bus Stand",
@@ -56,12 +55,12 @@
     },
     {
       "name": "Vizhinjam Juma Masjid & Rock Caves",
-      "description": "An 8th-century rock-cut cave temple (Vizhinjam, 2km from Kovalam) with the oldest surviving example of Kerala sculpture — a partially completed half-relief of Shiva. Also near the ancient Vizhinjam Port (now being developed as India's first deep-water transshipment port).",
+      "description": "An 8th-century rock-cut cave temple (Vizhinjam, 2km from Kovalam) with the oldest surviving example of Kerala sculpture \u2014 a partially completed half-relief of Shiva. Also near the ancient Vizhinjam Port (now being developed as India's first deep-water transshipment port).",
       "location": "Vizhinjam, 2km from Kovalam"
     },
     {
       "name": "Ayurvedic Resorts & Treatments",
-      "description": "Kovalam is one of India's premier Ayurveda destinations — numerous certified centers offer Panchakarma (5-day detox treatments), Abhyangam massage (₹800-2000/session), Shirodhara (oil drip on forehead), and Nasya. The best: SwaSwara, Niraamaya, and Kairali. Multi-day residential programs from ₹5000/day.",
+      "description": "Kovalam is one of India's premier Ayurveda destinations \u2014 numerous certified centers offer Panchakarma (5-day detox treatments), Abhyangam massage (\u20b9800-2000/session), Shirodhara (oil drip on forehead), and Nasya. The best: SwaSwara, Niraamaya, and Kairali. Multi-day residential programs from \u20b95000/day.",
       "location": "Throughout Kovalam cliff area"
     },
     {
@@ -189,9 +188,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

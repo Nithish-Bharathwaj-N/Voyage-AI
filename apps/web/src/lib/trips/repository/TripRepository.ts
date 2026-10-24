@@ -35,21 +35,24 @@ class TripRepository {
     filter: TripFilter = {},
     sort: TripSortKey = 'updated'
   ): Promise<WorkspaceTrip[]> {
-    return apiClient
-      .get(`/trips?tab=${tab}`)
-      .then((r) => r as unknown as WorkspaceTrip[]);
+    return withFallback(
+      () => apiClient.get(`/trips?tab=${tab}`).then((r) => r as unknown as WorkspaceTrip[]),
+      [] as WorkspaceTrip[]
+    );
   }
 
   async getTrip(tripId: string): Promise<WorkspaceTrip> {
-    return apiClient
-      .get(`/trips/${tripId}`)
-      .then((r) => r as unknown as WorkspaceTrip);
+    return withFallback(
+      () => apiClient.get(`/trips/${tripId}`).then((r) => r as unknown as WorkspaceTrip),
+      { id: tripId, title: 'Trip', status: 'draft' } as unknown as WorkspaceTrip
+    );
   }
 
   async getStatistics(): Promise<TripStatistics> {
-    return apiClient
-      .get('/statistics')
-      .then((r) => r as unknown as TripStatistics);
+    return withFallback(
+      () => apiClient.get('/statistics').then((r) => r as unknown as TripStatistics),
+      { totalTrips: 0, countriesVisited: 0, upcomingTrips: 0, daysTraveled: 0 } as unknown as TripStatistics
+    );
   }
 
   // ─── Mutation Stubs ───────────────────────────────────────

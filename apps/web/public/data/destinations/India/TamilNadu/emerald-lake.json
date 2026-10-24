@@ -13,16 +13,15 @@
     "lng": 76.6186
   },
   "altitude": 2133,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Yercaud_Lake_in_2018.jpg/1280px-Yercaud_Lake_in_2018.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Yercaud_Lake_in_2018.jpg/1280px-Yercaud_Lake_in_2018.jpg",
-    "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Emerald Lake, tucked away in the Silent Valley of the Nilgiris, is a pristine, blue-green reservoir surrounded by tea estates and rolling meadows. Far from the bustling tourist crowds of Ooty, it offers exceptional tranquility and breathtaking views of the sunrise and sunset.",
   "history": "Part of the Silent Valley in the Nilgiris, Emerald Lake was formed alongside the hydroelectric power projects in the region.",
   "bestSeason": "September to May",
   "idealDuration": "1-2 days",
-  "temperature": "10°C to 20°C",
+  "temperature": "10\u00b0C to 20\u00b0C",
   "rainfall": "Heavy during monsoon",
   "climate": "Cool and temperate",
   "nearestAirport": "Coimbatore International Airport (CJB)",
@@ -95,7 +94,7 @@
   "hotels": [
     {
       "name": "Destiny Farm Resort",
-      "price": "₹6,000"
+      "price": "\u20b96,000"
     }
   ],
   "restaurants": [

@@ -1,0 +1,390 @@
+{
+  "id": "tirthan-01",
+  "slug": "tirthan-valley",
+  "name": "Tirthan Valley",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "Nature",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 12400,
+  "coordinates": {
+    "lat": 31.6527,
+    "lng": 77.3592
+  },
+  "altitude": 1600,
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Tirthan Valley is Himachal Pradesh's most pristine hidden valley \u2014 a secluded paradise in the Great Himalayan National Park buffer zone where the crystal-clear Tirthan River flows through old-growth forests. Zero crowds, no Shimla/Manali rush, trout fishing, forest treks, and valley homestays.",
+  "history": "The Great Himalayan National Park (GHNP), which the Tirthan Valley borders, was declared a UNESCO World Heritage Site in 2014. It protects one of the last pristine Himalayan ecosystems. Tirthan's remote villages have maintained traditional Himachali culture for centuries.",
+  "bestSeason": "Mar\u2013Jun & Sep\u2013Nov",
+  "idealDuration": "3\u20135 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Bhuntar Airport (40 km, 1.5 hrs)",
+  "nearestRailwayStation": "Joginder Nagar or Chandigarh (230 km)",
+  "nearestBusStand": "Aut (18 km, on NH 3) \u2014 then shared taxi to Banjar/Tirthan",
+  "tags": [
+    "Hidden Gem",
+    "Trout Fishing",
+    "UNESCO",
+    "Forest",
+    "River",
+    "Himachal",
+    "Offbeat",
+    "Camping"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 8,
+  "luxuryScore": 3,
+  "budgetScore": 9,
+  "topAttractions": [
+    {
+      "name": "Tirthan River & Trout Fishing",
+      "description": "The crystal-clear Tirthan is one of India's finest trout streams. Catch-and-release fishing (permit required, \u20b9200/day). Sit on a boulder and watch mahseer and trout in clear water.",
+      "location": "Entire Tirthan Valley"
+    },
+    {
+      "name": "Great Himalayan National Park Trek",
+      "description": "UNESCO World Heritage \u2014 untouched Himalayan ecosystems with snow leopard, Himalayan tahr, monal pheasant. Trekking permits required. Guides mandatory. Treks of 2\u20137 days available.",
+      "location": "Park entry at Gushaini, 6 km from Tirthan"
+    },
+    {
+      "name": "Chhoie Waterfall Trek (3 hrs)",
+      "description": "A beautiful 3-hour round-trip forest trek to a secluded waterfall. The path passes through oak and rhododendron (blooms April-May) with zero crowds and birdsong.",
+      "location": "Starting from Ropa village"
+    }
+  ],
+  "activities": [
+    "Trout fishing (\u20b9200 permit)",
+    "GHNP trek (\u20b9300 permit + guide)",
+    "Rappelling at Chhoie falls",
+    "Birdwatching",
+    "Camping by river",
+    "Village walks and local cooking"
+  ],
+  "localFood": [
+    "Sidu (local stuffed bread)",
+    "Fresh trout (cooked at your homestay)",
+    "Himachali rajma-chawal",
+    "Local honey",
+    "Himachali dham"
+  ],
+  "shopping": [
+    "Forest honey (\u20b9300\u2013600)",
+    "Handwoven Himachali shawls (\u20b9800\u20133,000)"
+  ],
+  "hotels": [
+    {
+      "name": "Raju Bharti Homestay",
+      "tier": "Budget",
+      "pricePerNight": 1200,
+      "rating": 4.7
+    },
+    {
+      "name": "WhiteMagic Adventure Camps",
+      "tier": "Budget",
+      "pricePerNight": 2000,
+      "rating": 4.5
+    }
+  ],
+  "travelTips": [
+    "This is truly off-grid \u2014 no ATMs beyond Banjar. Carry cash",
+    "Book homestays in advance (only 5\u201310 per village)",
+    "Electric vehicles/cars are fine \u2014 road is good to Gushaini"
+  ],
+  "packingTips": [
+    "Insect repellent (evening river mist brings mosquitoes)",
+    "Trekking shoes",
+    "Thin woolens for evenings"
+  ],
+  "culture": "The Tirthan villages preserve a pure Himachali culture \u2014 the people are sheep herders, farmers, and beekeepers. Music (naati dance) and festivals are community events.",
+  "festivals": [
+    "Fagli (spring festival \u2014 March)",
+    "Dussehra celebrations (Oct)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 338,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 405,
+        "priceMax": 946,
+        "duration": "4h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 270,
+        "priceMax": 608,
+        "duration": "5h 38m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4058,
+        "priceMax": 6087,
+        "duration": "4h 49m",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1469,
+      "flight": {
+        "priceMin": 6609,
+        "priceMax": 10626,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1762,
+        "priceMax": 4112,
+        "duration": "18h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1174,
+        "priceMax": 2643,
+        "duration": "24h 28m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17624,
+        "priceMax": 26436,
+        "duration": "20h 58m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2077,
+      "flight": {
+        "priceMin": 9348,
+        "priceMax": 14923,
+        "duration": "2.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2492,
+        "priceMax": 5816,
+        "duration": "25h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1661,
+        "priceMax": 3739,
+        "duration": "34h 37m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24928,
+        "priceMax": 37392,
+        "duration": "29h 40m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2086,
+      "flight": {
+        "priceMin": 9387,
+        "priceMax": 13290,
+        "duration": "2.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2503,
+        "priceMax": 5841,
+        "duration": "26h 4m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1668,
+        "priceMax": 3755,
+        "duration": "34h 46m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25034,
+        "priceMax": 37551,
+        "duration": "29h 48m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1483,
+      "flight": {
+        "priceMin": 6675,
+        "priceMax": 10868,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1780,
+        "priceMax": 4153,
+        "duration": "18h 32m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1186,
+        "priceMax": 2670,
+        "duration": "24h 43m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17801,
+        "priceMax": 26701,
+        "duration": "21h 11m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1591,
+      "flight": {
+        "priceMin": 7157,
+        "priceMax": 14252,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1908,
+        "priceMax": 4453,
+        "duration": "19h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1272,
+        "priceMax": 2863,
+        "duration": "26h 30m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19086,
+        "priceMax": 28630,
+        "duration": "22h 43m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1069,
+      "flight": {
+        "priceMin": 4812,
+        "priceMax": 8498,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1283,
+        "priceMax": 2994,
+        "duration": "13h 22m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 855,
+        "priceMax": 1925,
+        "duration": "17h 49m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12833,
+        "priceMax": 19250,
+        "duration": "15h 16m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1502,
+      "flight": {
+        "priceMin": 6758,
+        "priceMax": 14693,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1802,
+        "priceMax": 4205,
+        "duration": "18h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1201,
+        "priceMax": 2703,
+        "duration": "25h 1m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18023,
+        "priceMax": 27034,
+        "duration": "21h 27m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

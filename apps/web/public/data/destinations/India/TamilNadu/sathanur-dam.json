@@ -13,16 +13,15 @@
     "lng": 78.8524
   },
   "altitude": 15,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Sathanur_Dam_Park_Area.jpg/1280px-Sathanur_Dam_Park_Area.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Sathanur_Dam_Park_Area.jpg/1280px-Sathanur_Dam_Park_Area.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "A major dam built across the Pennaiyar River with parks and a crocodile farm.",
   "history": "Constructed in 1958 by the Kamaraj government.",
   "bestSeason": "October to March",
   "idealDuration": "1-2 Days",
-  "temperature": "24-34°C",
+  "temperature": "24-34\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical savanna",
   "nearestAirport": "Chennai Airport",

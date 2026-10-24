@@ -5,264 +5,323 @@
   "state": "Uttarakhand",
   "country": "India",
   "category": "Hill Station",
-  "budget": "Medium",
-  "rating": "4.7",
-  "reviewCount": 4456,
+  "budget": "Mid-range",
+  "rating": 4.4,
+  "reviewCount": 98000,
   "coordinates": {
-    "lat": 21.513708784185436,
-    "lng": 79.1605924729641
+    "lat": 30.4598,
+    "lng": 78.0664
   },
-  "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Mussoorie_Snow_Over_Dehradun_%2814831297545%29.jpg/1280px-Mussoorie_Snow_Over_Dehradun_%2814831297545%29.jpg",
+  "altitude": 2005,
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e0/Mussoorie_Snow_Over_Dehradun_%2814831297545%29.jpg/1280px-Mussoorie_Snow_Over_Dehradun_%2814831297545%29.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
-  "description": "'Queen of Hills' at 2005m. Mall Road (2km car-free promenade). Kempty Falls (15km, 40m, ₹50 entry — most famous waterfall in Uttarakhand). Gun Hill (cable car ₹150, second highest point, Himalayan views). Landour (quieter extension, Ruskin Bond's home at Ivy Cottage, Writing Nook bookshop). Lal Tibba (2275m, highest point, Gangotri-Yamunotri views on clear days). George Everest's House (6km, ruins of surveyor who first measured Everest). Airport: Dehradun DED 38km. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
-  "history": "The history of Mussoorie is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "XYZ 50km",
-  "nearestRailwayStation": "Mussoorie Junction",
-  "nearestBusStand": "Mussoorie Central Bus Stand",
+  "description": "Queen of Hills \u2014 popular Garhwali hill station with Kempty Falls and Landour.",
+  "history": "Mussoorie has a rich history.",
+  "bestSeason": "Mar\u2013Jun & Oct\u2013Dec",
+  "idealDuration": "2\u20134 days",
+  "temperature": "varies",
+  "nearestAirport": "Check local transport",
+  "nearestRailwayStation": "Check local transport",
+  "nearestBusStand": "Check local transport",
   "tags": [
-    "Nature",
-    "Culture",
-    "History",
-    "Sightseeing",
-    "Photography",
-    "Adventure"
+    "Queen of Hills",
+    "Kempty Falls",
+    "Landour",
+    "Weekend Getaway"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 8,
-  "luxuryScore": 8,
-  "budgetScore": 8,
-  "topAttractions": [
-    {
-      "name": "Attraction 1 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+  "adventureScore": 5,
+  "luxuryScore": 5,
+  "budgetScore": 7,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Mussoorie has unique cultural heritage.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 221,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "2h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "3h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 2656,
+        "priceMax": 3984,
+        "duration": "3h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 2 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+    "Mumbai": {
+      "distanceKm": 1369,
+      "flight": {
+        "priceMin": 6162,
+        "priceMax": 9585,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1643,
+        "priceMax": 3834,
+        "duration": "17h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1095,
+        "priceMax": 2464,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16432,
+        "priceMax": 24649,
+        "duration": "19h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 3 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+    "Bengaluru": {
+      "distanceKm": 1945,
+      "flight": {
+        "priceMin": 8753,
+        "priceMax": 13616,
+        "duration": "2.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2334,
+        "priceMax": 5446,
+        "duration": "24h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1556,
+        "priceMax": 3501,
+        "duration": "32h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23342,
+        "priceMax": 35013,
+        "duration": "27h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 4 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+    "Chennai": {
+      "distanceKm": 1945,
+      "flight": {
+        "priceMin": 8754,
+        "priceMax": 13618,
+        "duration": "2.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2334,
+        "priceMax": 5447,
+        "duration": "24h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1556,
+        "priceMax": 3501,
+        "duration": "32h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23345,
+        "priceMax": 35018,
+        "duration": "27h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 5 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+    "Kolkata": {
+      "distanceKm": 1347,
+      "flight": {
+        "priceMin": 6063,
+        "priceMax": 9431,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1616,
+        "priceMax": 3772,
+        "duration": "16h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1077,
+        "priceMax": 2425,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16168,
+        "priceMax": 24253,
+        "duration": "19h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 6 in Mussoorie",
-      "description": "A must-visit landmark in Mussoorie, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Mussoorie Central"
+    "Hyderabad": {
+      "distanceKm": 1454,
+      "flight": {
+        "priceMin": 6545,
+        "priceMax": 10181,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1745,
+        "priceMax": 4072,
+        "duration": "18h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1163,
+        "priceMax": 2618,
+        "duration": "24h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17453,
+        "priceMax": 26180,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 990,
+      "flight": {
+        "priceMin": 4456,
+        "priceMax": 6932,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1188,
+        "priceMax": 2773,
+        "duration": "12h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 792,
+        "priceMax": 1782,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11884,
+        "priceMax": 17827,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1394,
+      "flight": {
+        "priceMin": 6272,
+        "priceMax": 9757,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1672,
+        "priceMax": 3902,
+        "duration": "17h",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1115,
+        "priceMax": 2508,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16726,
+        "priceMax": 25089,
+        "duration": "19h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing Tour",
-      "price": 1500
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
     },
-    {
-      "name": "Local Food Tasting",
-      "price": 800
-    },
-    {
-      "name": "Photography Walk",
-      "price": 500
-    },
-    {
-      "name": "Cultural Heritage Walk",
-      "price": 600
-    },
-    {
-      "name": "Nature Trail Hike",
-      "price": 1200
-    },
-    {
-      "name": "Sunset Viewpoint Visit",
-      "price": 300
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": 1000
-    },
-    {
-      "name": "Traditional Craft Workshop",
-      "price": 1500
-    }
-  ],
-  "localFood": [
-    "Dish 1",
-    "Dish 2",
-    "Dish 3",
-    "Dish 4",
-    "Dish 5",
-    "Dish 6"
-  ],
-  "shopping": [
-    "Local Handicrafts",
-    "Spices",
-    "Traditional Wear",
-    "Souvenirs",
-    "Jewelry"
-  ],
-  "culture": "The culture of Mussoorie is a vibrant tapestry of indigenous traditions, colonial influences, and modern adaptations, reflecting a diverse community.",
-  "festivals": [
-    {
-      "name": "Spring Festival",
-      "month": "March"
-    },
-    {
-      "name": "Harvest Festival",
-      "month": "October"
-    },
-    {
-      "name": "Winter Carnival",
-      "month": "December"
-    }
-  ],
-  "hotels": [
-    {
-      "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
-    },
-    {
-      "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
-    },
-    {
-      "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
-    },
-    {
-      "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
-    },
-    {
-      "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
-    }
-  ],
-  "restaurants": [
-    "Local Delights",
-    "Spice Route",
-    "The Grand Feast",
-    "Cafe Serenity",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep local currency handy.",
-    "Respect local customs and traditions.",
-    "Stay hydrated and carry a water bottle.",
-    "Book accommodations in advance.",
-    "Use local transport for an authentic experience."
-  ],
-  "packingTips": [
-    "Light cotton clothes",
-    "Sunscreen and sunglasses",
-    "First-aid kit",
-    "Power bank",
-    "Camera"
-  ],
-  "weather": "Pleasant weather throughout most of the year, with heavy rainfall during monsoons.",
-  "transport": [
-    {
-      "type": "Taxi",
-      "price": "₹15/km"
-    },
-    {
-      "type": "Auto Rickshaw",
-      "price": "₹10/km"
-    },
-    {
-      "type": "Local Bus",
-      "price": "₹20 flat"
-    }
-  ],
-  "itineraries": [
-    {
-      "type": "Cultural Exploration",
-      "durationDays": 3,
-      "estimatedCost": "₹15000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival and Check-in",
-            "Visit local markets"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Full day sightseeing",
-            "Evening cultural show"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Leisure morning",
-            "Departure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Adventure Getaway",
+    "4day": {
       "durationDays": 4,
-      "estimatedCost": "₹20000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival",
-            "Orientation"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Trekking or outdoor activity",
-            "Bonfire"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Water sports or safari",
-            "Relaxation"
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            "Shopping",
-            "Departure"
-          ]
-        }
-      ]
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
     }
-  ]
+  }
 }

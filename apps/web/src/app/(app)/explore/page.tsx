@@ -14,6 +14,21 @@ import { useUserStore } from '@/store';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
+interface TravelMode {
+  priceMin: number | null;
+  priceMax: number | null;
+  duration: string;
+  available: boolean;
+}
+
+interface CityTravelCost {
+  distanceKm: number;
+  flight: TravelMode;
+  train: TravelMode;
+  bus: TravelMode;
+  cab: TravelMode;
+}
+
 interface DestinationIndex {
   id: string;
   slug: string;
@@ -34,7 +49,9 @@ interface DestinationIndex {
   soloFriendly: boolean;
   adventureScore: number;
   hiddenGem: boolean;
+  altitude: number;
   coordinates: { lat: number; lng: number };
+  travelFromMajorCities?: Record<string, CityTravelCost>;
 }
 
 interface FullDestination extends DestinationIndex {
@@ -59,6 +76,12 @@ interface FullDestination extends DestinationIndex {
   transport: string;
   luxuryScore: number;
   budgetScore: number;
+  travelFromMajorCities?: Record<string, CityTravelCost>;
+  tripBudgetEstimates?: {
+    '2day'?: { durationDays: number; accommodation: { min: number; max: number }; food: { min: number; max: number }; activities: { min: number; max: number }; totalPerPerson: { min: number; max: number } };
+    '4day'?: { durationDays: number; accommodation: { min: number; max: number }; food: { min: number; max: number }; activities: { min: number; max: number }; totalPerPerson: { min: number; max: number } };
+    '7day'?: { durationDays: number; accommodation: { min: number; max: number }; food: { min: number; max: number }; activities: { min: number; max: number }; totalPerPerson: { min: number; max: number } };
+  };
   itineraries: {
     type: string;
     durationDays: number;
@@ -78,8 +101,11 @@ const CATEGORIES = [
   { id: 'Beach', label: 'Beach', icon: Waves, color: 'from-cyan-400 to-blue-600' },
   { id: 'Nature', label: 'Nature', icon: Trees, color: 'from-green-500 to-emerald-700' },
   { id: 'Culture', label: 'Culture', icon: Camera, color: 'from-violet-500 to-purple-700' },
+  { id: 'Heritage', label: 'Heritage', icon: Info, color: 'from-rose-500 to-pink-700' },
+  { id: 'Hill Station', label: 'Hill Station', icon: Mountain, color: 'from-teal-500 to-cyan-700' },
   { id: 'Pilgrimage', label: 'Pilgrimage', icon: Compass, color: 'from-amber-500 to-orange-700' },
   { id: 'Wildlife', label: 'Wildlife', icon: Zap, color: 'from-lime-500 to-green-700' },
+  { id: 'City', label: 'City', icon: Navigation, color: 'from-blue-500 to-indigo-700' },
 ];
 
 const BUDGET_COLORS: Record<string, string> = {
@@ -122,14 +148,15 @@ function useFullDestination(slug: string | null) {
   React.useEffect(() => {
     if (!slug) { setDestination(null); return; }
     setLoading(true);
-    // We need to find the state first from the index, then fetch the full JSON
     fetch('/data/destinations/destinations-index.json')
       .then(r => r.json())
       .then((index: DestinationIndex[]) => {
         const entry = index.find(d => d.slug === slug);
         if (!entry) { setLoading(false); return; }
-        const stateDir = entry.state.replace(/[^a-zA-Z]/g, '');
-        return fetch(`/data/destinations/India/${stateDir}/${slug}.json`);
+        // Support both India and international destinations
+        const countryDir = entry.country.replace(/[^a-zA-Z]/g, '');
+        const stateDir = entry.state.replace(/[^a-zA-Z]/g, '').replace('and', 'and');
+        return fetch(`/data/destinations/${countryDir}/${stateDir}/${slug}.json`);
       })
       .then(r => r?.json())
       .then(data => { setDestination(data); setLoading(false); })
@@ -269,6 +296,7 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
     { id: 'overview', label: 'Overview' },
     { id: 'attractions', label: 'Attractions' },
     { id: 'itineraries', label: 'Itineraries' },
+    { id: 'costs', label: '✈ Travel Costs' },
     { id: 'food', label: 'Food & Culture' },
     { id: 'practical', label: 'Travel Info' },
   ];
@@ -544,6 +572,98 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
                                     </div>
                                   </div>
                                 ))}
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+                  </div>
+                )}
+
+                {/* TRAVEL COSTS TAB */}
+                {activeTab === 'costs' && (
+                  <div className="space-y-5">
+                    {/* Trip Budget Estimates */}
+                    {dest.tripBudgetEstimates && (
+                      <div>
+                        <h3 className="font-black text-slate-900 mb-3">Trip Budget Estimates</h3>
+                        <div className="grid grid-cols-3 gap-3">
+                          {Object.entries(dest.tripBudgetEstimates).map(([key, b]) => b && (
+                            <div key={key} className="bg-gradient-to-br from-indigo-50 to-purple-50 rounded-xl border border-indigo-100 p-3 text-center">
+                              <div className="font-black text-indigo-900 text-lg">{b.durationDays}D</div>
+                              <div className="text-xs text-indigo-600 font-semibold mb-1">/person</div>
+                              <div className="text-sm font-black text-indigo-800">
+                                ₹{(b.totalPerPerson?.min || 0).toLocaleString()}
+                              </div>
+                              <div className="text-xs text-indigo-500">to ₹{(b.totalPerPerson?.max || 0).toLocaleString()}</div>
+                              <div className="mt-2 space-y-1 text-xs text-left">
+                                <div className="flex justify-between"><span className="text-slate-500">Hotel</span><span className="font-semibold">₹{(b.accommodation?.min || 0).toLocaleString()}</span></div>
+                                <div className="flex justify-between"><span className="text-slate-500">Food</span><span className="font-semibold">₹{(b.food?.min || 0).toLocaleString()}</span></div>
+                                <div className="flex justify-between"><span className="text-slate-500">Activities</span><span className="font-semibold">₹{(b.activities?.min || 0).toLocaleString()}</span></div>
+                              </div>
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    )}
+
+                    {/* Travel From Major Cities */}
+                    {dest.travelFromMajorCities && Object.keys(dest.travelFromMajorCities).length > 0 && (
+                      <div>
+                        <h3 className="font-black text-slate-900 mb-3">Travel from Major Cities</h3>
+                        <div className="space-y-3">
+                          {Object.entries(dest.travelFromMajorCities).slice(0, 6).map(([city, info]) => (
+                            <div key={city} className="bg-slate-50 rounded-xl border border-slate-100 p-3">
+                              <div className="flex items-center justify-between mb-2">
+                                <span className="font-bold text-slate-900">{city}</span>
+                                <span className="text-xs text-slate-500">{info.distanceKm} km</span>
+                              </div>
+                              <div className="grid grid-cols-2 gap-2">
+                                {info.flight?.available && (
+                                  <div className="flex items-center gap-1.5 bg-blue-50 rounded-lg p-2">
+                                    <Plane className="w-3.5 h-3.5 text-blue-500 shrink-0" />
+                                    <div>
+                                      <div className="text-xs font-bold text-blue-800">
+                                        {info.flight.priceMin ? `₹${(info.flight.priceMin).toLocaleString()}` : 'N/A'}
+                                      </div>
+                                      <div className="text-[10px] text-blue-500">{info.flight.duration}</div>
+                                    </div>
+                                  </div>
+                                )}
+                                {info.train?.available && (
+                                  <div className="flex items-center gap-1.5 bg-emerald-50 rounded-lg p-2">
+                                    <Train className="w-3.5 h-3.5 text-emerald-500 shrink-0" />
+                                    <div>
+                                      <div className="text-xs font-bold text-emerald-800">
+                                        ₹{(info.train.priceMin || 0).toLocaleString()}
+                                      </div>
+                                      <div className="text-[10px] text-emerald-500">{info.train.duration}</div>
+                                    </div>
+                                  </div>
+                                )}
+                                {info.bus?.available && (
+                                  <div className="flex items-center gap-1.5 bg-orange-50 rounded-lg p-2">
+                                    <Bus className="w-3.5 h-3.5 text-orange-500 shrink-0" />
+                                    <div>
+                                      <div className="text-xs font-bold text-orange-800">
+                                        ₹{(info.bus.priceMin || 0).toLocaleString()}
+                                      </div>
+                                      <div className="text-[10px] text-orange-500">{info.bus.duration}</div>
+                                    </div>
+                                  </div>
+                                )}
+                                {info.cab?.available && (
+                                  <div className="flex items-center gap-1.5 bg-violet-50 rounded-lg p-2">
+                                    <Map className="w-3.5 h-3.5 text-violet-500 shrink-0" />
+                                    <div>
+                                      <div className="text-xs font-bold text-violet-800">
+                                        ₹{(info.cab.priceMin || 0).toLocaleString()}
+                                      </div>
+                                      <div className="text-[10px] text-violet-500">{info.cab.duration}</div>
+                                    </div>
+                                  </div>
+                                )}
                               </div>
                             </div>
                           ))}

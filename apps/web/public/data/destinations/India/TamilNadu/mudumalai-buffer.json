@@ -13,16 +13,18 @@
     "lng": 76.5458
   },
   "altitude": 1000,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg/1280px-Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg/1280px-Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg",
-    "https://images.unsplash.com/photo-1547471080-7cb2cb9a46cb?w=1200&q=80"
+    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop"
   ],
   "description": "Buffer zone of Mudumalai Tiger Reserve offering excellent wildlife viewing opportunities.",
   "history": "Part of the Nilgiri Biosphere Reserve.",
   "bestSeason": "October to May",
   "idealDuration": "2 Days",
-  "temperature": "15-30°C",
+  "temperature": "15-30\u00b0C",
   "rainfall": "High",
   "climate": "Tropical to Sub-tropical",
   "nearestAirport": "Coimbatore (130km)",
@@ -77,7 +79,7 @@
   "activities": [
     {
       "name": "Jeep Safari",
-      "price": "₹2000"
+      "price": "\u20b92000"
     }
   ],
   "localFood": [
@@ -95,7 +97,7 @@
   "hotels": [
     {
       "name": "Jungle Resort",
-      "price": "₹3000"
+      "price": "\u20b93000"
     }
   ],
   "restaurants": [

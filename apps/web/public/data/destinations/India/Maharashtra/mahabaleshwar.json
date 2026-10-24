@@ -4,32 +4,33 @@
   "name": "Mahabaleshwar",
   "state": "Maharashtra",
   "country": "India",
-  "category": "Popular",
+  "category": "Hill Station",
   "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 5600,
+  "rating": 4.4,
+  "reviewCount": 89000,
   "coordinates": {
-    "lat": 20.6,
-    "lng": 77.6
+    "lat": 17.9237,
+    "lng": 73.6575
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/MAHABALESWAR_LANDSCAPE.jpg/1280px-MAHABALESWAR_LANDSCAPE.jpg",
+  "altitude": 1372,
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/MAHABALESWAR_LANDSCAPE.jpg/1280px-MAHABALESWAR_LANDSCAPE.jpg",
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Mahabaleshwar is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Mahabaleshwar offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Mahabaleshwar boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Mahabaleshwar Junction",
-  "nearestBusStand": "Mahabaleshwar Central Bus Stand",
+  "description": "Maharashtra's most famous hill station \u2014 strawberry farms, Venna Lake boating, multiple viewpoints (Arthur's Seat, Wilson's Point), and thick forests.",
+  "history": "Mahabaleshwar has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Sep\u2013Jun",
+  "idealDuration": "Sep\u2013Jun",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
+    "Strawberry",
     "Hill Station",
-    "Strawberries",
-    "Nature"
+    "Venna Lake",
+    "Maharashtra",
+    "Viewpoint"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
@@ -38,184 +39,293 @@
   "adventureScore": 5,
   "luxuryScore": 6,
   "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Venna Lake",
-      "description": "A 28-acre artificial lake in the heart of Mahabaleshwar town, created in 1842 by Mr. Lodwick. Boating (₹150-250/30 min), horse rides on the shore (₹200-400), and garden walkways. The best morning activity.",
-      "location": "Central Mahabaleshwar"
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Mahabaleshwar has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1243,
+      "flight": {
+        "priceMin": 5591,
+        "priceMax": 8698,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1491,
+        "priceMax": 3479,
+        "duration": "15h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 994,
+        "priceMax": 2236,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14910,
+        "priceMax": 22366,
+        "duration": "17h",
+        "available": false
+      }
     },
-    {
-      "name": "Elephant Head Point (Needle Hole Point)",
-      "description": "A dramatic cliff viewpoint where two rock formations resemble an elephant's head and trunk extending over the valley. One of Mahabaleshwar's most photographed viewpoints. 6km from town.",
-      "location": "6km from Mahabaleshwar town"
+    "Mumbai": {
+      "distanceKm": 152,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "1h 54m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "2h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1826,
+        "priceMax": 3000,
+        "duration": "2h",
+        "available": true
+      }
     },
-    {
-      "name": "Wilson Point (Sunrise Point)",
-      "description": "The highest point in Mahabaleshwar (1439m) — the only place where both sunrise and sunset are visible. Dawn views across the Sahyadri plateau are breathtaking. 2km from town.",
-      "location": "2km north of Mahabaleshwar"
+    "Bengaluru": {
+      "distanceKm": 694,
+      "flight": {
+        "priceMin": 3121,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 832,
+        "priceMax": 1942,
+        "duration": "8h 40m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 554,
+        "priceMax": 1248,
+        "duration": "11h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8323,
+        "priceMax": 12485,
+        "duration": "9h",
+        "available": true
+      }
     },
-    {
-      "name": "Mapro Garden (Strawberry Farm)",
-      "description": "A strawberry and fruit products company with a beautiful garden café (1.5km from town). Mahabaleshwar produces 85% of India's strawberries. Fresh strawberry with cream (₹80-150), strawberry jam, crushes, and wine on sale. The most popular stop in Mahabaleshwar.",
-      "location": "1.5km from Mahabaleshwar on Panchgani road"
+    "Chennai": {
+      "distanceKm": 890,
+      "flight": {
+        "priceMin": 4003,
+        "priceMax": 6227,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1067,
+        "priceMax": 2491,
+        "duration": "11h 7m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 711,
+        "priceMax": 1601,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10675,
+        "priceMax": 16013,
+        "duration": "12h",
+        "available": false
+      }
     },
-    {
-      "name": "Lingmala Waterfall",
-      "description": "The most dramatic waterfall near Mahabaleshwar — a 600-foot (180m) cascading waterfall in a protected forest, 6km from town. A 20-minute downhill trek through thick forest leads to the base. Best in and after monsoon (July-October). Entry: ₹40.",
-      "location": "6km from Mahabaleshwar"
+    "Kolkata": {
+      "distanceKm": 1618,
+      "flight": {
+        "priceMin": 7280,
+        "priceMax": 11325,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1941,
+        "priceMax": 4530,
+        "duration": "20h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1294,
+        "priceMax": 2912,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19415,
+        "priceMax": 29122,
+        "duration": "23h",
+        "available": false
+      }
     },
-    {
-      "name": "Pratapgarh Fort (Day Trip)",
-      "description": "A magnificent Maratha hilltop fort (1656 CE) built by Shivaji Maharaj on a spur of the Sahyadri 24km from Mahabaleshwar, at 1080m. The site of the famous Afzal Khan killing (1659). Two imposing gates, towers, and a Bhavani Temple inside. Trekking route from the base village.",
-      "location": "24km from Mahabaleshwar"
+    "Hyderabad": {
+      "distanceKm": 515,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 618,
+        "priceMax": 1442,
+        "duration": "6h 26m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 412,
+        "priceMax": 927,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6182,
+        "priceMax": 9273,
+        "duration": "7h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 578,
+      "flight": {
+        "priceMin": 2601,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 693,
+        "priceMax": 1618,
+        "duration": "7h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 462,
+        "priceMax": 1040,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6937,
+        "priceMax": 10406,
+        "duration": "8h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 70,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "0h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "1h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1500,
+        "priceMax": 3000,
+        "duration": "0h",
+        "available": true
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Strawberries with Cream",
-    "Corn Pattice",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Mahabaleshwar is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
     }
-  ]
+  }
 }

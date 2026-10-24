@@ -21,10 +21,12 @@
   "nearestBusStand": "Kaziranga National Park Central Bus Stand",
   "rating": 4.7,
   "reviewCount": 16431,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1280px-Beauty_of_Kaziranga_National_Park.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Beauty_of_Kaziranga_National_Park.jpg/1280px-Beauty_of_Kaziranga_National_Park.jpg",
-    "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&q=80"
+    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop"
   ],
   "topAttractions": [
     {

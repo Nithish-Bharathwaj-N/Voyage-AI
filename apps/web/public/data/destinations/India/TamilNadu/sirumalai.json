@@ -13,16 +13,15 @@
     "lng": 77.9942
   },
   "altitude": 1600,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sirumalai.jpg/1280px-Sirumalai.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Sirumalai.jpg/1280px-Sirumalai.jpg",
-    "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Sirumalai is a dense forest region with 18 hairpin bends located near Dindigul. It is famous for its distinct bananas, pristine air, and rich flora and fauna.",
   "history": "Historically a retreat for local rulers, and famous for 'Sirumalai Banana' which has a GI tag.",
   "bestSeason": "October to March",
   "idealDuration": "2 days",
-  "temperature": "15°C to 28°C",
+  "temperature": "15\u00b0C to 28\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical savanna",
   "nearestAirport": "Madurai Airport (IXM)",
@@ -82,7 +81,7 @@
   "activities": [
     {
       "name": "Boating",
-      "price": "₹100"
+      "price": "\u20b9100"
     },
     {
       "name": "Trekking",
@@ -102,7 +101,7 @@
   "hotels": [
     {
       "name": "Lion's Den Resort",
-      "price": "₹2,500"
+      "price": "\u20b92,500"
     }
   ],
   "restaurants": [

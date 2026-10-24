@@ -13,16 +13,15 @@
     "lng": 81.83604352305728
   },
   "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mumbai_Pune_Expressway2.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mumbai_Pune_Expressway2.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Twin hill station with Lonavala in Western Ghats at 625m. The Bhor Ghat Pass (road and rail both pass through). Duke's Nose (peaked cliff), Rajmachi Fort (17km trek), Bhimashankar Wildlife Sanctuary (40km). Famous for the Bollywood song 'Aati Kya Khandala'. Quieter and greener than Lonavala. Airport: Pune PNQ 70km. Railway: Khandala Station. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
   "history": "The history of Khandala is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
   "bestSeason": "October to March",
   "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "XYZ 50km",
   "nearestRailwayStation": "Khandala Junction",
   "nearestBusStand": "Khandala Central Bus Stand",
@@ -140,27 +139,27 @@
   "hotels": [
     {
       "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
+      "priceRange": "\u20b910000 - \u20b920000"
     },
     {
       "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
+      "priceRange": "\u20b98000 - \u20b915000"
     },
     {
       "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
+      "priceRange": "\u20b95000 - \u20b910000"
     },
     {
       "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
+      "priceRange": "\u20b93000 - \u20b96000"
     },
     {
       "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
+      "priceRange": "\u20b9800 - \u20b91500"
     },
     {
       "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
+      "priceRange": "\u20b91500 - \u20b93000"
     }
   ],
   "restaurants": [
@@ -189,22 +188,22 @@
   "transport": [
     {
       "type": "Taxi",
-      "price": "₹15/km"
+      "price": "\u20b915/km"
     },
     {
       "type": "Auto Rickshaw",
-      "price": "₹10/km"
+      "price": "\u20b910/km"
     },
     {
       "type": "Local Bus",
-      "price": "₹20 flat"
+      "price": "\u20b920 flat"
     }
   ],
   "itineraries": [
     {
       "type": "Cultural Exploration",
       "durationDays": 3,
-      "estimatedCost": "₹15000",
+      "estimatedCost": "\u20b915000",
       "days": [
         {
           "day": 1,
@@ -232,7 +231,7 @@
     {
       "type": "Adventure Getaway",
       "durationDays": 4,
-      "estimatedCost": "₹20000",
+      "estimatedCost": "\u20b920000",
       "days": [
         {
           "day": 1,

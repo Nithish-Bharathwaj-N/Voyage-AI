@@ -1,0 +1,334 @@
+{
+  "id": "maldives-drone-01",
+  "slug": "thoddoo-maldives",
+  "name": "Thoddoo Island (Maldives)",
+  "state": "Alif Alif",
+  "country": "Maldives",
+  "category": "Beach",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 34000,
+  "coordinates": {
+    "lat": 3.95,
+    "lng": 72.9
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop"
+  ],
+  "description": "The Maldives' secret \u2014 Thoddoo is a local island accessible by speedboat/ferry (\u20b91,500) with a massive reef, turtles, nurse sharks, and guesthouses from \u20b92,500/night.",
+  "history": "Thoddoo Island (Maldives) has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Apr",
+  "idealDuration": "Nov\u2013Apr",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Hidden Maldives",
+    "Local Island",
+    "Turtle",
+    "Budget Paradise",
+    "Reef"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 5,
+  "luxuryScore": 3,
+  "budgetScore": 4,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Thoddoo Island (Maldives) has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2780,
+      "flight": {
+        "priceMin": 12510,
+        "priceMax": 19460,
+        "duration": "3.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3336,
+        "priceMax": 7784,
+        "duration": "34h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2224,
+        "priceMax": 5004,
+        "duration": "46h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 33360,
+        "priceMax": 50040,
+        "duration": "39h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1682,
+      "flight": {
+        "priceMin": 7568,
+        "priceMax": 11773,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2018,
+        "priceMax": 4709,
+        "duration": "21h 1m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1345,
+        "priceMax": 3027,
+        "duration": "28h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20183,
+        "priceMax": 30274,
+        "duration": "24h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1128,
+      "flight": {
+        "priceMin": 5075,
+        "priceMax": 7895,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1353,
+        "priceMax": 3158,
+        "duration": "14h 5m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 902,
+        "priceMax": 2030,
+        "duration": "18h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13535,
+        "priceMax": 20303,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1299,
+      "flight": {
+        "priceMin": 5844,
+        "priceMax": 9091,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1558,
+        "priceMax": 3636,
+        "duration": "16h 14m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1038,
+        "priceMax": 2337,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15584,
+        "priceMax": 23377,
+        "duration": "18h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 2657,
+      "flight": {
+        "priceMin": 11956,
+        "priceMax": 18598,
+        "duration": "3.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3188,
+        "priceMax": 7439,
+        "duration": "33h 12m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2125,
+        "priceMax": 4782,
+        "duration": "44h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 31883,
+        "priceMax": 47824,
+        "duration": "37h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1613,
+      "flight": {
+        "priceMin": 7259,
+        "priceMax": 11292,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1935,
+        "priceMax": 4517,
+        "duration": "20h 9m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1290,
+        "priceMax": 2903,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19358,
+        "priceMax": 29038,
+        "duration": "23h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 2121,
+      "flight": {
+        "priceMin": 9544,
+        "priceMax": 14847,
+        "duration": "2.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2545,
+        "priceMax": 5938,
+        "duration": "26h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1696,
+        "priceMax": 3817,
+        "duration": "35h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25452,
+        "priceMax": 38179,
+        "duration": "30h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1623,
+      "flight": {
+        "priceMin": 7305,
+        "priceMax": 11364,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1948,
+        "priceMax": 4545,
+        "duration": "20h 17m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1298,
+        "priceMax": 2922,
+        "duration": "27h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19481,
+        "priceMax": 29222,
+        "duration": "23h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

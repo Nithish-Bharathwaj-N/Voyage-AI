@@ -4,7 +4,11 @@ import { cookies } from 'next/headers';
 
 function createMockServerClient(cookieStore: any) {
   const cookieVal = cookieStore.get('sb-mock-session')?.value;
-  let user: any = null;
+  let user: any = {
+    id: 'demo-user-id',
+    email: 'demo@voyageai.com',
+    user_metadata: { full_name: 'Demo Explorer' },
+  };
   if (cookieVal) {
     try {
       user = JSON.parse(cookieVal);

@@ -1,0 +1,415 @@
+{
+  "id": "dubai-01",
+  "slug": "dubai",
+  "name": "Dubai",
+  "state": "Dubai",
+  "country": "UAE",
+  "category": "City",
+  "budget": "Luxury",
+  "rating": 4.6,
+  "reviewCount": 1870000,
+  "coordinates": {
+    "lat": 25.2048,
+    "lng": 55.2708
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Dubai is the most audacious city on Earth \u2014 the world's tallest building (Burj Khalifa), largest shopping mall, artificial islands, indoor skiing in the desert, and an ultramodern skyline rising from the Arabian desert. A city that went from fishing village to global luxury hub in 50 years.",
+  "history": "Dubai was a small pearl fishing settlement until the 1960s, when oil was discovered. Under Sheikh Rashid and then Sheikh Mohammed, Dubai transformed itself into a global trade, finance, and tourism hub with zero reliance on oil revenue \u2014 a remarkable story of visionary leadership.",
+  "bestSeason": "Nov\u2013Mar",
+  "idealDuration": "4\u20136 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Dubai International Airport (DXB) \u2014 world's busiest international airport, 5 km from Downtown",
+  "nearestRailwayStation": "Dubai Metro (Red and Green Lines) \u2014 efficient and cheap (\u20b930\u2013150 per trip)",
+  "nearestBusStand": "Al Ghubaiba Bus Station (RTA buses to Abu Dhabi, Sharjah, Al Ain)",
+  "tags": [
+    "Burj Khalifa",
+    "Desert Safari",
+    "Luxury",
+    "Shopping",
+    "Gold Souk",
+    "Beaches",
+    "Indoor Ski"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 7,
+  "luxuryScore": 10,
+  "budgetScore": 2,
+  "topAttractions": [
+    {
+      "name": "Burj Khalifa (828m)",
+      "description": "World's tallest building. At the Top observation deck (124th floor \u2014 \u20b93,000, 148th floor \u2014 \u20b96,000) for stunning city and desert views. The Dubai Fountain show at the base (free) is the world's largest choreographed fountain.",
+      "location": "Downtown Dubai"
+    },
+    {
+      "name": "Dubai Mall",
+      "description": "World's most visited retail destination \u2014 1,200+ stores, Dubai Aquarium (world's largest suspended tank), Ice Rink, VR Park, and 150 restaurants. Entry free.",
+      "location": "Downtown Dubai (adjacent to Burj Khalifa)"
+    },
+    {
+      "name": "Desert Safari",
+      "description": "The quintessential Dubai experience \u2014 dune bashing in 4x4s, sandboarding, camel rides, henna, and a traditional Bedouin camp dinner with belly dancing. 4 PM\u201310 PM. \u20b92,500\u20135,000/person.",
+      "location": "Al Lahbab desert, 45 km from Dubai"
+    },
+    {
+      "name": "Old Dubai \u2014 Gold & Spice Souks",
+      "description": "The historic Al Fahidi neighborhood and Deira's famous Gold Souk (10 tonnes of gold on display!) and Spice Souk (incense, saffron, spices). Cross the Creek on an Abra (traditional boat \u2014 \u20b930).",
+      "location": "Deira district"
+    },
+    {
+      "name": "Atlantis Palm & Aquaventure",
+      "description": "The iconic palm-shaped artificial island resort. Aquaventure waterpark (\u20b95,000 \u2014 one of the world's best), Dolphin Bay, and the Atlantis hotel's famous underwater aquarium suite.",
+      "location": "Palm Jumeirah"
+    }
+  ],
+  "activities": [
+    "Burj Khalifa At The Top (\u20b93,000)",
+    "Desert safari (\u20b92,500)",
+    "Skydiving over the Palm (\u20b927,000)",
+    "Ski Dubai (indoor skiing \u2014 \u20b94,000)",
+    "Dhow dinner cruise (\u20b93,000)",
+    "Hot air balloon over the desert (\u20b915,000)",
+    "Jet skiing at Jumeirah Beach (\u20b92,000)"
+  ],
+  "localFood": [
+    "Al Harees (slow-cooked wheat and meat \u2014 Emirati)",
+    "Machboos (spiced rice with meat)",
+    "Luqaimat (honey-drizzled dumplings)",
+    "Shawarma (\u20b9200\u2013400 at Al Ustad/Aroos Damascus)",
+    "Camel milk ice cream (\u20b9300)",
+    "Karak chai (strong spiced tea \u2014 \u20b920\u201340)"
+  ],
+  "shopping": [
+    "Gold Souk Deira (world's largest gold display)",
+    "Dubai Mall designer brands",
+    "Ibn Battuta Mall (theme mall)",
+    "Global Village (Oct\u2013Apr \u2014 90 countries' pavilions)",
+    "Karama Souk (replica goods)"
+  ],
+  "hotels": [
+    {
+      "name": "Burj Al Arab",
+      "tier": "Luxury",
+      "pricePerNight": 200000,
+      "rating": 5.0
+    },
+    {
+      "name": "Atlantis The Palm",
+      "tier": "Luxury",
+      "pricePerNight": 45000,
+      "rating": 4.7
+    },
+    {
+      "name": "Premier Inn Dubai International Airport",
+      "tier": "Mid-range",
+      "pricePerNight": 8000,
+      "rating": 4.1
+    }
+  ],
+  "travelTips": [
+    "Dubai is 90\u00b0C+ in summer (May\u2013Sep) \u2014 stay indoors or avoid",
+    "Alcohol only in licensed venues (hotels/restaurants \u2014 not supermarkets)",
+    "Dress code: cover shoulders and knees in malls and public spaces",
+    "Ramadan: avoid eating/drinking in public during daylight hours"
+  ],
+  "packingTips": [
+    "Lightweight clothes (extreme heat Mar\u2013Nov)",
+    "Modest cover-up for souks",
+    "Sunscreen SPF 50+"
+  ],
+  "culture": "Dubai is a multicultural metropolis \u2014 only 10% of residents are Emirati citizens. The remaining 90% are expats from South Asia, Southeast Asia, Europe, and the Arab world. Islamic culture is respected but the city is very tolerant and cosmopolitan.",
+  "festivals": [
+    "Dubai Shopping Festival (Jan\u2013Feb \u2014 huge sales)",
+    "Dubai Food Festival (Feb/Mar)",
+    "Dubai Expo (varies)",
+    "National Day (Dec 2 \u2014 spectacular fireworks)",
+    "Dubai Marathon (Jan)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2205,
+      "flight": {
+        "priceMin": 9921,
+        "priceMax": 17865,
+        "duration": "2.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2645,
+        "priceMax": 6173,
+        "duration": "27h 33m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1763,
+        "priceMax": 3968,
+        "duration": "36h 44m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 26457,
+        "priceMax": 39686,
+        "duration": "31h 29m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1935,
+      "flight": {
+        "priceMin": 8707,
+        "priceMax": 13669,
+        "duration": "2.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2322,
+        "priceMax": 5418,
+        "duration": "24h 11m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1548,
+        "priceMax": 3483,
+        "duration": "32h 15m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23221,
+        "priceMax": 34831,
+        "duration": "27h 38m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2705,
+      "flight": {
+        "priceMin": 12172,
+        "priceMax": 14553,
+        "duration": "3.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3246,
+        "priceMax": 7574,
+        "duration": "33h 48m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2164,
+        "priceMax": 4869,
+        "duration": "45h 5m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 32460,
+        "priceMax": 48690,
+        "duration": "38h 38m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2944,
+      "flight": {
+        "priceMin": 13247,
+        "priceMax": 20713,
+        "duration": "3.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3532,
+        "priceMax": 8242,
+        "duration": "36h 47m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2355,
+        "priceMax": 5298,
+        "duration": "49h 3m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 35326,
+        "priceMax": 52989,
+        "duration": "42h 3m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 3369,
+      "flight": {
+        "priceMin": 15160,
+        "priceMax": 21466,
+        "duration": "4.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 4042,
+        "priceMax": 9433,
+        "duration": "42h 6m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2695,
+        "priceMax": 6064,
+        "duration": "56h 8m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 40427,
+        "priceMax": 60640,
+        "duration": "48h 7m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 2553,
+      "flight": {
+        "priceMin": 11488,
+        "priceMax": 18794,
+        "duration": "3.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3063,
+        "priceMax": 7148,
+        "duration": "31h 54m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2042,
+        "priceMax": 4595,
+        "duration": "42h 32m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 30635,
+        "priceMax": 45952,
+        "duration": "36h 28m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1771,
+      "flight": {
+        "priceMin": 7970,
+        "priceMax": 12811,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2125,
+        "priceMax": 4959,
+        "duration": "22h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1417,
+        "priceMax": 3188,
+        "duration": "29h 31m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21255,
+        "priceMax": 31882,
+        "duration": "25h 18m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 2054,
+      "flight": {
+        "priceMin": 9244,
+        "priceMax": 12379,
+        "duration": "2.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2465,
+        "priceMax": 5752,
+        "duration": "25h 40m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1643,
+        "priceMax": 3697,
+        "duration": "34h 14m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24652,
+        "priceMax": 36979,
+        "duration": "29h 20m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

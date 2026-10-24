@@ -13,16 +13,15 @@
     "lng": 79
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/ADHAI_DIN_KA_JHONPRA.jpg/1280px-ADHAI_DIN_KA_JHONPRA.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/ADHAI_DIN_KA_JHONPRA.jpg/1280px-ADHAI_DIN_KA_JHONPRA.jpg",
-    "https://images.unsplash.com/photo-1514222134-b57cbb8ce073?w=1200&q=80"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
   "description": "Ajmer is a magnificent destination in Rajasthan, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Ajmer offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Ajmer boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Ajmer Junction",
   "nearestBusStand": "Ajmer Central Bus Stand",
@@ -41,7 +40,7 @@
   "topAttractions": [
     {
       "name": "Dargah Sharif of Moinuddin Chishti",
-      "description": "The shrine of Hazrat Khwaja Moinuddin Chishti (1141-1230) — the most important Sufi shrine in India and one of the most visited religious sites in the subcontinent, receiving millions of devotees of all faiths annually. Emperor Akbar walked barefoot from Agra to Ajmer to seek the saint's blessings. Large silver doors, qawwali music in the courtyards. Entry: Free (Dargah lane bazaars have flower/chadar sellers).",
+      "description": "The shrine of Hazrat Khwaja Moinuddin Chishti (1141-1230) \u2014 the most important Sufi shrine in India and one of the most visited religious sites in the subcontinent, receiving millions of devotees of all faiths annually. Emperor Akbar walked barefoot from Agra to Ajmer to seek the saint's blessings. Large silver doors, qawwali music in the courtyards. Entry: Free (Dargah lane bazaars have flower/chadar sellers).",
       "location": "Dargah Bazaar, central Ajmer"
     },
     {
@@ -51,7 +50,7 @@
     },
     {
       "name": "Adhai Din Ka Jhonpra",
-      "description": "A spectacular ruined mosque (1193 CE) built in 2.5 days by Qutb ud-Din Aibak on the site of a Sanskrit college — the oldest mosque in Rajasthan, with intricate calligraphy in its arches. The name (\"Two and a Half Day Hut\") comes from the legendary speed of construction.",
+      "description": "A spectacular ruined mosque (1193 CE) built in 2.5 days by Qutb ud-Din Aibak on the site of a Sanskrit college \u2014 the oldest mosque in Rajasthan, with intricate calligraphy in its arches. The name (\"Two and a Half Day Hut\") comes from the legendary speed of construction.",
       "location": "Behind Dargah, 1km"
     },
     {
@@ -61,12 +60,12 @@
     },
     {
       "name": "Akbar's Palace Museum",
-      "description": "A 16th-century Mughal palace built by Emperor Akbar as his administrative headquarters during his campaigns in Rajputana. Now an archaeological museum with Mughal artifacts. The building itself — with its large courtyard, thick walls, and distinctive Mughal style — is historically significant.",
+      "description": "A 16th-century Mughal palace built by Emperor Akbar as his administrative headquarters during his campaigns in Rajputana. Now an archaeological museum with Mughal artifacts. The building itself \u2014 with its large courtyard, thick walls, and distinctive Mughal style \u2014 is historically significant.",
       "location": "Near Dargah Bazaar"
     },
     {
       "name": "Pushkar (14km)",
-      "description": "The sister sacred city 14km from Ajmer — one of the world's few Brahma temples, the sacred Pushkar Lake with 52 bathing ghats, and the famous annual Camel Fair (November). The two cities are almost always visited together. A taxi from Ajmer to Pushkar takes 30 minutes.",
+      "description": "The sister sacred city 14km from Ajmer \u2014 one of the world's few Brahma temples, the sacred Pushkar Lake with 52 bathing ghats, and the famous annual Camel Fair (November). The two cities are almost always visited together. A taxi from Ajmer to Pushkar takes 30 minutes.",
       "location": "14km from Ajmer via Pushkar road"
     }
   ],
@@ -189,9 +188,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

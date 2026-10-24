@@ -13,16 +13,15 @@
     "lng": 77.2435
   },
   "altitude": 1200,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kurangani_hills.jpg/1280px-Kurangani_hills.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/Kurangani_hills.jpg/1280px-Kurangani_hills.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "Kurangani is a scenic village in the Western Ghats, renowned for its spectacular trekking trails leading to Munnar and Meesapulimala. It offers sprawling grasslands, coffee plantations, and waterfalls.",
   "history": "Historically a trade route between the plains of Tamil Nadu and the hills of Kerala.",
   "bestSeason": "September to February",
   "idealDuration": "2 days",
-  "temperature": "12°C to 26°C",
+  "temperature": "12\u00b0C to 26\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical monsoon",
   "nearestAirport": "Madurai Airport (IXM)",
@@ -78,7 +77,7 @@
   "activities": [
     {
       "name": "Trekking to Top Station",
-      "price": "₹500+"
+      "price": "\u20b9500+"
     }
   ],
   "localFood": [
@@ -93,7 +92,7 @@
   "hotels": [
     {
       "name": "Kurangani Eco Stay",
-      "price": "₹2,000"
+      "price": "\u20b92,000"
     }
   ],
   "restaurants": [

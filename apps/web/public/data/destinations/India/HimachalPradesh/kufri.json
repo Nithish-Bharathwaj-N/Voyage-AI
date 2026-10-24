@@ -1,0 +1,333 @@
+{
+  "id": "kufri-01",
+  "slug": "kufri",
+  "name": "Kufri",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "Adventure",
+  "budget": "Budget",
+  "rating": 4.3,
+  "reviewCount": 19000,
+  "coordinates": {
+    "lat": 31.098,
+    "lng": 77.264
+  },
+  "altitude": 2622,
+  "coverImage": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop"
+  ],
+  "description": "A small hill station above Shimla famous for skiing in winter, the Himalayan Nature Park, and pony rides. Day trip from Shimla or overnight.",
+  "history": "Kufri has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Mar (Snow) & Apr\u2013Jun",
+  "idealDuration": "2 days",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Skiing",
+    "Snow",
+    "Shimla Day Trip",
+    "Himalayan Wildlife"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 6,
+  "luxuryScore": 7,
+  "budgetScore": 8,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Kufri has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 276,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 331,
+        "priceMax": 800,
+        "duration": "3h 27m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 221,
+        "priceMax": 600,
+        "duration": "4h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3315,
+        "priceMax": 4972,
+        "duration": "3h",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1407,
+      "flight": {
+        "priceMin": 6333,
+        "priceMax": 9852,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1688,
+        "priceMax": 3940,
+        "duration": "17h 35m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1125,
+        "priceMax": 2533,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16889,
+        "priceMax": 25334,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2016,
+      "flight": {
+        "priceMin": 9071,
+        "priceMax": 14110,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2419,
+        "priceMax": 5644,
+        "duration": "25h 11m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1612,
+        "priceMax": 3628,
+        "duration": "33h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24190,
+        "priceMax": 36285,
+        "duration": "28h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2027,
+      "flight": {
+        "priceMin": 9120,
+        "priceMax": 14187,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2432,
+        "priceMax": 5674,
+        "duration": "25h 20m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1621,
+        "priceMax": 3648,
+        "duration": "33h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24320,
+        "priceMax": 36481,
+        "duration": "28h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1452,
+      "flight": {
+        "priceMin": 6531,
+        "priceMax": 10160,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1741,
+        "priceMax": 4064,
+        "duration": "18h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1161,
+        "priceMax": 2612,
+        "duration": "24h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17418,
+        "priceMax": 26127,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1530,
+      "flight": {
+        "priceMin": 6884,
+        "priceMax": 10708,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1835,
+        "priceMax": 4283,
+        "duration": "19h 7m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1223,
+        "priceMax": 2753,
+        "duration": "25h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18357,
+        "priceMax": 27536,
+        "duration": "21h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1011,
+      "flight": {
+        "priceMin": 4548,
+        "priceMax": 7075,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1212,
+        "priceMax": 2830,
+        "duration": "12h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 808,
+        "priceMax": 1819,
+        "duration": "16h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12128,
+        "priceMax": 18193,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1440,
+      "flight": {
+        "priceMin": 6479,
+        "priceMax": 10079,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1727,
+        "priceMax": 4031,
+        "duration": "17h 59m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1151,
+        "priceMax": 2591,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17279,
+        "priceMax": 25919,
+        "duration": "20h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

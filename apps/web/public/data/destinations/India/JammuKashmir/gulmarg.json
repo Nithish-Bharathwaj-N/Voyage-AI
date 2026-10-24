@@ -13,15 +13,15 @@
     "lng": 81.86965838680948
   },
   "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Ancient_Temple%2C_Gulmarg.jpg/1280px-Ancient_Temple%2C_Gulmarg.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/a/a9/Ancient_Temple%2C_Gulmarg.jpg"
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
-  "description": "'Meadow of Flowers' at 2650m, Baramulla district. World's highest gondola: Phase 1 (Gulmarg to Kongdori 2690m, ₹840), Phase 2 (Kongdori to Apharwat 3980m, ₹1100). India's premier skiing destination (December-March, BSNL sim works here). Alpather Lake (5km trek from Apharwat, frozen Oct-May). Golf course at 2650m (18-hole, world's highest). Maharani Temple (1915). Strobe 2-day ski packages available. Airport: Srinagar SXR 56km. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
+  "description": "'Meadow of Flowers' at 2650m, Baramulla district. World's highest gondola: Phase 1 (Gulmarg to Kongdori 2690m, \u20b9840), Phase 2 (Kongdori to Apharwat 3980m, \u20b91100). India's premier skiing destination (December-March, BSNL sim works here). Alpather Lake (5km trek from Apharwat, frozen Oct-May). Golf course at 2650m (18-hole, world's highest). Maharani Temple (1915). Strobe 2-day ski packages available. Airport: Srinagar SXR 56km. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
   "history": "The history of Gulmarg is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
   "bestSeason": "October to March",
   "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "XYZ 50km",
   "nearestRailwayStation": "Gulmarg Junction",
   "nearestBusStand": "Gulmarg Central Bus Stand",
@@ -139,27 +139,27 @@
   "hotels": [
     {
       "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
+      "priceRange": "\u20b910000 - \u20b920000"
     },
     {
       "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
+      "priceRange": "\u20b98000 - \u20b915000"
     },
     {
       "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
+      "priceRange": "\u20b95000 - \u20b910000"
     },
     {
       "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
+      "priceRange": "\u20b93000 - \u20b96000"
     },
     {
       "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
+      "priceRange": "\u20b9800 - \u20b91500"
     },
     {
       "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
+      "priceRange": "\u20b91500 - \u20b93000"
     }
   ],
   "restaurants": [
@@ -188,22 +188,22 @@
   "transport": [
     {
       "type": "Taxi",
-      "price": "₹15/km"
+      "price": "\u20b915/km"
     },
     {
       "type": "Auto Rickshaw",
-      "price": "₹10/km"
+      "price": "\u20b910/km"
     },
     {
       "type": "Local Bus",
-      "price": "₹20 flat"
+      "price": "\u20b920 flat"
     }
   ],
   "itineraries": [
     {
       "type": "Cultural Exploration",
       "durationDays": 3,
-      "estimatedCost": "₹15000",
+      "estimatedCost": "\u20b915000",
       "days": [
         {
           "day": 1,
@@ -231,7 +231,7 @@
     {
       "type": "Adventure Getaway",
       "durationDays": 4,
-      "estimatedCost": "₹20000",
+      "estimatedCost": "\u20b920000",
       "days": [
         {
           "day": 1,

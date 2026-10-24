@@ -1,0 +1,394 @@
+{
+  "id": "majuli-01",
+  "slug": "majuli",
+  "name": "Majuli Island",
+  "state": "Assam",
+  "country": "India",
+  "category": "Culture",
+  "budget": "Budget",
+  "rating": 4.7,
+  "reviewCount": 14000,
+  "coordinates": {
+    "lat": 27.0,
+    "lng": 94.5
+  },
+  "altitude": 85,
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Majuli \u2014 the world's largest river island in the Brahmaputra \u2014 is a unique cultural treasure with Vaishnavite monasteries (satras), Mishing tribal villages, mask-making traditions, and a deeply spiritual atmosphere. Entirely accessible only by ferry. One of India's most fragile and beautiful places.",
+  "history": "Majuli has been the heartland of Assamese Vaishnavism since the 15th century when Srimanta Sankaradeva established the first satra (monastery). Today 22 satras remain. The island is rapidly shrinking due to Brahmaputra floods \u2014 it has lost 70% of its area since 1900.",
+  "bestSeason": "Oct\u2013Apr",
+  "idealDuration": "2\u20133 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Jorhat Airport (IJM) \u2014 17 km from Nimati Ghat ferry",
+  "nearestRailwayStation": "Jorhat (20 km from Nimati Ghat)",
+  "nearestBusStand": "Nimati Ghat \u2014 ferry crossing to Majuli (\u20b910\u201340 + bicycle ferry)",
+  "tags": [
+    "River Island",
+    "Vaishnavite",
+    "Tribal",
+    "Satra",
+    "Mask Making",
+    "Brahmaputra",
+    "Assam",
+    "Hidden Gem"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 4,
+  "luxuryScore": 2,
+  "budgetScore": 10,
+  "topAttractions": [
+    {
+      "name": "Kamalabari Satra",
+      "description": "The most visited monastery on Majuli \u2014 a living Vaishnavite center where monks practice music, dance (Sattriya \u2014 UNESCO Intangible Heritage), mask-making, and religious drama. Monks in orange robes practice music in the mornings.",
+      "location": "12 km from Garamur ferry ghat"
+    },
+    {
+      "name": "Auniati Satra & Museum",
+      "description": "The oldest and wealthiest satra on Majuli (300 years). Its museum has exceptional Vaishnavite artifacts, jewels, palanquins, and manuscripts. The annual Raas Mahotsav here is one of Assam's finest festivals.",
+      "location": "16 km from Garamur"
+    },
+    {
+      "name": "Mishing Village Cycling Tour",
+      "description": "Majuli is best explored by cycle (\u20b950\u2013100/day rental). Mishing tribal villages (bamboo stilt houses, handloom weaving, rice beer brewing) are scattered across the island. No rush, no crowds, just countryside.",
+      "location": "All over Majuli"
+    }
+  ],
+  "activities": [
+    "Satra visit and cultural performance (\u20b950 donation)",
+    "Bicycle island tour",
+    "Mask-making workshop with artisans",
+    "Bird watching (Brahmaputra wetland birds)",
+    "Ferry on Brahmaputra at sunset",
+    "Cooking mishing food with villagers"
+  ],
+  "localFood": [
+    "Paro bhaat (rice with river fish \u2014 Mishing tribal)",
+    "Apong (millet beer \u2014 Mishing tribal)",
+    "Doi-maas (fish in curd)",
+    "Duck meat curry (Majuli specialty)",
+    "Rice beer",
+    "Assamese thali"
+  ],
+  "shopping": [
+    "Handwoven Mishing textiles (mekhela chadar \u2014 \u20b9800\u20133,000)",
+    "Pottery and clay masks (sattra artisans)",
+    "Organic Majuli rice"
+  ],
+  "hotels": [
+    {
+      "name": "La Maison de Ananda (eco-lodge)",
+      "tier": "Budget",
+      "pricePerNight": 2000,
+      "rating": 4.6
+    },
+    {
+      "name": "Mishing tribal homestay",
+      "tier": "Budget",
+      "pricePerNight": 800,
+      "rating": 4.5
+    }
+  ],
+  "travelTips": [
+    "Visit during Raas Mahotsav (Nov full moon \u2014 most vibrant)",
+    "Majuli is rapidly eroding \u2014 visit before it shrinks further",
+    "Bring your own cash \u2014 no ATMs on the island"
+  ],
+  "packingTips": [
+    "Light cottons",
+    "Mosquito repellent",
+    "Cash (no ATMs)",
+    "Bicycle friendly shoes"
+  ],
+  "culture": "Majuli's culture is a living museum of Assamese Vaishnavism \u2014 the satras preserve classical Assamese music, dance, theater (Ankia Nat), and philosophy. The Mishing tribe adds a layer of ancient riverine culture.",
+  "festivals": [
+    "Raas Mahotsav (Nov \u2014 Vaishnavite festival with dances)",
+    "Ali Ai Ligang (Mishing harvest festival \u2014 Feb)",
+    "Bihu (Apr/Oct)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1709,
+      "flight": {
+        "priceMin": 7688,
+        "priceMax": 12538,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2050,
+        "priceMax": 4784,
+        "duration": "21h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1366,
+        "priceMax": 3075,
+        "duration": "28h 28m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20502,
+        "priceMax": 30754,
+        "duration": "24h 24m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 2377,
+      "flight": {
+        "priceMin": 10696,
+        "priceMax": 16911,
+        "duration": "3.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2852,
+        "priceMax": 6655,
+        "duration": "29h 42m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1901,
+        "priceMax": 4278,
+        "duration": "39h 37m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 28525,
+        "priceMax": 42787,
+        "duration": "33h 57m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2352,
+      "flight": {
+        "priceMin": 10581,
+        "priceMax": 16624,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2821,
+        "priceMax": 6584,
+        "duration": "29h 23m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1881,
+        "priceMax": 4232,
+        "duration": "39h 11m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 28218,
+        "priceMax": 42327,
+        "duration": "33h 35m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2142,
+      "flight": {
+        "priceMin": 9638,
+        "priceMax": 12272,
+        "duration": "2.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2570,
+        "priceMax": 5997,
+        "duration": "26h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1713,
+        "priceMax": 3855,
+        "duration": "35h 41m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25702,
+        "priceMax": 38554,
+        "duration": "30h 35m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 791,
+      "flight": {
+        "priceMin": 3559,
+        "priceMax": 5796,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 949,
+        "priceMax": 2214,
+        "duration": "9h 53m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 632,
+        "priceMax": 1423,
+        "duration": "13h 11m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9492,
+        "priceMax": 14238,
+        "duration": "11h 18m",
+        "available": true
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1962,
+      "flight": {
+        "priceMin": 8828,
+        "priceMax": 14493,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2354,
+        "priceMax": 5493,
+        "duration": "24h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1569,
+        "priceMax": 3531,
+        "duration": "32h 41m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23542,
+        "priceMax": 35314,
+        "duration": "28h 1m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 2250,
+      "flight": {
+        "priceMin": 10126,
+        "priceMax": 15938,
+        "duration": "2.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2700,
+        "priceMax": 6301,
+        "duration": "28h 7m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1800,
+        "priceMax": 4050,
+        "duration": "37h 30m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 27004,
+        "priceMax": 40507,
+        "duration": "32h 8m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 2313,
+      "flight": {
+        "priceMin": 10408,
+        "priceMax": 13461,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2775,
+        "priceMax": 6476,
+        "duration": "28h 54m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1850,
+        "priceMax": 4163,
+        "duration": "38h 32m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 27754,
+        "priceMax": 41632,
+        "duration": "33h 2m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

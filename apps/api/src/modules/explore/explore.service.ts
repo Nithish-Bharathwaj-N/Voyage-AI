@@ -1,10 +1,11 @@
 import { Inject, Injectable, InternalServerErrorException } from '@nestjs/common';
-import { PrismaClient, Prisma } from '@prisma/client';
-
-const prisma = new PrismaClient();
+import { Prisma } from '@prisma/client';
+import { PrismaService } from '../../common/prisma/prisma.service';
 
 @Injectable()
 export class ExploreService {
+  constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
+
   async getDestinations(filters: any) {
     const {
       query,

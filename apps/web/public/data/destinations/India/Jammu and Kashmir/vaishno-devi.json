@@ -13,17 +13,15 @@
     "lng": 74.9482
   },
   "altitude": 1584,
-  "coverImage": "https://images.unsplash.com/photo-1621213076115-cb3e7e22026f",
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://images.unsplash.com/photo-1621213076115-cb3e7e22026f",
-    "https://images.unsplash.com/photo-1590768997368-20455fb4e2d3",
-    "https://images.unsplash.com/photo-1629824638703-91147a46f5de"
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
   ],
   "description": "Vaishno Devi is one of the most revered and visited Hindu pilgrimage sites in the world, located at an altitude of 5200 feet in the Trikuta Mountains. The holy cave shrine is dedicated to Goddess Shakti (Mata Vaishno Devi), manifested in the form of three natural rock formations called Pindis. The spiritual journey involves a scenic and challenging 12km trek from the base camp at Katra, drawing over 8 million devotees annually who chant \"Jai Mata Di\" throughout the climb, creating a powerful atmosphere of faith and devotion.",
   "history": "The shrine's origins are shrouded in ancient mythology, linked to the epic Mahabharata. It is believed that the Goddess meditated in the cave to attain spiritual enlightenment and later merged with the astral forms of the three Supreme Energies.",
   "bestSeason": "March to October",
   "idealDuration": "2-3 Days",
-  "temperature": "5°C to 25°C",
+  "temperature": "5\u00b0C to 25\u00b0C",
   "nearestAirport": "Jammu (IXJ) 50km",
   "nearestRailwayStation": "Katra Station (SVDK)",
   "nearestBusStand": "Katra Bus Stand",
@@ -187,9 +185,9 @@
     "Water bottle and light snacks"
   ],
   "weather": {
-    "summer": "15°C to 30°C (May to July)",
-    "monsoon": "12°C to 25°C (August to September)",
-    "winter": "-5°C to 15°C (October to April - Snowfall possible)"
+    "summer": "15\u00b0C to 30\u00b0C (May to July)",
+    "monsoon": "12\u00b0C to 25\u00b0C (August to September)",
+    "winter": "-5\u00b0C to 15\u00b0C (October to April - Snowfall possible)"
   },
   "transport": [
     "Auto Rickshaw in Katra (INR 100-200)",

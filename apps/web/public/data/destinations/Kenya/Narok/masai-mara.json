@@ -1,0 +1,334 @@
+{
+  "id": "masai-mara-01",
+  "slug": "masai-mara",
+  "name": "Masai Mara",
+  "state": "Narok",
+  "country": "Kenya",
+  "category": "Wildlife",
+  "budget": "Luxury",
+  "rating": 4.9,
+  "reviewCount": 456000,
+  "coordinates": {
+    "lat": -1.5044,
+    "lng": 35.144
+  },
+  "altitude": 1600,
+  "coverImage": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop"
+  ],
+  "description": "The world's greatest wildlife spectacle \u2014 the Great Wildebeest Migration (Jul\u2013Oct). 1.5 million wildebeest, zebras, and gazelles cross the Mara River. Hot air balloon safari (\u20b925,000).",
+  "history": "Masai Mara has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Jul\u2013Oct",
+  "idealDuration": "Jul\u2013Oct",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Great Migration",
+    "Safari",
+    "Big Five",
+    "Africa",
+    "Wildebeest"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 9,
+  "luxuryScore": 5,
+  "budgetScore": 5,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Masai Mara has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 5592,
+      "flight": {
+        "priceMin": 25163,
+        "priceMax": 39143,
+        "duration": "7.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6710,
+        "priceMax": 15657,
+        "duration": "69h 53m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4473,
+        "priceMax": 10065,
+        "duration": "93h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 67102,
+        "priceMax": 100653,
+        "duration": "79h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 4713,
+      "flight": {
+        "priceMin": 21210,
+        "priceMax": 32993,
+        "duration": "5.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5656,
+        "priceMax": 13197,
+        "duration": "58h 55m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3770,
+        "priceMax": 8484,
+        "duration": "78h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 56560,
+        "priceMax": 84840,
+        "duration": "67h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 4951,
+      "flight": {
+        "priceMin": 22281,
+        "priceMax": 34660,
+        "duration": "6.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5941,
+        "priceMax": 13864,
+        "duration": "61h 53m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3961,
+        "priceMax": 8912,
+        "duration": "82h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 59417,
+        "priceMax": 89126,
+        "duration": "70h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 5234,
+      "flight": {
+        "priceMin": 23554,
+        "priceMax": 36640,
+        "duration": "6.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6281,
+        "priceMax": 14656,
+        "duration": "65h 25m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4187,
+        "priceMax": 9421,
+        "duration": "87h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 62813,
+        "priceMax": 94219,
+        "duration": "74h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 6354,
+      "flight": {
+        "priceMin": 28590,
+        "priceMax": 44474,
+        "duration": "7.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7624,
+        "priceMax": 17789,
+        "duration": "79h 25m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5082,
+        "priceMax": 11436,
+        "duration": "105h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 76242,
+        "priceMax": 114363,
+        "duration": "90h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 5192,
+      "flight": {
+        "priceMin": 23362,
+        "priceMax": 36341,
+        "duration": "6.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6229,
+        "priceMax": 14536,
+        "duration": "64h 53m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4153,
+        "priceMax": 9344,
+        "duration": "86h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 62299,
+        "priceMax": 93448,
+        "duration": "74h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 4883,
+      "flight": {
+        "priceMin": 21974,
+        "priceMax": 34182,
+        "duration": "6.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5859,
+        "priceMax": 13673,
+        "duration": "61h 2m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3906,
+        "priceMax": 8789,
+        "duration": "81h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 58599,
+        "priceMax": 87898,
+        "duration": "69h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 4782,
+      "flight": {
+        "priceMin": 21519,
+        "priceMax": 33474,
+        "duration": "6.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5738,
+        "priceMax": 13389,
+        "duration": "59h 46m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3825,
+        "priceMax": 8607,
+        "duration": "79h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 57384,
+        "priceMax": 86076,
+        "duration": "68h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

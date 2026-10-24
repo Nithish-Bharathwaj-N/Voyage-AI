@@ -13,16 +13,18 @@
     "lng": 76.8152
   },
   "altitude": 800,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Chennai-Skyline-from-Mount.jpg/1280px-Chennai-Skyline-from-Mount.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Chennai-Skyline-from-Mount.jpg/1280px-Chennai-Skyline-from-Mount.jpg",
-    "https://images.unsplash.com/photo-1516426122078-c23e76319801?w=1200&q=80"
+    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop"
   ],
   "description": "Topslip is a popular tourist destination in the Anamalai Tiger Reserve.",
   "history": "Named after the practice of slipping timber logs down the hills.",
   "bestSeason": "November to April",
   "idealDuration": "2 days",
-  "temperature": "15°C - 30°C",
+  "temperature": "15\u00b0C - 30\u00b0C",
   "rainfall": "High",
   "climate": "Tropical forest",
   "nearestAirport": "Coimbatore (80 km)",

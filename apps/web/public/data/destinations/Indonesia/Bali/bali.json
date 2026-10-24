@@ -1,0 +1,417 @@
+{
+  "id": "bali-01",
+  "slug": "bali",
+  "name": "Bali",
+  "state": "Bali",
+  "country": "Indonesia",
+  "category": "Beach",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 287000,
+  "coordinates": {
+    "lat": -8.3405,
+    "lng": 115.092
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1509233725247-49e657c54213?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Bali \u2014 the 'Island of the Gods' \u2014 is Indonesia's most magical island: a perfect blend of terraced rice paddies, Hindu temple culture, black-sand surf beaches, lush jungle waterfalls, and spectacular sunsets at Tanah Lot. Southeast Asia's most beloved destination for good reason.",
+  "history": "Bali is the only predominantly Hindu island in Indonesia (95% Hindu vs 87% Muslim nationally). It escaped Islamisation because its royal families and priests fled to Bali from Java in the 15th century. This preserved a living Hindu culture found nowhere else in Southeast Asia.",
+  "bestSeason": "Apr\u2013Oct",
+  "idealDuration": "7\u201310 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Ngurah Rai International Airport (DPS) \u2014 13 km from Kuta",
+  "nearestRailwayStation": "No rail in Bali \u2014 use airport transfers, taxis, scooters",
+  "nearestBusStand": "Ubung Terminal (Denpasar) \u2014 limited inter-island buses",
+  "tags": [
+    "Temples",
+    "Surf",
+    "Rice Terraces",
+    "Hindu Culture",
+    "Yoga",
+    "Spa",
+    "Jungle",
+    "Digital Nomad"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 7,
+  "luxuryScore": 8,
+  "budgetScore": 8,
+  "topAttractions": [
+    {
+      "name": "Tanah Lot Temple",
+      "description": "A sea temple perched on a rocky outcrop in the ocean \u2014 one of Bali's most iconic images. Spectacular at sunset when it silhouettes against the orange sky. Entry \u20b91,800 IDR.",
+      "location": "20 km from Seminyak"
+    },
+    {
+      "name": "Tegallalang Rice Terraces (Ubud)",
+      "description": "UNESCO-protected Jatiluwih rice terraces and the famous Tegallalang cascading terraces near Ubud. Walk through and experience Balinese subak irrigation system (800 years old).",
+      "location": "10 km north of Ubud"
+    },
+    {
+      "name": "Sacred Monkey Forest (Ubud)",
+      "description": "A forested Hindu temple complex with 700+ long-tailed macaques. Ancient temples covered in moss and ficus roots. The monkeys are curious and mischievous. Entry \u20b980,000 IDR (\u20b9450).",
+      "location": "Ubud centre"
+    },
+    {
+      "name": "Mount Batur Sunrise Trek",
+      "description": "A 2-hour predawn trek (2 AM start) to the rim of the active Batur volcano (1,717m). Sunrise from the crater rim with views of Lake Batur and Rinjani. Guide essential (\u20b9350,000 IDR each).",
+      "location": "Kintamani, 55 km from Ubud"
+    },
+    {
+      "name": "Seminyak & Canggu Beaches",
+      "description": "Bali's trendiest beach areas \u2014 designer beach clubs (Potato Head, La Plancha), world-class sunset bars, surf breaks, and excellent cafes. Seminyak is upscale; Canggu is for digital nomads and surfers.",
+      "location": "10\u201315 km from Denpasar"
+    }
+  ],
+  "activities": [
+    "Sunrise Batur volcano trek (\u20b91,500 INR equivalent)",
+    "Surf lessons in Kuta (\u20b91,200 for 2 hrs)",
+    "Ubud cooking class (\u20b92,500)",
+    "Bali swing (\u20b91,000\u20133,000)",
+    "Rice terrace cycling (\u20b91,500)",
+    "Spa and Balinese massage (\u20b9500\u20131,500)",
+    "WhiteWater rafting (Ayung River \u2014 \u20b91,200)"
+  ],
+  "localFood": [
+    "Babi guling (suckling pig \u2014 Balinese specialty)",
+    "Nasi campur (rice with mixed sides)",
+    "Bebek betutu (slow-roasted duck)",
+    "Sate lilit (Balinese satay)",
+    "Lawar (shredded coconut and meat)",
+    "Jaje Bali (Balinese sweets)",
+    "Bintang beer (local lager)"
+  ],
+  "shopping": [
+    "Ubud art market (carvings, paintings, textiles)",
+    "Seminyak boutiques (designer Bali fashion)",
+    "Silver jewelry (Celuk village)",
+    "Batik fabrics (\u20b9500\u20133,000)",
+    "Handmade sandals and leather goods"
+  ],
+  "hotels": [
+    {
+      "name": "Four Seasons Sayan (Ubud)",
+      "tier": "Luxury",
+      "pricePerNight": 45000,
+      "rating": 4.9
+    },
+    {
+      "name": "Alaya Resort Ubud",
+      "tier": "Mid-range",
+      "pricePerNight": 8000,
+      "rating": 4.6
+    },
+    {
+      "name": "Puri Garden Hotel (Kuta)",
+      "tier": "Budget",
+      "pricePerNight": 1500,
+      "rating": 4.0
+    }
+  ],
+  "travelTips": [
+    "Rent a scooter (\u20b9300/day) \u2014 best way to explore",
+    "Dress modestly when visiting temples (sarong provided)",
+    "Negotiate taxi fares before getting in (or use Grab app)"
+  ],
+  "packingTips": [
+    "Light summer clothes",
+    "Sunscreen SPF 50+",
+    "Sarong (temple visits)",
+    "Mosquito repellent"
+  ],
+  "culture": "Bali's Hindu culture is unique \u2014 daily offerings (canang sari), temple ceremonies (multiple per week), gamelan music, kecak fire dance, and barong dance are all living traditions, not tourist shows. Balinese are genuinely spiritual people.",
+  "festivals": [
+    "Nyepi (Balinese New Year \u2014 silent day \u2014 entire island shuts down)",
+    "Galungan (every 210 days \u2014 most important Balinese Hindu festival)",
+    "Bali Arts Festival (Jun\u2013Jul)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 5779,
+      "flight": {
+        "priceMin": 26004,
+        "priceMax": 33092,
+        "duration": "7.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6934,
+        "priceMax": 16180,
+        "duration": "72h 14m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4623,
+        "priceMax": 10401,
+        "duration": "96h 18m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 69345,
+        "priceMax": 104018,
+        "duration": "82h 33m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 5540,
+      "flight": {
+        "priceMin": 24930,
+        "priceMax": 32022,
+        "duration": "6.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6648,
+        "priceMax": 15512,
+        "duration": "69h 15m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4432,
+        "priceMax": 9972,
+        "duration": "92h 20m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 66480,
+        "priceMax": 99720,
+        "duration": "79h 8m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 4772,
+      "flight": {
+        "priceMin": 21472,
+        "priceMax": 26513,
+        "duration": "6.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5725,
+        "priceMax": 13360,
+        "duration": "59h 38m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3817,
+        "priceMax": 8588,
+        "duration": "79h 31m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 57259,
+        "priceMax": 85889,
+        "duration": "68h 9m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 4524,
+      "flight": {
+        "priceMin": 20356,
+        "priceMax": 22680,
+        "duration": "5.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5428,
+        "priceMax": 12666,
+        "duration": "56h 32m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3618,
+        "priceMax": 8142,
+        "duration": "75h 23m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 54283,
+        "priceMax": 81425,
+        "duration": "64h 37m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 4504,
+      "flight": {
+        "priceMin": 20268,
+        "priceMax": 25040,
+        "duration": "5.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5405,
+        "priceMax": 12611,
+        "duration": "56h 18m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3603,
+        "priceMax": 8107,
+        "duration": "75h 4m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 54050,
+        "priceMax": 81075,
+        "duration": "64h 20m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 4935,
+      "flight": {
+        "priceMin": 22209,
+        "priceMax": 28462,
+        "duration": "6.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5922,
+        "priceMax": 13819,
+        "duration": "61h 41m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3948,
+        "priceMax": 8883,
+        "duration": "82h 15m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 59225,
+        "priceMax": 88838,
+        "duration": "70h 30m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 5792,
+      "flight": {
+        "priceMin": 26064,
+        "priceMax": 29152,
+        "duration": "7.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6950,
+        "priceMax": 16217,
+        "duration": "72h 24m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4633,
+        "priceMax": 10425,
+        "duration": "96h 32m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 69505,
+        "priceMax": 104258,
+        "duration": "82h 44m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 5420,
+      "flight": {
+        "priceMin": 24389,
+        "priceMax": 26800,
+        "duration": "6.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6503,
+        "priceMax": 15175,
+        "duration": "67h 44m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4335,
+        "priceMax": 9755,
+        "duration": "90h 19m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 65038,
+        "priceMax": 97558,
+        "duration": "77h 25m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

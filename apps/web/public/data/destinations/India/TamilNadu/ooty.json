@@ -1,35 +1,38 @@
 {
   "id": "ooty-01",
   "slug": "ooty",
-  "name": "Ooty",
-  "state": "TamilNadu",
+  "name": "Ooty (Udhagamandalam)",
+  "state": "Tamil Nadu",
   "country": "India",
-  "category": "Popular",
+  "category": "Hill Station",
   "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 6900,
+  "rating": 4.4,
+  "reviewCount": 89000,
   "coordinates": {
-    "lat": 21.9,
-    "lng": 78.9
+    "lat": 11.4102,
+    "lng": 76.695
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/Ooty_lake.jpg/1280px-Ooty_lake.jpg",
+  "altitude": 2240,
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/d/db/Ooty_lake.jpg"
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
   ],
-  "description": "Ooty is a magnificent destination in TamilNadu, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Ooty offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Ooty boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Ooty Junction",
-  "nearestBusStand": "Ooty Central Bus Stand",
+  "description": "Ooty \u2014 'Queen of Hill Stations' \u2014 sits at 2,240m in the Nilgiri Hills, a UNESCO Biosphere Reserve. The Nilgiri Mountain Railway (UNESCO), vast tea estates, Botanical Gardens, Doddabetta Peak, and Ooty Lake make it Tamil Nadu's most beloved escape from the heat.",
+  "history": "Ooty was developed as a hill station by John Sullivan, a British administrator, in 1823. It became the summer headquarters of the Madras government. The Nilgiri Mountain Railway (Toy Train) was built in 1899 and is now a UNESCO World Heritage Site.",
+  "bestSeason": "Apr\u2013Jun & Sep\u2013Nov",
+  "idealDuration": "2\u20134 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Coimbatore Airport (CBE) \u2014 90 km (2.5 hrs)",
+  "nearestRailwayStation": "Mettupalayam (40 km by Toy Train \u2014 5 hrs up!) or Coimbatore (75 km + Toy Train)",
+  "nearestBusStand": "Ooty Bus Stand (TNSTC \u2014 Coimbatore, Mysore, Bangalore, Chennai)",
   "tags": [
-    "Hill Station",
-    "Tea",
     "Toy Train",
-    "Lakes"
+    "Tea Gardens",
+    "Nilgiris",
+    "Botanical Gardens",
+    "UNESCO",
+    "Hill Station",
+    "Cycling"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
@@ -37,192 +40,372 @@
   "hiddenGem": false,
   "adventureScore": 5,
   "luxuryScore": 6,
-  "budgetScore": 7,
+  "budgetScore": 6,
   "topAttractions": [
     {
-      "name": "Nilgiri Mountain Railway (UNESCO)",
-      "description": "A UNESCO World Heritage Site — the rack-and-pinion heritage railway (1908) running 46km from Mettupalayam to Ooty through 16 tunnels and over 250 bridges, climbing from 326m to 2203m. The section from Coonoor to Ooty (20km) is the most scenic and can be traveled alone. The steam locomotive still operates on Mettupalayam-Coonoor section. Trains run 4 times daily. Book at IRCTC (₹30-300).",
-      "location": "Ooty Railway Station on Heritage Mountain Line"
+      "name": "Nilgiri Mountain Railway (Toy Train)",
+      "description": "A UNESCO World Heritage mountain railway (1899) climbing from Mettupalayam (325m) to Ooty (2,200m) via 16 tunnels, 250 bridges, and 208 curves in 46 km. The X-class steam engine runs on Saturdays. A magical 5-hour journey.",
+      "location": "Mettupalayam to Ooty"
     },
     {
-      "name": "Botanical Gardens (Government)",
-      "description": "Established in 1848 on 22 hectares by the Marquis of Tweeddale, the Botanical Gardens contain over 1000 plant species including a 20-million-year-old fossil tree. The annual Flower Show (May) attracts 4 lakh visitors. The topiary section, the Italian Garden, and the fern house are highlights. Entry: ₹30 (Indian), ₹300 (foreign).",
-      "location": "1km from Ooty town center"
+      "name": "Doddabetta Peak (2,637m)",
+      "description": "The highest peak in the Nilgiris and Tamil Nadu, accessible by road. Clear days offer views of the entire Nilgiri range and plains of Coimbatore. Telescope house at summit. Entry \u20b915.",
+      "location": "9 km from Ooty"
     },
     {
-      "name": "Doddabetta Peak",
-      "description": "At 2637m, the highest peak in the Nilgiris and the second highest in South India (after Anamudi 2695m). The Doddabetta telescope house at the summit provides views of the surrounding tea estates, Coimbatore plains, and on exceptionally clear days, Kerala. 10km from Ooty. Entry: ₹30.",
-      "location": "10km from Ooty, on Doddabetta Road"
+      "name": "Government Botanical Garden",
+      "description": "A magnificent terraced garden (22 ha) established in 1848, with over 650 species of exotic plants including a 20-million-year-old fossil tree. The annual Flower Show in May is spectacular. Entry \u20b930.",
+      "location": "1 km from Ooty bus stand"
     },
     {
-      "name": "Ooty Lake & Boating",
-      "description": "A 65-acre artificial lake built in 1824 by John Sullivan (the founder of Ooty), surrounded by eucalyptus forests. Motor and pedal boats available (₹60-100/30 min). The lakeside has the miniature train, parks, and the Boat House complex. Best on weekday mornings before crowds.",
+      "name": "Ooty Lake",
+      "description": "A 2.5 km artificial lake (1824) ringed by eucalyptus trees and Nilgiri hills. Boating (paddle, row, motorboat \u2014 \u20b950\u2013200). One of Ooty's most pleasant areas for a leisurely afternoon.",
       "location": "Central Ooty"
     },
     {
-      "name": "Pykara Lake & Falls",
-      "description": "20km from Ooty — a pristine high-altitude reservoir on the Pykara River. Motorboat rides (₹50-100), picnic meadows. The Pykara Falls (nearby) drop in two cascades through shola forest. The surrounding grasslands (shola ecosystem) are unique to the Nilgiris and host the Nilgiri Tahr (mountain goat).",
-      "location": "20km from Ooty on Mysore Road"
-    },
-    {
-      "name": "Tea Estates & Chocolate Trail",
-      "description": "The Nilgiri tea estates produce India's finest CTC tea (Orthodox Nilgiri Tea). The Korakundah Estate (20km) is the world's highest organic tea estate (2,700m). Chocolate-making is Ooty's other claim to fame — visit The Chocolate House or Willy's Chocolate for handmade chocolates (₹200-800/box).",
-      "location": "Various estates around Ooty and Coonoor"
+      "name": "Mudumalai National Park",
+      "description": "At the foothills of the Nilgiris, 67 km from Ooty \u2014 part of the Nilgiri Biosphere Reserve. Elephant, tiger, leopard, gaur, spotted deer. Jeep safari (\u20b93,000/4WD), elephant safari (\u20b9300). Best: dawn safaris.",
+      "location": "67 km from Ooty"
     }
   ],
   "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
+    "Nilgiri Toy Train ride (\u20b9195\u20131,100)",
+    "Cycling to Lamb's Rock",
+    "Trekking to Avalanche Lake",
+    "Jeep safari in Mudumalai (\u20b93,000)",
+    "Boating on Ooty Lake (\u20b9100)",
+    "Kolkata horse races at Ooty Racecourse",
+    "Tea factory tour (\u20b950\u2013100)"
   ],
   "localFood": [
-    "Ooty Chocolates",
-    "Tea",
-    "Varkey",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
+    "Ooty Chocolate (famous \u2014 buy at Ooty Chocolate Factory, \u20b9150\u2013500)",
+    "Homemade cheese (Nilgiri Dairy \u2014 \u20b9200/block)",
+    "Ooty carrot halwa",
+    "Varkey (crispy Nilgiri bread)",
+    "Home-brewed tea (plantation-fresh)",
+    "Masala corn on the cob",
+    "Mutton chukka (from Mudumalai area)"
   ],
   "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Ooty is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
+    "Ooty Chocolates (\u20b9150\u2013500)",
+    "Handmade soaps and eucalyptus oil",
+    "Nilgiri tea (\u20b9100\u2013400)",
+    "Tribal honey",
+    "Embroidery and woolen products"
   ],
   "hotels": [
     {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
+      "name": "Taj Savoy Hotel",
+      "tier": "Luxury",
+      "pricePerNight": 12000,
+      "rating": 4.5
     },
     {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
+      "name": "Forest Hills Guest House",
+      "tier": "Mid-range",
+      "pricePerNight": 4500,
+      "rating": 4.2
     },
     {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
+      "name": "YWCA Guest House",
+      "tier": "Budget",
+      "pricePerNight": 1500,
+      "rating": 3.9
     }
   ],
   "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
+    "Book Nilgiri Toy Train tickets well in advance (especially weekends)",
+    "Avoid May\u2013June long weekends (school holidays \u2014 very crowded)",
+    "Carry a light jacket year-round"
   ],
   "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
+    "Light woolens (evenings are cool year-round)",
+    "Walking shoes",
+    "Rain jacket May\u2013Sep"
   ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
-  },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
+  "culture": "Ooty has a fascinating mix of Badaga tribal culture (the indigenous Nilgiri community), British colonial legacy, and Tamil tradition. The Toda tribal villages near Ooty preserve ancient pastoral customs.",
+  "festivals": [
+    "Summer Festival with Flower Show (May)",
+    "Ooty Tea & Tourism Festival (Jan/Feb)"
   ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1914,
+      "flight": {
+        "priceMin": 8611,
+        "priceMax": 15178,
+        "duration": "2.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2296,
+        "priceMax": 5358,
+        "duration": "23h 55m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1530,
+        "priceMax": 3444,
+        "duration": "31h 53m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 22964,
+        "priceMax": 34446,
+        "duration": "27h 20m",
+        "available": false
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "Mumbai": {
+      "distanceKm": 946,
+      "flight": {
+        "priceMin": 4254,
+        "priceMax": 8459,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1134,
+        "priceMax": 2647,
+        "duration": "11h 49m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 756,
+        "priceMax": 1701,
+        "duration": "15h 45m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11346,
+        "priceMax": 17019,
+        "duration": "13h 30m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 199,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "2h 29m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "3h 19m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 2391,
+        "priceMax": 3586,
+        "duration": "2h 50m",
+        "available": true
+      }
+    },
+    "Chennai": {
+      "distanceKm": 431,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5391,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 516,
+        "priceMax": 1206,
+        "duration": "5h 23m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 344,
+        "priceMax": 775,
+        "duration": "7h 10m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5168,
+        "priceMax": 7753,
+        "duration": "6h 9m",
+        "available": true
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1753,
+      "flight": {
+        "priceMin": 7889,
+        "priceMax": 14397,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2103,
+        "priceMax": 4908,
+        "duration": "21h 54m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1402,
+        "priceMax": 3155,
+        "duration": "29h 13m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21038,
+        "priceMax": 31557,
+        "duration": "25h 2m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 692,
+      "flight": {
+        "priceMin": 3113,
+        "priceMax": 7228,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 830,
+        "priceMax": 1937,
+        "duration": "8h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 553,
+        "priceMax": 1245,
+        "duration": "11h 31m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8301,
+        "priceMax": 12452,
+        "duration": "9h 52m",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1363,
+      "flight": {
+        "priceMin": 6134,
+        "priceMax": 11216,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1635,
+        "priceMax": 3816,
+        "duration": "17h 2m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1090,
+        "priceMax": 2453,
+        "duration": "22h 43m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16358,
+        "priceMax": 24537,
+        "duration": "19h 28m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 847,
+      "flight": {
+        "priceMin": 3812,
+        "priceMax": 11566,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1016,
+        "priceMax": 2372,
+        "duration": "10h 35m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 677,
+        "priceMax": 1525,
+        "duration": "14h 7m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10167,
+        "priceMax": 15251,
+        "duration": "12h 6m",
+        "available": false
+      }
     }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
   }
 }

@@ -1,0 +1,332 @@
+{
+  "id": "sanchi-01",
+  "slug": "sanchi",
+  "name": "Sanchi",
+  "state": "Madhya Pradesh",
+  "country": "India",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.6,
+  "reviewCount": 23000,
+  "coordinates": {
+    "lat": 23.48,
+    "lng": 77.74
+  },
+  "altitude": 434,
+  "coverImage": "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop"
+  ],
+  "description": "UNESCO World Heritage \u2014 the Great Stupa of Sanchi (3rd century BC, Emperor Ashoka). The world's oldest stone Buddhist structure with exquisite sculptured gateways (toranas).",
+  "history": "Sanchi has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "UNESCO",
+    "Buddhist",
+    "Ashoka",
+    "Ancient",
+    "Stupa"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 3,
+  "luxuryScore": 6,
+  "budgetScore": 4,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Sanchi has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 573,
+      "flight": {
+        "priceMin": 2579,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 687,
+        "priceMax": 1605,
+        "duration": "7h 9m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 458,
+        "priceMax": 1031,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6879,
+        "priceMax": 10319,
+        "duration": "8h",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 702,
+      "flight": {
+        "priceMin": 3160,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 842,
+        "priceMax": 1966,
+        "duration": "8h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 561,
+        "priceMax": 1264,
+        "duration": "11h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8429,
+        "priceMax": 12643,
+        "duration": "10h",
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1169,
+      "flight": {
+        "priceMin": 5258,
+        "priceMax": 8180,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1402,
+        "priceMax": 3272,
+        "duration": "14h 36m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 934,
+        "priceMax": 2103,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14022,
+        "priceMax": 21034,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1186,
+      "flight": {
+        "priceMin": 5339,
+        "priceMax": 8305,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1423,
+        "priceMax": 3322,
+        "duration": "14h 49m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 949,
+        "priceMax": 2135,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14237,
+        "priceMax": 21356,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1092,
+      "flight": {
+        "priceMin": 4912,
+        "priceMax": 7641,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1309,
+        "priceMax": 3056,
+        "duration": "13h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 873,
+        "priceMax": 1964,
+        "duration": "18h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13099,
+        "priceMax": 19649,
+        "duration": "15h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 682,
+      "flight": {
+        "priceMin": 3069,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 818,
+        "priceMax": 1910,
+        "duration": "8h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 545,
+        "priceMax": 1227,
+        "duration": "11h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8186,
+        "priceMax": 12279,
+        "duration": "9h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 530,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 636,
+        "priceMax": 1485,
+        "duration": "6h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 424,
+        "priceMax": 954,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6365,
+        "priceMax": 9548,
+        "duration": "7h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 683,
+      "flight": {
+        "priceMin": 3073,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 819,
+        "priceMax": 1912,
+        "duration": "8h 32m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 546,
+        "priceMax": 1229,
+        "duration": "11h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8195,
+        "priceMax": 12293,
+        "duration": "9h",
+        "available": true
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

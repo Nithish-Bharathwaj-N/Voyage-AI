@@ -4,220 +4,329 @@
   "name": "Bikaner",
   "state": "Rajasthan",
   "country": "India",
-  "category": "Popular",
-  "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 7100,
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.4,
+  "reviewCount": 44000,
   "coordinates": {
-    "lat": 22.1,
-    "lng": 79.1
+    "lat": 28.0229,
+    "lng": 73.3119
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg/1280px-The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg",
+  "altitude": 243,
+  "coverImage": "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7c/The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg/1280px-The_Laxmi_Niwas_Palace%2C_Bikaner%2C_Rajasthan.jpg",
-    "https://images.unsplash.com/photo-1532664189809-02133fee698d?w=1200&q=80"
+    "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop"
   ],
-  "description": "Bikaner is a magnificent destination in Rajasthan, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Bikaner offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Bikaner boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Bikaner Junction",
-  "nearestBusStand": "Bikaner Central Bus Stand",
+  "description": "The 'Camel Country' \u2014 a desert city with the spectacular Junagarh Fort (never conquered), the Karni Mata Rat Temple (20,000 sacred rats), and India's finest camel breeding center.",
+  "history": "Bikaner has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
+    "Junagarh Fort",
+    "Rat Temple",
+    "Camel",
     "Desert",
-    "Forts",
-    "Bhujia",
-    "Camels"
+    "Rajput"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
   "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Junagarh Fort",
-      "description": "One of the finest forts in Rajasthan (1593 CE, built by Raja Rai Singh), never conquered despite multiple attacks. 37 palaces, temples, and pavilions inside the 5.28-acre complex — Anup Mahal (red sandstone with gold filigree), Phool Mahal, Badal Mahal, and the Karan Mahal. The Indian Air Force museum section has a vintage WWII biplane. Entry: ₹100 (Indian), ₹500 (foreign).",
-      "location": "Central Bikaner"
+  "luxuryScore": 8,
+  "budgetScore": 3,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Bikaner has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 387,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 464,
+        "priceMax": 1083,
+        "duration": "4h 50m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 309,
+        "priceMax": 696,
+        "duration": "6h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 4644,
+        "priceMax": 6967,
+        "duration": "5h",
+        "available": true
+      }
     },
-    {
-      "name": "Karni Mata Temple (Rat Temple)",
-      "description": "A revered temple 30km south at Deshnok dedicated to Karni Mata (a 15th-century mystic). Over 25,000 rats (kabas) live here and are considered sacred — believed to be reincarnated devotees awaiting rebirth as humans. White rats are especially auspicious. Pilgrims walk barefoot on rat-infested floors. Entry: ₹10 (Indian), ₹50 (foreign, without camera).",
-      "location": "Deshnok, 30km from Bikaner"
+    "Mumbai": {
+      "distanceKm": 996,
+      "flight": {
+        "priceMin": 4481,
+        "priceMax": 6970,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1194,
+        "priceMax": 2788,
+        "duration": "12h 26m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 796,
+        "priceMax": 1792,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11949,
+        "priceMax": 17924,
+        "duration": "14h",
+        "available": false
+      }
     },
-    {
-      "name": "Lalgarh Palace",
-      "description": "A magnificent Indo-Saracenic palace complex built by Maharaja Ganga Singh in 1902 using local pink sandstone and Belgian glass. Now partly a heritage hotel (Laxmi Niwas Hotel), partly the Sadul Museum with royal portraits, hunting trophies, and vintage photographs.",
-      "location": "Northern Bikaner"
+    "Bengaluru": {
+      "distanceKm": 1732,
+      "flight": {
+        "priceMin": 7792,
+        "priceMax": 12121,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2077,
+        "priceMax": 4848,
+        "duration": "21h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1385,
+        "priceMax": 3116,
+        "duration": "28h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20778,
+        "priceMax": 31168,
+        "duration": "24h",
+        "available": false
+      }
     },
-    {
-      "name": "National Research Centre on Camel",
-      "description": "India's only camel research center, 8km from Bikaner — home to 300+ camels of different breeds including the Bikaneri breed (best for carrying loads). Camel rides, camel milk tasting (₹30/glass, claimed to have medicinal properties). A unique and educational visit.",
-      "location": "8km from Bikaner, Jorbeer"
+    "Chennai": {
+      "distanceKm": 1811,
+      "flight": {
+        "priceMin": 8150,
+        "priceMax": 12678,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2173,
+        "priceMax": 5071,
+        "duration": "22h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1448,
+        "priceMax": 3260,
+        "duration": "30h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21734,
+        "priceMax": 32601,
+        "duration": "25h",
+        "available": false
+      }
     },
-    {
-      "name": "Bikaneri Bhujia & Food Trail",
-      "description": "Bikaner is the birthplace of Bhujia namkeen — crispy spiced moth bean noodles that became a national snack. Original Haldiram's started here. The Kote Gate area has dozens of competing bhujia manufacturers. Visit the old city bhujia markets and buy directly from traditional makers (₹150-500/kg, far better than packaged).",
-      "location": "Kote Gate area, old city"
+    "Kolkata": {
+      "distanceKm": 1628,
+      "flight": {
+        "priceMin": 7327,
+        "priceMax": 11398,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1954,
+        "priceMax": 4559,
+        "duration": "20h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1302,
+        "priceMax": 2931,
+        "duration": "27h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19541,
+        "priceMax": 29311,
+        "duration": "23h",
+        "available": false
+      }
     },
-    {
-      "name": "Gajner Palace & Gajner Wildlife Sanctuary",
-      "description": "A 32km drive from Bikaner brings you to this former Maharaja of Bikaner hunting lodge (1884) on the shores of Gajner Lake — now a heritage hotel. The Gajner Wildlife Sanctuary has blackbuck, chinkara, and wild boar. The lake attracts imperial sandgrouse (thousands in winter) and flamingos.",
-      "location": "32km from Bikaner on NH15"
+    "Hyderabad": {
+      "distanceKm": 1296,
+      "flight": {
+        "priceMin": 5832,
+        "priceMax": 9072,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1555,
+        "priceMax": 3628,
+        "duration": "16h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1036,
+        "priceMax": 2332,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15552,
+        "priceMax": 23328,
+        "duration": "18h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 561,
+      "flight": {
+        "priceMin": 2524,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 673,
+        "priceMax": 1570,
+        "duration": "7h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 448,
+        "priceMax": 1009,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6731,
+        "priceMax": 10097,
+        "duration": "8h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 1058,
+      "flight": {
+        "priceMin": 4761,
+        "priceMax": 7406,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1269,
+        "priceMax": 2962,
+        "duration": "13h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 846,
+        "priceMax": 1904,
+        "duration": "17h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12697,
+        "priceMax": 19045,
+        "duration": "15h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Bikaneri Bhujia",
-    "Rasgulla",
-    "Kachori",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Bikaner is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

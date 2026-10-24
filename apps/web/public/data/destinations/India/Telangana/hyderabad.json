@@ -4,220 +4,329 @@
   "name": "Hyderabad",
   "state": "Telangana",
   "country": "India",
-  "category": "Popular",
-  "budget": "Mid-range",
+  "category": "City",
+  "budget": "Budget",
   "rating": 4.5,
-  "reviewCount": 6500,
+  "reviewCount": 234000,
   "coordinates": {
-    "lat": 21.5,
-    "lng": 78.5
+    "lat": 17.385,
+    "lng": 78.4867
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/8/88/Downtown_hyderabad_drone.png",
+  "altitude": 536,
+  "coverImage": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/8/88/Downtown_hyderabad_drone.png",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1518684079-3c830dcef090?w=1200&auto=format&fit=crop"
   ],
-  "description": "Hyderabad is a magnificent destination in Telangana, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Hyderabad offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Hyderabad boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Hyderabad Junction",
-  "nearestBusStand": "Hyderabad Central Bus Stand",
+  "description": "The 'City of Nizams' \u2014 Charminar, Golconda Fort (laser show), world's best biryani (Cafe Bahar/Shadab), Birla Mandir, Hussain Sagar lake. Old City bazaars are extraordinary.",
+  "history": "Hyderabad has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Nizams",
+    "Charminar",
     "Biryani",
-    "Pearls",
-    "IT"
+    "Golconda",
+    "Nizam",
+    "Old City"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
   "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Charminar (Four Towers)",
-      "description": "The symbol of Hyderabad — a 1591 CE mosque-cum-monument built by Muhammad Quli Qutb Shah to commemorate the end of a plague. Four 56m minarets, an upper-floor mosque, and 149 steps to the top for views over Old Hyderabad. Entry: ₹25 (Indian), ₹300 (foreign). Open 9:30AM-5:30PM. The Laad Bazaar (bangle market) adjacent is spectacular.",
-      "location": "Central Old Hyderabad, Charminar junction"
+  "luxuryScore": 4,
+  "budgetScore": 5,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Hyderabad has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1255,
+      "flight": {
+        "priceMin": 5649,
+        "priceMax": 8787,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1506,
+        "priceMax": 3515,
+        "duration": "15h 41m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1004,
+        "priceMax": 2259,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15064,
+        "priceMax": 22597,
+        "duration": "17h",
+        "available": false
+      }
     },
-    {
-      "name": "Golconda Fort",
-      "description": "A 16th-century diamond-trade fortress (1518-1687) that housed the Koh-i-Noor and Hope Diamond before they were taken away. The acoustic system is extraordinary — a hand-clap at the entrance gate is heard 1km away at the top. Sound and Light Show (7PM English, 8PM Hindi). The \"Bala Hisar\" (upper fort) gives panoramic views. Entry: ₹35 (Indian), ₹500 (foreign).",
-      "location": "8km west of Charminar"
+    "Mumbai": {
+      "distanceKm": 621,
+      "flight": {
+        "priceMin": 2796,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 745,
+        "priceMax": 1740,
+        "duration": "7h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 497,
+        "priceMax": 1118,
+        "duration": "10h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7457,
+        "priceMax": 11186,
+        "duration": "8h",
+        "available": true
+      }
     },
-    {
-      "name": "Ramoji Film City",
-      "description": "The world's largest integrated film studio complex (Guinness World Records, 1666 acres), 30km from Hyderabad. Tours show active and inactive film sets, working studios, theme park areas. 50+ films shoot simultaneously. Day tour package: ₹1200-2000. Accommodation on-site (₹3000-8000/night).",
-      "location": "30km from Hyderabad, on the Vijayawada highway"
+    "Bengaluru": {
+      "distanceKm": 500,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 599,
+        "priceMax": 1399,
+        "duration": "6h 14m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 399,
+        "priceMax": 899,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5999,
+        "priceMax": 8999,
+        "duration": "7h",
+        "available": true
+      }
     },
-    {
-      "name": "Salar Jung Museum",
-      "description": "The world's largest single-person collection — Nawab Mir Yousuf Ali Khan (Salar Jung III) spent 35+ years and his entire fortune collecting 35,000 objects from 35 countries: Mughal paintings, Japanese netsuke, European statues, ancient weapons, manuscripts. Entry: ₹20 (Indian), ₹500 (foreign). Open 10AM-5PM, closed Fridays.",
-      "location": "Dar-ul-Shifa, Old Hyderabad"
+    "Chennai": {
+      "distanceKm": 515,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 618,
+        "priceMax": 1442,
+        "duration": "6h 26m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 412,
+        "priceMax": 927,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6182,
+        "priceMax": 9274,
+        "duration": "7h",
+        "available": true
+      }
     },
-    {
-      "name": "Hussain Sagar Lake & Buddha Statue",
-      "description": "A 16km-perimeter artificial lake (1563 CE) connecting old Hyderabad and Secunderabad. In the center stands a 17.5m monolithic Buddha statue (installed 1992 after 3 sinking attempts — still bears the ropes used for the 4th attempt). Boat rides to the statue (₹60 return) from Lumbini Park and Tank Bund.",
-      "location": "Central Hyderabad, between old and new cities"
+    "Kolkata": {
+      "distanceKm": 1182,
+      "flight": {
+        "priceMin": 5318,
+        "priceMax": 8273,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1418,
+        "priceMax": 3309,
+        "duration": "14h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 945,
+        "priceMax": 2127,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14182,
+        "priceMax": 21273,
+        "duration": "16h",
+        "available": false
+      }
     },
-    {
-      "name": "Old Hyderabad Food Trail (Biryani)",
-      "description": "Hyderabad's Dum Biryani is a serious culinary culture — slow-cooked basmati rice and meat in a sealed pot. Paradise Restaurant (est 1953) and Bawarchi (est 1967) serve the most famous versions (₹250-450). Haleem (slow-cooked wheat-meat stew, best during Ramadan) and the Irani Chai + Osmania Biscuit combination are essential.",
-      "location": "Paradise Restaurant: Secunderabad; Bawarchi: Himayatnagar"
+    "Hyderabad": {
+      "distanceKm": 0,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "0h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "0h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1500,
+        "priceMax": 3000,
+        "duration": "0h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 879,
+      "flight": {
+        "priceMin": 3957,
+        "priceMax": 6156,
+        "duration": "1.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1055,
+        "priceMax": 2462,
+        "duration": "10h 59m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 703,
+        "priceMax": 1583,
+        "duration": "14h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 10553,
+        "priceMax": 15830,
+        "duration": "12h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 506,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 606,
+        "priceMax": 1416,
+        "duration": "6h 19m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 404,
+        "priceMax": 910,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6069,
+        "priceMax": 9103,
+        "duration": "7h",
+        "available": true
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Hyderabadi Biryani",
-    "Haleem",
-    "Irani Chai",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Hyderabad is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

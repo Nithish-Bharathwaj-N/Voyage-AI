@@ -13,16 +13,15 @@
     "lng": 78.3475
   },
   "altitude": 1200,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/3/35/Kolli_Malai_Aagaya_Gangai_Falls.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/3/35/Kolli_Malai_Aagaya_Gangai_Falls.jpg",
-    "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80"
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
   "description": "Located in the Kolli Hills, Agaya Gangai is a magnificent 300-foot waterfall formed by the Aiyaru River. Reaching it requires a challenging descent of over 1,000 steps, making it an adventurous outing.",
   "history": "Associated with the Arapaleeswarar Temple, this waterfall has spiritual significance and is believed to have medicinal properties due to the herbs upstream.",
   "bestSeason": "August to December",
   "idealDuration": "1 day",
-  "temperature": "15°C to 28°C",
+  "temperature": "15\u00b0C to 28\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical savanna",
   "nearestAirport": "Trichy Airport (TRZ)",
@@ -101,7 +100,7 @@
   "hotels": [
     {
       "name": "Silverline Retreat Hotel",
-      "price": "₹3,000"
+      "price": "\u20b93,000"
     }
   ],
   "restaurants": [

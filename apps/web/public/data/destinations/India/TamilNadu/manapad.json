@@ -13,16 +13,15 @@
     "lng": 78.0558
   },
   "altitude": 10,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Surfing_Classes_2_%2815489039166%29.jpg/1280px-Surfing_Classes_2_%2815489039166%29.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Surfing_Classes_2_%2815489039166%29.jpg/1280px-Surfing_Classes_2_%2815489039166%29.jpg",
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
   ],
   "description": "Manapad is a picturesque coastal village in Thoothukudi district, known for its pristine beaches, surfing points, and historic Holy Cross Church. The unique coastline formation provides excellent waves for water sports.",
   "history": "St. Francis Xavier is said to have visited Manapad in 1542 and initiated missionary activities. The Holy Cross Church contains a relic of the True Cross.",
   "bestSeason": "October to March (Year-round for surfing)",
   "idealDuration": "2 days",
-  "temperature": "25°C - 33°C",
+  "temperature": "25\u00b0C - 33\u00b0C",
   "rainfall": "Low to Moderate",
   "climate": "Tropical Coastal",
   "nearestAirport": "Tuticorin Airport (60 km)",

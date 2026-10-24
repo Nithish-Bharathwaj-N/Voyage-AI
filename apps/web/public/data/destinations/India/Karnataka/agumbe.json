@@ -1,0 +1,329 @@
+{
+  "id": "agumbe-01",
+  "slug": "agumbe",
+  "name": "Agumbe",
+  "state": "Karnataka",
+  "country": "India",
+  "category": "Nature",
+  "budget": "Budget",
+  "rating": 4.7,
+  "reviewCount": 11000,
+  "coordinates": {
+    "lat": 13.5019,
+    "lng": 75.0919
+  },
+  "altitude": 642,
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Agumbe \u2014 the 'Cherrapunji of the South' \u2014 is the rainiest place in South India (7,670 mm/year) and the king cobra's capital. Spectacular Barkana Falls, rainforest treks, and the Agumbe Rainforest Research Station.",
+  "history": "Agumbe has a rich cultural and natural history spanning centuries.",
+  "bestSeason": "Jun\u2013Sep monsoon",
+  "idealDuration": "Jul\u2013Sep",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Contact local tourism office for transport",
+  "nearestRailwayStation": "Check local transport",
+  "nearestBusStand": "Check local transport",
+  "tags": [
+    "Nature",
+    "Karnataka",
+    "India"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 7,
+  "luxuryScore": 8,
+  "budgetScore": 6,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Agumbe has a fascinating cultural heritage.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1695,
+      "flight": {
+        "priceMin": 7625,
+        "priceMax": 10434,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2033,
+        "priceMax": 4744,
+        "duration": "21h 10m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1355,
+        "priceMax": 3050,
+        "duration": "28h 14m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20334,
+        "priceMax": 30502,
+        "duration": "24h 12m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 663,
+      "flight": {
+        "priceMin": 2984,
+        "priceMax": 9823,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 795,
+        "priceMax": 1857,
+        "duration": "8h 17m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 530,
+        "priceMax": 1193,
+        "duration": "11h 3m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7959,
+        "priceMax": 11939,
+        "duration": "9h 28m",
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 277,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 332,
+        "priceMax": 800,
+        "duration": "3h 27m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 221,
+        "priceMax": 600,
+        "duration": "4h 37m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3326,
+        "priceMax": 4990,
+        "duration": "3h 57m",
+        "available": true
+      }
+    },
+    "Chennai": {
+      "distanceKm": 562,
+      "flight": {
+        "priceMin": 2530,
+        "priceMax": 5465,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 674,
+        "priceMax": 1574,
+        "duration": "7h 1m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 449,
+        "priceMax": 1012,
+        "duration": "9h 22m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6748,
+        "priceMax": 10122,
+        "duration": "8h 2m",
+        "available": true
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1726,
+      "flight": {
+        "priceMin": 7768,
+        "priceMax": 11381,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2071,
+        "priceMax": 4833,
+        "duration": "21h 34m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1381,
+        "priceMax": 3107,
+        "duration": "28h 46m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20715,
+        "priceMax": 31073,
+        "duration": "24h 39m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 565,
+      "flight": {
+        "priceMin": 2540,
+        "priceMax": 9516,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 677,
+        "priceMax": 1580,
+        "duration": "7h 3m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 451,
+        "priceMax": 1016,
+        "duration": "9h 24m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6775,
+        "priceMax": 10162,
+        "duration": "8h 3m",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1091,
+      "flight": {
+        "priceMin": 4911,
+        "priceMax": 9745,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1309,
+        "priceMax": 3056,
+        "duration": "13h 38m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 873,
+        "priceMax": 1964,
+        "duration": "18h 11m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13097,
+        "priceMax": 19646,
+        "duration": "15h 35m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 573,
+      "flight": {
+        "priceMin": 2580,
+        "priceMax": 7989,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 688,
+        "priceMax": 1605,
+        "duration": "7h 10m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 458,
+        "priceMax": 1032,
+        "duration": "9h 33m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6881,
+        "priceMax": 10321,
+        "duration": "8h 11m",
+        "available": true
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

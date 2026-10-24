@@ -1,0 +1,406 @@
+{
+  "id": "maldives-01",
+  "slug": "maldives",
+  "name": "Maldives",
+  "state": "South Asia",
+  "country": "Maldives",
+  "category": "Beach",
+  "budget": "Luxury",
+  "rating": 4.9,
+  "reviewCount": 423000,
+  "coordinates": {
+    "lat": 3.2028,
+    "lng": 73.2207
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1509233725247-49e657c54213?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop"
+  ],
+  "description": "The Maldives \u2014 1,200 coral islands in the Indian Ocean \u2014 is the world's most exclusive beach destination. Crystal-clear turquoise lagoons, overwater bungalows, vibrant coral reefs, whale sharks, manta rays, and the most stunning sunsets on Earth. The definition of paradise.",
+  "history": "The Maldives has been inhabited for 3,000+ years. It was an important trading hub on the Arab dhow routes, converting to Islam in 1153. Independence from Britain in 1965. Today it is a republic with 99.9% of its land just 1m above sea level \u2014 the world's lowest-lying nation.",
+  "bestSeason": "Nov\u2013Apr",
+  "idealDuration": "5\u20137 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Ibrahim Nasir International Airport (MLE), Mal\u00e9 \u2014 seaplanes and speedboats to all atolls",
+  "nearestRailwayStation": "None \u2014 all inter-island travel by boat or seaplane",
+  "nearestBusStand": "None \u2014 Mal\u00e9 has local ferry services",
+  "tags": [
+    "Overwater Bungalow",
+    "Coral Reef",
+    "Snorkeling",
+    "Scuba Diving",
+    "Honeymoon",
+    "Manta Ray",
+    "Whale Shark"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 7,
+  "luxuryScore": 10,
+  "budgetScore": 1,
+  "topAttractions": [
+    {
+      "name": "Overwater Villa Stay",
+      "description": "The iconic Maldives experience \u2014 glass-floor villas directly above the turquoise lagoon. Step off your deck into the ocean. Prices range from \u20b925,000 (Adaaran Select Hudhuranfushi) to \u20b9500,000+ (Gili Lankanfushi) per night.",
+      "location": "Multiple atolls"
+    },
+    {
+      "name": "Whale Shark Snorkeling (South Ari Atoll)",
+      "description": "The South Ari Atoll has the world's highest density of whale sharks year-round. Guided snorkel excursion (\u20b910,000\u201315,000/person) to swim with these gentle 12m giants.",
+      "location": "South Ari Atoll (seaplane or speedboat from Mal\u00e9)"
+    },
+    {
+      "name": "Bioluminescent Beach (Vaadhoo Island)",
+      "description": "Vaadhoo Island's beach glows brilliant blue at night due to bioluminescent phytoplankton. The 'Sea of Stars' phenomenon is best observed Aug\u2013Feb. It's genuinely magical.",
+      "location": "Vaadhoo Island, Raa Atoll"
+    },
+    {
+      "name": "Coral Reef Snorkeling & Diving",
+      "description": "The Maldives has 26 atolls with 1,000+ coral reefs. Manta Point (North Mal\u00e9 Atoll), Fish Head (South Ari), and Maaya Thila offer encounters with manta rays, reef sharks, turtles, and thousands of fish.",
+      "location": "Multiple atolls"
+    }
+  ],
+  "activities": [
+    "Snorkeling with whale sharks (\u20b910,000)",
+    "Scuba diving course (PADI Open Water \u2014 \u20b925,000)",
+    "Dolphin watching sunset cruise (\u20b93,000)",
+    "Kayaking and paddleboarding (free at resort)",
+    "Island hopping to local islands (\u20b91,500)",
+    "Underwater restaurant dining"
+  ],
+  "localFood": [
+    "Mas huni (tuna, coconut, and onion breakfast)",
+    "Garudhiya (clear tuna soup)",
+    "Bis keemiya (spiced tuna samosa)",
+    "Rihaakuru (tuna paste on roshi flatbread)",
+    "Fresh grilled fish at local islands (\u20b9300\u2013600)"
+  ],
+  "shopping": [
+    "Dhivehi handmade lacquerwork",
+    "Coconut shell products",
+    "Maldivian sarong (mundu)"
+  ],
+  "hotels": [
+    {
+      "name": "Gili Lankanfushi",
+      "tier": "Luxury",
+      "pricePerNight": 150000,
+      "rating": 5.0
+    },
+    {
+      "name": "Sun Aqua Vilu Reef",
+      "tier": "Luxury",
+      "pricePerNight": 35000,
+      "rating": 4.6
+    },
+    {
+      "name": "Adaaran Select Hudhuranfushi",
+      "tier": "Mid-range",
+      "pricePerNight": 20000,
+      "rating": 4.4
+    }
+  ],
+  "travelTips": [
+    "Book resorts 6+ months in advance for best rates",
+    "Local guesthouses on inhabited islands cost \u20b95,000\u20138,000/night vs \u20b935,000+ at resorts",
+    "Seaplane transfers book up fast \u2014 confirm before booking the resort"
+  ],
+  "packingTips": [
+    "Snorkel gear (or rent \u2014 \u20b9500/day)",
+    "Rashguard (intense sun at sea level)",
+    "Reef-safe sunscreen only (protecting coral is mandatory)",
+    "Underwater camera"
+  ],
+  "culture": "The Maldives is a Sunni Muslim nation \u2014 alcohol is only available at resort islands, not local islands. The Maldivian people are gentle, hospitable, and deeply connected to the ocean. Traditional Bodu Beru drum music is mesmerizing.",
+  "festivals": [
+    "Eid celebrations (Islamic festivals)",
+    "Independence Day (Jul 26)",
+    "National Day (Nov 11)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2857,
+      "flight": {
+        "priceMin": 12856,
+        "priceMax": 20368,
+        "duration": "3.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3428,
+        "priceMax": 7999,
+        "duration": "35h 42m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2285,
+        "priceMax": 5142,
+        "duration": "47h 36m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 34283,
+        "priceMax": 51424,
+        "duration": "40h 48m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1765,
+      "flight": {
+        "priceMin": 7944,
+        "priceMax": 14417,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2118,
+        "priceMax": 4943,
+        "duration": "22h 4m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1412,
+        "priceMax": 3177,
+        "duration": "29h 25m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21184,
+        "priceMax": 31777,
+        "duration": "25h 13m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1188,
+      "flight": {
+        "priceMin": 5345,
+        "priceMax": 12034,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1425,
+        "priceMax": 3326,
+        "duration": "14h 50m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 950,
+        "priceMax": 2138,
+        "duration": "19h 47m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14255,
+        "priceMax": 21382,
+        "duration": "16h 58m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1344,
+      "flight": {
+        "priceMin": 6049,
+        "priceMax": 8125,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1613,
+        "priceMax": 3764,
+        "duration": "16h 48m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1075,
+        "priceMax": 2419,
+        "duration": "22h 24m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16133,
+        "priceMax": 24199,
+        "duration": "19h 12m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 2702,
+      "flight": {
+        "priceMin": 12160,
+        "priceMax": 14805,
+        "duration": "3.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3242,
+        "priceMax": 7566,
+        "duration": "33h 46m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2161,
+        "priceMax": 4864,
+        "duration": "45h 2m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 32428,
+        "priceMax": 48642,
+        "duration": "38h 36m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1678,
+      "flight": {
+        "priceMin": 7552,
+        "priceMax": 10972,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2014,
+        "priceMax": 4699,
+        "duration": "20h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1342,
+        "priceMax": 3021,
+        "duration": "27h 58m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20140,
+        "priceMax": 30210,
+        "duration": "23h 58m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 2205,
+      "flight": {
+        "priceMin": 9922,
+        "priceMax": 14349,
+        "duration": "2.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2645,
+        "priceMax": 6173,
+        "duration": "27h 33m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1763,
+        "priceMax": 3968,
+        "duration": "36h 44m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 26459,
+        "priceMax": 39689,
+        "duration": "31h 29m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1705,
+      "flight": {
+        "priceMin": 7670,
+        "priceMax": 14035,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2045,
+        "priceMax": 4773,
+        "duration": "21h 18m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1363,
+        "priceMax": 3068,
+        "duration": "28h 24m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20455,
+        "priceMax": 30683,
+        "duration": "24h 21m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

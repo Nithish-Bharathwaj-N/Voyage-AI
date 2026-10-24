@@ -2,226 +2,330 @@
   "id": "kanyakumari-01",
   "slug": "kanyakumari",
   "name": "Kanyakumari",
-  "state": "TamilNadu",
+  "state": "Tamil Nadu",
   "country": "India",
-  "category": "Popular",
-  "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 6600,
+  "category": "Pilgrimage",
+  "budget": "Budget",
+  "rating": 4.6,
+  "reviewCount": 89000,
   "coordinates": {
-    "lat": 21.6,
-    "lng": 78.6
+    "lat": 8.0883,
+    "lng": 77.5385
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg/1280px-Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg",
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg/3840px-Vivekananda_Rock_Memorial%2C_Kanyakumari.jpg"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Kanyakumari is a magnificent destination in TamilNadu, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Kanyakumari offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Kanyakumari boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Kanyakumari Junction",
-  "nearestBusStand": "Kanyakumari Central Bus Stand",
+  "description": "India's southernmost tip \u2014 where the Bay of Bengal, Arabian Sea, and Indian Ocean meet. Sunrise and sunset from the same point. Vivekananda Rock Memorial, Thiruvalluvar Statue.",
+  "history": "Kanyakumari has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Mar",
+  "idealDuration": "Oct\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Cape",
-    "Ocean Meet",
+    "Southernmost Tip",
+    "3 Seas",
+    "Sunrise+Sunset",
     "Vivekananda",
-    "Sunrise"
+    "Pilgrimage"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Kumari Amman Temple & Triveni Sangam",
-      "description": "The Kumari Amman Temple (dedicated to the goddess Kanya Devi, the virgin form of Parvati) sits at the very tip of India where three seas meet — the Triveni Sangam. Pilgrims bathe here at sunrise believing the waters wash away sins. The sunrise is unique — on certain days you can see the sun and moon on either horizon simultaneously. Non-Hindus not permitted inside the temple inner sanctum.",
-      "location": "Land's End, Kanyakumari"
+  "adventureScore": 4,
+  "luxuryScore": 4,
+  "budgetScore": 4,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Kanyakumari has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2283,
+      "flight": {
+        "priceMin": 10271,
+        "priceMax": 15978,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2739,
+        "priceMax": 6391,
+        "duration": "28h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1826,
+        "priceMax": 4108,
+        "duration": "38h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 27391,
+        "priceMax": 41086,
+        "duration": "32h",
+        "available": false
+      }
     },
-    {
-      "name": "Vivekananda Rock Memorial",
-      "description": "A 1970 memorial on a small rocky island 500m offshore — reached by ferry (₹34 return, 10 min). Built where Swami Vivekananda meditated in December 1892 before traveling to Chicago for the Parliament of World's Religions (1893). The Memorial Hall and Dhyana Mandapam (meditation hall) are austere and beautiful. Queue for ferry can be 1-2 hrs on holidays.",
-      "location": "500m offshore from Kanyakumari beach"
+    "Mumbai": {
+      "distanceKm": 1321,
+      "flight": {
+        "priceMin": 5945,
+        "priceMax": 9248,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1585,
+        "priceMax": 3699,
+        "duration": "16h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1056,
+        "priceMax": 2378,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15854,
+        "priceMax": 23781,
+        "duration": "18h",
+        "available": false
+      }
     },
-    {
-      "name": "Thiruvalluvar Statue",
-      "description": "A 133-foot (40.5m) stone statue of the ancient Tamil poet Thiruvalluvar (1st century CE, author of Thirukkural), seated on a 38-foot pedestal representing the 38 chapters of virtue in the Thirukkural. Built in 2000, accessible by ferry from Kanyakumari beach (combined ticket with Vivekananda Rock, ₹34). The scale is monumental.",
-      "location": "On a rocky island adjacent to Vivekananda Rock"
+    "Bengaluru": {
+      "distanceKm": 543,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 651,
+        "priceMax": 1520,
+        "duration": "6h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 434,
+        "priceMax": 977,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6516,
+        "priceMax": 9774,
+        "duration": "7h",
+        "available": true
+      }
     },
-    {
-      "name": "Padmanabhapuram Palace",
-      "description": "The largest wooden palace in Asia (16th century, expanded 17th-18th century), 16km from Kanyakumari in Tamil Nadu (technically in Kerala historically). Built by Travancore Rajas with intricately carved Chinese-influenced wooden ceilings, murals, and black polished granite floors. Entry: ₹25 (Indian), ₹325 (foreign). Closed Mondays.",
-      "location": "Thuckalay, 16km from Kanyakumari"
+    "Chennai": {
+      "distanceKm": 631,
+      "flight": {
+        "priceMin": 2837,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 756,
+        "priceMax": 1765,
+        "duration": "7h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 504,
+        "priceMax": 1134,
+        "duration": "10h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7566,
+        "priceMax": 11349,
+        "duration": "9h",
+        "available": true
+      }
     },
-    {
-      "name": "Sunset View Point & Gandhi Memorial",
-      "description": "The Gandhi Memorial on the beach marks where Mahatma Gandhi's ashes were kept before immersion in the sea in 1948. The octagonal roof was designed so that on Gandhi's birthday (October 2), a sunbeam falls directly on the point where his ashes were placed. Sunset view point nearby is the best sunset location.",
-      "location": "Kanyakumari beach promenade"
+    "Kolkata": {
+      "distanceKm": 1983,
+      "flight": {
+        "priceMin": 8923,
+        "priceMax": 13881,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2379,
+        "priceMax": 5552,
+        "duration": "24h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1586,
+        "priceMax": 3569,
+        "duration": "33h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23796,
+        "priceMax": 35695,
+        "duration": "28h",
+        "available": false
+      }
     },
-    {
-      "name": "Wax Museum Kanyakumari",
-      "description": "A surprisingly good wax museum featuring Indian freedom fighters, scientists, sportspeople, and politicians, plus 3D shows on the geography of Kanyakumari. Entry: ₹100-200. Open 8AM-8PM. Good family attraction.",
-      "location": "Beach Road, Kanyakumari"
+    "Hyderabad": {
+      "distanceKm": 1039,
+      "flight": {
+        "priceMin": 4674,
+        "priceMax": 7271,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1246,
+        "priceMax": 2908,
+        "duration": "12h 59m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 831,
+        "priceMax": 1869,
+        "duration": "17h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12466,
+        "priceMax": 18699,
+        "duration": "14h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1743,
+      "flight": {
+        "priceMin": 7844,
+        "priceMax": 12202,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2091,
+        "priceMax": 4880,
+        "duration": "21h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1394,
+        "priceMax": 3137,
+        "duration": "29h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20918,
+        "priceMax": 31377,
+        "duration": "24h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1226,
+      "flight": {
+        "priceMin": 5518,
+        "priceMax": 8584,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1471,
+        "priceMax": 3433,
+        "duration": "15h 19m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 981,
+        "priceMax": 2207,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14715,
+        "priceMax": 22073,
+        "duration": "17h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Banana Chips",
-    "Meen Curry",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Kanyakumari is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
   }
 }

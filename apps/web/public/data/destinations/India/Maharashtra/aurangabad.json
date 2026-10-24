@@ -13,16 +13,15 @@
     "lng": 77.8
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bibi_Ka_Maqbara_-_The_Taj_Of_Deccan.jpg/1280px-Bibi_Ka_Maqbara_-_The_Taj_Of_Deccan.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Bibi_Ka_Maqbara_-_The_Taj_Of_Deccan.jpg/1280px-Bibi_Ka_Maqbara_-_The_Taj_Of_Deccan.jpg",
-    "https://images.unsplash.com/photo-1515091943-9d5c0ad74baf?w=1200&q=80"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
   "description": "Aurangabad is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Aurangabad offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Aurangabad boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Aurangabad Junction",
   "nearestBusStand": "Aurangabad Central Bus Stand",
@@ -41,28 +40,28 @@
   "budgetScore": 7,
   "topAttractions": [
     {
-      "name": "Ajanta Caves (UNESCO) — Day Trip",
-      "description": "30 Buddhist cave monasteries and temples (1st BCE – 5th CE) carved into horseshoe-shaped cliffs 107km from Aurangabad. Caves 1 and 2 have the finest painted murals in the world — detailed court scenes, Jataka tales, and the life of the Buddha painted with extraordinary skill 2,000 years ago. Entry: ₹40 (Indian), ₹600 (foreign). Open Tue-Sun.",
+      "name": "Ajanta Caves (UNESCO) \u2014 Day Trip",
+      "description": "30 Buddhist cave monasteries and temples (1st BCE \u2013 5th CE) carved into horseshoe-shaped cliffs 107km from Aurangabad. Caves 1 and 2 have the finest painted murals in the world \u2014 detailed court scenes, Jataka tales, and the life of the Buddha painted with extraordinary skill 2,000 years ago. Entry: \u20b940 (Indian), \u20b9600 (foreign). Open Tue-Sun.",
       "location": "107km from Aurangabad"
     },
     {
-      "name": "Ellora Caves (UNESCO) — Day Trip",
-      "description": "34 rock-cut temples (Buddhist, Hindu, Jain, 6th-11th century CE) covering 2km of cliff face 30km from Aurangabad. The Kailasa Temple (Cave 16) — dedicated to Shiva, carved from a single basalt rock by 7,000 laborers over 150 years — is the largest single rock-cut structure in the world (83m × 47m × 33m). Entry: ₹40 (Indian), ₹600 (foreign).",
+      "name": "Ellora Caves (UNESCO) \u2014 Day Trip",
+      "description": "34 rock-cut temples (Buddhist, Hindu, Jain, 6th-11th century CE) covering 2km of cliff face 30km from Aurangabad. The Kailasa Temple (Cave 16) \u2014 dedicated to Shiva, carved from a single basalt rock by 7,000 laborers over 150 years \u2014 is the largest single rock-cut structure in the world (83m \u00d7 47m \u00d7 33m). Entry: \u20b940 (Indian), \u20b9600 (foreign).",
       "location": "30km from Aurangabad"
     },
     {
       "name": "Bibi Ka Maqbara",
-      "description": "A 1679 CE Mughal tomb built by Aurangzeb's son Azam Shah for his mother Dilras Banu Begum — called the \"Taj of the Deccan\" or \"Mini Taj\" for its white marble and resemblance to the Taj Mahal. The marble was imported from Rajasthan, the rest in lime plaster. Entry: ₹25 (Indian), ₹300 (foreign).",
+      "description": "A 1679 CE Mughal tomb built by Aurangzeb's son Azam Shah for his mother Dilras Banu Begum \u2014 called the \"Taj of the Deccan\" or \"Mini Taj\" for its white marble and resemblance to the Taj Mahal. The marble was imported from Rajasthan, the rest in lime plaster. Entry: \u20b925 (Indian), \u20b9300 (foreign).",
       "location": "North Aurangabad"
     },
     {
       "name": "Daulatabad Fort (Deogiri)",
-      "description": "A virtually impregnable 13th-century fort on a 200m high volcanic cone 15km from Aurangabad. Built by the Yadava dynasty, later strengthened by the Delhi Sultanate and Muhammad bin Tughluq (who briefly moved the entire Delhi capital here in 1327). The spiral interior moat and the dark tunnel (requiring a candle) are extraordinary. Entry: ₹25 (Indian), ₹300 (foreign).",
+      "description": "A virtually impregnable 13th-century fort on a 200m high volcanic cone 15km from Aurangabad. Built by the Yadava dynasty, later strengthened by the Delhi Sultanate and Muhammad bin Tughluq (who briefly moved the entire Delhi capital here in 1327). The spiral interior moat and the dark tunnel (requiring a candle) are extraordinary. Entry: \u20b925 (Indian), \u20b9300 (foreign).",
       "location": "15km from Aurangabad"
     },
     {
       "name": "Aurangabad Caves",
-      "description": "A group of 12 Buddhist rock-cut caves (6th-8th CE) in two groups — the best preserved in Maharashtra apart from Ajanta-Ellora. Cave 3 has a remarkable 10-arm standing Bodhisattva and Cave 7 has elaborate carvings. Less visited than the famous UNESCO sites, making for a peaceful visit. Entry: ₹25 (Indian).",
+      "description": "A group of 12 Buddhist rock-cut caves (6th-8th CE) in two groups \u2014 the best preserved in Maharashtra apart from Ajanta-Ellora. Cave 3 has a remarkable 10-arm standing Bodhisattva and Cave 7 has elaborate carvings. Less visited than the famous UNESCO sites, making for a peaceful visit. Entry: \u20b925 (Indian).",
       "location": "3km north of Aurangabad city"
     },
     {
@@ -190,9 +189,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

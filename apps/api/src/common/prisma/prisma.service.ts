@@ -1,24 +1,39 @@
-import { Injectable, OnModuleInit, OnModuleDestroy } from '@nestjs/common';
+import { Injectable, OnModuleInit, OnModuleDestroy, Logger } from '@nestjs/common';
 import { PrismaClient } from '@prisma/client';
 
 @Injectable()
 export class PrismaService extends PrismaClient implements OnModuleInit, OnModuleDestroy {
+  private readonly logger = new Logger(PrismaService.name);
+  private connected = false;
+
   async onModuleInit() {
-    let retries = 5;
-    while (retries > 0) {
+    // In development without a real DATABASE_URL, we skip the crash and log a warning.
+    // Each individual query will fail gracefully rather than the whole app crashing.
+    const retries = 3;
+    for (let attempt = 1; attempt <= retries; attempt++) {
       try {
         await this.$connect();
-        break;
+        this.connected = true;
+        this.logger.log('Successfully connected to database.');
+        return;
       } catch (err) {
-        console.warn(`[PrismaService] Failed to connect to DB. Retries left: ${retries - 1}`);
-        retries -= 1;
-        if (retries === 0) throw err;
-        await new Promise(res => setTimeout(res, 2000));
+        this.logger.warn(
+          `[Attempt ${attempt}/${retries}] Database connection failed: ${err instanceof Error ? err.message : String(err)}`
+        );
+        if (attempt < retries) {
+          await new Promise(res => setTimeout(res, 2000));
+        }
       }
     }
+    this.logger.warn(
+      '⚠️  Running WITHOUT database connection. All DB-dependent endpoints will return 503. ' +
+      'Set DATABASE_URL in apps/api/.env to enable full functionality.'
+    );
   }
 
   async onModuleDestroy() {
-    await this.$disconnect();
+    if (this.connected) {
+      await this.$disconnect();
+    }
   }
 }

@@ -4,170 +4,408 @@
   "name": "Darjeeling",
   "state": "West Bengal",
   "country": "India",
-  "category": "Nature",
+  "category": "Hill Station",
   "budget": "Mid-range",
   "rating": 4.6,
-  "reviewCount": 38000,
+  "reviewCount": 97000,
   "coordinates": {
-    "lat": 27.036,
-    "lng": 88.2627
+    "lat": 27.041,
+    "lng": 88.2663
   },
   "altitude": 2042,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/96/DarjeelingTrainFruitshop_%282%29.jpg/1280px-DarjeelingTrainFruitshop_%282%29.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/9/96/DarjeelingTrainFruitshop_%282%29.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
-  "description": "Darjeeling is the \"Queen of the Hills\" in the Himalayan foothills of West Bengal, famous worldwide for its single-estate Darjeeling tea (a UNESCO Geographical Indication), the UNESCO-listed Darjeeling Himalayan Railway (the \"Toy Train\"), and the breathtaking sunrise view of Kanchenjunga (8,586 m — world's third highest peak) from Tiger Hill. The town's layered colonial heritage, Tibetan Buddhist monasteries, and multicultural population of Nepali, Tibetan, Lepcha, and Bengali communities make it one of India's most unique destinations.",
-  "history": "Darjeeling was a forested tract belonging to the Kingdom of Sikkim until 1835 when it was leased to the British East India Company. The British developed it as a sanatorium and hill retreat, establishing tea plantations in the 1840s. The Darjeeling Himalayan Railway (1881) — a 2-foot narrow gauge railway — was the engineering marvel of its age, climbing 78 km from Siliguri to Darjeeling at grades up to 1:24.",
-  "bestSeason": "March to May (spring rhododendrons) and September to November (clear mountain views). Monsoon (June–September): misty and cloudy but green.",
-  "idealDuration": "3–4 days",
-  "temperature": "2°C (winter) to 22°C (summer)",
-  "nearestAirport": "Bagdogra Airport (IXB) — 90 km from Darjeeling (3 hrs by road)",
-  "nearestRailwayStation": "New Jalpaiguri (NJP) — 88 km from Darjeeling. Darjeeling Himalayan Railway (Toy Train) from NJP to Darjeeling (8 hrs) or Joy Ride from Darjeeling to Ghum.",
-  "nearestBusStand": "Darjeeling Bus Stand (near Chowk Bazaar)",
+  "description": "Darjeeling \u2014 the 'Queen of the Hills' \u2014 is a colonial-era hill station at 2,042m with spectacular Kanchenjunga views (world's 3rd highest peak), the famous Darjeeling Himalayan Railway (UNESCO Toy Train), tea gardens, and Tiger Hill sunrise. One of India's most atmospheric destinations.",
+  "history": "Darjeeling was ceded to the British East India Company by Sikkim in 1835. It became the summer capital of the Bengal government. Tea cultivation began in the 1840s. The Darjeeling Himalayan Railway (built 1879\u20131881) became UNESCO's second railway World Heritage Site.",
+  "bestSeason": "Mar\u2013May & Sep\u2013Nov",
+  "idealDuration": "3\u20135 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Bagdogra Airport (IXB) \u2014 67 km (2 hrs drive)",
+  "nearestRailwayStation": "New Jalpaiguri (NJP) \u2014 70 km (2.5 hrs) \u2014 then Toy Train or shared jeep",
+  "nearestBusStand": "Darjeeling Bus Stand (SNT \u2014 Siliguri, Gangtok, Kalimpong)",
   "tags": [
-    "Tea",
-    "Hills",
     "Toy Train",
-    "Himalaya",
+    "Tea",
     "Kanchenjunga",
-    "Tigers Hill"
+    "Colonial",
+    "Tiger Hill",
+    "Sunrise",
+    "UNESCO"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 5,
+  "adventureScore": 6,
   "luxuryScore": 6,
-  "budgetScore": 6,
+  "budgetScore": 7,
   "topAttractions": [
     {
-      "name": "Tiger Hill Sunrise View",
-      "description": "At 2,590 m, the most famous viewpoint in Darjeeling — 11 km from town. On clear days (best Oct–Nov, Mar–Apr), you can see Kanchenjunga (8,586 m), Makalu, Lhotse, and even Mt. Everest. The dawn sky turns orange and pink behind the glacier giants. Leave at 4 AM. Entry: ₹40. Telescope available.",
+      "name": "Tiger Hill Sunrise (2,590m)",
+      "description": "The most iconic sunrise view in India \u2014 watching the first rays illuminate Kanchenjunga (8,586m, world's 3rd highest) and Everest in the distance. Wake up at 3:30 AM, reach by 4:30 AM (jeep required \u2014 \u20b91,000/jeep). Entry \u20b940.",
       "location": "11 km from Darjeeling"
     },
     {
-      "name": "Darjeeling Himalayan Railway (UNESCO Toy Train)",
-      "description": "A UNESCO World Heritage Site — the 2-foot narrow gauge \"Toy Train\" built in 1881 that still runs on steam. The Joy Ride (2 hours, ₹1,400) from Darjeeling to Ghum and back is the most popular experience. The full journey from New Jalpaiguri (8 hrs, ₹450–1,400) is an engineering marvel through tea gardens and Himalayan scenery.",
-      "location": "Darjeeling Railway Station"
+      "name": "Darjeeling Himalayan Railway (Toy Train)",
+      "description": "UNESCO World Heritage Railway (1881) \u2014 a 2-foot narrow gauge steam train climbing 2,000m through 17 loop bends. The joy ride (\u20b9230) from Darjeeling to Ghoom and back is charming. Full trip from NJP: \u20b91,500\u20132,000.",
+      "location": "Darjeeling station"
     },
     {
-      "name": "Happy Valley Tea Estate",
-      "description": "One of Darjeeling's oldest tea estates (1854), offering guided tours of the tea garden and factory. Watch the full process — withering, rolling, oxidizing, firing — and sample single-estate first flush and second flush teas directly from the factory. Tours: 8 AM–4 PM (closed Mondays). Entry: ₹100.",
+      "name": "Darjeeling Tea Gardens (Happy Valley)",
+      "description": "India's finest and most expensive tea \u2014 Darjeeling first flush (spring) teas sell for \u20b95,000/kg. Happy Valley Estate (1854) is the oldest working tea garden in Darjeeling. Factory tour shows tea processing. Entry \u20b9100.",
       "location": "3 km from Darjeeling town"
     },
     {
-      "name": "Batasia Loop & War Memorial",
-      "description": "A spectacular spiral loop of the Toy Train railway where the track spirals on itself to gain altitude (the only way to navigate the steep gradient). The war memorial at the loop commemorates Gorkha soldiers. Beautiful backdrop of Kanchenjunga on clear mornings. The toy train passes through here — photography hotspot.",
-      "location": "5 km from Darjeeling on NJP road"
-    },
-    {
-      "name": "Ghoom Monastery (Yiga Choling)",
-      "description": "West Bengal's oldest and most revered Tibetan Buddhist monastery (1875, Gelugpa order). Houses a 5-metre statue of Maitreya (future Buddha) and rare thangkas and manuscripts. Adjacent Samten Choling and Sakya Choling monasteries. The monks' chanting at morning prayers (5–6 AM) is deeply atmospheric.",
-      "location": "Ghoom, 8 km from Darjeeling"
-    },
-    {
       "name": "Padmaja Naidu Himalayan Zoological Park",
-      "description": "India's highest altitude zoo and one of the most successful snow leopard and red panda breeding programs in the world. Also houses Himalayan wolves, Tibetan wolves, and red panda. Entry: ₹60 (Indian), ₹200 (foreign). Open 8:30 AM–4:30 PM, closed Thursdays.",
-      "location": "2 km from Darjeeling center"
+      "description": "Home to the world's only captive breeding program for Snow Leopards, Red Panda (Darjeeling's mascot), and Siberian Tiger. A fascinating zoo at 2,134m. Entry \u20b9100.",
+      "location": "0.5 km from Darjeeling Mall"
+    },
+    {
+      "name": "Batasia Loop & War Memorial",
+      "description": "The Darjeeling Toy Train makes a spectacular spiral loop at Batasia to lose altitude. A Gorkha War Memorial commemorates Gorkha soldiers who died for India. Beautiful garden and Kanchenjunga views. Entry \u20b930.",
+      "location": "5 km from Darjeeling on NJP road"
     }
   ],
   "activities": [
-    {
-      "name": "Tiger Hill Sunrise Tour",
-      "price": "INR 1000"
-    },
-    {
-      "name": "Toy Train Joy Ride",
-      "price": "INR 1500"
-    },
-    {
-      "name": "Tea Estate Tasting Tour",
-      "price": "INR 800"
-    },
-    {
-      "name": "Himalayan Mountaineering Institute Visit",
-      "price": "INR 200"
-    },
-    {
-      "name": "Ropeway Cable Car Ride",
-      "price": "INR 250"
-    }
+    "Toy Train joy ride (\u20b9230)",
+    "Tiger Hill sunrise (\u20b91,000 jeep + \u20b940 entry)",
+    "Tea garden tour (\u20b9100)",
+    "Red panda watching (Padmaja Zoo)",
+    "Shopping on Nehru Road (Mall)",
+    "Trekking to Sandakphu (4 days, 100 km \u2014 Kanchenjunga panorama)"
   ],
   "localFood": [
-    "Momos",
-    "Thukpa",
-    "Churpee",
-    "Darjeeling Tea",
-    "Shaphalay",
-    "Kinema"
+    "Darjeeling tea (first flush \u2014 \u20b9500\u20132,000)",
+    "Momos (steamed dumplings \u2014 best in Kunga's)",
+    "Thukpa (noodle soup)",
+    "Churpee (smoked yak cheese \u2014 hard as a rock, chewed for hours)",
+    "Shel roti (ring-shaped rice donut)",
+    "Tibetan bread with butter"
   ],
   "shopping": [
-    "Chowrasta Mall",
-    "Nehru Road",
-    "Tibetan Refugee Self Help Center",
-    "Batia Loop Market"
-  ],
-  "culture": "A beautiful blend of Nepali, Tibetan, and Bengali cultures set against the backdrop of colonial British architecture and sprawling tea gardens.",
-  "festivals": [
-    "Teesta Tea & Tourism Festival (Nov-Dec)",
-    "Losar (Tibetan New Year)",
-    "Darjeeling Carnival (Nov)"
+    "Darjeeling first flush tea (\u20b9500\u20135,000 for 100g premium)",
+    "Handmade Himalayan silver jewelry",
+    "Thangka paintings (Tibetan Buddhist art)",
+    "Woolens and pashminas",
+    "Red panda souvenirs"
   ],
   "hotels": [
-    "Glenburn Tea Estate (Luxury, ₹25,000–40,000, all-inclusive — tea estate bungalow)",
-    "The Elgin Darjeeling (Heritage, ₹8,000–15,000 — colonial-era property, Nehru stayed here)",
-    "Cedar Inn (Heritage, ₹5,000–9,000, great Kanchenjunga view)",
-    "Hotel Sinclair's Darjeeling (3-star, ₹4,000–8,000)",
-    "Hotel Revolver (Budget, ₹1,500–3,000, near Mall Road)",
-    "Zostel Darjeeling (Hostel, ₹400–600)"
-  ],
-  "restaurants": [
     {
-      "name": "Glenary's",
-      "cuisine": "Bakery / Continental"
+      "name": "Windamere Hotel (colonial-era)",
+      "tier": "Luxury",
+      "pricePerNight": 14000,
+      "rating": 4.5
     },
     {
-      "name": "Keventer's",
-      "cuisine": "English Breakfast / Snacks"
+      "name": "Cedar Inn",
+      "tier": "Mid-range",
+      "pricePerNight": 5000,
+      "rating": 4.3
     },
     {
-      "name": "Kunga Restaurant",
-      "cuisine": "Authentic Tibetan"
-    },
-    {
-      "name": "Sonam's Kitchen",
-      "cuisine": "Pancakes / Coffee"
-    },
-    {
-      "name": "Shangri-La",
-      "cuisine": "Indian / Chinese"
+      "name": "Zostel Darjeeling",
+      "tier": "Budget",
+      "pricePerNight": 700,
+      "rating": 4.5
     }
   ],
   "travelTips": [
-    "Book the Toy Train well in advance",
-    "Start Tiger Hill trip by 4 AM to beat traffic",
-    "Prepare for sudden weather changes",
-    "Shared jeeps are the main local transport"
+    "Tiger Hill weather is unpredictable \u2014 check forecast and accept disappointment as part of the experience",
+    "Book Toy Train at least 2 weeks in advance",
+    "Monsoon (Jun\u2013Sep) brings dramatic clouds but obscures mountains"
   ],
   "packingTips": [
-    "Heavy woolens and thermals (winter)",
-    "Windbreaker/rain jacket (monsoon/summer)",
-    "Sturdy walking shoes",
-    "Motion sickness pills for the winding roads"
+    "Woolens and heavy jacket (Nov\u2013Feb can be freezing)",
+    "Quick-dry clothes",
+    "Rain jacket"
   ],
-  "weather": "Spring (Mar–May): 8–20°C — rhododendrons bloom, best tea flush, moderate crowds. Monsoon (Jun–Sep): 15–20°C, heavy rain, misty views. Autumn (Oct–Nov): 8–18°C, crystal clear, Kanchenjunga visible daily — best time. Winter (Dec–Feb): 2–12°C, frost possible, sometimes snow.",
-  "transport": "By Air: Bagdogra Airport (90 km, 3 hrs). By Rail: New Jalpaiguri (88 km, 3 hrs by shared jeep); Toy Train from NJP (8 hrs). By Road: Shared jeep from NJP (₹250, 3.5 hrs), from Siliguri (₹150, 2.5 hrs). Within Darjeeling: Walking (town is compact), shared jeeps (₹20–100).",
-  "itineraries": [
-    {
-      "name": "Queen of the Hills",
-      "days": 3,
-      "activities": [
-        "Day 1: Mall Road walk, Glenary's, Mahakal Temple",
-        "Day 2: Tiger Hill sunrise, Batasia Loop, Ghoom Monastery",
-        "Day 3: HMI, Padmaja Naidu Zoo, Happy Valley Tea Estate"
-      ]
+  "culture": "Darjeeling is the heartland of Gorkha culture \u2014 the Nepali-speaking mountain people with their pride, honor, and love of the hills. Nepali music, dance (maruni), and the Gorkhaland political movement define the identity.",
+  "festivals": [
+    "Tihar (Diwali equivalent \u2014 Oct/Nov)",
+    "Dasain (Durga Puja \u2014 Oct)",
+    "Losar (Tibetan New Year \u2014 Feb)",
+    "Teesta Tea & Tourism Festival (Nov)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1101,
+      "flight": {
+        "priceMin": 4953,
+        "priceMax": 11824,
+        "duration": "1.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1321,
+        "priceMax": 3082,
+        "duration": "13h 45m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 880,
+        "priceMax": 1981,
+        "duration": "18h 20m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13210,
+        "priceMax": 19815,
+        "duration": "15h 43m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1804,
+      "flight": {
+        "priceMin": 8118,
+        "priceMax": 12033,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2164,
+        "priceMax": 5051,
+        "duration": "22h 33m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1443,
+        "priceMax": 3247,
+        "duration": "30h 4m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21649,
+        "priceMax": 32473,
+        "duration": "25h 46m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1919,
+      "flight": {
+        "priceMin": 8634,
+        "priceMax": 11966,
+        "duration": "2.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2302,
+        "priceMax": 5372,
+        "duration": "23h 59m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1535,
+        "priceMax": 3453,
+        "duration": "31h 58m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23025,
+        "priceMax": 34537,
+        "duration": "27h 24m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1761,
+      "flight": {
+        "priceMin": 7924,
+        "priceMax": 15860,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2113,
+        "priceMax": 4931,
+        "duration": "22h 0m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1408,
+        "priceMax": 3169,
+        "duration": "29h 21m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21133,
+        "priceMax": 31699,
+        "duration": "25h 9m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 497,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 8292,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 596,
+        "priceMax": 1391,
+        "duration": "6h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 397,
+        "priceMax": 894,
+        "duration": "8h 16m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5963,
+        "priceMax": 8945,
+        "duration": "7h 5m",
+        "available": true
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1471,
+      "flight": {
+        "priceMin": 6617,
+        "priceMax": 14021,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1764,
+        "priceMax": 4117,
+        "duration": "18h 22m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1176,
+        "priceMax": 2646,
+        "duration": "24h 30m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17646,
+        "priceMax": 26469,
+        "duration": "21h 0m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1642,
+      "flight": {
+        "priceMin": 7388,
+        "priceMax": 13727,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1970,
+        "priceMax": 4597,
+        "duration": "20h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1313,
+        "priceMax": 2955,
+        "duration": "27h 21m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19701,
+        "priceMax": 29552,
+        "duration": "23h 27m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1753,
+      "flight": {
+        "priceMin": 7887,
+        "priceMax": 10157,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2103,
+        "priceMax": 4907,
+        "duration": "21h 54m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1402,
+        "priceMax": 3154,
+        "duration": "29h 12m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21033,
+        "priceMax": 31549,
+        "duration": "25h 2m",
+        "available": false
+      }
     }
-  ]
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
 }

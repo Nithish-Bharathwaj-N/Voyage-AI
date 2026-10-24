@@ -1,0 +1,334 @@
+{
+  "id": "simlipal-01",
+  "slug": "simlipal",
+  "name": "Simlipal National Park",
+  "state": "Odisha",
+  "country": "India",
+  "category": "Wildlife",
+  "budget": "Budget",
+  "rating": 4.7,
+  "reviewCount": 9800,
+  "coordinates": {
+    "lat": 21.8333,
+    "lng": 86.2333
+  },
+  "altitude": 1000,
+  "coverImage": "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Odisha's finest wildlife reserve \u2014 tigers, elephants, melanistic (black) tigers (extremely rare!), beautiful Joranda and Barehipani waterfalls inside the park.",
+  "history": "Simlipal National Park has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013May",
+  "idealDuration": "Nov\u2013May",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Black Tiger",
+    "Rare",
+    "Tiger",
+    "Odisha",
+    "Waterfall Inside Park"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 8,
+  "luxuryScore": 7,
+  "budgetScore": 8,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Simlipal National Park has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1179,
+      "flight": {
+        "priceMin": 5306,
+        "priceMax": 8254,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1415,
+        "priceMax": 3301,
+        "duration": "14h 44m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 943,
+        "priceMax": 2122,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14150,
+        "priceMax": 21226,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1424,
+      "flight": {
+        "priceMin": 6409,
+        "priceMax": 9969,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1709,
+        "priceMax": 3987,
+        "duration": "17h 48m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1139,
+        "priceMax": 2563,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17091,
+        "priceMax": 25636,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1345,
+      "flight": {
+        "priceMin": 6052,
+        "priceMax": 9414,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1613,
+        "priceMax": 3765,
+        "duration": "16h 48m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1075,
+        "priceMax": 2420,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16139,
+        "priceMax": 24208,
+        "duration": "19h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1160,
+      "flight": {
+        "priceMin": 5220,
+        "priceMax": 8120,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1392,
+        "priceMax": 3248,
+        "duration": "14h 30m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 928,
+        "priceMax": 2088,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13920,
+        "priceMax": 20881,
+        "duration": "16h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 234,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "2h 55m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "3h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 2810,
+        "priceMax": 4216,
+        "duration": "3h",
+        "available": true
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 950,
+      "flight": {
+        "priceMin": 4274,
+        "priceMax": 6649,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1139,
+        "priceMax": 2659,
+        "duration": "11h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 759,
+        "priceMax": 1709,
+        "duration": "15h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11399,
+        "priceMax": 17099,
+        "duration": "13h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1410,
+      "flight": {
+        "priceMin": 6344,
+        "priceMax": 9869,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1691,
+        "priceMax": 3947,
+        "duration": "17h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1127,
+        "priceMax": 2537,
+        "duration": "23h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16919,
+        "priceMax": 25378,
+        "duration": "20h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1343,
+      "flight": {
+        "priceMin": 6042,
+        "priceMax": 9399,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1611,
+        "priceMax": 3759,
+        "duration": "16h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1074,
+        "priceMax": 2416,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16112,
+        "priceMax": 24169,
+        "duration": "19h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

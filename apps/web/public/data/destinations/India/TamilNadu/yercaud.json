@@ -13,16 +13,15 @@
     "lng": 78.2093
   },
   "altitude": 1515,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Yercaud_lake.jpg/1280px-Yercaud_lake.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0e/Yercaud_lake.jpg/1280px-Yercaud_lake.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Yercaud is a tranquil hill station in Salem district, known for its orange groves, coffee, fruit and spice plantations.",
   "history": "Discovered by British planters in the 19th century.",
   "bestSeason": "October to June",
   "idealDuration": "2-3 Days",
-  "temperature": "13-29°C",
+  "temperature": "13-29\u00b0C",
   "rainfall": "Moderate",
   "climate": "Pleasant",
   "nearestAirport": "Trichy (163km) / Salem (38km)",
@@ -77,7 +76,7 @@
   "activities": [
     {
       "name": "Boating",
-      "price": "₹150"
+      "price": "\u20b9150"
     }
   ],
   "localFood": [
@@ -95,7 +94,7 @@
   "hotels": [
     {
       "name": "Lakeview Resort",
-      "price": "₹2500"
+      "price": "\u20b92500"
     }
   ],
   "restaurants": [

@@ -13,16 +13,15 @@
     "lng": 77.4
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Pune_West_skyline_-_March_2017.jpg/1280px-Pune_West_skyline_-_March_2017.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/Pune_West_skyline_-_March_2017.jpg/3840px-Pune_West_skyline_-_March_2017.jpg",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "Pune is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Pune offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Pune boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Pune Junction",
   "nearestBusStand": "Pune Central Bus Stand",
@@ -42,12 +41,12 @@
   "topAttractions": [
     {
       "name": "Aga Khan Palace",
-      "description": "Built in 1892, this majestic palace served as a prison for Mahatma Gandhi and his wife Kasturba Gandhi during the 1942 Quit India Movement. Kasturba died here, and her samadhi is in the palace grounds. It's now a museum of Gandhi's life. Entry: ₹25.",
+      "description": "Built in 1892, this majestic palace served as a prison for Mahatma Gandhi and his wife Kasturba Gandhi during the 1942 Quit India Movement. Kasturba died here, and her samadhi is in the palace grounds. It's now a museum of Gandhi's life. Entry: \u20b925.",
       "location": "Kalyani Nagar, Pune"
     },
     {
       "name": "Shaniwar Wada",
-      "description": "The historic 1732 fortification that served as the seat of the Peshwas of the Maratha Empire until 1818. Largely destroyed by an unexplained fire in 1828, the imposing walls, gateways (Dilli Darwaza), and foundations remain. Evening sound and light show. Entry: ₹25.",
+      "description": "The historic 1732 fortification that served as the seat of the Peshwas of the Maratha Empire until 1818. Largely destroyed by an unexplained fire in 1828, the imposing walls, gateways (Dilli Darwaza), and foundations remain. Evening sound and light show. Entry: \u20b925.",
       "location": "Shaniwar Peth, Old Pune"
     },
     {
@@ -57,7 +56,7 @@
     },
     {
       "name": "Osho International Meditation Resort",
-      "description": "A sprawling, lush ashram in Koregaon Park founded by the controversial mystic Rajneesh (Osho). Attracts thousands of international visitors for its meditation programs. The environment is serene with black marble paths and greenery. Entry is restricted (day passes available for ₹1000-2000).",
+      "description": "A sprawling, lush ashram in Koregaon Park founded by the controversial mystic Rajneesh (Osho). Attracts thousands of international visitors for its meditation programs. The environment is serene with black marble paths and greenery. Entry is restricted (day passes available for \u20b91000-2000).",
       "location": "Koregaon Park, Pune"
     },
     {
@@ -67,7 +66,7 @@
     },
     {
       "name": "Raja Dinkar Kelkar Museum",
-      "description": "A fascinating one-man collection by Dr. Dinkar Kelkar, housing over 20,000 artifacts from 18th and 19th-century India. Includes musical instruments, hookahs, writing instruments, and a replica of the Mastani Mahal. Entry: ₹100.",
+      "description": "A fascinating one-man collection by Dr. Dinkar Kelkar, housing over 20,000 artifacts from 18th and 19th-century India. Includes musical instruments, hookahs, writing instruments, and a replica of the Mastani Mahal. Entry: \u20b9100.",
       "location": "Shukrawar Peth, Pune"
     }
   ],
@@ -191,9 +190,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

@@ -1,0 +1,331 @@
+{
+  "id": "iceland-02",
+  "slug": "reykjavik-north",
+  "name": "Northern Lights (Iceland)",
+  "state": "Capital Region",
+  "country": "Iceland",
+  "category": "Nature",
+  "budget": "Luxury",
+  "rating": 4.9,
+  "reviewCount": 234000,
+  "coordinates": {
+    "lat": 65.0,
+    "lng": -19.0
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Iceland's winter is the best place on Earth for Northern Lights (Aurora Borealis) \u2014 visible 100+ nights/year. Golden Circle, black sand beaches (Reynisfjara), J\u00f6kuls\u00e1rl\u00f3n glacier lagoon.",
+  "history": "Northern Lights (Iceland) has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Sep\u2013Mar",
+  "idealDuration": "Sep\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Aurora Borealis",
+    "Northern Lights",
+    "Glacier",
+    "Iceland",
+    "Winter"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 8,
+  "luxuryScore": 5,
+  "budgetScore": 9,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Northern Lights (Iceland) has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 7428,
+      "flight": {
+        "priceMin": 33426,
+        "priceMax": 51996,
+        "duration": "9.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8913,
+        "priceMax": 20798,
+        "duration": "92h 51m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5942,
+        "priceMax": 13370,
+        "duration": "123h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 89136,
+        "priceMax": 133704,
+        "duration": "106h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 8179,
+      "flight": {
+        "priceMin": 36804,
+        "priceMax": 57251,
+        "duration": "10.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9814,
+        "priceMax": 22900,
+        "duration": "102h 14m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6543,
+        "priceMax": 14721,
+        "duration": "136h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 98145,
+        "priceMax": 147218,
+        "duration": "116h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 9009,
+      "flight": {
+        "priceMin": 40539,
+        "priceMax": 63060,
+        "duration": "11.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 10810,
+        "priceMax": 25224,
+        "duration": "112h 36m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 7206,
+        "priceMax": 16215,
+        "duration": "150h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 108104,
+        "priceMax": 162156,
+        "duration": "128h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 9120,
+      "flight": {
+        "priceMin": 41040,
+        "priceMax": 63841,
+        "duration": "11.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 10944,
+        "priceMax": 25536,
+        "duration": "114h 0m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 7296,
+        "priceMax": 16416,
+        "duration": "152h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 109442,
+        "priceMax": 164163,
+        "duration": "130h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 8520,
+      "flight": {
+        "priceMin": 38338,
+        "priceMax": 59637,
+        "duration": "10.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 10223,
+        "priceMax": 23854,
+        "duration": "106h 29m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6815,
+        "priceMax": 15335,
+        "duration": "141h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 102235,
+        "priceMax": 153353,
+        "duration": "121h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 8606,
+      "flight": {
+        "priceMin": 38726,
+        "priceMax": 60240,
+        "duration": "10.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 10326,
+        "priceMax": 24096,
+        "duration": "107h 34m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6884,
+        "priceMax": 15490,
+        "duration": "143h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 103269,
+        "priceMax": 154904,
+        "duration": "122h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 7772,
+      "flight": {
+        "priceMin": 34972,
+        "priceMax": 54401,
+        "duration": "9.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9326,
+        "priceMax": 21760,
+        "duration": "97h 8m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6217,
+        "priceMax": 13989,
+        "duration": "129h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 93260,
+        "priceMax": 139890,
+        "duration": "111h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 8280,
+      "flight": {
+        "priceMin": 37258,
+        "priceMax": 57957,
+        "duration": "10.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9935,
+        "priceMax": 23182,
+        "duration": "103h 29m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6623,
+        "priceMax": 14903,
+        "duration": "137h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 99354,
+        "priceMax": 149032,
+        "duration": "118h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

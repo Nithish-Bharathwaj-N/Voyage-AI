@@ -1,0 +1,406 @@
+{
+  "id": "kedarnath-01",
+  "slug": "kedarnath",
+  "name": "Kedarnath",
+  "state": "Uttarakhand",
+  "country": "India",
+  "category": "Pilgrimage",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 87000,
+  "coordinates": {
+    "lat": 30.7353,
+    "lng": 79.0669
+  },
+  "altitude": 3553,
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Kedarnath \u2014 perched at 3,553m amidst snow-capped peaks \u2014 is one of the 12 sacred Jyotirlingas of Lord Shiva and a Char Dham pilgrimage site. The ancient 8th-century temple, a dramatic 16 km trek through the Mandakini Valley, and the majestic Kedardome peak make this India's most powerful pilgrimage.",
+  "history": "The Kedarnath temple was built by Adi Shankaracharya in the 8th century on a site believed to be where Shiva's bull (Nandi) disappeared into the earth. It was nearly destroyed by the 2013 Uttarakhand floods (5,000+ casualties) but was miraculously saved by a large boulder that diverted the debris.",
+  "bestSeason": "May\u2013Jun & Sep\u2013Oct",
+  "idealDuration": "2\u20133 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Jolly Grant Airport, Dehradun (239 km from Gaurikund)",
+  "nearestRailwayStation": "Rishikesh (226 km) or Haridwar (221 km) \u2014 then road to Gaurikund",
+  "nearestBusStand": "Gaurikund Bus Stand (last road point \u2014 16 km trek from Kedarnath)",
+  "tags": [
+    "Shiva",
+    "Jyotirlinga",
+    "Char Dham",
+    "Pilgrimage",
+    "Trek",
+    "High Altitude",
+    "Himalayas"
+  ],
+  "familyFriendly": false,
+  "coupleFriendly": false,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 7,
+  "luxuryScore": 3,
+  "budgetScore": 9,
+  "topAttractions": [
+    {
+      "name": "Kedarnath Temple (3,553m)",
+      "description": "An awe-inspiring ancient stone temple \u2014 one of the 12 sacred Jyotirlingas. Massive stone structure with a Nandi bull at the entrance. The sight of the temple at dawn with snow peaks behind is profoundly moving. Aarti at 5 AM and 6 PM.",
+      "location": "Kedarnath, 16 km from Gaurikund"
+    },
+    {
+      "name": "Kedarnath Trek (16 km)",
+      "description": "The iconic 16 km trek from Gaurikund (1,982m) to Kedarnath (3,553m) through rhododendron forests, Mandakini river valley, and glacier moraines. Difficult but accessible. Horse, doli, and helicopter alternatives available.",
+      "location": "Gaurikund to Kedarnath"
+    },
+    {
+      "name": "Vasuki Tal (4,135m)",
+      "description": "A glacial lake 8 km beyond Kedarnath temple. One of the finest high-altitude treks in Uttarakhand \u2014 through wildflower meadows, with views of Chaukhamba peak. Permit required.",
+      "location": "8 km beyond Kedarnath temple"
+    },
+    {
+      "name": "Gandhi Sarovar (Chorabari Glacier Lake)",
+      "description": "A glacial lake just 3 km from Kedarnath temple \u2014 the source of the Mandakini River. Eerie, beautiful, and historically significant (Gandhi's ashes were immersed here in 1948).",
+      "location": "3 km from Kedarnath temple"
+    }
+  ],
+  "activities": [
+    "Kedarnath temple darshan (puja \u20b9300\u20131,000)",
+    "16 km pilgrimage trek",
+    "Helicopter to Kedarnath (\u20b93,500\u20137,000 one way)",
+    "Horse/ponies for trek (\u20b91,500\u20132,500)",
+    "Doli (palanquin) service",
+    "Vasuki Tal trek (8 km extra)"
+  ],
+  "localFood": [
+    "Langar (free food by religious trusts)",
+    "Simple dhal-rice at dhabas near temple",
+    "Sattu (roasted barley drink)",
+    "Rajma chawal",
+    "Maggi noodles (surprisingly available)",
+    "Hot chai at every step"
+  ],
+  "shopping": [
+    "Rudraksha beads",
+    "Shiva statues",
+    "Wool caps and gloves",
+    "Temple prasad (sweets)"
+  ],
+  "hotels": [
+    {
+      "name": "GMVN Tourist Rest House (Kedarnath)",
+      "tier": "Budget",
+      "pricePerNight": 2500,
+      "rating": 3.8
+    },
+    {
+      "name": "Base camp tents (Kedarnath)",
+      "tier": "Budget",
+      "pricePerNight": 1500,
+      "rating": 4.0
+    },
+    {
+      "name": "Gaurikund guesthouses",
+      "tier": "Budget",
+      "pricePerNight": 1000,
+      "rating": 3.5
+    }
+  ],
+  "travelTips": [
+    "Register for biometric at Haridwar/Rishikesh \u2014 mandatory for pilgrimage",
+    "Temple open: May (after Akshaya Tritiya) to Nov (closes on Kartik Purnima)",
+    "Acclimatize at Sonprayag/Gaurikund before starting trek",
+    "Carry warm clothes \u2014 temp drops to -5\u00b0C at night"
+  ],
+  "packingTips": [
+    "Heavy woolens and thermals",
+    "Sturdy trekking boots (16 km on rocky path)",
+    "Rain poncho (weather unpredictable)",
+    "Walking stick",
+    "First aid and medicines"
+  ],
+  "culture": "Kedarnath is the holiest of the Char Dhams for Shaivites. The Rawals (temple priests) are from Karnataka \u2014 a 1,200-year-old tradition established by Adi Shankaracharya.",
+  "festivals": [
+    "Kedarnath Opening Ceremony (May \u2014 Akshaya Tritiya)",
+    "Closing Ceremony (Nov \u2014 Bhai Dooj, with divine lamps)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 296,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 355,
+        "priceMax": 829,
+        "duration": "3h 42m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 237,
+        "priceMax": 600,
+        "duration": "4h 56m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3556,
+        "priceMax": 5335,
+        "duration": "4h 14m",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1438,
+      "flight": {
+        "priceMin": 6471,
+        "priceMax": 14364,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1725,
+        "priceMax": 4026,
+        "duration": "17h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1150,
+        "priceMax": 2588,
+        "duration": "23h 58m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17257,
+        "priceMax": 25885,
+        "duration": "20h 32m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1981,
+      "flight": {
+        "priceMin": 8914,
+        "priceMax": 13400,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2377,
+        "priceMax": 5546,
+        "duration": "24h 45m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1584,
+        "priceMax": 3565,
+        "duration": "33h 0m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23771,
+        "priceMax": 35657,
+        "duration": "28h 17m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1967,
+      "flight": {
+        "priceMin": 8850,
+        "priceMax": 14040,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2360,
+        "priceMax": 5506,
+        "duration": "24h 35m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1573,
+        "priceMax": 3540,
+        "duration": "32h 46m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23601,
+        "priceMax": 35401,
+        "duration": "28h 5m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1294,
+      "flight": {
+        "priceMin": 5823,
+        "priceMax": 13165,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1552,
+        "priceMax": 3623,
+        "duration": "16h 10m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1035,
+        "priceMax": 2329,
+        "duration": "21h 34m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15528,
+        "priceMax": 23292,
+        "duration": "18h 29m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1486,
+      "flight": {
+        "priceMin": 6685,
+        "priceMax": 13053,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1782,
+        "priceMax": 4159,
+        "duration": "18h 34m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1188,
+        "priceMax": 2674,
+        "duration": "24h 45m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17827,
+        "priceMax": 26741,
+        "duration": "21h 13m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1072,
+      "flight": {
+        "priceMin": 4824,
+        "priceMax": 10824,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1286,
+        "priceMax": 3001,
+        "duration": "13h 24m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 857,
+        "priceMax": 1929,
+        "duration": "17h 52m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12864,
+        "priceMax": 19297,
+        "duration": "15h 18m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1456,
+      "flight": {
+        "priceMin": 6552,
+        "priceMax": 13077,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1747,
+        "priceMax": 4077,
+        "duration": "18h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1164,
+        "priceMax": 2621,
+        "duration": "24h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17473,
+        "priceMax": 26210,
+        "duration": "20h 48m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

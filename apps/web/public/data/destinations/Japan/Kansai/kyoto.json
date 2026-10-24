@@ -1,0 +1,413 @@
+{
+  "id": "kyoto-01",
+  "slug": "kyoto",
+  "name": "Kyoto",
+  "state": "Kansai",
+  "country": "Japan",
+  "category": "Culture",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 1230000,
+  "coordinates": {
+    "lat": 35.0116,
+    "lng": 135.7681
+  },
+  "altitude": 44,
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Kyoto \u2014 Japan's ancient imperial capital for 1,100 years \u2014 is the soul of traditional Japan. Over 1,600 Buddhist temples, 400 Shinto shrines, 17 UNESCO World Heritage Sites, geishas in Gion, the golden Kinkakuji, Fushimi Inari's 10,000 torii gates, and spring cherry blossoms make Kyoto the finest cultural destination in Asia.",
+  "history": "Kyoto was Japan's capital from 794 until 1869 when the Emperor moved to Tokyo. Its incredible cultural heritage was preserved because the US Secretary of War Henry Stimson removed Kyoto from the WWII atomic bomb target list \u2014 sparing millennia of human civilization.",
+  "bestSeason": "Mar\u2013May & Oct\u2013Nov",
+  "idealDuration": "4\u20136 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Kansai International Airport (KIX) \u2014 80 km (75 min by Haruka Express train, \u00a53,430)",
+  "nearestRailwayStation": "Kyoto Station (JR, Shinkansen from Tokyo: 2 hrs 15 min, \u00a513,870)",
+  "nearestBusStand": "Kyoto Station Bus Terminal (extensive city bus network \u2014 \u00a5230/ride, day pass \u00a5700)",
+  "tags": [
+    "Temples",
+    "Geisha",
+    "Cherry Blossom",
+    "UNESCO",
+    "Zen",
+    "Bamboo Grove",
+    "Torii Gates",
+    "Ancient Capital"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 4,
+  "luxuryScore": 8,
+  "budgetScore": 4,
+  "topAttractions": [
+    {
+      "name": "Fushimi Inari Taisha",
+      "description": "10,000 vermilion torii gates winding up Mount Inari. The most photographed shrine in Japan. Free entry. Go at 5 AM to avoid crowds and experience the tunnel of gates in pure silence. The 4-hour full mountain hike is magical.",
+      "location": "Southern Kyoto"
+    },
+    {
+      "name": "Arashiyama Bamboo Grove",
+      "description": "A path through towering stalks of bamboo \u2014 one of Japan's most distinctive landscapes. Visit 7 AM to avoid tourists. Nearby Tenryuji Temple (UNESCO), Togetsukyo Bridge, and monkey mountain.",
+      "location": "Arashiyama district"
+    },
+    {
+      "name": "Kinkakuji (Golden Pavilion)",
+      "description": "A Zen Buddhist temple covered in gold leaf, reflected in a tranquil pond \u2014 one of Japan's most iconic images. Entry \u00a5500. Go early morning for best light and fewer crowds.",
+      "location": "Northwest Kyoto"
+    },
+    {
+      "name": "Gion \u2014 Geisha District",
+      "description": "Kyoto's atmospheric geisha district. Hanamikoji Street (6 PM\u20138 PM) offers the best chance of spotting maiko (apprentice geisha). Traditional wooden machiya townhouses, tea houses, and lantern-lit lanes.",
+      "location": "Central Kyoto"
+    },
+    {
+      "name": "Philosopher's Path (Tetsugaku-no-Michi)",
+      "description": "A 2 km stone path along a canal lined with hundreds of cherry trees \u2014 the finest sakura viewing in Kyoto during late March/April. Connects Nanzenji to Ginkakuji temple. Philosopher Nishida Kitaro walked it daily.",
+      "location": "Eastern Kyoto (Higashiyama)"
+    }
+  ],
+  "activities": [
+    "Geisha district walk at dusk",
+    "Tea ceremony (\u20b93,000)",
+    "Zen meditation at Ryoanji (world's most famous rock garden)",
+    "Kodo drumming workshop (\u20b94,000)",
+    "Kimono rental (\u20b92,000 for 4 hrs)",
+    "Night Nishiki Market food walk",
+    "Day trip to Nara (deer park \u2014 45 min, \u00a5720)"
+  ],
+  "localFood": [
+    "Kaiseki ryori (traditional multi-course Japanese meal \u2014 \u20b98,000\u201340,000)",
+    "Yudofu (tofu hot pot \u2014 Kyoto specialty)",
+    "Tofu cuisine (dozens of varieties \u2014 Kyoto is tofu capital)",
+    "Matcha (green tea) sweets from Gion Tsujiri",
+    "Kyoto-style ramen (lighter broth)",
+    "Yatsuhashi (cinnamon rice wafer sweet \u2014 the quintessential Kyoto souvenir)"
+  ],
+  "shopping": [
+    "Nishiki Market (Kyoto's kitchen \u2014 400m covered lane of food stalls)",
+    "Gion ceramics and lacquerware",
+    "Matcha products (hundreds of varieties)",
+    "Kyoto textile (nishiki-ori) silk items",
+    "Traditional craft shops on Sannen-zaka street"
+  ],
+  "hotels": [
+    {
+      "name": "Tawaraya Ryokan (Japan's finest traditional inn)",
+      "tier": "Luxury",
+      "pricePerNight": 80000,
+      "rating": 5.0
+    },
+    {
+      "name": "Hotel The Mitsui Kyoto",
+      "tier": "Luxury",
+      "pricePerNight": 35000,
+      "rating": 4.8
+    },
+    {
+      "name": "Piece Hostel Sanjo",
+      "tier": "Budget",
+      "pricePerNight": 2500,
+      "rating": 4.4
+    }
+  ],
+  "travelTips": [
+    "Cherry blossom (late March\u2013early April) is the most crowded period \u2014 book 1 year ahead",
+    "IC Card (Suica/Icoca \u2014 \u20b91,000 deposit) for seamless transport",
+    "Most temples close by 5 PM \u2014 plan early starts"
+  ],
+  "packingTips": [
+    "Comfortable walking shoes (you walk 20+ km/day)",
+    "Layers (weather varies by season)",
+    "Cash (many small shops are cash-only in Japan)"
+  ],
+  "culture": "Kyoto embodies the Japanese concept of mono no aware \u2014 the bittersweet appreciation of transience (symbolized by cherry blossoms). Zen Buddhism, Shintoism, the tea ceremony, geisha culture, and the traditions of craftsmanship (shokunin) are all alive here.",
+  "festivals": [
+    "Gion Matsuri (Jul \u2014 largest Japanese festival)",
+    "Hanatoro (Mar & Dec \u2014 lantern illumination of temples)",
+    "Aoi Matsuri (May \u2014 ancient imperial procession)",
+    "Cherry blossom season (late Mar\u2013Apr)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 5501,
+      "flight": {
+        "priceMin": 24754,
+        "priceMax": 31430,
+        "duration": "6.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6601,
+        "priceMax": 15403,
+        "duration": "68h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4400,
+        "priceMax": 9901,
+        "duration": "91h 41m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 66012,
+        "priceMax": 99019,
+        "duration": "78h 35m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 6371,
+      "flight": {
+        "priceMin": 28671,
+        "priceMax": 34516,
+        "duration": "8.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7645,
+        "priceMax": 17839,
+        "duration": "79h 38m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5097,
+        "priceMax": 11468,
+        "duration": "106h 11m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 76457,
+        "priceMax": 114685,
+        "duration": "91h 1m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 6300,
+      "flight": {
+        "priceMin": 28348,
+        "priceMax": 33538,
+        "duration": "7.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7559,
+        "priceMax": 17639,
+        "duration": "78h 44m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5039,
+        "priceMax": 11339,
+        "duration": "104h 59m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 75596,
+        "priceMax": 113395,
+        "duration": "89h 59m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 6052,
+      "flight": {
+        "priceMin": 27233,
+        "priceMax": 33120,
+        "duration": "7.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7262,
+        "priceMax": 16945,
+        "duration": "75h 38m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4841,
+        "priceMax": 10893,
+        "duration": "100h 51m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 72621,
+        "priceMax": 108932,
+        "duration": "86h 27m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 4774,
+      "flight": {
+        "priceMin": 21484,
+        "priceMax": 26370,
+        "duration": "6.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5729,
+        "priceMax": 13368,
+        "duration": "59h 40m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3819,
+        "priceMax": 8593,
+        "duration": "79h 34m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 57291,
+        "priceMax": 85937,
+        "duration": "68h 12m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 5956,
+      "flight": {
+        "priceMin": 26802,
+        "priceMax": 32835,
+        "duration": "7.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7147,
+        "priceMax": 16677,
+        "duration": "74h 27m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4764,
+        "priceMax": 10721,
+        "duration": "99h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 71474,
+        "priceMax": 107211,
+        "duration": "85h 5m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 6188,
+      "flight": {
+        "priceMin": 27844,
+        "priceMax": 31029,
+        "duration": "7.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7425,
+        "priceMax": 17325,
+        "duration": "77h 20m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4950,
+        "priceMax": 11137,
+        "duration": "103h 7m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 74251,
+        "priceMax": 111376,
+        "duration": "88h 23m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 6313,
+      "flight": {
+        "priceMin": 28409,
+        "priceMax": 31219,
+        "duration": "7.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7575,
+        "priceMax": 17677,
+        "duration": "78h 54m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5050,
+        "priceMax": 11363,
+        "duration": "105h 13m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 75759,
+        "priceMax": 113638,
+        "duration": "90h 11m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

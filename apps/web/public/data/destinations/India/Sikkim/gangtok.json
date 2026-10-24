@@ -13,18 +13,17 @@
     "lng": 88.6065
   },
   "altitude": 1437,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Kangch-Goechala.jpg/1280px-Kangch-Goechala.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Kangch-Goechala.jpg/1280px-Kangch-Goechala.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
   ],
-  "description": "Gangtok is the capital of Sikkim — a compact, vibrant city at 1,437 m in the eastern Himalayas. Clean, well-organized, and surrounded by rhododendron-draped hills, it offers stunning views of Kanchenjunga (8,586 m — world's third highest peak) on clear mornings. Gangtok is the gateway to high-altitude lakes like Tsomgo Lake and the Nathu La Pass (Indo-China border), to Rumtek Monastery, and to the North Sikkim circuit. The city has a distinctive Nepali-Tibetan-Lepcha cultural blend.",
+  "description": "Gangtok is the capital of Sikkim \u2014 a compact, vibrant city at 1,437 m in the eastern Himalayas. Clean, well-organized, and surrounded by rhododendron-draped hills, it offers stunning views of Kanchenjunga (8,586 m \u2014 world's third highest peak) on clear mornings. Gangtok is the gateway to high-altitude lakes like Tsomgo Lake and the Nathu La Pass (Indo-China border), to Rumtek Monastery, and to the North Sikkim circuit. The city has a distinctive Nepali-Tibetan-Lepcha cultural blend.",
   "history": "Sikkim was an independent Buddhist kingdom until 1975 when it became India's 22nd state through a referendum. Gangtok became prominent as the capital in the 19th century under the Chogyal (king). The Enchey Monastery (1909) and the Namgyal Institute of Tibetology (1958) represent the Buddhist scholarly tradition of the former kingdom.",
   "bestSeason": "October to December (clearest Kanchenjunga views). March to May (rhododendrons bloom). Monsoon (June-September) is wet.",
   "idealDuration": "3-4 days",
-  "temperature": "5°C (winter) to 22°C (summer)",
+  "temperature": "5\u00b0C (winter) to 22\u00b0C (summer)",
   "nearestAirport": "Pakyong Airport (PYG) 31km (opened 2018, flights from Kolkata/Delhi)",
-  "nearestRailwayStation": "New Jalpaiguri (NJP) 148km — well connected to Kolkata and Delhi",
+  "nearestRailwayStation": "New Jalpaiguri (NJP) 148km \u2014 well connected to Kolkata and Delhi",
   "nearestBusStand": "Sikkim Nationalised Transport Bus Stand, Gangtok",
   "tags": [
     "Kanchenjunga",
@@ -44,12 +43,12 @@
   "topAttractions": [
     {
       "name": "Tsomgo Lake (Changu Lake)",
-      "description": "A glacial lake at 3753m, 40km from Gangtok on the Nathu La highway. The oval-shaped lake (1km long) is covered in snow from December-May and surrounded by steep mountains. Yak rides on the lakeshore (₹300). Permits required (obtained through tour operators, ₹200 each). Best: Oct-Nov and April-May.",
+      "description": "A glacial lake at 3753m, 40km from Gangtok on the Nathu La highway. The oval-shaped lake (1km long) is covered in snow from December-May and surrounded by steep mountains. Yak rides on the lakeshore (\u20b9300). Permits required (obtained through tour operators, \u20b9200 each). Best: Oct-Nov and April-May.",
       "location": "40km from Gangtok on NH10"
     },
     {
       "name": "Nathu La Pass (4310m)",
-      "description": "A high-mountain pass on the ancient Silk Road, now India's border with China. Open to Indian tourists (not foreigners) with a permit (₹200, weekdays only except Mon-Tue). The border is manned by Indian and PLA soldiers. Altitude sickness common — acclimatize in Gangtok for 2 days first.",
+      "description": "A high-mountain pass on the ancient Silk Road, now India's border with China. Open to Indian tourists (not foreigners) with a permit (\u20b9200, weekdays only except Mon-Tue). The border is manned by Indian and PLA soldiers. Altitude sickness common \u2014 acclimatize in Gangtok for 2 days first.",
       "location": "56km from Gangtok"
     },
     {
@@ -59,67 +58,67 @@
     },
     {
       "name": "MG Marg (Mahatma Gandhi Marg)",
-      "description": "The pedestrianized main street of Gangtok — clean, car-free, lined with shops, restaurants, and cafes. The best place for evening strolls, people-watching, and Sikkimese street food.",
+      "description": "The pedestrianized main street of Gangtok \u2014 clean, car-free, lined with shops, restaurants, and cafes. The best place for evening strolls, people-watching, and Sikkimese street food.",
       "location": "Central Gangtok"
     },
     {
       "name": "Namgyal Institute of Tibetology",
-      "description": "An internationally renowned research center (1958) for Tibetan studies and Buddhism. Houses over 200 thangkas, rare manuscripts, and ritual objects. A beautiful building in traditional Sikkimese architecture. Entry: ₹10. Open Mon-Sat 10AM-4PM.",
+      "description": "An internationally renowned research center (1958) for Tibetan studies and Buddhism. Houses over 200 thangkas, rare manuscripts, and ritual objects. A beautiful building in traditional Sikkimese architecture. Entry: \u20b910. Open Mon-Sat 10AM-4PM.",
       "location": "Deorali, 3km from city center"
     }
   ],
   "activities": [
-    "Tsomgo Lake + Nathu La day trip (₹3500-5000 shared jeep with permit)",
-    "Rumtek Monastery visit (₹300 shared taxi)",
-    "Paragliding from Gangtok (₹3000, Oct-Nov)",
+    "Tsomgo Lake + Nathu La day trip (\u20b93500-5000 shared jeep with permit)",
+    "Rumtek Monastery visit (\u20b9300 shared taxi)",
+    "Paragliding from Gangtok (\u20b93000, Oct-Nov)",
     "Trekking: Goecha La base camp (9 days, Yuksom start)",
-    "White-water rafting on Teesta River (₹600-1500, Mar-May)",
-    "Flower Festival (April/May — see rhododendrons at Temi Tea Garden)",
-    "Cabling car to Tashi Viewpoint (₹55 return)",
-    "North Sikkim circuit (Yumthang, Zero Point — 3 day permit trip)"
+    "White-water rafting on Teesta River (\u20b9600-1500, Mar-May)",
+    "Flower Festival (April/May \u2014 see rhododendrons at Temi Tea Garden)",
+    "Cabling car to Tashi Viewpoint (\u20b955 return)",
+    "North Sikkim circuit (Yumthang, Zero Point \u2014 3 day permit trip)"
   ],
   "localFood": [
-    "Momos (steamed/fried dumplings — the Sikkimese version uses different spices)",
+    "Momos (steamed/fried dumplings \u2014 the Sikkimese version uses different spices)",
     "Thukpa (hearty noodle soup essential in the cold)",
-    "Chhurpi (dried yak cheese — hard and chewy, a local snack)",
+    "Chhurpi (dried yak cheese \u2014 hard and chewy, a local snack)",
     "Gundruk (fermented leafy greens soup, unique to Sikkim and Nepal)",
     "Tongba (warm fermented millet beer served in bamboo mug)",
     "Sha Phaley (Tibetan fried bread stuffed with meat)",
-    "Sikkimese Thali (at Nimtho Restaurant — multiple local dishes)"
+    "Sikkimese Thali (at Nimtho Restaurant \u2014 multiple local dishes)"
   ],
   "shopping": [
-    "Tibetan handicrafts at Lal Bazaar (thangkas, prayer wheels ₹200-5000)",
-    "Sikkimese cardamom (large black cardamom, ₹300-500/100g — among world's finest)",
-    "Organic Sikkim tea from Temi Tea Estate (₹200-800)",
+    "Tibetan handicrafts at Lal Bazaar (thangkas, prayer wheels \u20b9200-5000)",
+    "Sikkimese cardamom (large black cardamom, \u20b9300-500/100g \u2014 among world's finest)",
+    "Organic Sikkim tea from Temi Tea Estate (\u20b9200-800)",
     "Traditional Thanka paintings from local artists",
     "Churpi and dried foods from local markets",
-    "Handwoven Sikkimese carpets (₹3000-15000)"
+    "Handwoven Sikkimese carpets (\u20b93000-15000)"
   ],
-  "culture": "Sikkimese culture is a unique blend of Nepali (dominant), Tibetan (Buddhist heritage), and Lepcha (indigenous) traditions. The Losar and Saga Dawa festivals at Rumtek Monastery are spectacular. Sikkim is India's only fully organic state (since 2016) — a point of immense local pride.",
+  "culture": "Sikkimese culture is a unique blend of Nepali (dominant), Tibetan (Buddhist heritage), and Lepcha (indigenous) traditions. The Losar and Saga Dawa festivals at Rumtek Monastery are spectacular. Sikkim is India's only fully organic state (since 2016) \u2014 a point of immense local pride.",
   "festivals": [
-    "Losar (Tibetan New Year, Feb/March — Rumtek Monastery celebrations)",
-    "Saga Dawa (May/June — Buddha Purnima, most sacred Buddhist festival, procession from Enchey Monastery)",
-    "Sikkim Flower Festival (April/May — rhododendron season)",
-    "Tihar (October/November — Nepali Diwali)"
+    "Losar (Tibetan New Year, Feb/March \u2014 Rumtek Monastery celebrations)",
+    "Saga Dawa (May/June \u2014 Buddha Purnima, most sacred Buddhist festival, procession from Enchey Monastery)",
+    "Sikkim Flower Festival (April/May \u2014 rhododendron season)",
+    "Tihar (October/November \u2014 Nepali Diwali)"
   ],
   "hotels": [
-    "Elgin Nor-Khill (Heritage, ₹8000-15000, former royal guest house)",
-    "Mayfair Spa Resort (5-star, ₹10000-22000)",
-    "Norbughang Park Hotel (3-star, ₹3000-6000)",
-    "Hotel Sonam Delek (Mid-range, ₹2000-4000)",
-    "Zostel Gangtok (Hostel, ₹400-700)"
+    "Elgin Nor-Khill (Heritage, \u20b98000-15000, former royal guest house)",
+    "Mayfair Spa Resort (5-star, \u20b910000-22000)",
+    "Norbughang Park Hotel (3-star, \u20b93000-6000)",
+    "Hotel Sonam Delek (Mid-range, \u20b92000-4000)",
+    "Zostel Gangtok (Hostel, \u20b9400-700)"
   ],
   "restaurants": [
-    "Nimtho Restaurant (Best Sikkimese-Nepali cuisine, ₹300-700, MG Marg)",
-    "The Dragon Restaurant (Tibetan-Chinese, ₹200-500)",
-    "Baker's Café (Breakfast, coffee, ₹200-500, MG Marg)",
-    "7 Sisters Restaurant (North-East Indian, ₹300-600)"
+    "Nimtho Restaurant (Best Sikkimese-Nepali cuisine, \u20b9300-700, MG Marg)",
+    "The Dragon Restaurant (Tibetan-Chinese, \u20b9200-500)",
+    "Baker's Caf\u00e9 (Breakfast, coffee, \u20b9200-500, MG Marg)",
+    "7 Sisters Restaurant (North-East Indian, \u20b9300-600)"
   ],
   "travelTips": [
-    "Book Nathu La and Tsomgo permits through registered tour operator — 24-48 hrs in advance.",
+    "Book Nathu La and Tsomgo permits through registered tour operator \u2014 24-48 hrs in advance.",
     "Foreigners (non-Indian nationals) require Protected Area Permit for most of Sikkim.",
-    "Nathu La is at 4310m — spend 2 nights in Gangtok before attempting it.",
-    "Gangtok is clean — littering is fined heavily.",
+    "Nathu La is at 4310m \u2014 spend 2 nights in Gangtok before attempting it.",
+    "Gangtok is clean \u2014 littering is fined heavily.",
     "Alcohol is available but regulated; many local shops stock Sikkim's own Dansberg beer."
   ],
   "packingTips": [
@@ -129,8 +128,8 @@
     "Warm gloves and hat",
     "Rain poncho"
   ],
-  "weather": "Spring (Mar-May): 10-22°C, rhododendrons bloom, some rain. Monsoon (Jun-Sep): 15-22°C, very heavy rain. Autumn (Oct-Nov): 10-20°C, best clarity for Kanchenjunga. Winter (Dec-Feb): 5-15°C, cool, some frost.",
-  "transport": "By Air: Pakyong Airport (31km, flights from Kolkata 45 min). By Rail: New Jalpaiguri (148km, shared jeep 4.5 hrs from NJP to Gangtok ₹200-300). By Bus: SNT buses from Siliguri (3.5 hrs, ₹120). Within Gangtok: Walk on MG Marg, shared autos (₹10-30 fixed routes), taxis (₹100-300 for most attractions).",
+  "weather": "Spring (Mar-May): 10-22\u00b0C, rhododendrons bloom, some rain. Monsoon (Jun-Sep): 15-22\u00b0C, very heavy rain. Autumn (Oct-Nov): 10-20\u00b0C, best clarity for Kanchenjunga. Winter (Dec-Feb): 5-15\u00b0C, cool, some frost.",
+  "transport": "By Air: Pakyong Airport (31km, flights from Kolkata 45 min). By Rail: New Jalpaiguri (148km, shared jeep 4.5 hrs from NJP to Gangtok \u20b9200-300). By Bus: SNT buses from Siliguri (3.5 hrs, \u20b9120). Within Gangtok: Walk on MG Marg, shared autos (\u20b910-30 fixed routes), taxis (\u20b9100-300 for most attractions).",
   "itineraries": [
     {
       "type": "3 Day",

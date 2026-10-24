@@ -1,0 +1,334 @@
+{
+  "id": "zanzibar-01",
+  "slug": "zanzibar",
+  "name": "Zanzibar",
+  "state": "Zanzibar",
+  "country": "Tanzania",
+  "category": "Beach",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 345000,
+  "coordinates": {
+    "lat": -6.1659,
+    "lng": 39.2026
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Zanzibar \u2014 the 'Spice Island' \u2014 Stone Town (UNESCO, Freddie Mercury's birthplace), pristine beaches (Nungwi, Paje), swimming with sea turtles, and remarkable Indian Ocean snorkeling.",
+  "history": "Zanzibar has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Jun\u2013Oct & Dec\u2013Feb",
+  "idealDuration": "Jun\u2013Oct & Dec\u2013Feb",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Spice Island",
+    "Freddie Mercury",
+    "UNESCO",
+    "Africa Beach",
+    "Snorkeling"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 5,
+  "luxuryScore": 8,
+  "budgetScore": 4,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Zanzibar has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 5614,
+      "flight": {
+        "priceMin": 25261,
+        "priceMax": 39296,
+        "duration": "7.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6736,
+        "priceMax": 15718,
+        "duration": "70h 10m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4491,
+        "priceMax": 10104,
+        "duration": "93h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 67365,
+        "priceMax": 101047,
+        "duration": "80h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 4635,
+      "flight": {
+        "priceMin": 20856,
+        "priceMax": 32444,
+        "duration": "5.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5561,
+        "priceMax": 12977,
+        "duration": "57h 56m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3707,
+        "priceMax": 8342,
+        "duration": "77h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 55618,
+        "priceMax": 83427,
+        "duration": "66h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 4745,
+      "flight": {
+        "priceMin": 21351,
+        "priceMax": 33214,
+        "duration": "5.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5693,
+        "priceMax": 13285,
+        "duration": "59h 18m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3795,
+        "priceMax": 8540,
+        "duration": "79h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 56938,
+        "priceMax": 85407,
+        "duration": "67h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 5016,
+      "flight": {
+        "priceMin": 22569,
+        "priceMax": 35108,
+        "duration": "6.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6018,
+        "priceMax": 14043,
+        "duration": "62h 41m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4012,
+        "priceMax": 9027,
+        "duration": "83h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 60186,
+        "priceMax": 90279,
+        "duration": "71h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 6228,
+      "flight": {
+        "priceMin": 28023,
+        "priceMax": 43592,
+        "duration": "7.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7473,
+        "priceMax": 17437,
+        "duration": "77h 50m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4982,
+        "priceMax": 11209,
+        "duration": "103h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 74730,
+        "priceMax": 112095,
+        "duration": "88h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 5047,
+      "flight": {
+        "priceMin": 22711,
+        "priceMax": 35329,
+        "duration": "6.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6056,
+        "priceMax": 14131,
+        "duration": "63h 5m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4037,
+        "priceMax": 9084,
+        "duration": "84h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 60564,
+        "priceMax": 90846,
+        "duration": "72h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 4867,
+      "flight": {
+        "priceMin": 21899,
+        "priceMax": 34065,
+        "duration": "6.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5839,
+        "priceMax": 13626,
+        "duration": "60h 49m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3893,
+        "priceMax": 8759,
+        "duration": "81h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 58398,
+        "priceMax": 87597,
+        "duration": "69h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 4687,
+      "flight": {
+        "priceMin": 21091,
+        "priceMax": 32809,
+        "duration": "5.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5624,
+        "priceMax": 13123,
+        "duration": "58h 35m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3749,
+        "priceMax": 8436,
+        "duration": "78h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 56244,
+        "priceMax": 84367,
+        "duration": "66h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

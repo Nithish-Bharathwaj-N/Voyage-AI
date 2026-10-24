@@ -13,16 +13,15 @@
     "lng": 79.418
   },
   "altitude": 15,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gingee_Fort_Hill_view_from_road.jpg/1280px-Gingee_Fort_Hill_view_from_road.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Gingee_Fort_Hill_view_from_road.jpg/1280px-Gingee_Fort_Hill_view_from_road.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
   "description": "Known as the 'Troy of the East', an impregnable fort complex.",
   "history": "Built by Cholas, modified by Nayaks, Marathas, Mughals, and French.",
   "bestSeason": "October to March",
   "idealDuration": "1-2 Days",
-  "temperature": "24-34°C",
+  "temperature": "24-34\u00b0C",
   "rainfall": "Moderate",
   "climate": "Tropical savanna",
   "nearestAirport": "Chennai Airport",

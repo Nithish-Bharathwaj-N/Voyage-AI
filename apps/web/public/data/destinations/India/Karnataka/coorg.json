@@ -1,223 +1,413 @@
 {
   "id": "coorg-01",
   "slug": "coorg",
-  "name": "Coorg",
+  "name": "Coorg (Kodagu)",
   "state": "Karnataka",
   "country": "India",
   "category": "Nature",
   "budget": "Mid-range",
-  "rating": 4.7,
-  "reviewCount": 44000,
+  "rating": 4.6,
+  "reviewCount": 74000,
   "coordinates": {
     "lat": 12.3375,
     "lng": 75.8069
   },
-  "altitude": 1200,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tadiandamol_Valley%2C_Western_Ghats.jpg/1280px-Tadiandamol_Valley%2C_Western_Ghats.jpg",
+  "altitude": 1525,
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Tadiandamol_Valley%2C_Western_Ghats.jpg/3840px-Tadiandamol_Valley%2C_Western_Ghats.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Coorg (officially Kodagu) is often called \"Scotland of India\" — a lush, misty district in the Western Ghats of Karnataka, carpeted with the world's finest coffee and pepper plantations, interspersed with orange groves, waterfalls, and some of India's most biodiverse forests. The indigenous Kodava people — known as a warrior community with a distinct culture, cuisine, and language — make this one of India's most culturally unique destinations. Madikeri is the district headquarters and the most convenient base.",
-  "history": "Coorg was an independent princely state under the Kodagu Rajas until it was annexed by the British in 1834 following a brief campaign against Raja Chikka Vira Rajendra. The British developed the coffee industry (introduced in the 1830s). Coffee from Coorg still accounts for a significant portion of India's coffee exports. The Kodavas are the only people in India with an indigenous right to bear arms without a license.",
-  "bestSeason": "October to March. Coffee blossom season (February-March — the aroma of blossom fills the valleys). Avoid June-September monsoon (extremely heavy, 2500mm+).",
-  "idealDuration": "3-4 days",
-  "temperature": "10°C (winter nights) to 30°C (summer)",
-  "nearestAirport": "Mangalore Airport (IXE) 136km; Mysore Airport (MYQ) 117km; Bengaluru (BLR) 248km",
-  "nearestRailwayStation": "Mysore Railway Station (117km); Hassan (80km)",
-  "nearestBusStand": "Madikeri KSRTC Bus Stand",
+  "description": "Coorg \u2014 Scotland of India \u2014 is a hill district in the Western Ghats at 1,525m, covered in coffee and cardamom plantations, misty peaks, cascading waterfalls, and elephant corridors. The warrior Kodava culture, plantation homestays, and activities from trekking to rafting make it Karnataka's premier nature retreat.",
+  "history": "Coorg was an independent princely state known for its martial Kodava (Coorg) community. The British captured it in 1834. The Kodavas are famous as India's finest soldiers \u2014 they have the highest ratio of military officers per capita of any community in India.",
+  "bestSeason": "Oct\u2013May",
+  "idealDuration": "3\u20134 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Mangalore Airport (IXE) \u2014 160 km (4 hrs) or Bangalore (268 km, 5 hrs)",
+  "nearestRailwayStation": "Mysore (120 km) or Mangalore (160 km)",
+  "nearestBusStand": "Madikeri Bus Stand (KSRTC \u2014 Bangalore 6 hrs, Mysore 3 hrs, Mangalore 4 hrs)",
   "tags": [
-    "Coffee",
+    "Coffee Plantation",
     "Western Ghats",
-    "Trekking",
+    "Waterfall",
+    "Tribal",
     "Wildlife",
-    "Waterfalls",
-    "Spice Plantations"
+    "Camping",
+    "Rafting"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
   "adventureScore": 7,
-  "luxuryScore": 6,
+  "luxuryScore": 7,
   "budgetScore": 6,
   "topAttractions": [
     {
       "name": "Abbey Falls",
-      "description": "A beautiful 70-foot waterfall 8km from Madikeri, through coffee and spice plantations. A short 1km walk from the road. Best in and just after monsoon (Sep-Nov). Entry: ₹10.",
-      "location": "8km from Madikeri"
+      "description": "A stunning 70-ft waterfall on the Kaveri tributary, accessible through a coffee plantation walk (1 km). Best after monsoon. Entry \u20b925.",
+      "location": "10 km from Madikeri"
     },
     {
-      "name": "Namdroling Monastery (Golden Temple, Bylakuppe)",
-      "description": "The largest Tibetan settlement outside Tibet, with the magnificent Namdroling Nyingmapa Monastery — three golden temples with 18-foot gold statues of Buddha, Guru Rinpoche, and Amitayus. The golden interiors are breathtaking. Entry: Free. 64km from Madikeri.",
-      "location": "Bylakuppe, 64km from Madikeri"
+      "name": "Talakaveri \u2014 Source of Kaveri River",
+      "description": "The sacred birthplace of the Kaveri River at 1,276m. A holy spring (no one knows its exact source \u2014 it appears as a bubbling spring). Brahmagiri Peak trek (5 km) above offers views of Kerala plains. Entry free.",
+      "location": "48 km from Madikeri"
     },
     {
-      "name": "Raja's Seat",
-      "description": "A beautifully maintained garden on the edge of Madikeri hill, traditionally where the Kodagu rajas would sit and watch the sunset over the valley. Small musical fountain, flowering gardens, and one of the best sunset vantage points in Coorg. Entry: ₹15. Open 5:30AM-7:30PM.",
-      "location": "Madikeri town center"
-    },
-    {
-      "name": "Talakaveri (Source of River Cauvery)",
-      "description": "The sacred source of the Cauvery River, one of South India's holiest rivers, at 1276m. A small tank (kunda) marks the mythological source. Bhagamandala (7km below, Triveni Sangam) is where three rivers meet. During Cauvery Sankramana (October 17 — Virgo Sankranti), water bubbles from the spring.",
-      "location": "48km from Madikeri, Brahmagiri Hills"
+      "name": "Nagarhole National Park",
+      "description": "One of India's finest tiger and elephant habitats \u2014 part of the Nilgiri Biosphere Reserve. Jeep safari (\u20b93,000/4WD), boat safari at Kabini Lake (\u20b9800/person), Jungle Lodge by Kabini River. Elephant gathering at Kabini in summer is spectacular.",
+      "location": "94 km from Madikeri"
     },
     {
       "name": "Dubare Elephant Camp",
-      "description": "A forest department elephant training camp on the banks of the Kaveri River where you can interact with, feed, and bathe the elephants (8-10 AM). Very popular — book in advance through Karnataka Forest Department. Entry: ₹100 + elephant interaction ₹200-400. 34km from Madikeri.",
-      "location": "34km from Madikeri, Kushalnagar"
+      "description": "An elephant training camp where you can assist bathing, feeding, and walking elephants with the mahouts in the Cauvery River. Entry + elephant interaction \u20b9500\u20131,500.",
+      "location": "34 km from Madikeri, near Kushalnagar"
     },
     {
-      "name": "Iruppu Falls (Lakshmana Tirtha Falls)",
-      "description": "A dramatic 60-foot waterfall on the Lakshmana Tirtha River (a Cauvery tributary) inside Brahmagiri Wildlife Sanctuary, considered sacred by Hindus. 52km from Madikeri. Best in and after monsoon. Entry: ₹50.",
-      "location": "52km from Madikeri, Gonikoppal route"
+      "name": "Raja's Seat & Madikeri Fort",
+      "description": "Raja's Seat \u2014 a royal garden with a misty sunset viewpoint. Madikeri Fort (1681, rebuilt by Hyder Ali) has a small museum and churches. Both in Madikeri town centre.",
+      "location": "Madikeri centre"
     }
   ],
   "activities": [
-    "Coffee plantation tour with tasting (Coorg Wilderness Resort, ₹300-500)",
-    "Camping in coffee estates (multiple operators, ₹2000-4000 with bonfires)",
-    "Trekking: Brahmagiri Peak (10km, 1608m, excellent views)",
-    "Dubare Elephant Camp morning session (₹200-400)",
-    "Iruppu Falls trip and Nagarhole National Park (tiger reserve, ₹1500-3000)",
-    "River rafting on Barapole River (₹800-1200)",
-    "Coorg to Brahmagiri wildlife trekking (permit required)",
-    "Mountain biking on plantation roads (₹400-700/day rental)"
+    "River rafting on Barapole (\u20b9700\u20131,500)",
+    "Trekking to Brahmagiri Peak (5 km)",
+    "Elephant interaction at Dubare (\u20b9500)",
+    "Jeep safari Nagarhole (\u20b93,000)",
+    "Coffee plantation walk and tasting",
+    "Zipline adventure (\u20b9500)",
+    "Firefly watching (Jun\u2013Jul monsoon)"
   ],
   "localFood": [
-    "Pandi Curry (Coorg pork curry marinated in Kachampuli vinegar — the most famous Kodava dish, made only here)",
-    "Kadambuttu (round steamed rice dumplings — goes with pandi curry)",
-    "Nool Puttu (rice noodle dumplings)",
-    "Bamboo Shoot Curry (unique ingredient sourced from forests)",
-    "Akki Rotti (rice flatbread, a staple)",
-    "Coorgi Pulao (unique rice preparation)",
-    "Otti (rice-coconut pancake)"
+    "Pandi Curry (Coorg pork curry with kachampuli vinegar)",
+    "Akki Roti (rice flatbread)",
+    "Kadambuttu (rice dumplings)",
+    "Bamboo shoot curry",
+    "Coorg honey cake",
+    "Coorg coffee (homegrown \u2014 best you'll ever taste)",
+    "Sannas (steamed rice cakes)"
   ],
   "shopping": [
-    "Coorg coffee — buy directly from estates for best quality and price (₹200-600 for 250g)",
-    "Coorg honey (forest honey, ₹300-600/bottle)",
-    "Spices: pepper (₹400-800/kg), cardamom (₹2000-3000/kg), nutmeg, cloves",
-    "Coorg wine and liqueur (local specialty at Coorg Cardamom Estate)",
-    "Traditional Kodava weapons — Peechekathi (knife) from souvenir shops",
-    "Handwoven textiles from tribal cooperatives"
-  ],
-  "culture": "Kodava culture is unique in India — a warrior community with matrilineal elements, their own language (Kodava Takk), distinct food, and customs. The Kailpodh harvest festival and Puthari (new rice harvest festival, November/December) involve traditional gun-firing, folk dances (Bolakaat, Kargattu), and the distinctive Coorgi attire (Kodava Kumpu for women).",
-  "festivals": [
-    "Puthari (November/December — new rice harvest festival, folk dances, gun salutes)",
-    "Kailpodh (September — arms-cleaning festival)",
-    "Cauvery Sankramana (October 17 — water bubbles at Talakaveri)",
-    "Puttari (December — new crop celebration in villages)"
+    "Coorg honey (\u20b9300\u2013600)",
+    "Plantation coffee (100g arabica \u2014 \u20b9150\u2013400)",
+    "Cardamom and pepper mixes",
+    "Coorg wine (fruit wines)",
+    "Handmade Kodava jewelry"
   ],
   "hotels": [
-    "Orange County Resort (Luxury, ₹15000-35000, all-inclusive plantation resort)",
-    "Evolve Back Coorg (5-star, ₹20000-45000, award-winning resort)",
-    "Amã Stays & Trails Coorg (Heritage bungalow, ₹6000-12000)",
-    "Coorg Cliffs Resort (Mid-range, ₹3000-6000)",
-    "Hotel Coorg International (Budget, ₹1500-3000, Madikeri)"
-  ],
-  "restaurants": [
-    "Hotel East End (Best Coorgi food, pandi curry must-try, ₹200-500, Madikeri)",
-    "Raintree Restaurant (Estate dining, ₹400-900)",
-    "Capitol Hotel (Local thali, ₹150-300, Madikeri)",
-    "Coffee Day Estate Café (Coffee tasting, ₹100-300)"
+    {
+      "name": "Taj Madikeri Resort",
+      "tier": "Luxury",
+      "pricePerNight": 18000,
+      "rating": 4.7
+    },
+    {
+      "name": "Kabini River Lodge (Jungle Lodge)",
+      "tier": "Luxury",
+      "pricePerNight": 15000,
+      "rating": 4.6
+    },
+    {
+      "name": "Misty Woods Plantation Homestay",
+      "tier": "Mid-range",
+      "pricePerNight": 5000,
+      "rating": 4.5
+    }
   ],
   "travelTips": [
-    "Rent a self-drive car or hire a local driver with jeep — distances between attractions are 20-60km.",
-    "Best time for elephants: October to May. Monsoon (Jun-Sep): Dubare camp may be closed.",
-    "Book elephant camp sessions in advance through Karnataka Forest Department website.",
-    "Coorg roads are narrow and winding — drive carefully, especially at night.",
-    "Coffee blossom (Feb-March): the valley smells like jasmine. Do not miss."
+    "Hire a vehicle \u2014 Coorg has no good public transport",
+    "Best season for waterfalls: Sep\u2013Nov (post-monsoon)",
+    "Book Kabini River Lodge 6+ months in advance"
   ],
   "packingTips": [
-    "Leech socks (September-November — leeches in forest after monsoon)",
-    "Waterproof jacket",
-    "Trekking shoes",
-    "Insect repellent",
-    "Light cotton for days, warm layer for evenings"
+    "Leech socks for jungle walks",
+    "Light rain jacket",
+    "Walking shoes",
+    "Mosquito repellent"
   ],
-  "weather": "Post-monsoon (Oct-Nov): 15-25°C, lush, some rain, waterfalls full — excellent. Winter (Dec-Feb): 10-22°C, coffee blossom in Feb — best overall. Summer (Mar-May): 20-30°C. Monsoon (Jun-Sep): 15-22°C, very heavy rain (2500mm), many roads flooded.",
-  "transport": "By Bus: KSRTC from Bengaluru (5.5 hrs, ₹300-600). By Car: Drive from Bengaluru (248km, 5.5 hrs on NH275). From Mysore: 1.5 hrs (117km). Within Coorg: Self-drive or hire local driver with jeep (₹2500-3500/day).",
-  "itineraries": [
-    {
-      "type": "3 Day",
-      "durationDays": 3,
-      "estimatedCost": 9000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "11:00 AM",
-              "activity": "Check in + coffee plantation walk",
-              "description": "Walk through the estate, learn to identify coffee plants, cardamom, and pepper.",
-              "costEstimate": 0
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Abbey Falls",
-              "description": "8km from Madikeri. 70-foot waterfall in lush greenery.",
-              "costEstimate": 10
-            },
-            {
-              "time": "05:30 PM",
-              "activity": "Raja's Seat Sunset",
-              "description": "Watch the valley glow gold from the royal viewpoint.",
-              "costEstimate": 15
-            },
-            {
-              "time": "08:00 PM",
-              "activity": "Dinner at Hotel East End",
-              "description": "Traditional pandi curry and kadambuttu.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Dubare Elephant Camp",
-              "description": "Morning bathing and feeding of elephants. Book in advance.",
-              "costEstimate": 500
-            },
-            {
-              "time": "11:00 AM",
-              "activity": "Namdroling Golden Temple (Bylakuppe)",
-              "description": "64km to the spectacular Tibetan Buddhist temple complex.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "02:00 PM",
-              "activity": "Return via Kushalnagar + coffee shopping",
-              "description": "Buy direct from Kushalnagar market.",
-              "costEstimate": 800
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Talakaveri (Source of Cauvery)",
-              "description": "Sacred spring at 1276m. Bhagamandala temple at the Triveni Sangam.",
-              "costEstimate": 200
-            },
-            {
-              "time": "12:00 PM",
-              "activity": "Iruppu Falls",
-              "description": "Sacred waterfall inside Brahmagiri sanctuary.",
-              "costEstimate": 100
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Return + spice shopping",
-              "description": "Buy pepper, cardamom, coorg coffee and honey.",
-              "costEstimate": 1500
-            }
-          ]
-        }
-      ]
+  "culture": "The Kodava culture is unique \u2014 the Coorg people have their own language (Kodava Takk), dress (peeche-kacche for men, saree with a distinctive style for women), and traditions. They worship nature, ancestors, and the sword.",
+  "festivals": [
+    "Kailpodh (Oct \u2014 Kodava harvest/weapons festival)",
+    "Puttari (Nov \u2014 rice harvest festival)",
+    "Kaveri Sankramana (Oct \u2014 Talakaveri source pilgrimage)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1816,
+      "flight": {
+        "priceMin": 8170,
+        "priceMax": 14059,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2178,
+        "priceMax": 5083,
+        "duration": "22h 41m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1452,
+        "priceMax": 3268,
+        "duration": "30h 15m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21788,
+        "priceMax": 32682,
+        "duration": "25h 56m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 812,
+      "flight": {
+        "priceMin": 3654,
+        "priceMax": 6347,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 974,
+        "priceMax": 2274,
+        "duration": "10h 9m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 649,
+        "priceMax": 1461,
+        "duration": "13h 32m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9745,
+        "priceMax": 14618,
+        "duration": "11h 36m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 206,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "2h 34m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "3h 26m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 2476,
+        "priceMax": 3714,
+        "duration": "2h 56m",
+        "available": true
+      }
+    },
+    "Chennai": {
+      "distanceKm": 491,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 6821,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 589,
+        "priceMax": 1375,
+        "duration": "6h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 392,
+        "priceMax": 884,
+        "duration": "8h 11m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5894,
+        "priceMax": 8841,
+        "duration": "7h 1m",
+        "available": true
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1750,
+      "flight": {
+        "priceMin": 7875,
+        "priceMax": 13013,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2100,
+        "priceMax": 4900,
+        "duration": "21h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1400,
+        "priceMax": 3150,
+        "duration": "29h 10m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21000,
+        "priceMax": 31500,
+        "duration": "25h 0m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 631,
+      "flight": {
+        "priceMin": 2838,
+        "priceMax": 7066,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 756,
+        "priceMax": 1766,
+        "duration": "7h 53m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 504,
+        "priceMax": 1135,
+        "duration": "10h 30m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7569,
+        "priceMax": 11354,
+        "duration": "9h 0m",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1236,
+      "flight": {
+        "priceMin": 5563,
+        "priceMax": 9959,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1483,
+        "priceMax": 3461,
+        "duration": "15h 27m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 989,
+        "priceMax": 2225,
+        "duration": "20h 36m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14836,
+        "priceMax": 22255,
+        "duration": "17h 39m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 719,
+      "flight": {
+        "priceMin": 3233,
+        "priceMax": 10644,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 862,
+        "priceMax": 2011,
+        "duration": "8h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 574,
+        "priceMax": 1293,
+        "duration": "11h 58m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 8622,
+        "priceMax": 12933,
+        "duration": "10h 15m",
+        "available": true
+      }
     }
-  ]
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
 }

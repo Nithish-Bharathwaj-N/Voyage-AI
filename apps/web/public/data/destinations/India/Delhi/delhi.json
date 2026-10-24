@@ -13,18 +13,17 @@
     "lng": 77.209
   },
   "altitude": 216,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg/1280px-Forecourt%2C_Rashtrapati_Bhavan_-_1.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/4/40/Jama_Masjid_2011.jpg",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
-  "description": "Delhi — India's sprawling capital — is a city of extraordinary contrasts where 3,000 years of history coexist with modern infrastructure. As the seat of three UNESCO World Heritage Sites (Red Fort, Qutub Minar, Humayun's Tomb), dozens of Mughal monuments, colonial-era landmarks, ancient stepwells, and a Metro system spanning 400 km, Delhi is the essential starting point for India's Golden Triangle and the lens through which the country's complex history becomes tangible. Old Delhi (Shahjahanabad, built 1639) and New Delhi (planned capital, 1911-1931) represent two completely different worlds separated by a century of history.",
-  "history": "Delhi has been the capital of at least 8 historical empires and was the seat of the Mughal Empire at its height. The city's recorded history spans over 2,500 years — from Indraprastha (Mahabharata era) to the Tomara and Chauhan Rajput kingdoms, the Delhi Sultanate (1206-1526), the Mughal Empire (1526-1858), and British India (1911-1947). The Red Fort (Lal Qila) was built by Shah Jahan as his palace-fort in 1648 and served as the seat of Mughal power until 1857 when the last Mughal emperor, Bahadur Shah Zafar, was exiled after the 1857 uprising.",
-  "bestSeason": "October to March. October-November is best — clear skies, comfortable temperatures.",
+  "description": "Delhi \u2014 India's sprawling capital \u2014 is a city of extraordinary contrasts where 3,000 years of history coexist with modern infrastructure. As the seat of three UNESCO World Heritage Sites (Red Fort, Qutub Minar, Humayun's Tomb), dozens of Mughal monuments, colonial-era landmarks, ancient stepwells, and a Metro system spanning 400 km, Delhi is the essential starting point for India's Golden Triangle and the lens through which the country's complex history becomes tangible. Old Delhi (Shahjahanabad, built 1639) and New Delhi (planned capital, 1911-1931) represent two completely different worlds separated by a century of history.",
+  "history": "Delhi has been the capital of at least 8 historical empires and was the seat of the Mughal Empire at its height. The city's recorded history spans over 2,500 years \u2014 from Indraprastha (Mahabharata era) to the Tomara and Chauhan Rajput kingdoms, the Delhi Sultanate (1206-1526), the Mughal Empire (1526-1858), and British India (1911-1947). The Red Fort (Lal Qila) was built by Shah Jahan as his palace-fort in 1648 and served as the seat of Mughal power until 1857 when the last Mughal emperor, Bahadur Shah Zafar, was exiled after the 1857 uprising.",
+  "bestSeason": "October to March. October-November is best \u2014 clear skies, comfortable temperatures.",
   "idealDuration": "3-4 days",
-  "temperature": "2°C (winter) to 45°C (summer)",
-  "nearestAirport": "Indira Gandhi International Airport (DEL) T3 — 20km from Connaught Place",
-  "nearestRailwayStation": "New Delhi Station (NDLS) and Hazrat Nizamuddin (NZM) — two major terminus stations",
+  "temperature": "2\u00b0C (winter) to 45\u00b0C (summer)",
+  "nearestAirport": "Indira Gandhi International Airport (DEL) T3 \u2014 20km from Connaught Place",
+  "nearestRailwayStation": "New Delhi Station (NDLS) and Hazrat Nizamuddin (NZM) \u2014 two major terminus stations",
   "nearestBusStand": "ISBT Kashmere Gate (major interstate bus terminal)",
   "tags": [
     "UNESCO",
@@ -44,37 +43,37 @@
   "topAttractions": [
     {
       "name": "Lal Qila / Red Fort (UNESCO)",
-      "description": "The colossal 17th-century red sandstone fort-palace built by Mughal Emperor Shah Jahan in 1638-1648 as the centerpiece of his capital Shahjahanabad. The Lahori Gate, Diwan-i-Am, Diwan-i-Khas, and Rang Mahal are highlights. India's Prime Minister hoists the national flag here every Independence Day (August 15). Entry: ₹35 (Indian), ₹500 (foreign). Open Tue-Sun.",
+      "description": "The colossal 17th-century red sandstone fort-palace built by Mughal Emperor Shah Jahan in 1638-1648 as the centerpiece of his capital Shahjahanabad. The Lahori Gate, Diwan-i-Am, Diwan-i-Khas, and Rang Mahal are highlights. India's Prime Minister hoists the national flag here every Independence Day (August 15). Entry: \u20b935 (Indian), \u20b9500 (foreign). Open Tue-Sun.",
       "location": "Netaji Subhas Marg, Old Delhi"
     },
     {
       "name": "Qutub Minar Complex (UNESCO)",
-      "description": "A UNESCO World Heritage Site — the 72.5 metre Qutub Minar (1193-1220 CE) is the world's tallest brick minaret and the finest example of early Indo-Islamic architecture. Built by Qutb ud-Din Aibak and completed by Iltutmish. The Iron Pillar (4th century CE, rust-resistant — a metallurgical mystery) stands in the courtyard. Entry: ₹30 (Indian), ₹600 (foreign).",
+      "description": "A UNESCO World Heritage Site \u2014 the 72.5 metre Qutub Minar (1193-1220 CE) is the world's tallest brick minaret and the finest example of early Indo-Islamic architecture. Built by Qutb ud-Din Aibak and completed by Iltutmish. The Iron Pillar (4th century CE, rust-resistant \u2014 a metallurgical mystery) stands in the courtyard. Entry: \u20b930 (Indian), \u20b9600 (foreign).",
       "location": "Mehrauli, South Delhi"
     },
     {
       "name": "Humayun's Tomb (UNESCO)",
-      "description": "A 1572 CE Mughal garden-tomb that directly inspired the Taj Mahal — commissioned by Hamida Banu Begum for her husband Emperor Humayun. The first garden-tomb in India, set in a geometrical char-bagh layout. UNESCO-restored to pristine condition. Entry: ₹35 (Indian), ₹550 (foreign). Open sunrise to sunset.",
+      "description": "A 1572 CE Mughal garden-tomb that directly inspired the Taj Mahal \u2014 commissioned by Hamida Banu Begum for her husband Emperor Humayun. The first garden-tomb in India, set in a geometrical char-bagh layout. UNESCO-restored to pristine condition. Entry: \u20b935 (Indian), \u20b9550 (foreign). Open sunrise to sunset.",
       "location": "Mathura Road, Nizamuddin"
     },
     {
       "name": "India Gate & Kartavya Path (Rajpath)",
-      "description": "India Gate — a 42-metre sandstone arch war memorial (1931) commemorating 82,000 Indian soldiers who died in WWI. The Eternal Flame (Amar Jawan Jyoti) burns since 1971. Kartavya Path (the ceremonial boulevard) connects India Gate to the Parliament and Rashtrapati Bhavan — impressive colonial urban planning by Edwin Lutyens.",
+      "description": "India Gate \u2014 a 42-metre sandstone arch war memorial (1931) commemorating 82,000 Indian soldiers who died in WWI. The Eternal Flame (Amar Jawan Jyoti) burns since 1971. Kartavya Path (the ceremonial boulevard) connects India Gate to the Parliament and Rashtrapati Bhavan \u2014 impressive colonial urban planning by Edwin Lutyens.",
       "location": "Central Delhi, Rajpath"
     },
     {
       "name": "Chandni Chowk & Old Delhi",
-      "description": "The oldest and busiest street market in Delhi, built in 1650 by Shah Jahan. A sensory overload of spice markets (Khari Baoli — Asia's largest), wedding bazaars, silver jewelry, sari shops, Jain temples, Sikh gurdwaras, and the best street food in India — all in narrow lanes. Shared cycle-rickshaw (₹50-150) is the best way to navigate.",
+      "description": "The oldest and busiest street market in Delhi, built in 1650 by Shah Jahan. A sensory overload of spice markets (Khari Baoli \u2014 Asia's largest), wedding bazaars, silver jewelry, sari shops, Jain temples, Sikh gurdwaras, and the best street food in India \u2014 all in narrow lanes. Shared cycle-rickshaw (\u20b950-150) is the best way to navigate.",
       "location": "Old Delhi, adjacent to Red Fort"
     },
     {
       "name": "Akshardham Temple",
-      "description": "An extraordinary modern Hindu temple complex (2005) — one of the world's largest (encompassing 8,000 sq m of carved pink sandstone, 234 pillars, 20,000 sculptures). The boat ride through 10,000 years of India's cultural heritage and the water fountain show in the evening are highlights. Entry: Free (show tickets ₹170). Open 10AM-6:30PM, closed Mondays.",
+      "description": "An extraordinary modern Hindu temple complex (2005) \u2014 one of the world's largest (encompassing 8,000 sq m of carved pink sandstone, 234 pillars, 20,000 sculptures). The boat ride through 10,000 years of India's cultural heritage and the water fountain show in the evening are highlights. Entry: Free (show tickets \u20b9170). Open 10AM-6:30PM, closed Mondays.",
       "location": "Noida Mor, East Delhi"
     },
     {
       "name": "Lodhi Garden",
-      "description": "A 90-acre heritage park containing 15th-century tombs of the Sayyid and Lodhi dynasty rulers — Muhammad Shah's Tomb, Bara Gumbad, Sheesh Gumbad — set in beautifully maintained gardens. The best place for morning walks, birding, and encountering Delhi's monumental history without crowds.",
+      "description": "A 90-acre heritage park containing 15th-century tombs of the Sayyid and Lodhi dynasty rulers \u2014 Muhammad Shah's Tomb, Bara Gumbad, Sheesh Gumbad \u2014 set in beautifully maintained gardens. The best place for morning walks, birding, and encountering Delhi's monumental history without crowds.",
       "location": "Lodhi Road, Central Delhi"
     }
   ],
@@ -123,12 +122,12 @@
     "Qutub Festival"
   ],
   "hotels": [
-    "The Imperial (Heritage 5-star, ₹18000-40000, Janpath — built 1936, New Delhi's most storied hotel)",
-    "The Leela Palace (5-star, ₹15000-35000, Chanakyapuri)",
-    "ITC Maurya (5-star, ₹12000-28000, Chanakyapuri — Bukhara restaurant)",
-    "Hotel Broadway (Budget heritage, ₹2500-5000, near Mandi House)",
-    "Zostel Delhi (Hostel, ₹400-700, Paharganj)",
-    "Hotel Blue (Mid-range, ₹2000-4000, Paharganj)"
+    "The Imperial (Heritage 5-star, \u20b918000-40000, Janpath \u2014 built 1936, New Delhi's most storied hotel)",
+    "The Leela Palace (5-star, \u20b915000-35000, Chanakyapuri)",
+    "ITC Maurya (5-star, \u20b912000-28000, Chanakyapuri \u2014 Bukhara restaurant)",
+    "Hotel Broadway (Budget heritage, \u20b92500-5000, near Mandi House)",
+    "Zostel Delhi (Hostel, \u20b9400-700, Paharganj)",
+    "Hotel Blue (Mid-range, \u20b92000-4000, Paharganj)"
   ],
   "restaurants": [
     {
@@ -166,8 +165,8 @@
     "Scarf or shawl for temple visits",
     "Power bank"
   ],
-  "weather": "Winter (Nov-Feb): 5-20°C, fog, pleasant. Spring (Mar-Apr): 22-35°C. Summer (May-Jun): 35-45°C — avoid. Monsoon (Jul-Sep): 28-40°C with heavy rain. Autumn (Oct): 20-30°C — best.",
-  "transport": "By Air: IGI Airport (20km, Metro connects Airport to center in 25 min, ₹60). By Rail: New Delhi Station and Hazrat Nizamuddin. Metro: 400km network, ₹10-60 per trip. Autos: ₹50-300 using Ola/Uber or meter. Taxis: ₹100-500.",
+  "weather": "Winter (Nov-Feb): 5-20\u00b0C, fog, pleasant. Spring (Mar-Apr): 22-35\u00b0C. Summer (May-Jun): 35-45\u00b0C \u2014 avoid. Monsoon (Jul-Sep): 28-40\u00b0C with heavy rain. Autumn (Oct): 20-30\u00b0C \u2014 best.",
+  "transport": "By Air: IGI Airport (20km, Metro connects Airport to center in 25 min, \u20b960). By Rail: New Delhi Station and Hazrat Nizamuddin. Metro: 400km network, \u20b910-60 per trip. Autos: \u20b950-300 using Ola/Uber or meter. Taxis: \u20b9100-500.",
   "itineraries": [
     {
       "name": "Mughal & Colonial Heritage",

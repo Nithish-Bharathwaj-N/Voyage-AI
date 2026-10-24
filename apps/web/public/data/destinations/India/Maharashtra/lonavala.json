@@ -1,223 +1,334 @@
 {
   "id": "lonavala-01",
   "slug": "lonavala",
-  "name": "Lonavala",
+  "name": "Lonavala & Khandala",
   "state": "Maharashtra",
   "country": "India",
-  "category": "Popular",
-  "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 5700,
+  "category": "Adventure",
+  "budget": "Budget",
+  "rating": 4.3,
+  "reviewCount": 123000,
   "coordinates": {
-    "lat": 20.7,
-    "lng": 77.7
+    "lat": 18.7546,
+    "lng": 73.4062
   },
-  "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mumbai_Pune_Expressway2.jpg",
+  "altitude": 624,
+  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/5/5d/Mumbai_Pune_Expressway2.jpg",
-    "https://images.unsplash.com/photo-1426604966848-d7adac402bff?w=1200&q=80"
+    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
   ],
-  "description": "Lonavala is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Lonavala offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Lonavala boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Lonavala Junction",
-  "nearestBusStand": "Lonavala Central Bus Stand",
+  "description": "Maharashtra's monsoon paradise \u2014 dramatic waterfalls, Bhushi Dam (with gushing water), Rajmachi Fort, Lohagad Fort, and Bushy Dam. 2 hours from Mumbai.",
+  "history": "Lonavala & Khandala has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Jun\u2013Sep & Oct\u2013Nov",
+  "idealDuration": "Jun\u2013Sep & Oct\u2013Nov",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Hill Station",
-    "Caves",
-    "Waterfalls",
-    "Chikki"
+    "Monsoon",
+    "Waterfall",
+    "Fort Trek",
+    "Weekend Getaway",
+    "Mumbai Escape"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 7,
-  "topAttractions": [
-    {
-      "name": "Karla Caves",
-      "description": "The finest rock-cut Buddhist cave temples in Maharashtra — a 2nd BCE Buddhist site with the best-preserved Chaitya (prayer hall) in India. The great Chaitya has a 15m high carved wooden ribbed roof, 38 octagonal pillars, and an Ashoka-era stupa inside. 12km from Lonavala. Entry: ₹25 (Indian), ₹300 (foreign).",
-      "location": "12km from Lonavala"
+  "adventureScore": 6,
+  "luxuryScore": 9,
+  "budgetScore": 6,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Lonavala & Khandala has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1162,
+      "flight": {
+        "priceMin": 5230,
+        "priceMax": 8137,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1394,
+        "priceMax": 3254,
+        "duration": "14h 31m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 929,
+        "priceMax": 2092,
+        "duration": "19h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 13949,
+        "priceMax": 20923,
+        "duration": "16h",
+        "available": false
+      }
     },
-    {
-      "name": "Bhaja Caves",
-      "description": "Similar in age to Karla (2nd BCE), these 22 Buddhist rock-cut caves are less visited but equally beautiful. The dancing couple and musician carvings at the entrance to Cave 19 are remarkable. 12km from Lonavala (1km walk from Karla). Entry: ₹25 (Indian).",
-      "location": "13km from Lonavala"
+    "Mumbai": {
+      "distanceKm": 66,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "0h 49m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "1h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1500,
+        "priceMax": 3000,
+        "duration": "0h",
+        "available": true
+      }
     },
-    {
-      "name": "Tiger's Leap (Tiger Point)",
-      "description": "A dramatic cliff viewpoint overlooking the Sahyadri valley 650m below — named for a rock formation resembling a tiger's head. One of the finest viewpoints in the Western Ghats, best in monsoon when the valley fills with mist and waterfalls. 11km from Lonavala. Entry: ₹20.",
-      "location": "11km from Lonavala"
+    "Bengaluru": {
+      "distanceKm": 784,
+      "flight": {
+        "priceMin": 3526,
+        "priceMax": 5484,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 940,
+        "priceMax": 2193,
+        "duration": "9h 47m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 626,
+        "priceMax": 1410,
+        "duration": "13h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9402,
+        "priceMax": 14104,
+        "duration": "11h",
+        "available": true
+      }
     },
-    {
-      "name": "Rajmachi Fort",
-      "description": "A twin-peaked Maratha hill fort (17th century) with two ramparts — Shrivardhan and Manaranjan — accessible by 15km trek from Karjat or 21km from Lonavala. The fort sits on a strategic point in the Sahyadri range with 360-degree views. Overnight camping (₹300-500) is popular.",
-      "location": "21km from Lonavala (via Tungarli)"
+    "Chennai": {
+      "distanceKm": 967,
+      "flight": {
+        "priceMin": 4353,
+        "priceMax": 6772,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1160,
+        "priceMax": 2708,
+        "duration": "12h 5m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 773,
+        "priceMax": 1741,
+        "duration": "16h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11609,
+        "priceMax": 17414,
+        "duration": "13h",
+        "available": false
+      }
     },
-    {
-      "name": "Bhushi Dam",
-      "description": "A small dam on the Indrayani River most famous during monsoon (June-September) when excess water overflows the concrete steps in a series of natural waterfalls. Extremely popular with Mumbai and Pune visitors — becomes crowded on weekends. Strong currents during heavy monsoon.",
-      "location": "3km from Lonavala town"
+    "Kolkata": {
+      "distanceKm": 1612,
+      "flight": {
+        "priceMin": 7254,
+        "priceMax": 11285,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1934,
+        "priceMax": 4514,
+        "duration": "20h 9m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1289,
+        "priceMax": 2901,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19345,
+        "priceMax": 29018,
+        "duration": "23h",
+        "available": false
+      }
     },
-    {
-      "name": "Duke's Nose (Naagphani)",
-      "description": "A pointed rock formation resembling a duck's nose (also called Naagphani — Cobra's Hood) — a prominent viewpoint 7km from Lonavala. Trekking route around the ridge. Visible from the Mumbai-Pune Expressway.",
-      "location": "7km from Lonavala"
+    "Hyderabad": {
+      "distanceKm": 558,
+      "flight": {
+        "priceMin": 2511,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 669,
+        "priceMax": 1562,
+        "duration": "6h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 446,
+        "priceMax": 1004,
+        "duration": "9h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 6698,
+        "priceMax": 10047,
+        "duration": "7h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 482,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 578,
+        "priceMax": 1350,
+        "duration": "6h 1m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 385,
+        "priceMax": 868,
+        "duration": "8h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5789,
+        "priceMax": 8683,
+        "duration": "6h",
+        "available": true
+      }
+    },
+    "Pune": {
+      "distanceKm": 54,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "0h 40m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "0h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1500,
+        "priceMax": 3000,
+        "duration": "0h",
+        "available": true
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
-    },
-    {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
-    }
-  ],
-  "localFood": [
-    "Chikki",
-    "Fudge",
-    "Vada Pav",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
-  ],
-  "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Lonavala is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
-  ],
-  "hotels": [
-    {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
-    },
-    {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
-    },
-    {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
-    },
-    {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
-    },
-    {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
-    },
-    {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
-    },
-    {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
-    }
-  ],
-  "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
-  ],
-  "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
   },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

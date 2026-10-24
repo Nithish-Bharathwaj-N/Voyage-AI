@@ -1,0 +1,330 @@
+{
+  "id": "amsterdam-01",
+  "slug": "amsterdam",
+  "name": "Amsterdam",
+  "state": "North Holland",
+  "country": "Netherlands",
+  "category": "City",
+  "budget": "Mid-range",
+  "rating": 4.5,
+  "reviewCount": 987000,
+  "coordinates": {
+    "lat": 52.3676,
+    "lng": 4.9041
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Amsterdam's iconic canal rings, Anne Frank House, Van Gogh Museum, tulip fields, cycling culture, and liberal spirit make it Europe's most charming capital.",
+  "history": "Amsterdam has a rich cultural and natural history spanning centuries.",
+  "bestSeason": "Apr\u2013Sep",
+  "idealDuration": "Apr\u2013Sep",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Contact local tourism office for transport",
+  "nearestRailwayStation": "Check local transport",
+  "nearestBusStand": "Check local transport",
+  "tags": [
+    "City",
+    "North Holland",
+    "Netherlands"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 4,
+  "luxuryScore": 5,
+  "budgetScore": 4,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Amsterdam has a fascinating cultural heritage.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 6357,
+      "flight": {
+        "priceMin": 28605,
+        "priceMax": 34587,
+        "duration": "7.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7628,
+        "priceMax": 17798,
+        "duration": "79h 27m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5085,
+        "priceMax": 11442,
+        "duration": "105h 56m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 76280,
+        "priceMax": 114420,
+        "duration": "90h 48m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 6852,
+      "flight": {
+        "priceMin": 30835,
+        "priceMax": 33592,
+        "duration": "8.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8222,
+        "priceMax": 19186,
+        "duration": "85h 39m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5481,
+        "priceMax": 12334,
+        "duration": "114h 12m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 82228,
+        "priceMax": 123342,
+        "duration": "97h 53m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 7697,
+      "flight": {
+        "priceMin": 34635,
+        "priceMax": 40432,
+        "duration": "9.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9236,
+        "priceMax": 21550,
+        "duration": "96h 12m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6157,
+        "priceMax": 13854,
+        "duration": "128h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 92361,
+        "priceMax": 138541,
+        "duration": "109h 57m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 7868,
+      "flight": {
+        "priceMin": 35407,
+        "priceMax": 42340,
+        "duration": "9.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9441,
+        "priceMax": 22031,
+        "duration": "98h 21m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6294,
+        "priceMax": 14162,
+        "duration": "131h 8m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 94418,
+        "priceMax": 141628,
+        "duration": "112h 24m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 7605,
+      "flight": {
+        "priceMin": 34223,
+        "priceMax": 38513,
+        "duration": "9.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9126,
+        "priceMax": 21294,
+        "duration": "95h 3m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6084,
+        "priceMax": 13689,
+        "duration": "126h 45m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 91261,
+        "priceMax": 136892,
+        "duration": "108h 38m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 7377,
+      "flight": {
+        "priceMin": 33194,
+        "priceMax": 35887,
+        "duration": "9.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8851,
+        "priceMax": 20654,
+        "duration": "92h 12m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5901,
+        "priceMax": 13277,
+        "duration": "122h 56m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 88519,
+        "priceMax": 132779,
+        "duration": "105h 22m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 6499,
+      "flight": {
+        "priceMin": 29246,
+        "priceMax": 36940,
+        "duration": "8.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7799,
+        "priceMax": 18197,
+        "duration": "81h 14m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5199,
+        "priceMax": 11698,
+        "duration": "108h 19m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 77990,
+        "priceMax": 116985,
+        "duration": "92h 50m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 6966,
+      "flight": {
+        "priceMin": 31346,
+        "priceMax": 36742,
+        "duration": "8.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8359,
+        "priceMax": 19504,
+        "duration": "87h 4m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5572,
+        "priceMax": 12538,
+        "duration": "116h 5m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 83591,
+        "priceMax": 125386,
+        "duration": "99h 30m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
+}

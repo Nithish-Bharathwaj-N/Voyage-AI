@@ -1,38 +1,42 @@
 {
-  "id": "leh-ladakh-01",
+  "id": "leh-01",
   "slug": "leh-ladakh",
-  "name": "Leh Ladakh",
+  "name": "Leh \u2014 Ladakh",
   "state": "Ladakh",
   "country": "India",
   "category": "Adventure",
   "budget": "Mid-range",
   "rating": 4.9,
-  "reviewCount": 62000,
+  "reviewCount": 89000,
   "coordinates": {
     "lat": 34.1526,
-    "lng": 77.577
+    "lng": 77.5771
   },
-  "altitude": 3524,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG/1280px-Leh_City_seen_from_Shanti_Stupa.JPG",
+  "altitude": 3500,
+  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Leh_City_seen_from_Shanti_Stupa.JPG/1280px-Leh_City_seen_from_Shanti_Stupa.JPG",
-    "https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?w=1200&q=80"
+    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
   ],
-  "description": "Ladakh — the \"Land of High Passes\" — is one of the world's most extraordinary destinations, a high-altitude cold desert in the northernmost reaches of India. At 3,524 metres, the city of Leh serves as the gateway to this dramatic landscape of indigo lakes, moon-like valleys, ancient Buddhist gompas, and the world's highest motorable roads. The region straddles the Karakoram and the Great Himalaya, offering an experience of raw, awe-inspiring nature unlike anywhere else on Earth.",
-  "history": "Ladakh was an independent Buddhist kingdom for nearly a millennium, closely linked to Tibet culturally, religiously, and politically. The Namgyal dynasty ruled for centuries before the Dogra Rajputs of Jammu annexed it in 1834. After Indian independence, it became part of Jammu & Kashmir and in 2019 was made a Union Territory. It has been a strategic frontier since antiquity, positioned on ancient Silk Road routes.",
-  "bestSeason": "June to September (roads open; Pangong Lake accessible). Winter (Dec–Feb) for frozen Zanskar river trekking (Chadar Trek).",
-  "idealDuration": "7–10 days",
-  "temperature": "−20°C (winter) to 25°C (summer)",
-  "nearestAirport": "Kushok Bakula Rimpochee Airport, Leh (IXL) — direct flights from Delhi, Mumbai, Chandigarh, Srinagar",
-  "nearestRailwayStation": "Jammu Tawi (700 km) — no rail access to Leh currently",
-  "nearestBusStand": "Leh Main Bus Stand, near Old Town",
+  "description": "Leh \u2014 the capital of Ladakh at 3,500m \u2014 is India's last frontier. A lunar landscape of colossal mountains, turquoise river confluences, ancient Buddhist gompas perched on clifftops, and high-altitude passes (Khardung La, Chang La) make Ladakh the dream destination for motorcyclists, trekkers, and adventurers worldwide.",
+  "history": "Ladakh was an independent Buddhist kingdom until being absorbed into Dogra-ruled Jammu in 1834, then into British India, then into independent India. Its culture is almost identical to Tibet \u2014 Buddhist monasteries, Tibetan script, and Tibetan Buddhism dominate life here.",
+  "bestSeason": "Jun\u2013Sep",
+  "idealDuration": "7\u201310 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Kushok Bakula Rimpochee Airport (IXL), Leh \u2014 direct flights from Delhi, Mumbai, Srinagar",
+  "nearestRailwayStation": "No railway in Ladakh. Nearest: Jammu Tawi (700 km via Srinagar) or Chandigarh (via Manali)",
+  "nearestBusStand": "Leh Bus Stand (J&K SRTC \u2014 Srinagar via NH1, Manali via NH3 \u2014 both 2-day routes)",
   "tags": [
     "High Altitude",
+    "Buddhist",
+    "Motorcycling",
+    "Trekking",
     "Monasteries",
-    "Lakes",
-    "Motorcycle",
-    "Buddhism",
-    "Desert"
+    "Pangong",
+    "Nubra",
+    "Snow Leopard"
   ],
   "familyFriendly": false,
   "coupleFriendly": true,
@@ -40,497 +44,378 @@
   "hiddenGem": false,
   "adventureScore": 10,
   "luxuryScore": 5,
-  "budgetScore": 5,
+  "budgetScore": 7,
   "topAttractions": [
     {
       "name": "Pangong Tso Lake",
-      "description": "A 134 km long brackish lake at 4,350 m elevation, famous worldwide for its electrifying blue-turquoise color that shifts through the day. Extends from India into China. Made famous by the film \"3 Idiots\". Overnight camping allowed (with permit). Best: July–September.",
-      "location": "150 km east of Leh (5.5 hrs drive)"
+      "description": "The iconic 134 km long glacier lake at 4,350m \u2014 the highest saltwater lake in the world. Famously featured in 3 Idiots. Colors shift from azure to emerald to violet through the day. Camping on the banks (\u20b91,500\u20133,000). Permits required.",
+      "location": "150 km from Leh"
     },
     {
-      "name": "Nubra Valley & Hunder Sand Dunes",
-      "description": "A high-altitude cold desert valley north of Leh, accessible via Khardung La. The white sand dunes of Hunder host double-humped Bactrian camels — an iconic Ladakh experience. Diskit Monastery houses a 32-metre Maitreya Buddha statue. Inner Line Permit required.",
-      "location": "150 km north of Leh (Khardung La route)"
+      "name": "Nubra Valley via Khardung La",
+      "description": "Khardung La (5,359m) \u2014 once claimed world's highest motorable road \u2014 leads to the Nubra Valley: white sand dunes, double-humped Bactrian camels, and orchid gardens. Diskit Monastery has a 32m Maitreya Buddha statue.",
+      "location": "120 km from Leh"
     },
     {
-      "name": "Khardung La Pass",
-      "description": "At 5,359 m, one of the world's highest motorable roads. The pass connects Leh to Nubra Valley. A hot chai at the ITBP refreshment stall at the top is legendary. Temperature can drop to −10°C even in summer.",
-      "location": "39 km north of Leh"
-    },
-    {
-      "name": "Thiksey Monastery (Gompa)",
-      "description": "A magnificent 12-storey Tibetan Buddhist monastery resembling the Potala Palace in Lhasa. Houses a 15-metre Maitreya Buddha statue. Witnessing the 6 AM prayer ceremony with monks chanting and blowing dungchens (horns) is transcendent. Entry: ₹50.",
-      "location": "19 km from Leh"
-    },
-    {
-      "name": "Leh Palace",
-      "description": "A nine-storey 17th-century royal palace, once the residence of the Namgyal dynasty. Built by King Sengge Namgyal, it offers sweeping views of Leh town, the Indus Valley, and the Stok Kangri range. Entry: ₹15 (ASI protected monument). Open 7 AM–7 PM.",
-      "location": "Old Leh, above the main bazaar"
-    },
-    {
-      "name": "Hemis Monastery",
-      "description": "Ladakh's largest and most affluent monastery (Drukpa Kagyu order, founded 1630). Famous for the spectacular Hemis Festival in June/July. Houses one of India's largest thangkas (12 m). Entry: ₹100.",
+      "name": "Hemis Monastery & Hemis National Park",
+      "description": "Ladakh's largest and richest monastery (17th century). Houses rare thangkas and 2-storey Thangka of the Dalai Lama. Adjacent Hemis National Park is the world's best snow leopard habitat (250+ individuals).",
       "location": "45 km from Leh"
     },
     {
-      "name": "Magnetic Hill",
-      "description": "An optical illusion where vehicles appear to roll uphill against gravity due to the surrounding terrain. A landmark on the Leh–Kargil highway. The \"anti-gravity\" effect makes cars appear to roll uphill when in neutral.",
-      "location": "30 km from Leh on NH1"
+      "name": "Thiksey Monastery",
+      "description": "A stunning 12-story monastery resembling Potala Palace in Lhasa. 500-year-old Maitreya Buddha statue (15m). The dawn puja (4 AM) is one of the most atmospheric experiences in India.",
+      "location": "19 km from Leh"
     },
     {
-      "name": "Shanti Stupa",
-      "description": "A white-domed Buddhist stupa built by Japanese Buddhists in 1985 at 4,267 m. Offers the best 360-degree panoramic view of Leh valley and surrounding peaks. 500 steps to the top (or drive via road). Sunset here is unmissable.",
-      "location": "Changspa, Leh — 4 km from city center"
-    },
-    {
-      "name": "Hall of Fame Museum",
-      "description": "An evocative museum maintained by the Indian Army commemorating soldiers who died in the 1947, 1965, and 1999 wars. Houses weapons, maps, photos, and the most comprehensive exhibit on the Kargil War. Entry: ₹50. Must-visit for history buffs.",
-      "location": "4 km from Leh on Srinagar highway"
+      "name": "Magnetic Hill & Sangam Confluence",
+      "description": "Magnetic Hill (3,198m) \u2014 an optical illusion where vehicles appear to roll uphill. 3 km away: Sangam, the dramatic confluence of the turquoise Zanskar and brown Indus rivers. Rafting on the Zanskar available (\u20b9800).",
+      "location": "30 km from Leh"
     }
   ],
   "activities": [
-    "Motorcycle expedition on Manali–Leh Highway (460 km, 2 days)",
-    "Chadar Trek on frozen Zanskar River (January–February)",
-    "Markha Valley Trek (5–6 days)",
-    "White-water rafting on Zanskar River (Grade III–IV)",
-    "Camel safari on Hunder Sand Dunes",
-    "Mountain biking Khardung La to Leh",
-    "Stargazing at Pangong Tso (zero light pollution)",
-    "Archery tournament (Ladakhi traditional sport)"
+    "Motorcycle road trip on Manali\u2013Leh or Srinagar\u2013Leh",
+    "Pangong Lake camping (\u20b91,500)",
+    "Snow leopard trekking (Jan\u2013Mar, \u20b915,000+ with guide)",
+    "Rafting on Zanskar (\u20b9800)",
+    "Chadar Frozen River Trek (Jan\u2013Feb)",
+    "Markha Valley Trek (5\u201310 days)",
+    "Stargazing in Diskit"
   ],
   "localFood": [
-    "Thukpa (hearty noodle soup with vegetables or meat — essential for cold evenings)",
-    "Momos (steamed/fried dumplings — beef, chicken, veg)",
-    "Skyu (thick pasta-like stew with root vegetables — traditional Ladakhi)",
-    "Tingmo (fluffy steamed bread served with stew)",
-    "Chhurpi (hard aged yak cheese — very local)",
-    "Butter Tea (Po Cha — salty yak butter tea, an acquired taste)",
-    "Chang (local barley beer, light and refreshing)",
-    "Paba (roasted barley flour dish)"
+    "Thukpa (barley noodle soup)",
+    "Skyu (pasta with root vegetables)",
+    "Butter tea (po cha)",
+    "Chang (local barley beer)",
+    "Chhurpi (dried yak cheese)",
+    "Tsampa (roasted barley flour)",
+    "Ladakhi bread (khambir) with butter"
   ],
   "shopping": [
-    "Pashmina shawls — buy at Government Emporium for certified quality (₹3,000–25,000)",
-    "Thangka paintings from Tibetan artisans at Changspa (₹500–50,000)",
-    "Turquoise and coral jewelry at Main Bazaar (₹200–5,000)",
-    "Prayer wheels and singing bowls",
-    "Ladakhi hand-woven woolen rugs",
-    "Dried apricots and sea buckthorn jam from Nubra Valley"
-  ],
-  "culture": "Ladakhi culture is an island of Tibetan Buddhist civilization, preserved in its ancient gompas, colourful prayer flags, mani walls, and the rhythmic chants of monks. The Ladakhi people — Dards, Mons, and Tibetans — maintain traditions through masked Cham dances, polo, archery, and festivals. The landscape itself is considered sacred, with every mountain pass marked by prayer flags.",
-  "festivals": [
-    "Hemis Festival (June/July — masked Cham dances, thangka display; Ladakh's biggest)",
-    "Losar (Ladakhi New Year — Dec/Jan, based on lunar calendar)",
-    "Ladakh Festival (September — cultural showcase by J&K Tourism)",
-    "Dosmoche (February — Leh town ritual, exorcism ceremony)",
-    "Sindhu Darshan (June — worship of the Indus River)"
+    "Pashmina shawls (genuine \u2014 \u20b95,000\u201325,000)",
+    "Thangka paintings",
+    "Buddhist prayer flags and wheels",
+    "Lapis lazuli and turquoise jewelry",
+    "Tibetan carpets",
+    "Apricot oil and dried apricots (Leh is famous for these \u2014 \u20b9300\u2013600)"
   ],
   "hotels": [
-    "The Grand Dragon Ladakh (4-star, ₹8,000–18,000, best in Leh)",
-    "Stok Palace Heritage Hotel (Heritage, ₹9,000–20,000, former royal palace)",
-    "Shakti 360° Leti (Luxury camp, ₹35,000+/night, all-inclusive)",
-    "The Zen Ladakh (3-star, ₹4,000–7,000, Changspa area)",
-    "Hotel Singge Palace (3-star, ₹3,500–6,500, near Old Town)",
-    "Hotel Omasila (Budget, ₹1,200–2,500, near main bazaar)",
-    "Mughal Sarai Guest House (Budget, ₹800–1,500, basic but authentic)"
-  ],
-  "restaurants": [
-    "Bon Appétit Restaurant (Multi-cuisine, best coffee in Leh, ₹400–1,200, Changspa)",
-    "Tibetan Kitchen (Authentic Tibetan food, ₹200–600, Main Bazaar)",
-    "Gesmo Restaurant (Local Ladakhi food, ₹200–500, Fort Road)",
-    "Lamayuru Restaurant (Scenic terrace, ₹300–700, Changspa)",
-    "Chopsticks Restaurant (Chinese-Tibetan, ₹300–800, Main Bazaar)",
-    "Penguin Garden (Good for breakfast, ₹150–400, Fort Road)"
+    {
+      "name": "The Grand Dragon Ladakh",
+      "tier": "Luxury",
+      "pricePerNight": 15000,
+      "rating": 4.6
+    },
+    {
+      "name": "Nimmu House",
+      "tier": "Mid-range",
+      "pricePerNight": 6000,
+      "rating": 4.5
+    },
+    {
+      "name": "Pangong Retreat Camp",
+      "tier": "Budget",
+      "pricePerNight": 2000,
+      "rating": 4.4
+    }
   ],
   "travelTips": [
-    "Acclimatize strictly for 24–48 hours upon arrival — no trekking, light walks only. Drink 4–5 litres of water daily.",
-    "Carry Inner Line Permits for Pangong, Nubra, and Dah-Hanu — available from DC office Leh (₹400 per restricted area per person).",
-    "BSNL is the only network that works in remote areas. Buy a BSNL SIM at Leh airport.",
-    "Petrol is subsidized but pumps can run out. Fill up in Leh before any remote drive.",
-    "Altitude Sickness (AMS): If severe headache, nausea, or confusion develops — descend immediately to SNM Hospital (24/7).",
-    "Carry cash (₹10,000+); very few ATMs work reliably outside Leh town.",
-    "The Manali–Leh Highway (NH3) is open mid-June to mid-October only.",
-    "Book shared jeeps to Pangong (₹600/seat) from the Leh taxi stand one day before."
+    "ACCLIMATIZE: spend 2 full days in Leh doing nothing strenuous before any activity",
+    "Inner Line Permit required for Nubra, Pangong, Tso Moriri (\u20b9400 \u2014 get in Leh DC office)",
+    "Altitude sickness is real \u2014 carry Diamox",
+    "June has best road conditions and clearest skies"
   ],
   "packingTips": [
-    "Thermal inners and fleece (essential, even in July)",
-    "Heavy down jacket (needed at Khardung La and Pangong)",
-    "Polarized sunglasses (UV protection at altitude is critical)",
-    "Altitude sickness tablets — Diamox 250mg (consult doctor; take 24 hrs before arrival)",
-    "Water purification tablets or LifeStraw",
-    "Portable oxygen canister (for emergencies)",
-    "High SPF sunscreen (SPF 60+) and lip balm",
-    "Power bank (2+ charges — electricity is unreliable)",
-    "Trekking poles and ankle-supporting boots"
+    "Extreme cold gear (down jacket, thermals)",
+    "High-SPF sunscreen (UV at 3,500m is severe)",
+    "Sunglasses (glacier glasses for trekking)",
+    "Altitude sickness medicine",
+    "Portable charger (power cuts frequent)"
   ],
-  "weather": "Summer (June–Sep): 5–25°C in Leh, coldest nights 0–5°C. Clear skies, best for all activities. Monsoon barely affects Leh (rain shadow). Autumn (Oct–Nov): −5 to 15°C, increasingly cold but beautiful colors. Winter (Dec–Mar): −20 to −5°C, roads blocked, only Leh accessible by air. Chadar Trek window: Jan–Feb. Spring (Apr–May): Still very cold, Manali road begins opening in late May.",
-  "transport": "By Air: Direct daily flights from Delhi (1 hr, ₹4,000–15,000), Mumbai, Chandigarh, Srinagar to IXL Leh. By Road: Manali–Leh Highway (460 km, 2 days — opens mid-June), Srinagar–Leh Highway (450 km, 1.5 days — opens May). HRTC buses Manali–Leh ₹800. Within Leh: Shared jeeps (₹50–200), private cabs (₹1,500–3,000/day), motorcycle/bicycle rentals. Leh Main Taxi Stand near the bazaar for all routes.",
-  "itineraries": [
-    {
-      "type": "5 Day",
-      "durationDays": 5,
-      "estimatedCost": 28000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Arrive at Kushok Bakula Airport",
-              "description": "Land in Leh. Transfer to hotel. CRITICAL: Do not rush. Altitude 3,524 m — rest for the entire day.",
-              "costEstimate": 500
-            },
-            {
-              "time": "11:00 AM",
-              "activity": "Hotel check-in & acclimatization",
-              "description": "Drink fluids, rest, avoid exertion. Light lunch at hotel.",
-              "costEstimate": 300
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Gentle walk to Leh Main Bazaar",
-              "description": "Very easy stroll (not climbing). Buy a BSNL SIM. Get acquainted with the town.",
-              "costEstimate": 200
-            },
-            {
-              "time": "05:30 PM",
-              "activity": "Shanti Stupa Sunset (drive up)",
-              "description": "Take a cab to the stupa (₹200). Stroll around the top. Magnificent sunset views over Leh valley.",
-              "costEstimate": 250
-            },
-            {
-              "time": "07:30 PM",
-              "activity": "Dinner at Tibetan Kitchen",
-              "description": "Try thukpa, momos, and butter tea. Familiarize your palate with Ladakhi flavors.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Leh Palace & Old Town",
-              "description": "9-storey royal palace. Hire a guide for ₹200. Climb to the roof for best views. 2 hours.",
-              "costEstimate": 215
-            },
-            {
-              "time": "11:30 AM",
-              "activity": "Thiksey Monastery",
-              "description": "19 km drive. Climb the steps for panoramic views. See the 15m Maitreya Buddha. 1.5 hours.",
-              "costEstimate": 650
-            },
-            {
-              "time": "01:30 PM",
-              "activity": "Lunch at Thiksey dhaba",
-              "description": "Simple dal-roti meal at the monastery dhaba.",
-              "costEstimate": 200
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Hemis Monastery",
-              "description": "45 km from Leh. Largest and wealthiest gompa in Ladakh. 1.5 hours.",
-              "costEstimate": 700
-            },
-            {
-              "time": "05:00 PM",
-              "activity": "Rancho School (3 Idiots filming location)",
-              "description": "Druk White Lotus School near Shey — fans of the film will recognize it immediately.",
-              "costEstimate": 100
-            },
-            {
-              "time": "07:30 PM",
-              "activity": "Dinner at Bon Appétit",
-              "description": "Best restaurant in Leh. Try the baked mushroom pasta and apple pie.",
-              "costEstimate": 900
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "06:00 AM",
-              "activity": "Depart for Pangong Tso Lake",
-              "description": "Hire a jeep (₹3,500 shared or ₹7,000 private). Route via Chang La Pass (5,360 m). 5 hours.",
-              "costEstimate": 3500
-            },
-            {
-              "time": "11:30 AM",
-              "activity": "Arrive at Pangong Tso (4,350 m)",
-              "description": "First view of the impossible blue lake. Photography, acclimatization walk. Lunch at campsite.",
-              "costEstimate": 400
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Lakeside walk & photography",
-              "description": "The lake changes color from turquoise to indigo. Best photography is 3 PM onwards.",
-              "costEstimate": 0
-            },
-            {
-              "time": "06:30 PM",
-              "activity": "Sunset at Pangong",
-              "description": "The mountains reflect in the lake at golden hour — unforgettable.",
-              "costEstimate": 0
-            },
-            {
-              "time": "08:00 PM",
-              "activity": "Dinner and overnight at Lake Camp",
-              "description": "Cozy camp tents by the lake. Stargazing in zero-light-pollution skies.",
-              "costEstimate": 2500
-            }
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            {
-              "time": "05:30 AM",
-              "activity": "Sunrise at Pangong Tso",
-              "description": "The most spectacular sunrise in India. The lake glows copper-gold. Do not miss this.",
-              "costEstimate": 0
-            },
-            {
-              "time": "08:00 AM",
-              "activity": "Return to Leh via Chang La",
-              "description": "Stop at Chang La for a photo. Hot chai from the ITBP kiosk at the top.",
-              "costEstimate": 50
-            },
-            {
-              "time": "01:00 PM",
-              "activity": "Magnetic Hill & Pathar Sahib Gurudwara",
-              "description": "Stop on Srinagar highway. Watch cars roll uphill at Magnetic Hill. Visit the historic gurudwara.",
-              "costEstimate": 100
-            },
-            {
-              "time": "02:30 PM",
-              "activity": "Sangam Confluence",
-              "description": "Where the blue Indus meets the green Zanskar River. Stunning color contrast. Photo stop.",
-              "costEstimate": 0
-            },
-            {
-              "time": "04:00 PM",
-              "activity": "Hall of Fame Museum",
-              "description": "Comprehensive Army museum on India's wars. Kargil War exhibit is particularly moving.",
-              "costEstimate": 50
-            },
-            {
-              "time": "07:00 PM",
-              "activity": "Dinner at Gesmo Restaurant",
-              "description": "Try traditional Ladakhi skyu and chhurpi dishes.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Nubra Valley (if permit ready)",
-              "description": "Cross Khardung La (5,359 m) to Nubra. 3.5 hours. Alternatively, visit Stok Palace.",
-              "costEstimate": 4000
-            },
-            {
-              "time": "11:00 AM",
-              "activity": "Hunder Sand Dunes & Bactrian Camel ride",
-              "description": "Ride the rare double-humped Bactrian camels through the white sand dunes. ₹300/30 min.",
-              "costEstimate": 600
-            },
-            {
-              "time": "02:00 PM",
-              "activity": "Diskit Monastery & Giant Maitreya",
-              "description": "The 32m Buddha looks out over the Nubra Valley from the hilltop gompa.",
-              "costEstimate": 100
-            },
-            {
-              "time": "07:00 PM",
-              "activity": "Return to Leh + Farewell dinner",
-              "description": "Drive back via Khardung La. Celebratory dinner at Bon Appétit.",
-              "costEstimate": 1000
-            }
-          ]
-        }
-      ]
+  "culture": "Ladakh is culturally Tibetan \u2014 the language, script, food, music, and religion (Vajrayana Buddhism) are all Tibetan. The Ladakhi people are warm, honest, and deeply spiritual. The monastery festivals (Hemis Tsechu, Losar) are spectacular cultural events.",
+  "festivals": [
+    "Hemis Tsechu (Jun \u2014 largest Ladakhi festival with masked dances)",
+    "Losar (Dec/Jan \u2014 Tibetan New Year)",
+    "Ladakh Festival (Sep \u2014 Leh \u2014 cultural shows, polo)",
+    "Dosmoche Festival (Mar \u2014 Leh Palace)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 617,
+      "flight": {
+        "priceMin": 2775,
+        "priceMax": 10191,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 740,
+        "priceMax": 1727,
+        "duration": "7h 42m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 493,
+        "priceMax": 1110,
+        "duration": "10h 16m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 7402,
+        "priceMax": 11103,
+        "duration": "8h 48m",
+        "available": true
+      }
     },
-    {
-      "type": "7 Day",
-      "durationDays": 7,
-      "estimatedCost": 45000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Arrive Leh, acclimatize",
-              "description": "Full rest day. Short evening stroll to bazaar.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Leh City Tour",
-              "description": "Leh Palace, Shanti Stupa, Namgyal Tsemo Gompa, Hall of Fame.",
-              "costEstimate": 800
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "06:00 AM",
-              "activity": "Pangong Tso overnight",
-              "description": "Drive via Chang La, stay at lake camp. Sunset and sunrise at the lake.",
-              "costEstimate": 6000
-            }
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Return + Hemis & Thiksey",
-              "description": "Return from Pangong, visit monasteries on the way back.",
-              "costEstimate": 1500
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Nubra Valley overnight",
-              "description": "Cross Khardung La. Camel safari, Diskit Monastery, overnight at Hunder camp.",
-              "costEstimate": 8000
-            }
-          ]
-        },
-        {
-          "day": 6,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Return + Zanskar Rafting",
-              "description": "Return from Nubra. Afternoon white-water rafting on the Zanskar River near Nimoo.",
-              "costEstimate": 3000
-            }
-          ]
-        },
-        {
-          "day": 7,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Markha Valley day hike start + Departure",
-              "description": "Short hike to Hemis village. Afternoon shopping, evening flight.",
-              "costEstimate": 2000
-            }
-          ]
-        }
-      ]
+    "Mumbai": {
+      "distanceKm": 1740,
+      "flight": {
+        "priceMin": 7828,
+        "priceMax": 13773,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2087,
+        "priceMax": 4871,
+        "duration": "21h 44m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1391,
+        "priceMax": 3131,
+        "duration": "28h 59m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20876,
+        "priceMax": 31314,
+        "duration": "24h 51m",
+        "available": false
+      }
     },
-    {
-      "type": "Adventure",
-      "durationDays": 8,
-      "estimatedCost": 35000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "08:00 AM",
-              "activity": "Arrive & acclimatize",
-              "description": "Rest day. Light evening walk.",
-              "costEstimate": 0
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Mountain biking reconnoiter",
-              "description": "Leh to Shey route cycling (18 km). Test altitude fitness.",
-              "costEstimate": 600
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "06:00 AM",
-              "activity": "Zanskar River Rafting",
-              "description": "27 km Grade III–IV rapids from Chilling to Nimoo. Full day of white-water adventure.",
-              "costEstimate": 4000
-            }
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            {
-              "time": "05:00 AM",
-              "activity": "Markha Valley Trek Day 1",
-              "description": "Drive to Chilling. Cross Zanskar River, trek to Skiu campsite. 12 km.",
-              "costEstimate": 2500
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Markha Valley Trek Day 2",
-              "description": "Skiu to Markha village via ancient ruins. 14 km.",
-              "costEstimate": 0
-            }
-          ]
-        },
-        {
-          "day": 6,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Markha Valley Trek Day 3",
-              "description": "Markha to Thachungtse. Kang Yatse peak views. 14 km.",
-              "costEstimate": 0
-            }
-          ]
-        },
-        {
-          "day": 7,
-          "activities": [
-            {
-              "time": "06:00 AM",
-              "activity": "Kongmaru La (5,160 m)",
-              "description": "Summit of the Markha trek. Panoramic Ladakh views. Descend to Nimaling then Chogdo.",
-              "costEstimate": 0
-            }
-          ]
-        },
-        {
-          "day": 8,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Return to Leh + Pangong quick visit",
-              "description": "Drive via Hemis to Leh. Brief Pangong stop. Evening flight departure.",
-              "costEstimate": 4000
-            }
-          ]
-        }
-      ]
+    "Bengaluru": {
+      "distanceKm": 2355,
+      "flight": {
+        "priceMin": 10598,
+        "priceMax": 13917,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2826,
+        "priceMax": 6594,
+        "duration": "29h 26m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1884,
+        "priceMax": 4239,
+        "duration": "39h 15m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 28262,
+        "priceMax": 42393,
+        "duration": "33h 38m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2359,
+      "flight": {
+        "priceMin": 10613,
+        "priceMax": 17318,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2830,
+        "priceMax": 6604,
+        "duration": "29h 28m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1886,
+        "priceMax": 4245,
+        "duration": "39h 18m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 28303,
+        "priceMax": 42454,
+        "duration": "33h 41m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1663,
+      "flight": {
+        "priceMin": 7481,
+        "priceMax": 12815,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1995,
+        "priceMax": 4655,
+        "duration": "20h 46m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1330,
+        "priceMax": 2992,
+        "duration": "27h 42m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19950,
+        "priceMax": 29926,
+        "duration": "23h 45m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1867,
+      "flight": {
+        "priceMin": 8400,
+        "priceMax": 11454,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2240,
+        "priceMax": 5226,
+        "duration": "23h 20m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1493,
+        "priceMax": 3360,
+        "duration": "31h 6m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 22400,
+        "priceMax": 33600,
+        "duration": "26h 40m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1330,
+      "flight": {
+        "priceMin": 5985,
+        "priceMax": 13429,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1596,
+        "priceMax": 3724,
+        "duration": "16h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1064,
+        "priceMax": 2394,
+        "duration": "22h 10m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15960,
+        "priceMax": 23941,
+        "duration": "19h 0m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1777,
+      "flight": {
+        "priceMin": 7996,
+        "priceMax": 11891,
+        "duration": "2.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2132,
+        "priceMax": 4975,
+        "duration": "22h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1421,
+        "priceMax": 3198,
+        "duration": "29h 36m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 21322,
+        "priceMax": 31984,
+        "duration": "25h 23m",
+        "available": false
+      }
     }
-  ]
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
 }

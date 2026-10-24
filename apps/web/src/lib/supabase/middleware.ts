@@ -21,6 +21,13 @@ export async function updateSession(request: NextRequest) {
         // Ignore parsing error
       }
     }
+    if (!user) {
+      user = {
+        id: 'demo-user-id',
+        email: 'demo@voyageai.com',
+        user_metadata: { full_name: 'Demo Explorer' },
+      };
+    }
   } else {
     const supabase = createServerClient(supabaseUrl, supabaseAnonKey, {
       cookies: {
@@ -60,10 +67,10 @@ export async function updateSession(request: NextRequest) {
     return NextResponse.redirect(url);
   }
 
-  // If user is signed in and trying to access an auth route
-  if (user && isAuthRoute) {
+  // If visiting root / or auth route while signed in, redirect to dashboard
+  if (request.nextUrl.pathname === '/' || (user && isAuthRoute)) {
     const url = request.nextUrl.clone();
-    url.pathname = '/dashboard'; // Redirect to dashboard if logged in
+    url.pathname = '/dashboard';
     return NextResponse.redirect(url);
   }
 

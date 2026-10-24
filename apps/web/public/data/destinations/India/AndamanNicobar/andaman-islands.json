@@ -13,17 +13,15 @@
     "lng": 92.7265
   },
   "altitude": "10m",
-  "coverImage": "https://images.unsplash.com/photo-1616128479592-7486e9690d5f?q=80&w=2070&auto=format&fit=crop",
+  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://images.unsplash.com/photo-1596701389599-281b6c0b39be?q=80&w=2070&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1632731518386-bf5ecfdf6328?q=80&w=2070&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1588612140409-906d2091410d?q=80&w=2070&auto=format&fit=crop"
+    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
   ],
   "description": "An archipelago of 572 islands in the Bay of Bengal (37 inhabited), the Andaman Islands offer pristine beaches, incredible coral reefs, and a rich colonial history. From the world-famous Radhanagar Beach on Swaraj Dweep to the historic Cellular Jail in Port Blair, it's a tropical paradise perfect for water sports and relaxation.",
   "history": "Used as a penal colony by the British, the infamous Cellular Jail (Kala Pani) housed Indian freedom fighters. The islands were occupied by the Japanese during WWII before becoming an Indian Union Territory.",
   "bestSeason": "October to May",
   "idealDuration": "6-8 days",
-  "temperature": "23°C to 30°C",
+  "temperature": "23\u00b0C to 30\u00b0C",
   "nearestAirport": "Veer Savarkar International Airport, Port Blair (IXZ) - 0km",
   "nearestRailwayStation": "None",
   "nearestBusStand": "Port Blair Bus Terminus",
@@ -132,27 +130,27 @@
   "hotels": [
     {
       "name": "Taj Exotica Resort & Spa, Havelock",
-      "priceRange": "₹25,000 - ₹50,000+"
+      "priceRange": "\u20b925,000 - \u20b950,000+"
     },
     {
       "name": "Barefoot at Havelock",
-      "priceRange": "₹12,000 - ₹25,000"
+      "priceRange": "\u20b912,000 - \u20b925,000"
     },
     {
       "name": "Symphony Palms Beach Resort",
-      "priceRange": "₹6,000 - ₹12,000"
+      "priceRange": "\u20b96,000 - \u20b912,000"
     },
     {
       "name": "Sea Shell, Port Blair",
-      "priceRange": "₹5,000 - ₹10,000"
+      "priceRange": "\u20b95,000 - \u20b910,000"
     },
     {
       "name": "Sinclairs Bayview",
-      "priceRange": "₹7,000 - ₹14,000"
+      "priceRange": "\u20b97,000 - \u20b914,000"
     },
     {
       "name": "Budget Guesthouses in Port Blair",
-      "priceRange": "₹1,500 - ₹3,000"
+      "priceRange": "\u20b91,500 - \u20b93,000"
     }
   ],
   "restaurants": [
@@ -193,22 +191,22 @@
     "Flip-flops and comfortable walking shoes"
   ],
   "weather": {
-    "January": "Pleasant, 23-29°C",
-    "May": "Hot and humid, 26-32°C",
-    "August": "Heavy monsoons, 24-29°C"
+    "January": "Pleasant, 23-29\u00b0C",
+    "May": "Hot and humid, 26-32\u00b0C",
+    "August": "Heavy monsoons, 24-29\u00b0C"
   },
   "transport": [
     {
       "mode": "Government Ferry",
-      "price": "₹600 - ₹1000 per sector"
+      "price": "\u20b9600 - \u20b91000 per sector"
     },
     {
       "mode": "Private Cruise (Makruzz/Green Ocean)",
-      "price": "₹1500 - ₹2500 per sector"
+      "price": "\u20b91500 - \u20b92500 per sector"
     },
     {
       "mode": "Rental Scooter",
-      "price": "₹500 - ₹800 per day"
+      "price": "\u20b9500 - \u20b9800 per day"
     }
   ],
   "itineraries": [

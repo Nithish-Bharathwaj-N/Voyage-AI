@@ -1,0 +1,332 @@
+{
+  "id": "new-zealand-01",
+  "slug": "queenstown",
+  "name": "Queenstown",
+  "state": "Otago",
+  "country": "New Zealand",
+  "category": "Adventure",
+  "budget": "Luxury",
+  "rating": 4.8,
+  "reviewCount": 678000,
+  "coordinates": {
+    "lat": -45.0312,
+    "lng": 168.6626
+  },
+  "altitude": 310,
+  "coverImage": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Queenstown \u2014 the adventure capital of the world. Bungee jumping, skydiving, jet boating, skiing on 4 resorts, Lord of the Rings landscapes, and Milford Sound (the 8th Wonder of the World) nearby.",
+  "history": "Queenstown has a rich cultural and natural history spanning centuries.",
+  "bestSeason": "Dec\u2013Mar (summer) or Jun\u2013Aug (skiing)",
+  "idealDuration": "Dec\u2013Mar & Jun\u2013Aug",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Contact local tourism office for transport",
+  "nearestRailwayStation": "Check local transport",
+  "nearestBusStand": "Check local transport",
+  "tags": [
+    "Adventure",
+    "Otago",
+    "New Zealand"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 10,
+  "luxuryScore": 8,
+  "budgetScore": 9,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Queenstown has a fascinating cultural heritage.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 12317,
+      "flight": {
+        "priceMin": 55424,
+        "priceMax": 58015,
+        "duration": "15.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 14779,
+        "priceMax": 34486,
+        "duration": "153h 57m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 9853,
+        "priceMax": 22169,
+        "duration": "205h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 147799,
+        "priceMax": 221699,
+        "duration": "175h 57m",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 11939,
+      "flight": {
+        "priceMin": 53725,
+        "priceMax": 57187,
+        "duration": "14.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 14326,
+        "priceMax": 33429,
+        "duration": "149h 14m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 9551,
+        "priceMax": 21490,
+        "duration": "198h 59m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 143268,
+        "priceMax": 214902,
+        "duration": "170h 33m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 11107,
+      "flight": {
+        "priceMin": 49979,
+        "priceMax": 54585,
+        "duration": "13.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 13327,
+        "priceMax": 31098,
+        "duration": "138h 49m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 8885,
+        "priceMax": 19991,
+        "duration": "185h 6m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 133278,
+        "priceMax": 199917,
+        "duration": "158h 39m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 10908,
+      "flight": {
+        "priceMin": 49084,
+        "priceMax": 56996,
+        "duration": "13.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 13089,
+        "priceMax": 30541,
+        "duration": "136h 20m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 8726,
+        "priceMax": 19633,
+        "duration": "181h 47m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 130893,
+        "priceMax": 196339,
+        "duration": "155h 49m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 11042,
+      "flight": {
+        "priceMin": 49687,
+        "priceMax": 57401,
+        "duration": "13.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 13250,
+        "priceMax": 30916,
+        "duration": "138h 1m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 8833,
+        "priceMax": 19875,
+        "duration": "184h 1m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 132500,
+        "priceMax": 198750,
+        "duration": "157h 44m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 11378,
+      "flight": {
+        "priceMin": 51201,
+        "priceMax": 53752,
+        "duration": "14.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 13653,
+        "priceMax": 31858,
+        "duration": "142h 13m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 9102,
+        "priceMax": 20480,
+        "duration": "189h 38m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 136536,
+        "priceMax": 204805,
+        "duration": "162h 32m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 12256,
+      "flight": {
+        "priceMin": 55154,
+        "priceMax": 58117,
+        "duration": "15.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 14707,
+        "priceMax": 34318,
+        "duration": "153h 12m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 9805,
+        "priceMax": 22061,
+        "duration": "204h 16m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 147077,
+        "priceMax": 220616,
+        "duration": "175h 5m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 11821,
+      "flight": {
+        "priceMin": 53196,
+        "priceMax": 59214,
+        "duration": "14.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 14185,
+        "priceMax": 33099,
+        "duration": "147h 46m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 9457,
+        "priceMax": 21278,
+        "duration": "197h 1m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 141856,
+        "priceMax": 212784,
+        "duration": "168h 52m",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

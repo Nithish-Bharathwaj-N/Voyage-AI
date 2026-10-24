@@ -13,16 +13,15 @@
     "lng": 77.3
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Glimpse_at_shirdi_airport.jpg/1280px-Glimpse_at_shirdi_airport.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/Glimpse_at_shirdi_airport.jpg/1280px-Glimpse_at_shirdi_airport.jpg",
-    "https://images.unsplash.com/photo-1588665790691-34f71a942ea7?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
   "description": "Shirdi is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Shirdi offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Shirdi boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Shirdi Junction",
   "nearestBusStand": "Shirdi Central Bus Stand",
@@ -41,12 +40,12 @@
   "topAttractions": [
     {
       "name": "Samadhi Mandir (Main Shrine)",
-      "description": "The white marble shrine built over the tomb (samadhi) of Sai Baba of Shirdi (died 1918). A life-size white Italian marble statue of Sai Baba sits in the sanctum. The pilgrims' queue (darshan line) can be 2-8 hours. VIP darshan passes available (₹300-500). The Sai Baba Sansthan Trust serves 50,000+ pilgrims daily.",
+      "description": "The white marble shrine built over the tomb (samadhi) of Sai Baba of Shirdi (died 1918). A life-size white Italian marble statue of Sai Baba sits in the sanctum. The pilgrims' queue (darshan line) can be 2-8 hours. VIP darshan passes available (\u20b9300-500). The Sai Baba Sansthan Trust serves 50,000+ pilgrims daily.",
       "location": "Dwarkamai Road, central Shirdi"
     },
     {
       "name": "Dwarkamai Mosque",
-      "description": "The mosque where Sai Baba lived for 60 years until his death in 1918. A fire (dhuni) has been burning here continuously since Sai Baba lit it. His personal items — grinding stone, iron pot, wooden plank he slept on — are preserved here. The sacred mosque accepts all religions. Entry: Free.",
+      "description": "The mosque where Sai Baba lived for 60 years until his death in 1918. A fire (dhuni) has been burning here continuously since Sai Baba lit it. His personal items \u2014 grinding stone, iron pot, wooden plank he slept on \u2014 are preserved here. The sacred mosque accepts all religions. Entry: Free.",
       "location": "Adjacent to Samadhi Mandir"
     },
     {
@@ -61,12 +60,12 @@
     },
     {
       "name": "Shri Saibaba Museum",
-      "description": "A museum containing Sai Baba's personal belongings — his satka (staff), blanket, books, and photographs. The museum traces his life from arriving in Shirdi as a young man to his Mahasamadhi in 1918.",
+      "description": "A museum containing Sai Baba's personal belongings \u2014 his satka (staff), blanket, books, and photographs. The museum traces his life from arriving in Shirdi as a young man to his Mahasamadhi in 1918.",
       "location": "Near Samadhi Mandir, Shirdi"
     },
     {
       "name": "Khandoba Temple",
-      "description": "The temple of Khandoba (a manifestation of Shiva) on the edge of Shirdi where Sai Baba first arrived as a young man. The priest Mhalsapati greeted him with \"Ya Sai!\" (Welcome, Saint!) — the origin of the name \"Sai Baba\". An important first stop for pilgrims.",
+      "description": "The temple of Khandoba (a manifestation of Shiva) on the edge of Shirdi where Sai Baba first arrived as a young man. The priest Mhalsapati greeted him with \"Ya Sai!\" (Welcome, Saint!) \u2014 the origin of the name \"Sai Baba\". An important first stop for pilgrims.",
       "location": "500m from Samadhi Mandir"
     }
   ],
@@ -189,9 +188,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

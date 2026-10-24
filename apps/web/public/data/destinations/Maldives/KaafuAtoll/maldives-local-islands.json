@@ -1,0 +1,334 @@
+{
+  "id": "maldives-budget-01",
+  "slug": "maldives-local-islands",
+  "name": "Maldives Local Island Stay",
+  "state": "Kaafu Atoll",
+  "country": "Maldives",
+  "category": "Beach",
+  "budget": "Budget",
+  "rating": 4.7,
+  "reviewCount": 123000,
+  "coordinates": {
+    "lat": 4.1755,
+    "lng": 73.5093
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1509233725247-49e657c54213?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Experience the Maldives on a budget by staying on local (inhabited) islands like Maafushi, Thulusdhoo, or Guraidhoo. Guesthouses from \u20b93,000/night. Same turquoise water, 1/10 the cost.",
+  "history": "Maldives Local Island Stay has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Apr",
+  "idealDuration": "Nov\u2013Apr",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Budget Maldives",
+    "Local Islands",
+    "Turquoise",
+    "Snorkeling",
+    "Affordable"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 5,
+  "luxuryScore": 5,
+  "budgetScore": 5,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Maldives Local Island Stay has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2745,
+      "flight": {
+        "priceMin": 12354,
+        "priceMax": 19217,
+        "duration": "3.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3294,
+        "priceMax": 7687,
+        "duration": "34h 19m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2196,
+        "priceMax": 4941,
+        "duration": "45h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 32944,
+        "priceMax": 49417,
+        "duration": "39h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1658,
+      "flight": {
+        "priceMin": 7462,
+        "priceMax": 11607,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1989,
+        "priceMax": 4643,
+        "duration": "20h 43m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1326,
+        "priceMax": 2984,
+        "duration": "27h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19899,
+        "priceMax": 29849,
+        "duration": "23h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 1076,
+      "flight": {
+        "priceMin": 4842,
+        "priceMax": 7532,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1291,
+        "priceMax": 3013,
+        "duration": "13h 27m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 860,
+        "priceMax": 1936,
+        "duration": "17h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12913,
+        "priceMax": 19369,
+        "duration": "15h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 1238,
+      "flight": {
+        "priceMin": 5570,
+        "priceMax": 8664,
+        "duration": "1.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1485,
+        "priceMax": 3465,
+        "duration": "15h 28m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 990,
+        "priceMax": 2228,
+        "duration": "20h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 14854,
+        "priceMax": 22281,
+        "duration": "17h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 2596,
+      "flight": {
+        "priceMin": 11682,
+        "priceMax": 18173,
+        "duration": "3.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3115,
+        "priceMax": 7269,
+        "duration": "32h 27m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2076,
+        "priceMax": 4673,
+        "duration": "43h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 31154,
+        "priceMax": 46731,
+        "duration": "37h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1566,
+      "flight": {
+        "priceMin": 7045,
+        "priceMax": 10960,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1878,
+        "priceMax": 4384,
+        "duration": "19h 34m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1252,
+        "priceMax": 2818,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18789,
+        "priceMax": 28183,
+        "duration": "22h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 2098,
+      "flight": {
+        "priceMin": 9441,
+        "priceMax": 14686,
+        "duration": "2.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2517,
+        "priceMax": 5874,
+        "duration": "26h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1678,
+        "priceMax": 3776,
+        "duration": "34h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25177,
+        "priceMax": 37766,
+        "duration": "29h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1596,
+      "flight": {
+        "priceMin": 7179,
+        "priceMax": 11168,
+        "duration": "2.0 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1914,
+        "priceMax": 4467,
+        "duration": "19h 56m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1276,
+        "priceMax": 2871,
+        "duration": "26h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 19146,
+        "priceMax": 28719,
+        "duration": "22h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

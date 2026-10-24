@@ -13,16 +13,15 @@
     "lng": 78.8
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/b/b2/News18_Tamil_Nadu.png",
+  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/b/b2/News18_Tamil_Nadu.png",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
   ],
   "description": "Chennai is a magnificent destination in TamilNadu, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Chennai offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Chennai boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Chennai Junction",
   "nearestBusStand": "Chennai Central Bus Stand",
@@ -47,22 +46,22 @@
     },
     {
       "name": "Kapaleeshwarar Temple",
-      "description": "A 7th-century Dravidian Shiva temple in the Mylapore neighborhood — the spiritual heart of Chennai. The 37m gopuram (entrance tower) is encrusted with 1000+ colorful sculptures of Hindu deities. The inner tank (Kapali Theertham) reflects the tower's image. This is a living, active temple — arrive for the 6AM or 6PM abhishekam.",
+      "description": "A 7th-century Dravidian Shiva temple in the Mylapore neighborhood \u2014 the spiritual heart of Chennai. The 37m gopuram (entrance tower) is encrusted with 1000+ colorful sculptures of Hindu deities. The inner tank (Kapali Theertham) reflects the tower's image. This is a living, active temple \u2014 arrive for the 6AM or 6PM abhishekam.",
       "location": "Mylapore, Central Chennai"
     },
     {
       "name": "Fort St. George (1644)",
-      "description": "The first English fortress in India, built in 1644 by the British East India Company on the Coromandel Coast. Houses the Fort Museum with the oldest surviving examples of British Indian military uniform, weapons, and colonial artifacts. St. Mary's Church (1680, oldest surviving Anglican church in India) is inside the fort. Entry: ₹15 (Indian), ₹200 (foreign).",
+      "description": "The first English fortress in India, built in 1644 by the British East India Company on the Coromandel Coast. Houses the Fort Museum with the oldest surviving examples of British Indian military uniform, weapons, and colonial artifacts. St. Mary's Church (1680, oldest surviving Anglican church in India) is inside the fort. Entry: \u20b915 (Indian), \u20b9200 (foreign).",
       "location": "North Chennai, on the seafront"
     },
     {
       "name": "Government Museum Chennai",
-      "description": "One of the oldest museums in India (1851, second oldest public museum in Asia). Contains the finest collection of South Indian bronzes in the world — the National Art Gallery section has 11th-15th century Chola bronzes of extraordinary quality. The Amravati collection documents 2nd century BCE Buddhist art. Entry: ₹15 (Indian), ₹250 (foreign).",
+      "description": "One of the oldest museums in India (1851, second oldest public museum in Asia). Contains the finest collection of South Indian bronzes in the world \u2014 the National Art Gallery section has 11th-15th century Chola bronzes of extraordinary quality. The Amravati collection documents 2nd century BCE Buddhist art. Entry: \u20b915 (Indian), \u20b9250 (foreign).",
       "location": "Egmore, Central Chennai"
     },
     {
       "name": "Mahabalipuram (Mamallapuram) Day Trip",
-      "description": "A UNESCO World Heritage Site 60km south — 7th-8th century Pallava dynasty shore temples, rathas (chariot-shaped temples), and the enormous Arjuna's Penance rock carving (27m × 9m bas-relief). The Shore Temple (7th century) is the oldest structural stone temple in South India. Bus from Chennai (2 hrs) or taxi.",
+      "description": "A UNESCO World Heritage Site 60km south \u2014 7th-8th century Pallava dynasty shore temples, rathas (chariot-shaped temples), and the enormous Arjuna's Penance rock carving (27m \u00d7 9m bas-relief). The Shore Temple (7th century) is the oldest structural stone temple in South India. Bus from Chennai (2 hrs) or taxi.",
       "location": "60km south of Chennai"
     },
     {
@@ -191,9 +190,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

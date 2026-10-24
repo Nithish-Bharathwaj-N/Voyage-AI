@@ -1,0 +1,332 @@
+{
+  "id": "ethiopia-01",
+  "slug": "lalibela",
+  "name": "Lalibela Rock Churches",
+  "state": "Amhara",
+  "country": "Ethiopia",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 123000,
+  "coordinates": {
+    "lat": 12.0319,
+    "lng": 39.0467
+  },
+  "altitude": 2630,
+  "coverImage": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop"
+  ],
+  "description": "One of the world's most remarkable places \u2014 11 medieval churches entirely carved out of living rock underground (12th\u201313th century). Ethiopian Orthodox Christianity's most sacred site.",
+  "history": "Lalibela Rock Churches has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Oct\u2013Jun",
+  "idealDuration": "Oct\u2013Jun",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Rock Churches",
+    "UNESCO",
+    "Ethiopia",
+    "Hidden Wonder",
+    "Orthodox"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": true,
+  "adventureScore": 6,
+  "luxuryScore": 4,
+  "budgetScore": 7,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Lalibela Rock Churches has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 4359,
+      "flight": {
+        "priceMin": 19616,
+        "priceMax": 30514,
+        "duration": "5.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5231,
+        "priceMax": 12205,
+        "duration": "54h 29m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3487,
+        "priceMax": 7846,
+        "duration": "72h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 52311,
+        "priceMax": 78466,
+        "duration": "62h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 3701,
+      "flight": {
+        "priceMin": 16655,
+        "priceMax": 25908,
+        "duration": "4.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 4441,
+        "priceMax": 10363,
+        "duration": "46h 15m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2960,
+        "priceMax": 6662,
+        "duration": "61h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 44413,
+        "priceMax": 66620,
+        "duration": "52h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 4182,
+      "flight": {
+        "priceMin": 18819,
+        "priceMax": 29274,
+        "duration": "5.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5018,
+        "priceMax": 11709,
+        "duration": "52h 16m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3345,
+        "priceMax": 7527,
+        "duration": "69h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 50185,
+        "priceMax": 75277,
+        "duration": "59h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 4471,
+      "flight": {
+        "priceMin": 20119,
+        "priceMax": 31296,
+        "duration": "5.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5365,
+        "priceMax": 12518,
+        "duration": "55h 53m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3576,
+        "priceMax": 8047,
+        "duration": "74h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 53650,
+        "priceMax": 80476,
+        "duration": "63h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 5341,
+      "flight": {
+        "priceMin": 24033,
+        "priceMax": 37385,
+        "duration": "6.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 6408,
+        "priceMax": 14954,
+        "duration": "66h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4272,
+        "priceMax": 9613,
+        "duration": "89h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 64089,
+        "priceMax": 96134,
+        "duration": "76h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 4276,
+      "flight": {
+        "priceMin": 19241,
+        "priceMax": 29931,
+        "duration": "5.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 5131,
+        "priceMax": 11972,
+        "duration": "53h 26m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3420,
+        "priceMax": 7696,
+        "duration": "71h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 51311,
+        "priceMax": 76966,
+        "duration": "61h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 3748,
+      "flight": {
+        "priceMin": 16864,
+        "priceMax": 26233,
+        "duration": "4.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 4497,
+        "priceMax": 10493,
+        "duration": "46h 50m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2998,
+        "priceMax": 6745,
+        "duration": "62h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 44972,
+        "priceMax": 67458,
+        "duration": "53h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 3797,
+      "flight": {
+        "priceMin": 17084,
+        "priceMax": 26575,
+        "duration": "4.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 4555,
+        "priceMax": 10630,
+        "duration": "47h 27m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 3037,
+        "priceMax": 6833,
+        "duration": "63h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 45558,
+        "priceMax": 68337,
+        "duration": "54h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
+    }
+  }
+}

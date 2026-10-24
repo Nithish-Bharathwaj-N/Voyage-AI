@@ -1,268 +1,331 @@
 {
   "id": "tirupati-01",
   "slug": "tirupati",
-  "name": "Tirupati",
-  "state": "AndhraPradesh",
+  "name": "Tirupati & Tirumala",
+  "state": "Andhra Pradesh",
   "country": "India",
   "category": "Pilgrimage",
-  "budget": "Low",
-  "rating": "4.6",
-  "reviewCount": 1167,
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 2300000,
   "coordinates": {
-    "lat": 22.037347809709114,
-    "lng": 84.91764532357347
+    "lat": 13.6288,
+    "lng": 79.4192
   },
-  "altitude": "Various",
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/1280px-Tirumala_090615.jpg",
+  "altitude": 853,
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/Tirumala_090615.jpg/3840px-Tirumala_090615.jpg",
-    "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Tirumala Venkateswara Temple on Tirumala Hills (853m, 19km from Tirupati city). World's most visited temple (100,000+ pilgrims daily, ₹3600+ crore annual income). 'Mottai' — head-tonsuring ritual (1 million kg of hair donated annually). Free Annadanam (meal to all pilgrims). Laddu prasadam ₹50. TTD manages everything. Long darshan queue 6-18 hours (VIP/Special entry darshan 300 Rupees faster). APSRTC buses from Tirupati to Tirumala. Airport: Tirupati TIR 15km. This location offers a unique blend of experiences that captivate travelers from around the world. Whether you are looking for relaxation, adventure, or cultural immersion, this destination has something special to offer. The local hospitality is warm and welcoming, ensuring a memorable stay. We recommend planning your trip well in advance to make the most of the diverse attractions. The scenic beauty, historical significance, and vibrant local life make it a must-visit spot on any itinerary. Don't forget to explore the hidden gems and interact with the locals to truly understand the essence of this wonderful place.",
-  "history": "The history of Tirupati is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 Days",
-  "temperature": "15°C to 30°C",
-  "nearestAirport": "XYZ 50km",
-  "nearestRailwayStation": "Tirupati Junction",
-  "nearestBusStand": "Tirupati Central Bus Stand",
+  "description": "The world's richest and most visited religious site \u2014 Sri Venkateswara Temple (\u20b9100,000 crore in assets). 70,000+ devotees per day. An overwhelming experience of faith.",
+  "history": "Tirupati & Tirumala has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Any",
+  "idealDuration": "Any",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
   "tags": [
-    "Nature",
-    "Culture",
-    "History",
-    "Sightseeing",
-    "Photography",
-    "Adventure"
+    "World's Richest Temple",
+    "Pilgrimage",
+    "Venkateswara",
+    "Laddu Prasad",
+    "AP"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
-  "adventureScore": 6,
-  "luxuryScore": 6,
-  "budgetScore": 5,
-  "topAttractions": [
-    {
-      "name": "Attraction 1 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+  "adventureScore": 2,
+  "luxuryScore": 4,
+  "budgetScore": 6,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Tirupati & Tirumala has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 1682,
+      "flight": {
+        "priceMin": 7568,
+        "priceMax": 11772,
+        "duration": "2.1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2018,
+        "priceMax": 4709,
+        "duration": "21h 1m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1345,
+        "priceMax": 3027,
+        "duration": "28h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 20182,
+        "priceMax": 30273,
+        "duration": "24h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 2 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+    "Mumbai": {
+      "distanceKm": 924,
+      "flight": {
+        "priceMin": 4157,
+        "priceMax": 6467,
+        "duration": "1.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1108,
+        "priceMax": 2586,
+        "duration": "11h 32m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 739,
+        "priceMax": 1662,
+        "duration": "15h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 11086,
+        "priceMax": 16629,
+        "duration": "13h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 3 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+    "Bengaluru": {
+      "distanceKm": 211,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "2h 37m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "3h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 2526,
+        "priceMax": 3789,
+        "duration": "3h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 4 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+    "Chennai": {
+      "distanceKm": 110,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "1 hrs",
+        "available": false
+      },
+      "train": {
+        "priceMin": 300,
+        "priceMax": 800,
+        "duration": "1h 22m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 200,
+        "priceMax": 600,
+        "duration": "1h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 1500,
+        "priceMax": 3000,
+        "duration": "1h",
+        "available": true
+      }
     },
-    {
-      "name": "Attraction 5 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+    "Kolkata": {
+      "distanceKm": 1371,
+      "flight": {
+        "priceMin": 6170,
+        "priceMax": 9598,
+        "duration": "1.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1645,
+        "priceMax": 3839,
+        "duration": "17h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1096,
+        "priceMax": 2468,
+        "duration": "22h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16454,
+        "priceMax": 24681,
+        "duration": "19h",
+        "available": false
+      }
     },
-    {
-      "name": "Attraction 6 in Tirupati",
-      "description": "A must-visit landmark in Tirupati, featuring amazing architecture and rich history that dates back centuries. Visitors spend hours here.",
-      "location": "Tirupati Central"
+    "Hyderabad": {
+      "distanceKm": 429,
+      "flight": {
+        "priceMin": 2500,
+        "priceMax": 5000,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 515,
+        "priceMax": 1202,
+        "duration": "5h 22m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 343,
+        "priceMax": 773,
+        "duration": "7h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 5153,
+        "priceMax": 7730,
+        "duration": "6h",
+        "available": true
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1270,
+      "flight": {
+        "priceMin": 5713,
+        "priceMax": 8887,
+        "duration": "1.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1523,
+        "priceMax": 3554,
+        "duration": "15h 52m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1015,
+        "priceMax": 2285,
+        "duration": "21h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 15235,
+        "priceMax": 22852,
+        "duration": "18h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 805,
+      "flight": {
+        "priceMin": 3624,
+        "priceMax": 5638,
+        "duration": "1 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 966,
+        "priceMax": 2255,
+        "duration": "10h 4m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 644,
+        "priceMax": 1449,
+        "duration": "13h",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 9665,
+        "priceMax": 14498,
+        "duration": "11h",
+        "available": false
+      }
     }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing Tour",
-      "price": 1500
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 800,
+        "max": 1500
+      },
+      "food": {
+        "min": 1600,
+        "max": 3200
+      },
+      "activities": {
+        "min": 600,
+        "max": 1600
+      },
+      "totalPerPerson": {
+        "min": 1500,
+        "max": 3150
+      }
     },
-    {
-      "name": "Local Food Tasting",
-      "price": 800
-    },
-    {
-      "name": "Photography Walk",
-      "price": 500
-    },
-    {
-      "name": "Cultural Heritage Walk",
-      "price": 600
-    },
-    {
-      "name": "Nature Trail Hike",
-      "price": 1200
-    },
-    {
-      "name": "Sunset Viewpoint Visit",
-      "price": 300
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": 1000
-    },
-    {
-      "name": "Traditional Craft Workshop",
-      "price": 1500
-    }
-  ],
-  "localFood": [
-    "Dish 1",
-    "Dish 2",
-    "Dish 3",
-    "Dish 4",
-    "Dish 5",
-    "Dish 6"
-  ],
-  "shopping": [
-    "Local Handicrafts",
-    "Spices",
-    "Traditional Wear",
-    "Souvenirs",
-    "Jewelry"
-  ],
-  "culture": "The culture of Tirupati is a vibrant tapestry of indigenous traditions, colonial influences, and modern adaptations, reflecting a diverse community.",
-  "festivals": [
-    {
-      "name": "Spring Festival",
-      "month": "March"
-    },
-    {
-      "name": "Harvest Festival",
-      "month": "October"
-    },
-    {
-      "name": "Winter Carnival",
-      "month": "December"
-    }
-  ],
-  "hotels": [
-    {
-      "name": "Luxury Resort",
-      "priceRange": "₹10000 - ₹20000"
-    },
-    {
-      "name": "Heritage Hotel",
-      "priceRange": "₹8000 - ₹15000"
-    },
-    {
-      "name": "Boutique Stay",
-      "priceRange": "₹5000 - ₹10000"
-    },
-    {
-      "name": "Comfort Inn",
-      "priceRange": "₹3000 - ₹6000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "priceRange": "₹800 - ₹1500"
-    },
-    {
-      "name": "Homestay",
-      "priceRange": "₹1500 - ₹3000"
-    }
-  ],
-  "restaurants": [
-    "Local Delights",
-    "Spice Route",
-    "The Grand Feast",
-    "Cafe Serenity",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep local currency handy.",
-    "Respect local customs and traditions.",
-    "Stay hydrated and carry a water bottle.",
-    "Book accommodations in advance.",
-    "Use local transport for an authentic experience."
-  ],
-  "packingTips": [
-    "Light cotton clothes",
-    "Sunscreen and sunglasses",
-    "First-aid kit",
-    "Power bank",
-    "Camera"
-  ],
-  "weather": "Pleasant weather throughout most of the year, with heavy rainfall during monsoons.",
-  "transport": [
-    {
-      "type": "Taxi",
-      "price": "₹15/km"
-    },
-    {
-      "type": "Auto Rickshaw",
-      "price": "₹10/km"
-    },
-    {
-      "type": "Local Bus",
-      "price": "₹20 flat"
-    }
-  ],
-  "itineraries": [
-    {
-      "type": "Cultural Exploration",
-      "durationDays": 3,
-      "estimatedCost": "₹15000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival and Check-in",
-            "Visit local markets"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Full day sightseeing",
-            "Evening cultural show"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Leisure morning",
-            "Departure"
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Adventure Getaway",
+    "4day": {
       "durationDays": 4,
-      "estimatedCost": "₹20000",
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            "Arrival",
-            "Orientation"
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            "Trekking or outdoor activity",
-            "Bonfire"
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            "Water sports or safari",
-            "Relaxation"
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            "Shopping",
-            "Departure"
-          ]
-        }
-      ]
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 4500
+      },
+      "food": {
+        "min": 3200,
+        "max": 6400
+      },
+      "activities": {
+        "min": 1200,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 3400,
+        "max": 7050
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 4800,
+        "max": 9000
+      },
+      "food": {
+        "min": 5600,
+        "max": 11200
+      },
+      "activities": {
+        "min": 2100,
+        "max": 5600
+      },
+      "totalPerPerson": {
+        "min": 6250,
+        "max": 12900
+      }
     }
-  ]
+  }
 }

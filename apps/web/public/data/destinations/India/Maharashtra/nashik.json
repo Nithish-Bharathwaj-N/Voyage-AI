@@ -13,16 +13,15 @@
     "lng": 77.2
   },
   "altitude": 500,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/6/6a/NashikViewfromPandavLeni.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Nasik%2C_Ramkund_%286362131297%29.jpg/3840px-Nasik%2C_Ramkund_%286362131297%29.jpg",
-    "https://images.unsplash.com/photo-1561361513-2d000a50f0dc?w=1200&q=80"
+    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
   "description": "Nashik is a magnificent destination in Maharashtra, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Nashik offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
   "history": "Nashik boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
   "bestSeason": "October to March",
   "idealDuration": "2-4 Days",
-  "temperature": "15°C to 30°C",
+  "temperature": "15\u00b0C to 30\u00b0C",
   "nearestAirport": "Local Airport (15km)",
   "nearestRailwayStation": "Nashik Junction",
   "nearestBusStand": "Nashik Central Bus Stand",
@@ -47,12 +46,12 @@
     },
     {
       "name": "Sula Vineyards",
-      "description": "India's most celebrated winery — producing award-winning Dindori Sula Riesling, Sula Shiraz, and other varietals on 2,400 acres. The region's microclimate (similar to Provence) makes the Nashik valley India's Napa Valley. Wine tastings (₹300-800), vineyard tours, the Beyond by Sula resort. Most popular: February harvest season.",
+      "description": "India's most celebrated winery \u2014 producing award-winning Dindori Sula Riesling, Sula Shiraz, and other varietals on 2,400 acres. The region's microclimate (similar to Provence) makes the Nashik valley India's Napa Valley. Wine tastings (\u20b9300-800), vineyard tours, the Beyond by Sula resort. Most popular: February harvest season.",
       "location": "15km from Nashik city, Dindori Road"
     },
     {
       "name": "Pandav Leni Caves (Nashik Caves)",
-      "description": "24 Buddhist rock-cut caves (2nd BCE – 6th CE) carved into a basalt hillside 8km from Nashik, housing 10th-century inscriptions, water cisterns, and Hinayana-era chaitya halls. Entry: ₹25 (Indian), ₹300 (foreign).",
+      "description": "24 Buddhist rock-cut caves (2nd BCE \u2013 6th CE) carved into a basalt hillside 8km from Nashik, housing 10th-century inscriptions, water cisterns, and Hinayana-era chaitya halls. Entry: \u20b925 (Indian), \u20b9300 (foreign).",
       "location": "8km from Nashik city"
     },
     {
@@ -66,8 +65,8 @@
       "location": "16km from Nashik"
     },
     {
-      "name": "Wine Trail — Soma, Vallonne, York Winery",
-      "description": "Apart from Sula, Nashik has 80+ wineries including Soma (award-winning Chenin Blanc), Vallonne (boutique French-style), and York Winery (hillside, luxury). Most offer tastings (₹300-500/session) and farm-to-table lunches. Best visited February-April (harvest season, grapes on the vine).",
+      "name": "Wine Trail \u2014 Soma, Vallonne, York Winery",
+      "description": "Apart from Sula, Nashik has 80+ wineries including Soma (award-winning Chenin Blanc), Vallonne (boutique French-style), and York Winery (hillside, luxury). Most offer tastings (\u20b9300-500/session) and farm-to-table lunches. Best visited February-April (harvest season, grapes on the vine).",
       "location": "Dindori Road wine corridor, 15-25km from Nashik"
     }
   ],
@@ -190,9 +189,9 @@
     "Basic first-aid kit"
   ],
   "weather": {
-    "summer": "30°C to 42°C",
-    "monsoon": "25°C to 35°C",
-    "winter": "10°C to 25°C"
+    "summer": "30\u00b0C to 42\u00b0C",
+    "monsoon": "25\u00b0C to 35\u00b0C",
+    "winter": "10\u00b0C to 25\u00b0C"
   },
   "transport": [
     "Auto Rickshaw (INR 50-150)",

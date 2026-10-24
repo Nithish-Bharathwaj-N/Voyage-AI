@@ -3,7 +3,8 @@ import type { Collection, SavedItem } from '../types/collections.types';
 
 class CollectionRepository {
   async getCollections(): Promise<Collection[]> {
-    return apiClient.get('/collections').then((r: any) => {
+    try {
+      const r: any = await apiClient.get('/collections');
       return r.map((c: any) => ({
         id: c.id,
         type: 'custom',
@@ -18,7 +19,10 @@ class CollectionRepository {
         createdAt: c.createdAt,
         updatedAt: c.updatedAt,
       }));
-    });
+    } catch {
+      // API unavailable — return empty list so the empty state UI shows
+      return [];
+    }
   }
 
   async getCollection(id: string): Promise<Collection> {

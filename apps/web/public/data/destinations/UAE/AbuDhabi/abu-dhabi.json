@@ -1,0 +1,332 @@
+{
+  "id": "dubai-02",
+  "slug": "abu-dhabi",
+  "name": "Abu Dhabi",
+  "state": "Abu Dhabi",
+  "country": "UAE",
+  "category": "City",
+  "budget": "Luxury",
+  "rating": 4.6,
+  "reviewCount": 456000,
+  "coordinates": {
+    "lat": 24.4539,
+    "lng": 54.3773
+  },
+  "altitude": 0,
+  "coverImage": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=1200&auto=format&fit=crop"
+  ],
+  "description": "UAE's capital \u2014 Sheikh Zayed Grand Mosque (world's third largest, free entry), Louvre Abu Dhabi, Ferrari World (world's fastest roller coaster), Yas Island Formula 1 circuit.",
+  "history": "Abu Dhabi has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Nov\u2013Mar",
+  "idealDuration": "Nov\u2013Mar",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Sheikh Zayed Mosque",
+    "Louvre",
+    "Ferrari World",
+    "F1",
+    "UAE"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 5,
+  "luxuryScore": 5,
+  "budgetScore": 7,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Abu Dhabi has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 2314,
+      "flight": {
+        "priceMin": 10413,
+        "priceMax": 16199,
+        "duration": "2.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2776,
+        "priceMax": 6479,
+        "duration": "28h 55m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1851,
+        "priceMax": 4165,
+        "duration": "38h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 27769,
+        "priceMax": 41654,
+        "duration": "33h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 2000,
+      "flight": {
+        "priceMin": 8999,
+        "priceMax": 13998,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2399,
+        "priceMax": 5599,
+        "duration": "24h 59m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1599,
+        "priceMax": 3599,
+        "duration": "33h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 23997,
+        "priceMax": 35996,
+        "duration": "28h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2752,
+      "flight": {
+        "priceMin": 12383,
+        "priceMax": 19263,
+        "duration": "3.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3302,
+        "priceMax": 7705,
+        "duration": "34h 23m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2201,
+        "priceMax": 4953,
+        "duration": "45h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 33023,
+        "priceMax": 49535,
+        "duration": "39h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2997,
+      "flight": {
+        "priceMin": 13488,
+        "priceMax": 20981,
+        "duration": "3.7 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3596,
+        "priceMax": 8392,
+        "duration": "37h 28m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2397,
+        "priceMax": 5395,
+        "duration": "49h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 35968,
+        "priceMax": 53952,
+        "duration": "42h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 3463,
+      "flight": {
+        "priceMin": 15583,
+        "priceMax": 24241,
+        "duration": "4.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 4155,
+        "priceMax": 9696,
+        "duration": "43h 17m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2770,
+        "priceMax": 6233,
+        "duration": "57h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 41557,
+        "priceMax": 62335,
+        "duration": "49h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 2620,
+      "flight": {
+        "priceMin": 11790,
+        "priceMax": 18340,
+        "duration": "3.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 3144,
+        "priceMax": 7336,
+        "duration": "32h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 2096,
+        "priceMax": 4716,
+        "duration": "43h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 31441,
+        "priceMax": 47162,
+        "duration": "37h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1857,
+      "flight": {
+        "priceMin": 8358,
+        "priceMax": 13001,
+        "duration": "2.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2228,
+        "priceMax": 5200,
+        "duration": "23h 13m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1485,
+        "priceMax": 3343,
+        "duration": "30h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 22288,
+        "priceMax": 33433,
+        "duration": "26h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 2118,
+      "flight": {
+        "priceMin": 9531,
+        "priceMax": 14827,
+        "duration": "2.6 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2541,
+        "priceMax": 5930,
+        "duration": "26h 28m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1694,
+        "priceMax": 3812,
+        "duration": "35h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 25418,
+        "priceMax": 38127,
+        "duration": "30h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

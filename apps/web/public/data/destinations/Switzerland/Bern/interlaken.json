@@ -1,0 +1,334 @@
+{
+  "id": "swiss-alps-01",
+  "slug": "interlaken",
+  "name": "Interlaken & Swiss Alps",
+  "state": "Bern",
+  "country": "Switzerland",
+  "category": "Adventure",
+  "budget": "Luxury",
+  "rating": 4.8,
+  "reviewCount": 876000,
+  "coordinates": {
+    "lat": 46.6863,
+    "lng": 7.8632
+  },
+  "altitude": 567,
+  "coverImage": "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
+  "galleryImages": [
+    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
+    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop"
+  ],
+  "description": "Interlaken \u2014 the gateway to the Jungfrau region. Jungfraujoch (Top of Europe, 3,454m), Grindelwald glacier, paragliding, and the most spectacular Alpine scenery in Europe.",
+  "history": "Interlaken & Swiss Alps has a rich history spanning centuries, shaped by its geography, culture, and people.",
+  "bestSeason": "Jun\u2013Sep (hiking) or Dec\u2013Feb (skiing)",
+  "idealDuration": "Jun\u2013Sep & Dec\u2013Feb",
+  "temperature": "varies by season",
+  "nearestAirport": "Contact local tourism board for transport details",
+  "nearestRailwayStation": "Check local transport options",
+  "nearestBusStand": "Check local transport options",
+  "tags": [
+    "Jungfrau",
+    "Alps",
+    "Paragliding",
+    "Swiss",
+    "Glacier"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "hiddenGem": false,
+  "adventureScore": 9,
+  "luxuryScore": 3,
+  "budgetScore": 9,
+  "topAttractions": [],
+  "activities": [],
+  "localFood": [],
+  "shopping": [],
+  "hotels": [],
+  "travelTips": [],
+  "packingTips": [],
+  "culture": "Interlaken & Swiss Alps has a unique and vibrant cultural heritage worth exploring.",
+  "festivals": [],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 6214,
+      "flight": {
+        "priceMin": 27963,
+        "priceMax": 43498,
+        "duration": "7.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7456,
+        "priceMax": 17399,
+        "duration": "77h 40m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 4971,
+        "priceMax": 11185,
+        "duration": "103h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 74568,
+        "priceMax": 111852,
+        "duration": "88h",
+        "available": false
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 6586,
+      "flight": {
+        "priceMin": 29635,
+        "priceMax": 46099,
+        "duration": "8.2 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7902,
+        "priceMax": 18439,
+        "duration": "82h 19m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5268,
+        "priceMax": 11854,
+        "duration": "109h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 79028,
+        "priceMax": 118542,
+        "duration": "94h",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 7421,
+      "flight": {
+        "priceMin": 33395,
+        "priceMax": 51948,
+        "duration": "9.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8905,
+        "priceMax": 20779,
+        "duration": "92h 45m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5936,
+        "priceMax": 13358,
+        "duration": "123h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 89053,
+        "priceMax": 133580,
+        "duration": "106h",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 7616,
+      "flight": {
+        "priceMin": 34271,
+        "priceMax": 53310,
+        "duration": "9.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 9138,
+        "priceMax": 21324,
+        "duration": "95h 11m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 6092,
+        "priceMax": 13708,
+        "duration": "126h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 91389,
+        "priceMax": 137084,
+        "duration": "108h",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 7498,
+      "flight": {
+        "priceMin": 33739,
+        "priceMax": 52483,
+        "duration": "9.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8997,
+        "priceMax": 20993,
+        "duration": "93h 43m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5998,
+        "priceMax": 13495,
+        "duration": "124h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 89972,
+        "priceMax": 134958,
+        "duration": "107h",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 7143,
+      "flight": {
+        "priceMin": 32144,
+        "priceMax": 50002,
+        "duration": "8.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8571,
+        "priceMax": 20000,
+        "duration": "89h 17m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5714,
+        "priceMax": 12857,
+        "duration": "119h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 85718,
+        "priceMax": 128577,
+        "duration": "102h",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 6264,
+      "flight": {
+        "priceMin": 28190,
+        "priceMax": 43851,
+        "duration": "7.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 7517,
+        "priceMax": 17540,
+        "duration": "78h 18m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5011,
+        "priceMax": 11276,
+        "duration": "104h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 75173,
+        "priceMax": 112760,
+        "duration": "89h",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 6703,
+      "flight": {
+        "priceMin": 30162,
+        "priceMax": 46920,
+        "duration": "8.4 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 8043,
+        "priceMax": 18768,
+        "duration": "83h 47m",
+        "available": false
+      },
+      "bus": {
+        "priceMin": 5362,
+        "priceMax": 12065,
+        "duration": "111h",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 80434,
+        "priceMax": 120651,
+        "duration": "95h",
+        "available": false
+      }
+    }
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 8000,
+        "max": 25000
+      },
+      "food": {
+        "min": 12000,
+        "max": 32000
+      },
+      "activities": {
+        "min": 6000,
+        "max": 16000
+      },
+      "totalPerPerson": {
+        "min": 13000,
+        "max": 36500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 24000,
+        "max": 75000
+      },
+      "food": {
+        "min": 24000,
+        "max": 64000
+      },
+      "activities": {
+        "min": 12000,
+        "max": 32000
+      },
+      "totalPerPerson": {
+        "min": 30000,
+        "max": 85500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 48000,
+        "max": 150000
+      },
+      "food": {
+        "min": 42000,
+        "max": 112000
+      },
+      "activities": {
+        "min": 21000,
+        "max": 56000
+      },
+      "totalPerPerson": {
+        "min": 55500,
+        "max": 159000
+      }
+    }
+  }
+}

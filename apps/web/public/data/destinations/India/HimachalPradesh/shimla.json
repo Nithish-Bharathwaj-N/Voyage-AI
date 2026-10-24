@@ -4,227 +4,413 @@
   "name": "Shimla",
   "state": "Himachal Pradesh",
   "country": "India",
-  "category": "Nature",
+  "category": "Hill Station",
   "budget": "Mid-range",
   "rating": 4.5,
-  "reviewCount": 52000,
+  "reviewCount": 112000,
   "coordinates": {
     "lat": 31.1048,
     "lng": 77.1734
   },
   "altitude": 2206,
-  "coverImage": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg/1280px-Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg",
+  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
   "galleryImages": [
-    "https://upload.wikimedia.org/wikipedia/commons/thumb/b/ba/Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg/3840px-Landscape_of_Shimla_%2C_Himachal_Pradesh.jpg",
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80"
+    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
-  "description": "Shimla is the capital of Himachal Pradesh and one of India's most beloved hill stations, perched at 2,206 m in the Himalayan foothills. Once the summer capital of British India, it retains its colonial charm in the Christ Church (1857), the Gaiety Theatre, and the Tudor-style buildings along The Mall Road. The UNESCO-listed Kalka-Shimla Railway (1903) — a narrow-gauge Heritage Railway — winds through 102 tunnels and 864 bridges to reach this mountain queen.",
-  "history": "Shimla was a small village before the British discovered it in 1819. From 1864 it served as the summer capital of British India, where the entire colonial administration relocated for 6 months each year. The Kalka-Shimla Railway (1903) connected it to the plains and was inscribed as a UNESCO World Heritage site in 2008 as part of the Mountain Railways of India.",
-  "bestSeason": "March to June (pleasant, 15-25°C). October-November (post-monsoon clarity). December-February (snowfall, Christmas/New Year crowds).",
-  "idealDuration": "3-4 days",
-  "temperature": "−4°C to 28°C",
-  "nearestAirport": "Shimla Airport (SLV) 23km (limited flights); Chandigarh Airport (IXC) 116km",
-  "nearestRailwayStation": "Shimla Railway Station (on Kalka-Shimla Heritage Railway); Kalka Junction 96km on main rail network",
-  "nearestBusStand": "Shimla ISBT (Tutikandi Bus Stand)",
+  "description": "Shimla \u2014 former summer capital of British India \u2014 sits at 2,206m atop 7 rolling hills covered with oak, rhododendron, and pine forests. Its colonial-era architecture, the iconic toy train (UNESCO Heritage), Mall Road, Christ Church, and panoramic Himalayan views make it India's most popular hill station.",
+  "history": "Developed by the British as their summer headquarters from 1864, Shimla hosted the Simla Peace Accords (1972, India-Pakistan), the Viceregal Lodge, and countless colonial-era decisions. The Kalka\u2013Shimla Railway (1903) with 102 tunnels and 800+ bridges is a UNESCO World Heritage Site.",
+  "bestSeason": "Mar\u2013Jun & Oct\u2013Dec",
+  "idealDuration": "3\u20135 days",
+  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "nearestAirport": "Shimla Airport (SLV) \u2014 23 km. Delhi IGI Airport \u2014 365 km",
+  "nearestRailwayStation": "Kalka (96 km) \u2014 connect Toy Train or taxi",
+  "nearestBusStand": "ISBT Shimla (HRTC \u2014 Delhi 10 hrs, Chandigarh 4 hrs)",
   "tags": [
     "Colonial",
-    "Heritage Railway",
+    "Toy Train",
+    "Mall Road",
     "Snow",
-    "Apple Orchards",
-    "Trekking",
-    "Hill Station"
+    "Hill Station",
+    "Heritage"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
   "hiddenGem": false,
   "adventureScore": 5,
-  "luxuryScore": 6,
+  "luxuryScore": 7,
   "budgetScore": 6,
   "topAttractions": [
     {
       "name": "The Mall Road & Ridge",
-      "description": "The 1.4 km car-free promenade at the heart of Shimla, lined with colonial-era shops, restaurants, and the Neo-Gothic Christ Church (1857). The Ridge provides sweeping views of the Himalayan ranges. Weekend mornings see thousands strolling here.",
-      "location": "Central Shimla"
+      "description": "The heart of Shimla \u2014 a pedestrian promenade lined with Victorian buildings, shops, cafes, and the grand Christ Church (1857, neo-Gothic). The Ridge offers 360\u00b0 Himalayan views.",
+      "location": "Shimla centre"
     },
     {
-      "name": "Jakhu Temple & Jakhu Hill",
-      "description": "A revered Hanuman temple at 2455m, reached by a 2 km forest trail or ropeway (₹250). Large resident monkeys (Rhesus macaques) are a constant presence — keep food hidden. The 108-foot Hanuman statue is visible from the entire city.",
-      "location": "2 km from Mall Road, Jakhu Hill"
-    },
-    {
-      "name": "Kufri",
-      "description": "A popular tourist spot 14km from Shimla at 2600m, famous for skiing (January-February), snow activities (yak rides, tobogganing), and apple orchards. Himalayan Nature Park here has snow leopard, barking deer, and pheasants.",
-      "location": "14 km from Shimla"
-    },
-    {
-      "name": "Chail",
-      "description": "A pristine hill resort 45km from Shimla at 2250m, built by the Maharaja of Patiala after he was banished from Shimla by Lord Kitchener. Houses the world's highest cricket ground (2444m). Chail Palace is now a heritage hotel.",
-      "location": "45 km from Shimla"
-    },
-    {
-      "name": "Kalka-Shimla Heritage Railway",
-      "description": "A UNESCO World Heritage narrow-gauge railway built in 1903, running 96km through 102 tunnels, 864 bridges, and 18 stations. The toy train journey takes 5-6 hours and is one of India's most scenic rail experiences. Shivalik Deluxe Express is the premium service.",
+      "name": "Kalka\u2013Shimla Toy Train",
+      "description": "UNESCO World Heritage narrow-gauge railway running 96 km through 102 tunnels and 800+ bridges. The 5-hour journey is one of India's most scenic rail experiences. Shivalik Deluxe Express: \u20b9590.",
       "location": "Kalka to Shimla"
     },
     {
-      "name": "Naldehra Golf Course",
-      "description": "India's oldest 9-hole golf course (1905), laid out by Lord Curzon at 2044m. Still beautifully maintained with cedar and oak trees. Day visitor greens fee: ₹700-1200. 26km from Shimla.",
-      "location": "26 km from Shimla, Naldehra"
+      "name": "Viceregal Lodge (Rashtrapati Niwas)",
+      "description": "The former British Viceroy's summer residence \u2014 a stunning Elizabethan-style mansion with turrets, manicured gardens, and historical rooms. Now an advanced study institute. Entry: \u20b940.",
+      "location": "Observatory Hill, 2 km from Mall"
+    },
+    {
+      "name": "Kufri",
+      "description": "A small hill station 13 km from Shimla at 2,600m. Skiing in winter, pony rides, Himalayan Nature Park (snow leopards, deer), and Chini Bungalow of British era.",
+      "location": "13 km from Shimla"
+    },
+    {
+      "name": "Jakhu Temple & Hill",
+      "description": "Ancient Hanuman temple at 2,455m atop Shimla's highest peak. 108m Hanuman statue visible from most of Shimla. Forested trail with cheeky monkeys. Great city views.",
+      "location": "2 km from Mall Road"
     }
   ],
   "activities": [
-    "Heritage Rail ride Kalka to Shimla (₹255-1050, 6 hrs)",
-    "Skiing at Kufri (Jan-Feb, ₹500-1500 lessons)",
-    "Ropeway to Jakhu Temple (₹250 return)",
-    "Apple orchard walk (Sept-Oct harvest season)",
-    "Trekking: Shali Tibba (8km round trip)",
-    "Camping near Chail (₹1500-3000/night)",
-    "Rock climbing at Dhalli (₹500-800)",
-    "Horse riding on Mall Road (₹200/30 min)"
+    "Toy train ride from Kalka (\u20b9590)",
+    "Ice skating at Shimla Ice Skating Rink (\u20b9100\u2013200)",
+    "Skiing at Kufri (Dec\u2013Feb, \u20b9500\u20131,500)",
+    "Trekking to Shali Peak",
+    "Heritage walk of colonial buildings",
+    "Horse riding to Kufri (\u20b9800)"
   ],
   "localFood": [
-    "Siddu (steamed wheat bread stuffed with poppy seeds or lentils, served with ghee and dal)",
-    "Babru (black gram flour bread, a Shimla breakfast staple)",
-    "Chha Gosht (marinated lamb, cooked with yogurt and spices)",
-    "Aktori (buckwheat pancakes)",
-    "Trout fish (grilled/fried, from mountain streams)",
-    "Mittha (sweet rice cooked in ghee for festivals)",
-    "Bhey (lotus stem cooked in a local style)"
+    "Chha Gosht (lamb curry)",
+    "Sidu with ghee",
+    "Siddu ka Jhol",
+    "Bhoey (mushroom dish)",
+    "Dham feast (on special occasions)",
+    "Himachali rajma chawal",
+    "Chana Madra (chickpeas in yogurt gravy)"
   ],
   "shopping": [
-    "Lakkar Bazaar (wooden artifacts, walking sticks, Himachali caps — ₹100-500)",
-    "The Mall Road shops (woolen garments, shawls ₹800-5000)",
-    "Himachal Emporium (fixed price, certified local crafts)",
-    "Ram Bazaar (local produce, spices, dried fruits)",
-    "Tibetan Market near ISBT (Tibetan handicrafts)"
-  ],
-  "culture": "Shimla's culture is a unique British-Indian hybrid — Victorian-era institutions (Gaiety Theatre dating from 1887 still hosts plays) alongside Himachali folk traditions. The Lavi Fair (November, Rampur, 65km from Shimla) is one of Himachal's oldest trade fairs dating to the Mughal era.",
-  "festivals": [
-    "Summer Festival (May-June — cultural programs on Ridge)",
-    "Shimla Winter Carnival (January — snow games, cultural events)",
-    "Lohri and Makar Sankranti (January — bonfires, folk songs)",
-    "Dussehra (October — Ram Leela performances)"
+    "Himachali woolens and shawls",
+    "Wooden crafts and masks",
+    "Tibetan curios on Mall Road",
+    "Himachali pickles and jams",
+    "Leather goods"
   ],
   "hotels": [
-    "Wildflower Hall, Oberoi (5-star, ₹25,000-50,000 — former Lord Kitchener residence, 34km from Shimla at Charabra)",
-    "Hotel Cecil, Shimla (Heritage, ₹8,000-15,000, on Mall Road — a 1884 institution)",
-    "Chapslee (Heritage, ₹6,000-12,000, former Maharaja's bungalow)",
-    "Hotel Combermere (Budget heritage, ₹2,000-4,000, Mall Road)",
-    "The Oberoi Clarke's (Heritage, ₹7,000-14,000)",
-    "HPTDC Hotel Holiday Home (Budget, ₹1,500-3,000, government-run)"
-  ],
-  "restaurants": [
-    "Ashiana & Goofa (multi-level restaurant on Ridge, ₹300-800, best views)",
-    "Indian Coffee House (heritage café since 1958, ₹100-300, Mall Road)",
-    "Eighteen71 Cookhouse & Bar (modern Indian, ₹500-1200, Oberoi Cecil)",
-    "Café Simla Times (continental, ₹300-700)",
-    "Wake & Bake Café (breakfast, ₹200-500, Lower Bazaar)"
+    {
+      "name": "Oberoi Cecil",
+      "tier": "Luxury",
+      "pricePerNight": 18000,
+      "rating": 4.7
+    },
+    {
+      "name": "Wildflower Hall",
+      "tier": "Luxury",
+      "pricePerNight": 25000,
+      "rating": 4.8
+    },
+    {
+      "name": "Hotel Combermere",
+      "tier": "Mid-range",
+      "pricePerNight": 4500,
+      "rating": 4.2
+    },
+    {
+      "name": "YMCA Shimla",
+      "tier": "Budget",
+      "pricePerNight": 1500,
+      "rating": 4.0
+    }
   ],
   "travelTips": [
-    "Mall Road is car-free — park at Cart Road and take the lift (₹10).",
-    "Book the Kalka-Shimla toy train at least 1 week in advance on irctc.co.in.",
-    "Monkeys on Jakhu trail are aggressive — keep food inside bags and don't make eye contact.",
-    "The Ridge and Christ Church are best at sunrise before crowds arrive.",
-    "Carry warm layers even in June — evenings at 2200m cool rapidly."
+    "The Mall Road is car-free \u2014 park below and walk up",
+    "Monsoon (July\u2013Sep) causes landslides; avoid unless you enjoy rain",
+    "Book toy train 30+ days in advance \u2014 it fills up fast"
   ],
   "packingTips": [
-    "Heavy jacket (autumn and spring)",
-    "Thermals (winter)",
-    "Rain poncho (July-September)",
-    "Walking shoes for Mall Road",
-    "Sunscreen SPF 50+"
+    "Heavy woolens Nov\u2013Feb",
+    "Comfortable walking shoes for steep paths",
+    "Rain jacket Jul\u2013Sep"
   ],
-  "weather": "Winter (Dec-Feb): −4 to 8°C, snowfall common. Spring (Mar-Apr): 10-20°C. Summer (May-Jun): 18-28°C, pleasant — peak season. Monsoon (Jul-Sep): 15-22°C, heavy rain, landslides possible. Autumn (Oct-Nov): 10-22°C — clear skies, best views.",
-  "transport": "By Rail: Kalka-Shimla Heritage Railway (5.5 hrs, ₹255-1050) or Shatabdi to Kalka from Delhi (3.5 hrs) then toy train. By Bus: HRTC Volvo from Delhi ISBT (9-10 hrs, ₹700-1200). By Air: Shimla Airport (23km, limited flights from Delhi). Within Shimla: Walk (town is compact), lift at Mall Road (₹10), autos to suburbs.",
-  "itineraries": [
-    {
-      "type": "3 Day",
-      "durationDays": 3,
-      "estimatedCost": 7000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "11:00 AM",
-              "activity": "Arrive + Mall Road stroll",
-              "description": "Walk from Scandal Point to Christ Church on The Ridge.",
-              "costEstimate": 0
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Jakhu Temple ropeway",
-              "description": "Cable car to the Hanuman temple. Beware monkeys.",
-              "costEstimate": 250
-            },
-            {
-              "time": "06:00 PM",
-              "activity": "Sunset on The Ridge",
-              "description": "Panoramic Himalayan sunset.",
-              "costEstimate": 0
-            },
-            {
-              "time": "08:00 PM",
-              "activity": "Dinner at Ashiana",
-              "description": "Multi-cuisine with city views.",
-              "costEstimate": 600
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "09:00 AM",
-              "activity": "Kufri day trip",
-              "description": "Snow activities, Himalayan Nature Park, yak rides.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "02:00 PM",
-              "activity": "Chail (45 km)",
-              "description": "World's highest cricket ground. Chail Palace gardens.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "07:00 PM",
-              "activity": "Return + Lakkar Bazaar shopping",
-              "description": "Wooden crafts and Himachali souvenirs.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "07:00 AM",
-              "activity": "Toy Train ride to Barog (partial)",
-              "description": "Board the Heritage Railway for a scenic 1.5 hr ride to Barog and return.",
-              "costEstimate": 400
-            },
-            {
-              "time": "10:00 AM",
-              "activity": "Scandal Point + Mall Road shopping",
-              "description": "Shawls, woolen caps at Mall Road boutiques.",
-              "costEstimate": 1000
-            },
-            {
-              "time": "01:00 PM",
-              "activity": "Lunch at Indian Coffee House",
-              "description": "Heritage café, filter coffee and sandwiches since 1958.",
-              "costEstimate": 200
-            },
-            {
-              "time": "03:00 PM",
-              "activity": "Depart",
-              "description": "Bus to Chandigarh or Kalka for onward journey.",
-              "costEstimate": 500
-            }
-          ]
-        }
-      ]
+  "culture": "Shimla is a fascinating blend of Victorian colonial legacy and Himachali mountain culture. The Mall is the social hub, and the Ridge hosts cultural events year-round.",
+  "festivals": [
+    "Ice Skating Carnival (Jan)",
+    "Summer Festival (May/Jun)",
+    "Shimla Heritage Fair (Oct)"
+  ],
+  "travelFromMajorCities": {
+    "Delhi": {
+      "distanceKm": 277,
+      "flight": {
+        "priceMin": null,
+        "priceMax": null,
+        "duration": "N/A (too close)",
+        "available": false
+      },
+      "train": {
+        "priceMin": 332,
+        "priceMax": 800,
+        "duration": "3h 27m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 221,
+        "priceMax": 600,
+        "duration": "4h 36m",
+        "available": true
+      },
+      "cab": {
+        "priceMin": 3323,
+        "priceMax": 4985,
+        "duration": "3h 57m",
+        "available": true
+      }
+    },
+    "Mumbai": {
+      "distanceKm": 1405,
+      "flight": {
+        "priceMin": 6324,
+        "priceMax": 9260,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1686,
+        "priceMax": 3934,
+        "duration": "17h 34m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1124,
+        "priceMax": 2529,
+        "duration": "23h 25m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 16864,
+        "priceMax": 25296,
+        "duration": "20h 4m",
+        "available": false
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 2017,
+      "flight": {
+        "priceMin": 9075,
+        "priceMax": 13185,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2420,
+        "priceMax": 5646,
+        "duration": "25h 12m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1613,
+        "priceMax": 3630,
+        "duration": "33h 36m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24201,
+        "priceMax": 36302,
+        "duration": "28h 48m",
+        "available": false
+      }
+    },
+    "Chennai": {
+      "distanceKm": 2029,
+      "flight": {
+        "priceMin": 9130,
+        "priceMax": 17045,
+        "duration": "2.5 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 2434,
+        "priceMax": 5680,
+        "duration": "25h 21m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1623,
+        "priceMax": 3652,
+        "duration": "33h 48m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 24346,
+        "priceMax": 36520,
+        "duration": "28h 59m",
+        "available": false
+      }
+    },
+    "Kolkata": {
+      "distanceKm": 1459,
+      "flight": {
+        "priceMin": 6564,
+        "priceMax": 11925,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1750,
+        "priceMax": 4084,
+        "duration": "18h 14m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1167,
+        "priceMax": 2625,
+        "duration": "24h 18m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17505,
+        "priceMax": 26257,
+        "duration": "20h 50m",
+        "available": false
+      }
+    },
+    "Hyderabad": {
+      "distanceKm": 1531,
+      "flight": {
+        "priceMin": 6890,
+        "priceMax": 11228,
+        "duration": "1.9 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1837,
+        "priceMax": 4287,
+        "duration": "19h 8m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1225,
+        "priceMax": 2756,
+        "duration": "25h 31m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 18375,
+        "priceMax": 27563,
+        "duration": "21h 52m",
+        "available": false
+      }
+    },
+    "Ahmedabad": {
+      "distanceKm": 1007,
+      "flight": {
+        "priceMin": 4532,
+        "priceMax": 10153,
+        "duration": "1.3 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1208,
+        "priceMax": 2820,
+        "duration": "12h 35m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 805,
+        "priceMax": 1813,
+        "duration": "16h 47m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 12087,
+        "priceMax": 18131,
+        "duration": "14h 23m",
+        "available": false
+      }
+    },
+    "Pune": {
+      "distanceKm": 1439,
+      "flight": {
+        "priceMin": 6473,
+        "priceMax": 12596,
+        "duration": "1.8 hrs",
+        "available": true
+      },
+      "train": {
+        "priceMin": 1726,
+        "priceMax": 4027,
+        "duration": "17h 58m",
+        "available": true
+      },
+      "bus": {
+        "priceMin": 1150,
+        "priceMax": 2589,
+        "duration": "23h 58m",
+        "available": false
+      },
+      "cab": {
+        "priceMin": 17262,
+        "priceMax": 25893,
+        "duration": "20h 33m",
+        "available": false
+      }
     }
-  ]
+  },
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 6000
+      },
+      "food": {
+        "min": 4800,
+        "max": 10000
+      },
+      "activities": {
+        "min": 2000,
+        "max": 5000
+      },
+      "totalPerPerson": {
+        "min": 4650,
+        "max": 10500
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 7500,
+        "max": 18000
+      },
+      "food": {
+        "min": 9600,
+        "max": 20000
+      },
+      "activities": {
+        "min": 4000,
+        "max": 10000
+      },
+      "totalPerPerson": {
+        "min": 10550,
+        "max": 24000
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "groupSize": 2,
+      "accommodation": {
+        "min": 15000,
+        "max": 36000
+      },
+      "food": {
+        "min": 16800,
+        "max": 35000
+      },
+      "activities": {
+        "min": 7000,
+        "max": 17500
+      },
+      "totalPerPerson": {
+        "min": 19400,
+        "max": 44250
+      }
+    }
+  }
 }
