@@ -26,7 +26,10 @@ export default function AssistantChatPage() {
         setMessages(session.memory.getAllMessages());
       }, 0);
 
-      const socket = io(process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001/ai', { transports: ['websocket'] });
+      const socketBase = process.env.NEXT_PUBLIC_API_URL
+        ? process.env.NEXT_PUBLIC_API_URL.replace(/\/api\/v1\/?$/, '')
+        : 'http://localhost:3001';
+      const socket = io(`${socketBase}/ai`, { transports: ['websocket'] });
       socketRef.current = socket;
 
       socket.on('workflow_event', (data: { sessionId: string; state: WorkflowState }) => {

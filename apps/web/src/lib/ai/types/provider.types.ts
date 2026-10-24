@@ -7,12 +7,13 @@ export interface AIProviderCapabilities {
   maxTokens: number;
 }
 
+// Frontend AI configuration — API keys are strictly forbidden in client bundles.
+// All secret-bearing AI requests are routed exclusively through backend API/WebSocket gateways.
 export interface AIProviderConfig {
   id: AIProviderId;
   name: string;
   modelName: string;
   temperature?: number;
-  apiKey?: string;
 }
 
 export interface AIProviderResponse {

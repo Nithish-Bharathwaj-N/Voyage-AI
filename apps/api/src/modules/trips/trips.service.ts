@@ -3,9 +3,35 @@ import { PrismaService } from '../../common/prisma/prisma.service';
 
 @Injectable()
 export class TripsService {
+  private inMemoryTrips: Map<string, any> = new Map();
+
   constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
 
   async create(data: any, userId: string) {
+    if (!this.prisma.isConnected) {
+      const id = 'trip_' + Math.random().toString(36).substring(2, 9);
+      const trip = {
+        id,
+        title: data.title,
+        destinationId: data.destinationId,
+        startDate: new Date(data.startDate),
+        endDate: new Date(data.endDate),
+        budget: data.budget,
+        travelStyle: data.travelStyle,
+        companions: data.companions || 1,
+        notes: data.notes || '',
+        ownerId: userId,
+        status: 'PLANNING',
+        isFavorite: false,
+        isArchived: false,
+        createdAt: new Date(),
+        updatedAt: new Date(),
+        dayPlans: []
+      };
+      this.inMemoryTrips.set(id, trip);
+      return trip;
+    }
+
     return this.prisma.trip.create({
       data: {
         title: data.title,
@@ -22,6 +48,24 @@ export class TripsService {
   }
 
   async findAll(userId: string) {
+    if (!this.prisma.isConnected) {
+      const userTrips = Array.from(this.inMemoryTrips.values()).filter(t => t.ownerId === userId && !t.deletedAt);
+      return userTrips.map(t => ({
+        ...t,
+        planningProgress: t.status === 'COMPLETED' ? 100 : t.status === 'UPCOMING' ? 80 : 30,
+        travelerCount: t.companions || 1,
+        isFavorite: t.isFavorite || false,
+        isTemplate: false,
+        isDraft: t.status === 'DRAFT' || t.status === 'PLANNING',
+        isArchived: t.isArchived || false,
+        isShared: false,
+        durationLabel: '3 days',
+        primaryDestination: t.destinationId,
+        destinationsLabel: t.destinationId,
+        coverImage: 'https://images.unsplash.com/photo-1506012787146-f92b2d7d6d96?auto=format&fit=crop&q=80&w=800'
+      }));
+    }
+
     const trips = await this.prisma.trip.findMany({
       where: { ownerId: userId, deletedAt: null },
       orderBy: { createdAt: 'desc' },
@@ -55,6 +99,14 @@ export class TripsService {
   }
 
   async findOne(id: string, userId: string) {
+    if (!this.prisma.isConnected) {
+      const trip = this.inMemoryTrips.get(id);
+      if (!trip || trip.ownerId !== userId || trip.deletedAt) {
+        throw new NotFoundException('Trip not found');
+      }
+      return trip;
+    }
+
     const trip = await this.prisma.trip.findFirst({
       where: { id, ownerId: userId, deletedAt: null },
       include: {

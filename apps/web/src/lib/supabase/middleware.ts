@@ -12,7 +12,13 @@ export async function updateSession(request: NextRequest) {
 
   let user: any = null;
 
-  if (!supabaseUrl || !supabaseAnonKey || supabaseUrl.includes('mock-url')) {
+  if (
+    !supabaseUrl || 
+    !supabaseAnonKey || 
+    supabaseUrl.includes('mock-url') || 
+    supabaseUrl.includes('your-project.supabase.co') ||
+    supabaseAnonKey === 'your-anon-key'
+  ) {
     const mockCookie = request.cookies.get('sb-mock-session')?.value;
     if (mockCookie) {
       try {
@@ -29,7 +35,7 @@ export async function updateSession(request: NextRequest) {
       };
     }
   } else {
-    const supabase = createServerClient(supabaseUrl, supabaseAnonKey, {
+    const supabase = createServerClient(supabaseUrl!, supabaseAnonKey!, {
       cookies: {
         getAll() {
           return request.cookies.getAll();

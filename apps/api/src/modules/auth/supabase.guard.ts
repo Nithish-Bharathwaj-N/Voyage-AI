@@ -18,24 +18,28 @@ export class SupabaseGuard implements CanActivate {
     const url = process.env.SUPABASE_URL || process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://mock.supabase.co';
     const key = process.env.SUPABASE_ANON_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'mock-key';
 
-    // Detect mock/dev mode: if URL is a placeholder, bypass real Supabase auth
-    this.isMockMode = !process.env.SUPABASE_URL && !process.env.NEXT_PUBLIC_SUPABASE_URL;
+    // Detect mock/dev mode: if URL is a placeholder or missing
+    const isPlaceholder = !url || url.includes('mock.supabase.co') || url.includes('your-project.supabase.co') || !key || key.includes('mock');
+    this.isMockMode = isPlaceholder || (!process.env.SUPABASE_URL && !process.env.NEXT_PUBLIC_SUPABASE_URL);
 
-    if (this.isMockMode) {
-      this.logger.warn('⚠️  SUPABASE_URL not set. Running in DEV MODE — all requests treated as demo user.');
+    // Safeguard: In production, NEVER bypass authorization
+    if (process.env.NODE_ENV === 'production' && this.isMockMode) {
+      this.logger.error('FATAL: Production mode requires valid SUPABASE_URL and SUPABASE_ANON_KEY.');
+    } else if (this.isMockMode) {
+      this.logger.warn('⚠️  SUPABASE_URL not configured. Running in DEV MODE — requests treated as demo user.');
     }
 
     this.supabase = createClient(url, key, {
       auth: { persistSession: false, autoRefreshToken: false },
-      realtime: { transport: WebSocket }
+      realtime: { transport: WebSocket as any }
     });
   }
 
   async canActivate(context: ExecutionContext): Promise<boolean> {
     const request = context.switchToHttp().getRequest();
 
-    // DEV bypass: inject demo user without verifying the token
-    if (this.isMockMode || process.env.NODE_ENV === 'development') {
+    // DEV bypass: isolated to non-production environments only
+    if (process.env.NODE_ENV !== 'production' && (this.isMockMode || process.env.NODE_ENV === 'development')) {
       request.user = DEMO_USER;
       return true;
     }

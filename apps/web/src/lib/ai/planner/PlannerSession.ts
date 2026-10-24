@@ -18,8 +18,11 @@ export class PlannerSession {
       this.state = 'COMPLETED';
     }
 
-    // Connect to NestJS backend
-    this.socket = io(process.env.NEXT_PUBLIC_API_URL || 'http://localhost:3001/ai', {
+    // Connect to NestJS backend WebSocket on /ai namespace
+    const socketBase = process.env.NEXT_PUBLIC_API_URL
+      ? process.env.NEXT_PUBLIC_API_URL.replace(/\/api\/v1\/?$/, '')
+      : 'http://localhost:3001';
+    this.socket = io(`${socketBase}/ai`, {
       transports: ['websocket']
     });
   }

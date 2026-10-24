@@ -6,6 +6,10 @@ export class PrismaService extends PrismaClient implements OnModuleInit, OnModul
   private readonly logger = new Logger(PrismaService.name);
   private connected = false;
 
+  get isConnected(): boolean {
+    return this.connected;
+  }
+
   async onModuleInit() {
     // In development without a real DATABASE_URL, we skip the crash and log a warning.
     // Each individual query will fail gracefully rather than the whole app crashing.

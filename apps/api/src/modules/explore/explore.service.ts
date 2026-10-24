@@ -87,7 +87,7 @@ export class ExploreService {
     }
 
     try {
-      const results = await prisma.destination.findMany({
+      const results = await this.prisma.destination.findMany({
         where,
         orderBy,
       });
@@ -116,6 +116,47 @@ export class ExploreService {
         isWeekendEscape: d.isWeekendEscape,
       }));
     } catch (err) {
+      // In dev mode when database is offline, fallback to destinations-index.json
+      if (!this.prisma.isConnected) {
+        try {
+          const fs = await import('fs');
+          const path = await import('path');
+          const possiblePaths = [
+            path.resolve(process.cwd(), '../web/public/data/destinations/destinations-index.json'),
+            path.resolve(process.cwd(), 'apps/web/public/data/destinations/destinations-index.json'),
+          ];
+          for (const p of possiblePaths) {
+            if (fs.existsSync(p)) {
+              const raw = fs.readFileSync(p, 'utf-8');
+              const list = JSON.parse(raw);
+              return list.map((d: any) => ({
+                id: d.id || d.slug,
+                title: d.name,
+                country: d.country,
+                city: d.state || d.name,
+                description: d.description,
+                imageUrl: d.coverImage,
+                rating: d.rating,
+                reviewsCount: d.reviewCount || 100,
+                categories: [d.category],
+                priceRange: d.budget || 'moderate',
+                continent: 'Global',
+                durationWeeks: 1,
+                bestSeason: d.bestSeason,
+                travelStyle: 'Leisure',
+                planningScore: 90,
+                isFeatured: true,
+                isTrending: true,
+                isPopular: true,
+                isHiddenGem: d.hiddenGem || false,
+                isWeekendEscape: false,
+              }));
+            }
+          }
+        } catch {
+          // ignore fallback read error
+        }
+      }
       console.error('Error fetching destinations:', err);
       throw new InternalServerErrorException('Failed to fetch destinations');
     }
@@ -123,7 +164,7 @@ export class ExploreService {
 
   async getDestinationById(id: string) {
     try {
-      const d = await prisma.destination.findUnique({ where: { id } });
+      const d = await this.prisma.destination.findUnique({ where: { id } });
       if (!d) return null;
       return {
         id: d.id,

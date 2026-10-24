@@ -38,10 +38,19 @@ class PlannerRepository {
     const fallback: Trip = {
       id: tripId,
       title: 'My Trip',
-      destination: 'Unknown',
+      destinations: [{
+        id: 'dest-1',
+        city: 'Explore',
+        country: 'Global',
+        countryCode: 'GL',
+        coordinates: { lng: 0, lat: 0 }
+      }],
       startDate: new Date().toISOString(),
       endDate: new Date().toISOString(),
       status: 'planning',
+      userId: 'demo-user-id',
+      createdAt: new Date().toISOString(),
+      updatedAt: new Date().toISOString(),
     };
     if (tripId === 't-1') return fallback;
     return withFallback(
