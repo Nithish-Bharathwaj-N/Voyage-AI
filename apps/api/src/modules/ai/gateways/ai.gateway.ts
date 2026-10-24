@@ -8,7 +8,7 @@ import {
   OnGatewayDisconnect,
 } from '@nestjs/websockets';
 import { Server, Socket } from 'socket.io';
-import { Logger } from '@nestjs/common';
+import { Logger, Inject } from '@nestjs/common';
 import { PlannerAIService } from '../services/PlannerAIService';
 import { AssistantAIService } from '../services/AssistantAIService';
 
@@ -25,8 +25,8 @@ export class AIGateway implements OnGatewayConnection, OnGatewayDisconnect {
   private readonly logger = new Logger(AIGateway.name);
 
   constructor(
-    private readonly plannerService: PlannerAIService,
-    private readonly assistantService: AssistantAIService
+    @Inject(PlannerAIService) private readonly plannerService: PlannerAIService,
+    @Inject(AssistantAIService) private readonly assistantService: AssistantAIService
   ) {}
 
   handleConnection(client: Socket) {
@@ -57,12 +57,11 @@ export class AIGateway implements OnGatewayConnection, OnGatewayDisconnect {
       client.emit('workflow_event', { sessionId: data.sessionId, state: 'VALIDATING_OUTPUT' });
       
       try {
-        const parsedPlan = JSON.parse(rawJson);
+        const parsedPlan = this.plannerService.validateAndNormalizePlan(rawJson, data.inputData);
         client.emit('plan_completed', { sessionId: data.sessionId, plan: parsedPlan });
       } catch (parseError) {
-        this.logger.error('Failed to parse AI JSON response', parseError);
-        // Fallback or send error
-        client.emit('workflow_error', { sessionId: data.sessionId, error: 'Invalid JSON received from AI' });
+        this.logger.error('Failed to validate AI plan response', parseError);
+        client.emit('workflow_error', { sessionId: data.sessionId, error: 'Validation failed for AI plan' });
       }
 
     } catch (error) {

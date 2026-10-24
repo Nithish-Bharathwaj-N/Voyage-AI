@@ -49,10 +49,15 @@ export function ReviewStep() {
         notes: formData.interests?.join(', ') || ''
       };
       
-      await apiClient.post('/trips', payload);
+      const res: any = await apiClient.post('/trips', payload);
+      const tripId = res?.id || res?.data?.id;
       
       resetWizard();
-      window.location.href = '/trips';
+      if (tripId) {
+        window.location.href = `/trips/${tripId}?tab=itinerary`;
+      } else {
+        window.location.href = '/trips';
+      }
     } catch (e) {
       console.error('Failed to create trip', e);
       setIsSubmitting(false);

@@ -48,4 +48,22 @@ export class TripsController {
     const userId = req.user.userId;
     return this.tripsService.archive(id, userId);
   }
+
+  @Post(':id/itinerary')
+  saveItinerary(@Param('id') id: string, @Body() body: { dayPlans: any[] }, @Request() req: any) {
+    const userId = req.user.userId;
+    return this.tripsService.saveItinerary(id, userId, body.dayPlans || []);
+  }
+
+  @Post(':id/activities')
+  addActivity(@Param('id') id: string, @Body() body: { dayPlanId: string; activity: any }, @Request() req: any) {
+    const userId = req.user.userId;
+    return this.tripsService.addActivity(id, body.dayPlanId, body.activity, userId);
+  }
+
+  @Patch(':id/activities/reorder')
+  reorderActivities(@Param('id') id: string, @Body() body: { dayPlanId: string; activityIds: string[] }, @Request() req: any) {
+    const userId = req.user.userId;
+    return this.tripsService.reorderActivities(id, body.dayPlanId, body.activityIds || [], userId);
+  }
 }

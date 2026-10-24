@@ -9,13 +9,20 @@ import { PlannerMapPanel } from '@/components/planner/map/PlannerMapPanel';
 import { PlannerContextPanel } from '@/components/planner/context/PlannerContextPanel';
 import { PlannerStatusBar } from '@/components/planner/status/PlannerStatusBar';
 
-export default async function PlannerPage() {
+export default async function PlannerPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ tripId?: string }>;
+}) {
   const supabase = await createClient();
   const { data: { user }, error } = await supabase.auth.getUser();
 
   if (error || !user) {
     redirect('/login');
   }
+
+  const resolvedParams = searchParams ? await searchParams : {};
+  const tripId = resolvedParams.tripId || 't-1';
 
   return (
     <AppLayout
@@ -24,7 +31,7 @@ export default async function PlannerPage() {
       navbar={<PlannerToolbar />}
     >
       <PlannerShell
-        canvas={<PlannerCanvas />}
+        canvas={<PlannerCanvas tripId={tripId} />}
         map={<PlannerMapPanel />}
         contextPanel={<PlannerContextPanel />}
         statusBar={<PlannerStatusBar />}

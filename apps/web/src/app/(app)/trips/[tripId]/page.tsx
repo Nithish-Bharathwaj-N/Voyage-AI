@@ -1,7 +1,7 @@
 'use client';
 
-import React, { useState } from 'react';
-import { useParams, useRouter } from 'next/navigation';
+import React, { useState, useEffect } from 'react';
+import { useParams, useRouter, useSearchParams } from 'next/navigation';
 import { useTrip } from '@/lib/trips/hooks/useTrip';
 import { TripDetailsLayout } from '@/components/trips/details/layout/TripDetailsLayout';
 import { TripDetailsSkeleton } from '@/components/trips/details/skeleton/TripDetailsSkeleton';
@@ -9,15 +9,28 @@ import { TripHero } from '@/components/trips/details/hero/TripHero';
 import { TripDetailsTabs, type TripTabId } from '@/components/trips/details/tabs/TripDetailsTabs';
 import { QuickActionsPanel } from '@/components/trips/details/shared/QuickActionsPanel';
 import { TripOverview } from '@/components/trips/details/overview/TripOverview';
+import { TripItineraryTimeline } from '@/components/trips/details/itinerary/TripItineraryTimeline';
+import { TripMapTab } from '@/components/trips/details/map/TripMapTab';
+import { TripBudgetTab } from '@/components/trips/details/budget/TripBudgetTab';
+import { TripPlacesTab } from '@/components/trips/details/places/TripPlacesTab';
 import { Icon } from '@/components/icons/Icon';
 
 export default function TripDetailsPage() {
   const params = useParams();
+  const searchParams = useSearchParams();
   const router = useRouter();
   const tripId = (Array.isArray(params.tripId) ? params.tripId[0] : params.tripId) || '';
   
-  const { data: trip, isLoading, error } = useTrip(tripId);
-  const [activeTab, setActiveTab] = useState<TripTabId>('overview');
+  const { data: trip, isLoading, error, refetch } = useTrip(tripId);
+  const initialTab = (searchParams.get('tab') as TripTabId) || 'overview';
+  const [activeTab, setActiveTab] = useState<TripTabId>(initialTab);
+
+  useEffect(() => {
+    const tabParam = searchParams.get('tab') as TripTabId;
+    if (tabParam && tabParam !== activeTab) {
+      setActiveTab(tabParam);
+    }
+  }, [searchParams]);
 
   if (isLoading) {
     return <TripDetailsSkeleton />;
@@ -48,8 +61,15 @@ export default function TripDetailsPage() {
     switch (activeTab) {
       case 'overview':
         return <TripOverview trip={trip} />;
+      case 'itinerary':
+        return <TripItineraryTimeline trip={trip} onTripUpdated={() => refetch()} />;
+      case 'map':
+        return <TripMapTab trip={trip} />;
+      case 'budget':
+        return <TripBudgetTab trip={trip} />;
+      case 'destinations':
+        return <TripPlacesTab trip={trip} onTripUpdated={() => refetch()} />;
       default:
-        // Placeholders for unimplemented tabs
         return (
           <div className="flex flex-col items-center justify-center py-24 text-center border border-white/5 rounded-2xl bg-white/[0.01]">
             <div className="w-16 h-16 rounded-2xl bg-white/5 flex items-center justify-center mb-4">
@@ -57,7 +77,7 @@ export default function TripDetailsPage() {
             </div>
             <h3 className="text-lg font-semibold text-foreground mb-2 capitalize">{activeTab}</h3>
             <p className="text-sm text-muted-foreground max-w-xs">
-              This section is under construction and will be available soon.
+              This section will synchronize with your travel provider documents.
             </p>
           </div>
         );

@@ -54,7 +54,26 @@ class PlannerRepository {
     };
     if (tripId === 't-1') return fallback;
     return withFallback(
-      () => apiClient.get(`/planner/${tripId}`).then((r) => r as unknown as Trip),
+      () => apiClient.get(`/trips/${tripId}`).then((r: any) => {
+        const tripData = r?.data || r;
+        return {
+          id: tripData.id || tripId,
+          title: tripData.title || 'My Trip',
+          destinations: [{
+            id: tripData.destinationId || 'dest-1',
+            city: tripData.destinationId || 'Explore',
+            country: 'Global',
+            countryCode: 'GL',
+            coordinates: { lng: 0, lat: 0 }
+          }],
+          startDate: tripData.startDate || new Date().toISOString(),
+          endDate: tripData.endDate || new Date().toISOString(),
+          status: (tripData.status?.toLowerCase() || 'planning') as any,
+          userId: tripData.ownerId || 'demo-user-id',
+          createdAt: tripData.createdAt || new Date().toISOString(),
+          updatedAt: tripData.updatedAt || new Date().toISOString(),
+        };
+      }),
       fallback
     );
   }
@@ -64,24 +83,36 @@ class PlannerRepository {
     if (tripId === 't-1') return fallback;
     return withFallback(
       () =>
-        apiClient.get(`/planner/${tripId}`).then((r: any) => ({
-          id: `itinerary-${tripId}`,
-          tripId,
-          days: (r.dayPlans || []).map((dp: any) => ({
-            id: dp.id,
+        apiClient.get(`/trips/${tripId}`).then((r: any) => {
+          const tripData = r?.data || r;
+          const dayPlans = tripData.dayPlans || [];
+          return {
+            id: `itinerary-${tripId}`,
             tripId,
-            date: dp.date,
-            dayIndex: dp.orderIndex,
-            sections: [
-              {
-                id: `sec-${dp.id}-main`,
-                dayId: dp.id,
-                timeOfDay: 'all-day',
-                activities: dp.activities || [],
-              },
-            ],
-          })),
-        })),
+            days: dayPlans.map((dp: any, dIdx: number) => ({
+              id: dp.id || `dp-${dIdx}`,
+              date: dp.date || new Date().toISOString(),
+              title: `Day ${dp.orderIndex || dIdx + 1}`,
+              destination: tripData.destinationId || 'Scenic Locale',
+              budget: { spent: 40, allocated: 150 },
+              sections: [
+                {
+                  id: `sec-${dp.id}-main`,
+                  title: 'Day Schedule',
+                  activities: (dp.activities || []).map((act: any) => ({
+                    id: act.id,
+                    type: act.type || 'activity',
+                    title: act.title,
+                    time: act.startTime || '10:00',
+                    location: act.location,
+                    notes: act.notes,
+                    priority: act.priority || 'medium',
+                  })),
+                },
+              ],
+            })),
+          };
+        }),
       fallback
     );
   }

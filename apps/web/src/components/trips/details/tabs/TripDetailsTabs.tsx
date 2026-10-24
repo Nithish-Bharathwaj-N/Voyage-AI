@@ -4,7 +4,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { cn } from '@/utils/cn';
 
-export type TripTabId = 'overview' | 'itinerary' | 'budget' | 'documents' | 'notes' | 'destinations' | 'settings';
+export type TripTabId = 'overview' | 'itinerary' | 'map' | 'budget' | 'destinations' | 'documents' | 'notes' | 'settings';
 
 interface TripDetailsTabsProps {
   activeTab: TripTabId;
@@ -13,11 +13,12 @@ interface TripDetailsTabsProps {
 
 const TABS: { id: TripTabId; label: string }[] = [
   { id: 'overview', label: 'Overview' },
-  { id: 'itinerary', label: 'Itinerary' },
+  { id: 'itinerary', label: 'Timeline & Itinerary' },
+  { id: 'map', label: 'Map & Route' },
   { id: 'budget', label: 'Budget' },
+  { id: 'destinations', label: 'Places & Sights' },
   { id: 'documents', label: 'Documents' },
   { id: 'notes', label: 'Notes' },
-  { id: 'destinations', label: 'Destinations' },
   { id: 'settings', label: 'Settings' },
 ];
 
