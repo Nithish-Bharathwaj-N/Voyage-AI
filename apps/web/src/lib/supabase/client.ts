@@ -2,19 +2,46 @@ import { createBrowserClient } from '@supabase/ssr';
 
 const DEFAULT_MOCK_USER = {
   id: 'demo-user-id',
-  email: 'demo@voyageai.com',
-  user_metadata: { full_name: 'Demo Explorer' },
+  email: 'demo@roamiq.app',
+  user_metadata: { full_name: 'Demo Explorer', name: 'Demo Explorer' },
 };
 
+// Subscribers for mock onAuthStateChange
+type AuthCallback = (event: string, session: any) => void;
+const mockAuthSubscribers: Set<AuthCallback> = new Set();
 
 function createMockSupabaseClient() {
+  function getStoredUser() {
+    if (typeof window !== 'undefined') {
+      const stored = localStorage.getItem('supabase.auth.mock-user');
+      if (stored) {
+        try { return JSON.parse(stored); } catch { /* ignore */ }
+      }
+    }
+    return DEFAULT_MOCK_USER;
+  }
+
+  function notifySubscribers(event: string, user: any) {
+    const session = user ? { user } : null;
+    mockAuthSubscribers.forEach(cb => {
+      try { cb(event, session); } catch { /* ignore */ }
+    });
+  }
+
   return {
     auth: {
-      onAuthStateChange(callback: any) {
+      onAuthStateChange(callback: AuthCallback) {
+        mockAuthSubscribers.add(callback);
+        // ✅ Immediately notify with current session so AuthProvider gets the user on mount
+        Promise.resolve().then(() => {
+          callback('INITIAL_SESSION', { user: getStoredUser() });
+        });
         return {
           data: {
             subscription: {
-              unsubscribe() {},
+              unsubscribe() {
+                mockAuthSubscribers.delete(callback);
+              },
             },
           },
         };
@@ -23,31 +50,40 @@ function createMockSupabaseClient() {
         const user = {
           id: 'mock-user-id-' + Math.random().toString(36).substr(2, 9),
           email,
-          user_metadata: options?.data || { full_name: email.split('@')[0] },
+          user_metadata: {
+            full_name: options?.data?.full_name || email.split('@')[0],
+            name: options?.data?.full_name || email.split('@')[0],
+            ...options?.data,
+          },
         };
         if (typeof window !== 'undefined') {
           localStorage.setItem('supabase.auth.mock-user', JSON.stringify(user));
           document.cookie = `sb-mock-session=${JSON.stringify(user)}; path=/`;
         }
+        notifySubscribers('SIGNED_IN', user);
         return { data: { user }, error: null };
       },
       async signInWithPassword({ email }: any) {
         const user = {
           id: 'mock-user-id',
           email,
-          user_metadata: { full_name: email.split('@')[0] },
+          user_metadata: {
+            full_name: email.split('@')[0],
+            name: email.split('@')[0],
+          },
         };
         if (typeof window !== 'undefined') {
           localStorage.setItem('supabase.auth.mock-user', JSON.stringify(user));
           document.cookie = `sb-mock-session=${JSON.stringify(user)}; path=/`;
         }
+        notifySubscribers('SIGNED_IN', user);
         return { data: { user }, error: null };
       },
       async signInWithOAuth({ provider, options }: any) {
         const user = {
           id: 'mock-oauth-id',
           email: 'oauth-user@example.com',
-          user_metadata: { full_name: 'OAuth Explorer' },
+          user_metadata: { full_name: 'OAuth Explorer', name: 'OAuth Explorer' },
         };
         if (typeof window !== 'undefined') {
           localStorage.setItem('supabase.auth.mock-user', JSON.stringify(user));
@@ -56,6 +92,7 @@ function createMockSupabaseClient() {
             window.location.href = options.redirectTo;
           }
         }
+        notifySubscribers('SIGNED_IN', user);
         return { data: { user }, error: null };
       },
       async signOut() {
@@ -63,25 +100,15 @@ function createMockSupabaseClient() {
           localStorage.removeItem('supabase.auth.mock-user');
           document.cookie = 'sb-mock-session=; Max-Age=0; path=/';
         }
+        notifySubscribers('SIGNED_OUT', null);
         return { error: null };
       },
       async getUser() {
-        if (typeof window !== 'undefined') {
-          const stored = localStorage.getItem('supabase.auth.mock-user');
-          if (stored) {
-            return { data: { user: JSON.parse(stored) }, error: null };
-          }
-        }
-        return { data: { user: DEFAULT_MOCK_USER }, error: null };
+        return { data: { user: getStoredUser() }, error: null };
       },
       async getSession() {
-        if (typeof window !== 'undefined') {
-          const stored = localStorage.getItem('supabase.auth.mock-user');
-          if (stored) {
-            return { data: { session: { user: JSON.parse(stored) } }, error: null };
-          }
-        }
-        return { data: { session: { user: DEFAULT_MOCK_USER } }, error: null };
+        const user = getStoredUser();
+        return { data: { session: { user } }, error: null };
       },
       async resetPasswordForEmail() {
         return { data: {}, error: null };

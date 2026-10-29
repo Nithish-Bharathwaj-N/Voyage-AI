@@ -17,7 +17,7 @@ export function TopNavbar({ user: propUser }: TopNavbarProps) {
   const { setIsOpen: setSearchOpen } = useSearch();
   const { toggleSidebar } = useUiStore();
 
-  const userName = authUser?.user_metadata?.name || authUser?.email?.split('@')[0] || propUser?.name || 'User';
+  const userName = authUser?.user_metadata?.full_name || authUser?.user_metadata?.name || propUser?.name || authUser?.email?.split('@')[0] || 'Traveler';
   const initials = userName.split(' ').map((n: string) => n[0]).join('').toUpperCase().substring(0, 2);
 
   return (

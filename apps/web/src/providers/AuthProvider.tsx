@@ -21,7 +21,7 @@ const AuthContext = createContext<AuthContextType>({
 
 export const useAuth = () => useContext(AuthContext);
 
-const PROTECTED_ROUTES = ['/dashboard', '/trips', '/planner', '/collections', '/settings', '/assistant', '/profile'];
+const PROTECTED_ROUTES = ['/dashboard', '/trips', '/planner', '/collections', '/settings', '/assistant', '/profile', '/explore', '/stats', '/history', '/reservations', '/destinations', '/ai'];
 const AUTH_ROUTES = ['/login', '/signup', '/forgot-password', '/reset-password'];
 
 export function AuthProvider({ children }: { children: ReactNode }) {
@@ -29,10 +29,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [session, setSession] = useState<Session | null>(null);
   const [isLoading, setIsLoading] = useState(true);
 
-  // ✅ FIX: Create the client ONCE using a ref — not on every render.
-  // createClient() previously ran on every render, making supabase.auth a new
-  // object reference each time, which caused useEffect([supabase.auth]) to fire
-  // on every render → setState → re-render → infinite loop → "Page Unresponsive".
+  // ✅ Create the Supabase client ONCE using a ref.
+  // Previously createClient() ran on every render → new object → unstable useEffect dep → infinite loop.
   const supabaseRef = useRef(createClient());
   const supabase = supabaseRef.current;
 
@@ -41,42 +39,40 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     let mounted = true;
-    
-    const initializeAuth = async () => {
-      try {
-        const { data: { session } } = await supabase.auth.getSession();
-        if (mounted) {
-          setSession(session);
-          setUser(session?.user ?? null);
-          setIsLoading(false);
-        }
-      } catch {
-        if (mounted) setIsLoading(false);
-      }
-    };
 
-    initializeAuth();
-
-    // ✅ FIX: Empty dependency array [] — runs once only. The supabase client is
-    // stable via useRef so we don't need it in deps. Previously [supabase.auth]
-    // was an unstable reference that re-triggered this effect every render.
+    // Set up auth state change listener FIRST so we don't miss the initial event.
+    // The mock client calls the callback synchronously (via Promise.resolve) with
+    // the current session, so this handles the initial auth state without a separate
+    // getSession() call causing a race condition.
     const { data: { subscription } } = supabase.auth.onAuthStateChange(
-      (_event: import('@supabase/supabase-js').AuthChangeEvent, session: Session | null) => {
-        if (mounted) {
-          setSession(session);
-          setUser(session?.user ?? null);
-          setIsLoading(false);
-        }
+      (_event, session) => {
+        if (!mounted) return;
+        setSession(session as Session | null);
+        setUser((session as any)?.user ?? null);
+        setIsLoading(false);
       }
     );
+
+    // Also call getSession() as a fallback for real Supabase (where onAuthStateChange
+    // may not fire immediately). We only update state if onAuthStateChange hasn't yet.
+    supabase.auth.getSession().then(({ data: { session } }) => {
+      if (!mounted) return;
+      // Only update if still loading (onAuthStateChange callback may have already run)
+      setSession(prev => prev ?? (session as Session | null));
+      setUser(prev => prev ?? ((session as any)?.user ?? null));
+      setIsLoading(false);
+    }).catch(() => {
+      if (mounted) setIsLoading(false);
+    });
 
     return () => {
       mounted = false;
       subscription.unsubscribe();
     };
   // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, []); // ← stable: runs once on mount only
+  }, []); // ← runs once on mount only
 
+  // Route guard — only fires after auth is resolved (isLoading=false)
   useEffect(() => {
     if (isLoading) return;
     
