@@ -508,7 +508,9 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
                                       alt={spot.name}
                                       className="w-full h-full object-cover group-hover/spot:scale-105 transition-transform duration-300"
                                       onError={(e) => {
-                                        (e.currentTarget as HTMLElement).style.display = 'none';
+                                        const target = e.currentTarget as HTMLImageElement;
+                                        target.onerror = null;
+                                        target.src = 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=600';
                                       }}
                                     />
                                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
@@ -607,7 +609,9 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
                                   alt={spot.name}
                                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
                                   onError={(e) => {
-                                    (e.currentTarget as HTMLElement).style.display = 'none';
+                                    const target = e.currentTarget as HTMLImageElement;
+                                    target.onerror = null;
+                                    target.src = 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=600';
                                   }}
                                 />
                                 <div className="absolute top-2 left-2 px-2 py-0.5 rounded-md bg-black/60 backdrop-blur-sm text-white text-[10px] font-bold">

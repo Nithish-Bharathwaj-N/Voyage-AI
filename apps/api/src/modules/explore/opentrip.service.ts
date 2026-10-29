@@ -26,12 +26,12 @@ export class OpenTripService {
   private readonly cache = new Map<string, CacheEntry>();
   private readonly CACHE_TTL_MS = 24 * 60 * 60 * 1000;
 
-  async getSpotsForDestination(destination: string, limit = 6): Promise<SpotPlace[]> {
+  async getSpotsForDestination(destination: string, limit = 6, refresh = false): Promise<SpotPlace[]> {
     if (!destination) return [];
 
     const cacheKey = destination.trim().toLowerCase();
     const cached = this.cache.get(cacheKey);
-    if (cached && Date.now() - cached.timestamp < this.CACHE_TTL_MS) {
+    if (!refresh && cached && Date.now() - cached.timestamp < this.CACHE_TTL_MS) {
       this.logger.log(`Serving ${cached.data.length} cached spots for "${destination}"`);
       return cached.data;
     }
@@ -79,7 +79,20 @@ export class OpenTripService {
           if (!detailRes.ok) return null;
           const d = await detailRes.json();
 
-          const image = d.preview?.source || d.image || null;
+          const rawImage = d.preview?.source || d.image || null;
+          let image: string | null = null;
+          if (rawImage) {
+            let cleanUrl = rawImage;
+            if (rawImage.includes('/wikipedia/commons/thumb/')) {
+              const parts = rawImage.split('/wikipedia/commons/thumb/')[1];
+              const segments = parts.split('/');
+              if (segments.length >= 3) {
+                cleanUrl = `https://upload.wikimedia.org/wikipedia/commons/${segments[0]}/${segments[1]}/${segments[2]}`;
+              }
+            }
+            image = `/api/v1/explore/image-proxy?url=${encodeURIComponent(cleanUrl)}`;
+          }
+
           const description = d.wikipedia_extracts?.text || (d.kinds ? `Category: ${d.kinds.replace(/_/g, ' ')}` : '');
           const address = [d.address?.neighbourhood, d.address?.suburb, d.address?.city || d.address?.state].filter(Boolean).join(', ') || destination;
 
