@@ -1,9 +1,22 @@
 import { Controller, Get, Query, Inject, Param } from '@nestjs/common';
 import { ExploreService } from './explore.service';
+import { OpenTripService } from './opentrip.service';
 
 @Controller('explore')
 export class ExploreController {
-  constructor(@Inject(ExploreService) private readonly exploreService: ExploreService) {}
+  constructor(
+    @Inject(ExploreService) private readonly exploreService: ExploreService,
+    @Inject(OpenTripService) private readonly openTripService: OpenTripService,
+  ) {}
+
+  @Get('places')
+  async getPlaces(
+    @Query('destination') destination: string,
+    @Query('limit') limit?: string,
+  ) {
+    const numLimit = limit ? parseInt(limit, 10) : 6;
+    return this.openTripService.getSpotsForDestination(destination, numLimit);
+  }
 
   @Get('destinations')
   async getDestinations(@Query() query: any) {
