@@ -246,8 +246,8 @@ function DestinationCard({ dest, onClick }: { dest: DestinationIndex; onClick: (
 
         {/* Tags */}
         <div className="flex flex-wrap gap-1 mb-3">
-          {(dest.tags || []).slice(0, 3).map(tag => (
-            <span key={tag} className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-semibold">{tag}</span>
+          {Array.from(new Set(dest.tags || [])).slice(0, 3).map((tag, idx) => (
+            <span key={`${tag}-${idx}`} className="px-2 py-0.5 rounded-full bg-slate-100 text-slate-600 text-[10px] font-semibold">{tag}</span>
           ))}
         </div>
 
@@ -450,8 +450,8 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
                     <div>
                       <h4 className="font-bold text-slate-700 mb-3 text-sm">Highlights</h4>
                       <div className="flex flex-wrap gap-2">
-                        {(dest.tags || []).map(tag => (
-                          <span key={tag} className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold border border-indigo-100">{tag}</span>
+                        {Array.from(new Set(dest.tags || [])).map((tag, idx) => (
+                          <span key={`${tag}-${idx}`} className="px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 text-xs font-semibold border border-indigo-100">{tag}</span>
                         ))}
                       </div>
                     </div>

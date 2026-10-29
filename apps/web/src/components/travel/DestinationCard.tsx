@@ -42,8 +42,8 @@ export function DestinationCard({
 
       {/* Floating Badges */}
       <div className="absolute top-4 left-4 z-20 flex flex-wrap gap-1.5 max-w-[80%]">
-        {tags.map((tag) => (
-          <Badge key={tag} className="!bg-white/90 !text-slate-900 shadow-sm">
+        {Array.from(new Set(tags)).map((tag, idx) => (
+          <Badge key={`${tag}-${idx}`} className="!bg-white/90 !text-slate-900 shadow-sm">
             {tag}
           </Badge>
         ))}
