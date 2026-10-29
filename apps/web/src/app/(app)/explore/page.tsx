@@ -11,6 +11,7 @@ import {
   CheckCircle2, Info, Gift
 } from 'lucide-react';
 import { useUserStore } from '@/store';
+import { useSearchParams } from 'next/navigation';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -790,14 +791,23 @@ function DestinationModal({ slug, onClose }: { slug: string; onClose: () => void
 // ─── Main Explore Page ────────────────────────────────────────────────────────
 
 export default function ExplorePage() {
+  const searchParams = useSearchParams();
+  const initialQuery = searchParams.get('q') || '';
   const { destinations, loading, error } = useDestinationIndex();
-  const [search, setSearch] = React.useState('');
+  const [search, setSearch] = React.useState(initialQuery);
   const [activeCategory, setActiveCategory] = React.useState('All');
   const [activeBudget, setActiveBudget] = React.useState('All');
   const [activePersona, setActivePersona] = React.useState('All');
   const [showFilters, setShowFilters] = React.useState(false);
   const [selectedSlug, setSelectedSlug] = React.useState<string | null>(null);
   const [sortBy, setSortBy] = React.useState<'rating' | 'name' | 'adventureScore'>('rating');
+
+  React.useEffect(() => {
+    const q = searchParams.get('q');
+    if (q !== null && q !== undefined) {
+      setSearch(q);
+    }
+  }, [searchParams]);
 
   // Filter logic
   const filtered = React.useMemo(() => {

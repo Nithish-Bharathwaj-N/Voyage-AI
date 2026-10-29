@@ -10,6 +10,7 @@ import {
   BookMarked, CalendarCheck, PanelLeftClose, PanelLeftOpen, Trophy
 } from 'lucide-react';
 import { useUiStore } from '@/store/useUiStore';
+import { useSearch } from '@/components/search/SearchProvider';
 import { createClient } from '@/utils/supabase/client';
 import { toast } from 'sonner';
 import { cn } from '@/utils/cn';
@@ -48,6 +49,7 @@ const NAV_GROUPS = [
 export function Sidebar({ user }: { user?: { name: string, email: string } }) {
   const pathname = usePathname();
   const { sidebarOpen, setCommandPaletteOpen } = useUiStore();
+  const { setIsOpen: setSearchOpen } = useSearch();
   const router = useRouter();
   
   // Collapse state for desktop
@@ -104,7 +106,10 @@ export function Sidebar({ user }: { user?: { name: string, email: string } }) {
       {/* Global Search Button */}
       <div className="px-3 mt-4 mb-2 shrink-0">
         <button
-          onClick={() => setCommandPaletteOpen(true)}
+          onClick={() => {
+            setSearchOpen(true);
+            setCommandPaletteOpen(true);
+          }}
           className={cn(
             "w-full flex items-center bg-card border border-border shadow-sm hover:shadow-md hover:border-primary/20 text-muted-foreground rounded-xl transition-all group",
             isCollapsed ? "justify-center p-2.5" : "px-3 py-2.5 space-x-3"

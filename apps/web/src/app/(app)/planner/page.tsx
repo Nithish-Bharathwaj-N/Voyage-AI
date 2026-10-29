@@ -25,17 +25,17 @@ export default async function PlannerPage({
   const tripId = resolvedParams.tripId || 't-1';
 
   return (
-    <AppLayout
-      noPadding
-      sidebar={<PlannerSidebar />}
-      navbar={<PlannerToolbar />}
-    >
-      <PlannerShell
-        canvas={<PlannerCanvas tripId={tripId} />}
-        map={<PlannerMapPanel />}
-        contextPanel={<PlannerContextPanel />}
-        statusBar={<PlannerStatusBar />}
-      />
-    </AppLayout>
+    <div className="w-full h-full flex flex-col flex-1 overflow-hidden -m-4 md:-m-8 min-h-[calc(100vh-3.5rem)]">
+      <PlannerToolbar />
+      <div className="flex flex-1 min-h-0 overflow-hidden">
+        <PlannerSidebar />
+        <PlannerShell
+          canvas={<PlannerCanvas tripId={tripId} />}
+          map={<PlannerMapPanel />}
+          contextPanel={<PlannerContextPanel />}
+          statusBar={<PlannerStatusBar />}
+        />
+      </div>
+    </div>
   );
 }
