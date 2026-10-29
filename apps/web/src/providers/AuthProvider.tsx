@@ -1,6 +1,6 @@
 'use client';
 
-import { createContext, useContext, useEffect, useState, ReactNode } from 'react';
+import { createContext, useContext, useEffect, useState, useRef, ReactNode } from 'react';
 import { User, Session } from '@supabase/supabase-js';
 import { createClient } from '@/lib/supabase/client';
 import { useRouter, usePathname } from 'next/navigation';
@@ -28,7 +28,14 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const [user, setUser] = useState<User | null>(null);
   const [session, setSession] = useState<Session | null>(null);
   const [isLoading, setIsLoading] = useState(true);
-  const supabase = createClient();
+
+  // ✅ FIX: Create the client ONCE using a ref — not on every render.
+  // createClient() previously ran on every render, making supabase.auth a new
+  // object reference each time, which caused useEffect([supabase.auth]) to fire
+  // on every render → setState → re-render → infinite loop → "Page Unresponsive".
+  const supabaseRef = useRef(createClient());
+  const supabase = supabaseRef.current;
+
   const router = useRouter();
   const pathname = usePathname();
 
@@ -36,29 +43,39 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     let mounted = true;
     
     const initializeAuth = async () => {
-      const { data: { session } } = await supabase.auth.getSession();
-      if (mounted) {
-        setSession(session);
-        setUser(session?.user ?? null);
-        setIsLoading(false);
+      try {
+        const { data: { session } } = await supabase.auth.getSession();
+        if (mounted) {
+          setSession(session);
+          setUser(session?.user ?? null);
+          setIsLoading(false);
+        }
+      } catch {
+        if (mounted) setIsLoading(false);
       }
     };
 
     initializeAuth();
 
-    const { data: { subscription } } = supabase.auth.onAuthStateChange((_event: import('@supabase/supabase-js').AuthChangeEvent, session: Session | null) => {
-      if (mounted) {
-        setSession(session);
-        setUser(session?.user ?? null);
-        setIsLoading(false);
+    // ✅ FIX: Empty dependency array [] — runs once only. The supabase client is
+    // stable via useRef so we don't need it in deps. Previously [supabase.auth]
+    // was an unstable reference that re-triggered this effect every render.
+    const { data: { subscription } } = supabase.auth.onAuthStateChange(
+      (_event: import('@supabase/supabase-js').AuthChangeEvent, session: Session | null) => {
+        if (mounted) {
+          setSession(session);
+          setUser(session?.user ?? null);
+          setIsLoading(false);
+        }
       }
-    });
+    );
 
     return () => {
       mounted = false;
       subscription.unsubscribe();
     };
-  }, [supabase.auth]);
+  // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []); // ← stable: runs once on mount only
 
   useEffect(() => {
     if (isLoading) return;
