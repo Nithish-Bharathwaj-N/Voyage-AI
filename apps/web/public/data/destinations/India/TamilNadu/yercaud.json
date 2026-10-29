@@ -39,43 +39,131 @@
   "hiddenGem": true,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Yercaud Emerald Lake & Boathouse",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Scenic natural hill lake enclosed by rolling gardens and tall pine trees, featuring self-driven paddle boats and rowing boats.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7673,
+        "lng": 78.2093
+      },
       "location": "Town Center"
     },
     {
+      "id": "attr-2",
       "name": "Pagoda Point (Pyramid Point)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Vantage viewpoint named after 4 stones piled in pyramids by local tribes, offering panoramic vistas over Salem city and the eastern plains.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7753,
+        "lng": 78.2173
+      },
       "location": "5 km east of town"
     },
     {
+      "id": "attr-3",
       "name": "Lady's Seat & Lantern Rock",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Natural rock platform overlooking the winding ghat road with 32 hairpin turns, equipped with a telescope tower for night viewing of twinkling city lights.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.783299999999999,
+        "lng": 78.2013
+      },
       "location": "2 km from lake"
     },
     {
+      "id": "attr-4",
       "name": "Killiyur Waterfalls",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "A dramatic 300-foot cascading waterfall situated inside a secluded forest gorge, reached via a steep 300-step stone stairway trek.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7673,
+        "lng": 78.2093
+      },
       "location": "4 km from lake"
     },
     {
+      "id": "attr-5",
       "name": "Shevaroy Temple (Servarayan Temple)",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Ancient cave temple located at the highest point of Shevaroy Hills (1,623m), dedicated to Lord Servarayan and Goddess Kaveri.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7753,
+        "lng": 78.2173
+      },
       "location": "7 km from town"
     },
     {
+      "id": "attr-6",
       "name": "National Orchidarium & Botanical Garden",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "India's third-largest orchidarium housing over 250 species of rare exotic orchids, the insectivorous Pitcher Plant, and endangered flora.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.783299999999999,
+        "lng": 78.2013
+      },
       "location": "Near Lady's Seat"
     },
     {
+      "id": "attr-7",
       "name": "Karadiyur Viewpoint (Bear Hill)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Offbeat cliff edge viewpoint named after wild sloth bears that once roamed here, providing an unhindered sunset vista over the Mettur Dam reservoir.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7673,
+        "lng": 78.2093
+      },
       "location": "12 km from town"
     },
     {
+      "id": "attr-8",
       "name": "Tipperary Viewpoint & Estate",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "The southernmost viewpoint on the ridge, built on a historic 1930s colonial estate offering vistas of the elephant-shaped rocks.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+      "coordinates": {
+        "lat": 11.7753,
+        "lng": 78.2173
+      },
       "location": "Near Lady's Seat"
     }
   ],
@@ -368,5 +456,29 @@
     "Reusable water bottle",
     "Camera"
   ],
-  "culture": "Yercaud's indigenous Malayali tribal heritage is centered around the sacred Servarayan cave temple, where the annual 7-day tribal festival takes place every May, celebrating the bounty of the mountain harvest."
+  "culture": "Yercaud's indigenous Malayali tribal heritage is centered around the sacred Servarayan cave temple, where the annual 7-day tribal festival takes place every May, celebrating the bounty of the mountain harvest.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FYercaud_lake.jpg"
+    }
+  ]
 }

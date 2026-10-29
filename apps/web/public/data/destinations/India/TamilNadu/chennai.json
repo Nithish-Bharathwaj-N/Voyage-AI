@@ -39,63 +39,195 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Marina Beach & Lighthouse",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "The world's second-longest natural urban beach, spanning 13 km along the Bay of Bengal, famous for sundown walks, fried fish stalls, and the Chennai Lighthouse elevator view.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.074700000000002,
+        "lng": 80.2707
+      },
       "location": "Kamarajar Salai, Marina"
     },
     {
+      "id": "attr-2",
       "name": "Kapaleeshwarar Temple (Mylapore)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Magnificent 7th-century Dravidian temple dedicated to Lord Shiva, featuring a 37-meter rainbow gopuram, peacock legend carvings, and a sacred water tank.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0827,
+        "lng": 80.2787
+      },
       "location": "Mylapore"
     },
     {
+      "id": "attr-3",
       "name": "Fort St. George & Museum",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "The first English fortress constructed in India (1644), housing St. Mary's Church (the oldest Anglican church in the East) and rare colonial artifacts.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0907,
+        "lng": 80.26270000000001
+      },
       "location": "Rajaji Salai"
     },
     {
+      "id": "attr-4",
       "name": "San Thome Basilica",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Neo-Gothic Roman Catholic cathedral built over the tomb of St. Thomas the Apostle, one of only three churches worldwide erected over an apostle's relics.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.074700000000002,
+        "lng": 80.2707
+      },
       "location": "Santhome High Road"
     },
     {
+      "id": "attr-5",
       "name": "Government Museum & National Art Gallery (Egmore)",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "India's second-oldest museum, housing the world's most exquisite collection of Chola bronze sculptures including the iconic Nataraja, alongside rare Roman coins.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0827,
+        "lng": 80.2787
+      },
       "location": "Pantheon Road, Egmore"
     },
     {
+      "id": "attr-6",
       "name": "Guindy National Park & Snake Park",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "One of the very few national parks situated entirely within city limits, preserving tropical dry evergreen scrub, free-roaming spotted deer, blackbucks, and rare reptiles.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0907,
+        "lng": 80.26270000000001
+      },
       "location": "Guindy"
     },
     {
+      "id": "attr-7",
       "name": "Besant Nagar (Elliot's) Beach",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Clean, relaxed seaside promenade featuring the Karl Schmidt Memorial, vibrant coastal cafes, and sunrise yoga gatherings.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.074700000000002,
+        "lng": 80.2707
+      },
       "location": "Besant Nagar"
     },
     {
+      "id": "attr-8",
       "name": "DakshinaChitra Heritage Museum",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Living history museum showcasing 18 authentic reconstructed ancestral houses representing the crafts, architecture, and performing arts of South India.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0827,
+        "lng": 80.2787
+      },
       "location": "East Coast Road (Muttukadu)"
     },
     {
+      "id": "attr-9",
       "name": "Kalakshetra Foundation",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 784,
       "description": "Renowned classical academy founded by Rukmini Devi Arundale in 1936, preserving pure Bharatanatyam dance, Carnatic music, and traditional handloom weaving.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0907,
+        "lng": 80.26270000000001
+      },
       "location": "Thiruvanmiyur"
     },
     {
+      "id": "attr-10",
       "name": "Theosophical Society International Headquarters & 450-yr Banyan Tree",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 407,
       "description": "Lush 260-acre peaceful woodland retreat on the Adyar River estuary, featuring migratory birds and the legendary Adyar Banyan Tree spanning 40,000 sq ft.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.074700000000002,
+        "lng": 80.2707
+      },
       "location": "Adyar"
     },
     {
+      "id": "attr-11",
       "name": "Parthasarathy Temple (Triplicane)",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 530,
       "description": "8th-century Vaishnavite shrine celebrated for its inscriptions and five distinct avatar forms of Lord Krishna, displaying original Pallava stone architecture.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0827,
+        "lng": 80.2787
+      },
       "location": "Triplicane"
     },
     {
+      "id": "attr-12",
       "name": "Cholamandal Artists' Village",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 653,
       "description": "India's largest self-supporting artists' commune founded in 1966 along the scenic East Coast Road, displaying contemporary Indian sculptures and paintings.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "coordinates": {
+        "lat": 13.0907,
+        "lng": 80.26270000000001
+      },
       "location": "Injambakkam, ECR"
     }
   ],
@@ -483,5 +615,29 @@
     "Umbrella for sudden coastal showers",
     "Reusable water bottle"
   ],
-  "culture": "Chennai is the world capital of Carnatic classical music and Bharatanatyam dance, peaking each December-January during the legendary 'Margazhi Music Season' with over 2,000 live performances across sabhas."
+  "culture": "Chennai is the world capital of Carnatic classical music and Bharatanatyam dance, peaking each December-January during the legendary 'Margazhi Music Season' with over 2,000 live performances across sabhas.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 12,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg"
+    }
+  ]
 }

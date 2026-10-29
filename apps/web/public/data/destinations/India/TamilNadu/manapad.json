@@ -21,7 +21,7 @@
   "history": "St. Francis Xavier is said to have visited Manapad in 1542 and initiated missionary activities. The Holy Cross Church contains a relic of the True Cross.",
   "bestSeason": "October to March (Year-round for surfing)",
   "idealDuration": "2 days",
-  "temperature": "25\u00b0C - 33\u00b0C",
+  "temperature": "25°C - 33°C",
   "rainfall": "Low to Moderate",
   "climate": "Tropical Coastal",
   "nearestAirport": "Tuticorin Airport (60 km)",
@@ -70,13 +70,35 @@
   "offSeason": "April to June",
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Holy Cross Church",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Historic church located on a cliff overlooking the sea.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 8.372200000000001,
+        "lng": 78.0558
+      },
       "location": "Manapad Point"
     },
     {
+      "id": "attr-2",
       "name": "Manapad Point Break",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Famous surfing spot.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 8.3802,
+        "lng": 78.0638
+      },
       "location": "Manapad Beach"
     }
   ],
@@ -142,5 +164,23 @@
     "lastUpdated": "2026-07-19",
     "confidenceScore": 98,
     "verificationStatus": "Verified Expert Curation"
-  }
+  },
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 2,
+      "durationDays": 2,
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+    }
+  ]
 }

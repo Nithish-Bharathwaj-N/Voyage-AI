@@ -39,53 +39,163 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Meenakshi Amman Temple (14 Gopurams)",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Architectural wonder of the world spanning 14 acres with 14 towering gopurams encrusted with thousands of painted mythological figures, the Hall of 1000 Pillars, and golden lotus tank.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.917200000000001,
+        "lng": 78.1198
+      },
       "location": "Heart of Madurai old town"
     },
     {
+      "id": "attr-2",
       "name": "Thirumalai Nayakkar Mahal",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "1636 CE Indo-Saracenic palace renowned for its colossal 82-foot stucco pillars, painted dome ceilings, and the evening Light & Sound show narrating King Thirumalai's reign.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9252,
+        "lng": 78.1278
+      },
       "location": "2 km from Meenakshi Temple"
     },
     {
+      "id": "attr-3",
       "name": "Gandhi Memorial Museum (Tamukkam Palace)",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Housed in the 17th-century palace of Rani Mangammal, exhibiting the blood-stained dhoti Mahatma Gandhi wore when assassinated, and tracing India's freedom struggle.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9332,
+        "lng": 78.1118
+      },
       "location": "Tamukkam"
     },
     {
+      "id": "attr-4",
       "name": "Alagar Kovil (Kallazhagar Temple)",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Historic Vishnu hill temple nestled at the foot of Alagar Hills, famous for gold-plated sanctum roofs and thousands of wild monkeys.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.917200000000001,
+        "lng": 78.1198
+      },
       "location": "21 km north of Madurai"
     },
     {
+      "id": "attr-5",
       "name": "Vandiyur Mariamman Teppakulam (Giant Tank)",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Sprawling 16-acre sacred square temple reservoir connected to the Vaigai River via underground stone channels, with a central Mandapam.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9252,
+        "lng": 78.1278
+      },
       "location": "East Madurai"
     },
     {
+      "id": "attr-6",
       "name": "Samanar Jain Rock-Cut Hills (Keelakuyilkudi)",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Ancient 9th-century Jain rock-cut caves with bas-relief sculptures of Tirthankaras and Brahmi inscriptions perched atop granite boulders.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9332,
+        "lng": 78.1118
+      },
       "location": "15 km west of Madurai"
     },
     {
+      "id": "attr-7",
       "name": "Pazhamudircholai Murugan Temple",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "The last and 6th sacred abode (Arupadai Veedu) of Lord Murugan, set amidst lush green fruit orchards in the Alagar mountain range.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.917200000000001,
+        "lng": 78.1198
+      },
       "location": "4 km uphill from Alagar Kovil"
     },
     {
+      "id": "attr-8",
       "name": "Puthu Mandapam 16th-Century Arcade",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Vast stone hall built in 1635 with sculpted pillars depicting Pandyan and Nayak rulers, now a bustling bazaar of traditional tailors and brass artisans.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9252,
+        "lng": 78.1278
+      },
       "location": "Opposite Meenakshi East Tower"
     },
     {
+      "id": "attr-9",
       "name": "Koodal Azhagar Temple",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 784,
       "description": "Ancient Dravidian temple where Lord Vishnu is represented in three cosmic postures: seated, standing, and reclining on three tiers.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.9332,
+        "lng": 78.1118
+      },
       "location": "Near Madurai Junction"
     },
     {
+      "id": "attr-10",
       "name": "Vilakkuthoon (Lamp Post) & Night Food Street",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 407,
       "description": "Historic 19th-century iron lantern junction famous for non-stop street food, piping hot parottas, and the original Famous Jigarthanda stalls.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+      "coordinates": {
+        "lat": 9.917200000000001,
+        "lng": 78.1198
+      },
       "location": "South Masi Street"
     }
   ],
@@ -455,5 +565,29 @@
     "Hand sanitizer",
     "Camera for palace & streets"
   ],
-  "culture": "Madurai is the historical nursery of the Tamil language, hosting all three ancient Tamil Sangams (literary assemblies). The annual Chithirai Festival in April draws over one million pilgrims celebrating Meenakshi's divine wedding."
+  "culture": "Madurai is the historical nursery of the Tamil language, hosting all three ancient Tamil Sangams (literary assemblies). The annual Chithirai Festival in April draws over one million pilgrims celebrating Meenakshi's divine wedding.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 10,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg"
+    }
+  ]
 }

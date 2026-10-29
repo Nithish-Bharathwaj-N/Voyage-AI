@@ -39,43 +39,131 @@
   "hiddenGem": true,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "40 Hairpin Bends Mountain Ghat Road",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Spectacular 64-km scenic ghat road climbing from Pollachi plains up to 1,200 meters through 40 numbered hairpin turns with valley vistas.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.318700000000002,
+        "lng": 76.9554
+      },
       "location": "Pollachi to Valparai Highway"
     },
     {
+      "id": "attr-2",
       "name": "Sholayar Dam (Second Deepest in Asia)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Majestic hydroelectric reservoir dam holding back 160 feet of water amidst dense evergreen rainforests, with panoramic boat vistas.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.3267,
+        "lng": 76.9634
+      },
       "location": "20 km from Valparai town"
     },
     {
+      "id": "attr-3",
       "name": "Nallamudi Poonjolai (Nallamudi Viewpoint)",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Stunning clifftop viewpoint overlooking deep gorges, thunderous waterfalls falling into Kerala, and tribal settlements in the deep valleys.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.3347,
+        "lng": 76.9474
+      },
       "location": "15 km from town (through tea estate)"
     },
     {
+      "id": "attr-4",
       "name": "Loam's Viewpoint (Hairpin Bend 9)",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Iconic scenic stop at the 9th hairpin bend offering a dramatic aerial view of Aliyar Dam reservoir and the coconut groves of Pollachi plains.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.318700000000002,
+        "lng": 76.9554
+      },
       "location": "9th Hairpin Bend"
     },
     {
+      "id": "attr-5",
       "name": "Aliyar Dam & Reservoir Park",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Picturesque foothill dam surrounded by Anamalai mountains, featuring manicured gardens, aquarium, and boating.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.3267,
+        "lng": 76.9634
+      },
       "location": "Foothills of Valparai ghats"
     },
     {
+      "id": "attr-6",
       "name": "Koolangal River (Pebble River)",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Shallow, crystal-clear mountain stream flowing over smooth colorful pebbles through tea estates, ideal for relaxed wading and family picnics.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.3347,
+        "lng": 76.9474
+      },
       "location": "4 km from town"
     },
     {
+      "id": "attr-7",
       "name": "Balaji Temple (Karumalai)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Private temple dedicated to Lord Venkateshwara set inside a pristine tea estate valley; vehicles are stopped 500m away to preserve silence.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.318700000000002,
+        "lng": 76.9554
+      },
       "location": "10 km from Valparai"
     },
     {
+      "id": "attr-8",
       "name": "Monkey Falls (Chinnakallar)",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Natural waterfall cascading along the entrance ghat road, popular for refreshing cold dips before beginning the mountain climb.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "coordinates": {
+        "lat": 10.3267,
+        "lng": 76.9634
+      },
       "location": "Near Aliyar checkpost"
     }
   ],
@@ -368,5 +456,29 @@
     "Camera with zoom lens",
     "Motion sickness medicine for hairpin curves"
   ],
-  "culture": "Valparai is located inside the Anamalai Tiger Reserve and is home to six indigenous tribes: the Kadars, Malasars, Malai Malasars, Muduvars, Pulaiyars, and Eravalars, who hold ancient knowledge of the medicinal forest flora."
+  "culture": "Valparai is located inside the Anamalai Tiger Reserve and is home to six indigenous tribes: the Kadars, Malasars, Malai Malasars, Muduvars, Pulaiyars, and Eravalars, who hold ancient knowledge of the medicinal forest flora.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg"
+    }
+  ]
 }

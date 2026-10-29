@@ -39,43 +39,131 @@
   "hiddenGem": true,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Kanadukathan 1000-Window Palace (Raja's Palace)",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "The crown jewel of Chettinad architecture, featuring 1,000 windows, Italian marble floors, Burmese teak pillared courtyards, and Belgian chandeliers.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0654,
+        "lng": 78.7732
+      },
       "location": "Kanadukathan village"
     },
     {
+      "id": "attr-2",
       "name": "Athangudi Handcrafted Tile Workshops",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Traditional artisanal studios where colorful floral and geometric cement floor tiles are created individually by hand using glass plates and colored oxide slurries.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0734,
+        "lng": 78.7812
+      },
       "location": "Athangudi village, 10 km from Karaikudi"
     },
     {
+      "id": "attr-3",
       "name": "Chettinad Antique Street (Muneeswaran Koil St)",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Bustling heritage market lined with antique emporiums selling salvaged Burmese teak furniture, Swedish enamel tiffins, Tanjore paintings, and brass kitchenware.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.081399999999999,
+        "lng": 78.76520000000001
+      },
       "location": "Karaikudi town"
     },
     {
+      "id": "attr-4",
       "name": "Vairavanpatti Temple",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Magnificent 19th-century Nagarathar clan temple dedicated to Lord Bhairava, featuring rare 200-year-old vegetable-dye Ramayana wall frescoes.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0654,
+        "lng": 78.7732
+      },
       "location": "15 km from Karaikudi"
     },
     {
+      "id": "attr-5",
       "name": "Chidambara Vilas Heritage Palace",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "A meticulously restored 110-year-old heritage palace in Kadiapatti showcasing authentic Chettinad luxury living and architectural museum tours.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0734,
+        "lng": 78.7812
+      },
       "location": "Kadiapatti"
     },
     {
+      "id": "attr-6",
       "name": "Aayiram Jannal Veedu (1000 Windows House)",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Famous 1941 palatial mansion in Karaikudi boasting exactly 1,000 carved windows and 20 teak wood double-doors, built without a single iron nail.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.081399999999999,
+        "lng": 78.76520000000001
+      },
       "location": "Karaikudi"
     },
     {
+      "id": "attr-7",
       "name": "Kavuni Arisi & Chettinad Culinary Trail",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Hands-on culinary demonstration learning the secrets of hand-pounded Chettinad spices, kalpaasi (stone flower), and authentic clay pot cooking.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0654,
+        "lng": 78.7732
+      },
       "location": "Local heritage homestays"
     },
     {
+      "id": "attr-8",
       "name": "Kundrakudi Shanmughanathar Hill Temple",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Historic 11th-century Murugan shrine perched atop a scenic granite hillock resembling a peacock, offering views across the Chettinad scrublands.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+      "coordinates": {
+        "lat": 10.0734,
+        "lng": 78.7812
+      },
       "location": "12 km west of Karaikudi"
     }
   ],
@@ -367,5 +455,29 @@
     "Camera with wide-angle lens for mansion courtyards",
     "Sun hat and sunglasses"
   ],
-  "culture": "Chettinad's architectural grandeur was made possible by the Nagarathar community's global mercantile trade. Their joint-family palatial homes were built with central open courtyards designed for monsoon rainwater harvesting, cooling natural ventilation, and lavish multi-day weddings."
+  "culture": "Chettinad's architectural grandeur was made possible by the Nagarathar community's global mercantile trade. Their joint-family palatial homes were built with central open courtyards designed for monsoon rainwater harvesting, cooling natural ventilation, and lavish multi-day weddings.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg"
+    }
+  ]
 }

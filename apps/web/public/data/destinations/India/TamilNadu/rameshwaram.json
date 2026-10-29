@@ -39,48 +39,147 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Ramanathaswamy Temple & 22 Theerthams",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "One of the 12 sacred Jyotirlinga shrines, renowned for the world's longest pillared corridor (1,212 intricately carved stone pillars) and 22 sacred wells with distinct water tastes.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2796,
+        "lng": 79.3129
+      },
       "location": "Island Center"
     },
     {
+      "id": "attr-2",
       "name": "Pamban Sea Bridge (Cantilever Rail Bridge)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "India's legendary 2-km railway bridge over the turquoise ocean, featuring a Scherzer rolling lift span that opens to let ocean ships pass beneath.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2876,
+        "lng": 79.3209
+      },
       "location": "Connecting mainland Mandapam to Pamban Island"
     },
     {
+      "id": "attr-3",
       "name": "Dhanushkodi Ghost Town Ruins",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Haunting ruins of the railway station, church, post office, and water tank submerged by the catastrophic 1964 cyclone, frozen in sand dunes.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.295599999999999,
+        "lng": 79.3049
+      },
       "location": "18 km south of Rameshwaram"
     },
     {
+      "id": "attr-4",
       "name": "Arichal Munai (Southern Tip / End of India)",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "The dramatic sand spit point where the turbulent waves of the Indian Ocean meet the calm waters of the Bay of Bengal; Sri Lanka lies just 18 miles across.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2796,
+        "lng": 79.3129
+      },
       "location": "Tip of Dhanushkodi"
     },
     {
+      "id": "attr-5",
       "name": "Agni Theertham Holy Beach",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Sacred calm sea bay located opposite the eastern gopuram of Ramanathaswamy Temple, where pilgrims take holy purification dips before entering.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2876,
+        "lng": 79.3209
+      },
       "location": "East Gate, Rameshwaram"
     },
     {
+      "id": "attr-6",
       "name": "Dr. A.P.J. Abdul Kalam National Memorial",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Grand architectural mausoleum honoring India's 'Missile Man' and former President, exhibiting his personal possessions, missile replicas, and hand-written letters.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.295599999999999,
+        "lng": 79.3049
+      },
       "location": "Peikarumbu, 4 km from town"
     },
     {
+      "id": "attr-7",
       "name": "Kothandaramaswamy Temple",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "500-year-old temple surrounded by shallow turquoise lagoons, the sole standing structure to survive the devastating 1964 Dhanushkodi cyclone intact.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2796,
+        "lng": 79.3129
+      },
       "location": "Enroute to Dhanushkodi"
     },
     {
+      "id": "attr-8",
       "name": "Lakshmana Theertham & Floating Stones",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Sacred temple pond holding famous porous volcanic limestone 'floating stones' believed to have been used to construct Rama's bridge to Lanka.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.2876,
+        "lng": 79.3209
+      },
       "location": "1 km from main temple"
     },
     {
+      "id": "attr-9",
       "name": "Gulf of Mannar Marine National Park (Kurushadai Island)",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 784,
       "description": "Biodiverse marine reserve supporting endangered sea cows (Dugongs), coral reefs, sea turtles, and pristine shallow sandbanks.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "coordinates": {
+        "lat": 9.295599999999999,
+        "lng": 79.3049
+      },
       "location": "Mandapam coast"
     }
   ],
@@ -379,5 +478,29 @@
     "Modest temple apparel",
     "Waterproof pouch for phone/money"
   ],
-  "culture": "Rameswaram is one of the four cardinal Char Dham pilgrimage shrines in Hinduism and the only one located in South India. It is traditionally considered incomplete to visit Kashi (Varanasi) without completing the pilgrimage in Rameswaram."
+  "culture": "Rameswaram is one of the four cardinal Char Dham pilgrimage shrines in Hinduism and the only one located in South India. It is traditionally considered incomplete to visit Kashi (Varanasi) without completing the pilgrimage in Rameswaram.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 9,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg"
+    }
+  ]
 }

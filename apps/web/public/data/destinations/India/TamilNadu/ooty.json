@@ -39,63 +39,195 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Nilgiri Mountain Railway (UNESCO Toy Train)",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Century-old Swiss rack-and-pinion steam train traversing 208 curves, 16 tunnels, and 250 viaducts with jaw-dropping valley views.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4022,
+        "lng": 76.695
+      },
       "location": "Mettupalayam to Ooty route"
     },
     {
+      "id": "attr-2",
       "name": "Doddabetta Peak (2,637m)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "The highest mountain summit in Tamil Nadu offering 360-degree telescope views across the Nilgiri plateau and Coimbatore plains.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.70299999999999
+      },
       "location": "9 km east of Ooty"
     },
     {
+      "id": "attr-3",
       "name": "Avalanche Lake & Forest Reserve",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Pristine untouched hidden lake surrounded by rhododendrons, trout fish hatcheries, and dense shola woods (safari permit required).",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.418199999999999,
+        "lng": 76.687
+      },
       "location": "28 km south of Ooty"
     },
     {
+      "id": "attr-4",
       "name": "Government Botanical Gardens",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "22-hectare terraced heritage garden established in 1848, home to a 20-million-year-old fossilized tree trunk and over 1,000 exotic species.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4022,
+        "lng": 76.695
+      },
       "location": "Vannarapettai, Ooty"
     },
     {
+      "id": "attr-5",
       "name": "Pykara Lake & Waterfalls",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Sacred river of the Toda tribe flowing into stepped cascades and an expansive speed-boating lake amidst rolling pines.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.70299999999999
+      },
       "location": "21 km on Ooty-Mysore Road"
     },
     {
+      "id": "attr-6",
       "name": "Emerald Lake & Tea Village",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Peaceful offbeat lake untouched by mass tourism, famed for sunrise reflections, mountain biking trails, and tea estate walks.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.418199999999999,
+        "lng": 76.687
+      },
       "location": "25 km southwest of Ooty"
     },
     {
+      "id": "attr-7",
       "name": "Needle Rock Viewpoint (Gudalur)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "A dramatic cone-shaped cliff edge with a 360° panorama of the Mudumalai Tiger Reserve canopy and Kerala border slopes.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4022,
+        "lng": 76.695
+      },
       "location": "Gudalur highway, 40 km from Ooty"
     },
     {
+      "id": "attr-8",
       "name": "Government Rose Garden",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "One of the largest rose collections in India, spanning 4 hectares with over 20,000 varieties of vibrant hybrid roses.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.70299999999999
+      },
       "location": "Elk Hill slopes, Ooty"
     },
     {
+      "id": "attr-9",
       "name": "Glenmorgan Tea Estate & Ropeway",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 784,
       "description": "Historic 19th-century tea estate featuring a vintage 3-km electric ropeway dropping dramatically into the Moyar Valley powerhouse.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.418199999999999,
+        "lng": 76.687
+      },
       "location": "25 km north of Ooty"
     },
     {
+      "id": "attr-10",
       "name": "Toda Tribal Hamlets (Mund)",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 407,
       "description": "Traditional barrel-shaped thatch and bamboo dwellings of the Toda pastoralists, featuring unique ancient embroidery art.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4022,
+        "lng": 76.695
+      },
       "location": "Muthanad Mund / Botanical Garden hill"
     },
     {
+      "id": "attr-11",
       "name": "Kalhatty Waterfalls & 36 Hairpin Bends",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 530,
       "description": "Thrilling mountain road descent featuring 36 hairpin turns leading to a 120-foot waterfall frequented by wild elephants and panthers.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.4102,
+        "lng": 76.70299999999999
+      },
       "location": "Kalhatty ghat road, 13 km"
     },
     {
+      "id": "attr-12",
       "name": "Ketti Valley Viewpoint",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 653,
       "description": "Often called the 'Switzerland of South India' — the world's second-largest inhabited gorge dotted with 14 picturesque tribal villages.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+      "coordinates": {
+        "lat": 11.418199999999999,
+        "lng": 76.687
+      },
       "location": "Coimbatore-Ooty highway"
     }
   ],
@@ -481,5 +613,29 @@
     "Thermos flask",
     "Moisturizer & lip balm"
   ],
-  "culture": "The Nilgiris are the sacred ancestral domain of indigenous tribes including the Todas, Kotas, Kurumbas, and Irulas. Respect local customs and avoid trespassing onto sacred Toda temple enclosures."
+  "culture": "The Nilgiris are the sacred ancestral domain of indigenous tribes including the Todas, Kotas, Kurumbas, and Irulas. Respect local customs and avoid trespassing onto sacred Toda temple enclosures.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 12,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg"
+    }
+  ]
 }

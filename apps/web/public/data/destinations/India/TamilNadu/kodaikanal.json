@@ -39,63 +39,195 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Pillar Rocks (85m Granite Columns)",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Three majestic vertical granite boulders standing shoulder-to-shoulder, rising 400 feet into the clouds with dramatic abyss viewpoints.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2301,
+        "lng": 77.4892
+      },
       "location": "8 km from lake"
     },
     {
+      "id": "attr-2",
       "name": "Kodaikanal Star-Shaped Lake",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Scenic 60-acre artificial lake built in 1863 with a 5-km walking and cycling perimeter path, row boating, and horse riding.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2381,
+        "lng": 77.49719999999999
+      },
       "location": "Heart of Kodaikanal"
     },
     {
+      "id": "attr-3",
       "name": "Coaker's Walk & Misty Cloud View",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "A 1-km paved pedestrian path constructed in 1872 along the steep mountain ridge, providing views of the plains below and occasional 'Brocken Spectre' rainbows.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.246099999999998,
+        "lng": 77.4812
+      },
       "location": "Near Bryant Park"
     },
     {
+      "id": "attr-4",
       "name": "Dolphin's Nose & Echo Rock",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Thrilling cliff edge with a flat, protruding rock resembling a dolphin's beak hanging over a 6,600-foot deep canyon.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2301,
+        "lng": 77.4892
+      },
       "location": "Vattakanal (3 km trek)"
     },
     {
+      "id": "attr-5",
       "name": "Berijam Lake (Deep Forest Reserve)",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Crystal-clear secluded forest lake surrounded by acacia and pine trees, home to bison, leopards, and migratory waterbirds (permit required).",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2381,
+        "lng": 77.49719999999999
+      },
       "location": "21 km southwest of Kodai"
     },
     {
+      "id": "attr-6",
       "name": "Vattakanal (Little Israel)",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Charming bohemian hamlet known for avocado orchards, cozy cafes, cloud-surfing viewpoints, and the secluded Fairy Falls.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.246099999999998,
+        "lng": 77.4812
+      },
       "location": "4 km from Kodai lake"
     },
     {
+      "id": "attr-7",
       "name": "Mannavanur Eco-Tourism Lake",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Serene highland meadow hamlet with rolling green pastures, a tranquil lake, and a central sheep and rabbit research farm.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2301,
+        "lng": 77.4892
+      },
       "location": "34 km from Kodaikanal"
     },
     {
+      "id": "attr-8",
       "name": "Guna Caves (Devil's Kitchen)",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "Deep exposed tree-root fissures between Pillar Rocks formed by centuries of tectonic shifting, surrounded by towering Shola pine trees.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2381,
+        "lng": 77.49719999999999
+      },
       "location": "Moir Point road"
     },
     {
+      "id": "attr-9",
       "name": "Silver Cascade Falls",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 784,
       "description": "Spectacular 180-foot waterfall cascading from the overflow of Kodai Lake over jagged rocks right along the entrance ghat road.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.246099999999998,
+        "lng": 77.4812
+      },
       "location": "8 km on Kodai ghat road"
     },
     {
+      "id": "attr-10",
       "name": "Bryant Park & Glasshouse",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 407,
       "description": "Manicured 20-acre botanical garden established in 1908, featuring 325 species of trees, shrubs, and a dazzling summer horticulture show.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2301,
+        "lng": 77.4892
+      },
       "location": "East of Kodai Lake"
     },
     {
+      "id": "attr-11",
       "name": "Pine Forest Canopy Walk",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 530,
       "description": "Lush symmetrical pine tree plantation planted by Mr. Bryant in 1906, offering a mystical atmosphere popular for morning strolls and photography.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.2381,
+        "lng": 77.49719999999999
+      },
       "location": "Near Moir Point"
     },
     {
+      "id": "attr-12",
       "name": "Kurinji Andavar Temple",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 653,
       "description": "Sacred shrine dedicated to Lord Murugan, celebrated for its association with the rare Neelakurinji flower that blooms once every 12 years.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+      "coordinates": {
+        "lat": 10.246099999999998,
+        "lng": 77.4812
+      },
       "location": "4 km northeast of Kodai"
     }
   ],
@@ -482,5 +614,29 @@
     "Camera with zoom lens",
     "Backpack for hikes"
   ],
-  "culture": "Kodaikanal blends indigenous Palaiyar hill-tribe heritage, American missionary architecture (exemplified by Kodaikanal International School founded in 1901), and a vibrant bohemian backpacker culture in Vattakanal."
+  "culture": "Kodaikanal blends indigenous Palaiyar hill-tribe heritage, American missionary architecture (exemplified by Kodaikanal International School founded in 1901), and a vibrant bohemian backpacker culture in Vattakanal.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 12,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg"
+    }
+  ]
 }

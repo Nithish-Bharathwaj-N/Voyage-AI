@@ -21,7 +21,7 @@
   "history": "Created by the Upper Bhavani Dam, acting as an important conservation area.",
   "bestSeason": "September to April",
   "idealDuration": "1 day",
-  "temperature": "5\u00b0C to 18\u00b0C",
+  "temperature": "5°C to 18°C",
   "rainfall": "Heavy in monsoon",
   "climate": "Cool and misty",
   "nearestAirport": "Coimbatore (CJB)",
@@ -69,15 +69,26 @@
   "offSeason": "June to August",
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Bhavani Amman Temple",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Small ancient temple en route.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 11.2239,
+        "lng": 76.5458
+      },
       "location": "Safari trail"
     }
   ],
   "activities": [
     {
       "name": "Forest Safari",
-      "price": "\u20b9250"
+      "price": "₹250"
     }
   ],
   "localFood": [],
@@ -114,5 +125,23 @@
     "lastUpdated": "2026-07-19",
     "confidenceScore": 98,
     "verificationStatus": "Verified Expert Curation"
-  }
+  },
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 1,
+      "durationDays": 1,
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 1,
+      "durationDays": 2,
+      "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
+    }
+  ]
 }

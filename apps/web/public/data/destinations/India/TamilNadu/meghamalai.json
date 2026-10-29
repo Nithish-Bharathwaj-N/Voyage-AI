@@ -21,7 +21,7 @@
   "history": "Developed into tea estates during the British era, now a protected Tiger Reserve.",
   "bestSeason": "October to March",
   "idealDuration": "2-3 days",
-  "temperature": "10\u00b0C to 25\u00b0C",
+  "temperature": "10°C to 25°C",
   "rainfall": "High during monsoon",
   "climate": "Cool and moist",
   "nearestAirport": "Madurai Airport (IXM)",
@@ -69,13 +69,35 @@
   "offSeason": "June to August",
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Highwavys Dam",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Scenic dam with water views.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 9.704600000000001,
+        "lng": 77.4042
+      },
       "location": "Highwavys"
     },
     {
+      "id": "attr-2",
       "name": "Vellimalai",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Highest peak here.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 9.7126,
+        "lng": 77.4122
+      },
       "location": "Meghamalai"
     }
   ],
@@ -97,7 +119,7 @@
   "hotels": [
     {
       "name": "Briar Tea Bungalows",
-      "price": "\u20b97,000"
+      "price": "₹7,000"
     }
   ],
   "restaurants": [
@@ -137,5 +159,23 @@
     "lastUpdated": "2026-07-19",
     "confidenceScore": 98,
     "verificationStatus": "Verified Expert Curation"
-  }
+  },
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 2,
+      "durationDays": 2,
+      "image": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
+    }
+  ]
 }

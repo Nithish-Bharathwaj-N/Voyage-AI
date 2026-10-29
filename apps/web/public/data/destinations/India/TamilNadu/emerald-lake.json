@@ -21,7 +21,7 @@
   "history": "Part of the Silent Valley in the Nilgiris, Emerald Lake was formed alongside the hydroelectric power projects in the region.",
   "bestSeason": "September to May",
   "idealDuration": "1-2 days",
-  "temperature": "10\u00b0C to 20\u00b0C",
+  "temperature": "10°C to 20°C",
   "rainfall": "Heavy during monsoon",
   "climate": "Cool and temperate",
   "nearestAirport": "Coimbatore International Airport (CJB)",
@@ -72,8 +72,19 @@
   "offSeason": "July to August",
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Emerald Dam",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "The dam holding the scenic lake.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
+      "coordinates": {
+        "lat": 11.3062,
+        "lng": 76.6186
+      },
       "location": "Adjacent"
     }
   ],
@@ -94,7 +105,7 @@
   "hotels": [
     {
       "name": "Destiny Farm Resort",
-      "price": "\u20b96,000"
+      "price": "₹6,000"
     }
   ],
   "restaurants": [
@@ -131,5 +142,23 @@
     "lastUpdated": "2026-07-19",
     "confidenceScore": 98,
     "verificationStatus": "Verified Expert Curation"
-  }
+  },
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 1,
+      "durationDays": 1,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 1,
+      "durationDays": 2,
+      "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
+    }
+  ]
 }

@@ -17,11 +17,11 @@
   "galleryImages": [
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "The ghost town at India's tip \u2014 a destroyed town (1964 cyclone killed 1,800 people) that was never rebuilt. Ruins, the Indo-Sri Lanka sea channel, Ram Setu (Adam's Bridge) visible, and an apocalyptic, hauntingly beautiful landscape.",
+  "description": "The ghost town at India's tip — a destroyed town (1964 cyclone killed 1,800 people) that was never rebuilt. Ruins, the Indo-Sri Lanka sea channel, Ram Setu (Adam's Bridge) visible, and an apocalyptic, hauntingly beautiful landscape.",
   "history": "Dhanushkodi has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "Oct–Mar",
+  "temperature": "8°C–35°C (varies by season)",
   "nearestAirport": "Contact local tourism office for transport",
   "nearestRailwayStation": "Check local transport",
   "nearestBusStand": "Check local transport",
@@ -325,5 +325,23 @@
         "max": 12900
       }
     }
-  }
+  },
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 5,
+      "durationDays": 1,
+      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
+    }
+  ]
 }

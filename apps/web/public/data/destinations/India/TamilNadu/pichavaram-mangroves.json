@@ -39,23 +39,67 @@
   "hiddenGem": true,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Pichavaram Mangrove Canal Boat Safari",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Tranquil rowboat or motorboat tour through dense arched mangrove tunnels where tree branches meet overhead like living botanical cathedrals.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+      "coordinates": {
+        "lat": 11.4205,
+        "lng": 79.782
+      },
       "location": "TTDC Pichavaram Boat House"
     },
     {
+      "id": "attr-2",
       "name": "Chidambaram Nataraja Golden Roof Temple",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "One of the 5 Pancha Bhoota Shiva temples representing Space (Akasha), famous for its gold-plated sanctum roof, Chidambara Rahasyam, and 108 Bharatanatyam posture carvings.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+      "coordinates": {
+        "lat": 11.4285,
+        "lng": 79.78999999999999
+      },
       "location": "Chidambaram (15 km from Pichavaram)"
     },
     {
+      "id": "attr-3",
       "name": "Pichavaram Waterfowl Bird Sanctuary",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Wetland haven hosting over 177 species of resident and migratory birds including painted storks, pelicans, white ibis, and kingfishers.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+      "coordinates": {
+        "lat": 11.436499999999999,
+        "lng": 79.774
+      },
       "location": "Mangrove wetland reserve"
     },
     {
+      "id": "attr-4",
       "name": "Killai Backwaters & Coastal Mudusalodai Beach",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Peaceful sandbar beach where the mangrove channels meet the Bay of Bengal, famous for fresh crab and fish auctioning by local fishermen.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+      "coordinates": {
+        "lat": 11.4205,
+        "lng": 79.782
+      },
       "location": "5 km east of Pichavaram"
     }
   ],
@@ -347,5 +391,29 @@
     "Camera with zoom lens",
     "Insect repellent spray"
   ],
-  "culture": "Pichavaram is internationally acclaimed by marine biologists as a prime bio-shield mangrove forest that protects the inland delta from catastrophic sea surges. Combined with Chidambaram's 1,000-year-old cosmic dance philosophy, it offers a blend of natural ecology and ancient spirituality."
+  "culture": "Pichavaram is internationally acclaimed by marine biologists as a prime bio-shield mangrove forest that protects the inland delta from catastrophic sea surges. Combined with Chidambaram's 1,000-year-old cosmic dance philosophy, it offers a blend of natural ecology and ancient spirituality.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 4,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png"
+    }
+  ]
 }

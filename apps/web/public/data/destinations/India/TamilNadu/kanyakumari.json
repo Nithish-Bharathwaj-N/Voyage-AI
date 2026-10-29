@@ -39,43 +39,131 @@
   "hiddenGem": false,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Vivekananda Rock Memorial",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "Sacred monument erected on two offshore rocky islands in 1970 where Swami Vivekananda attained enlightenment; features the Shripada Mandapam and meditation hall.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.080300000000001,
+        "lng": 77.5385
+      },
       "location": "500m off the mainland shore (ferry ride)"
     },
     {
+      "id": "attr-2",
       "name": "133-ft Thiruvalluvar Statue",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "Colossal 133-foot stone statue dedicated to Tamil saint-philosopher Thiruvalluvar, representing the 133 chapters of the ancient ethical treatise 'Thirukkural'.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.0883,
+        "lng": 77.5465
+      },
       "location": "Offshore rock adjacent to Vivekananda Memorial"
     },
     {
+      "id": "attr-3",
       "name": "Triveni Sangam Confluence",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "The sacred confluence where the waters of the Arabian Sea, Bay of Bengal, and Indian Ocean meet with distinct oceanic color bands.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.0963,
+        "lng": 77.5305
+      },
       "location": "Main beach point"
     },
     {
+      "id": "attr-4",
       "name": "Padmanabhapuram Wooden Palace",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "Exquisite 16th-century wooden palace of the Travancore kings, showcasing intricate teakwood carvings, Chinese carved thrones, and polished Belgian mirrors.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.080300000000001,
+        "lng": 77.5385
+      },
       "location": "35 km northwest in Thuckalay"
     },
     {
+      "id": "attr-5",
       "name": "Sunset View Point & Hidden Beach",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "Scenic coastal viewpoint providing an unhindered horizon view of the glowing evening sun dipping directly into the ocean.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.0883,
+        "lng": 77.5465
+      },
       "location": "1.5 km southwest of main temple"
     },
     {
+      "id": "attr-6",
       "name": "Bhagavathy Amman Temple (3,000-year-old Shrine)",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "Ancient seashore temple dedicated to the virgin goddess Kanya Kumari, famed for her sparkling diamond nose-ring that once guided ships at sea.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.0963,
+        "lng": 77.5305
+      },
       "location": "Seashore, Kanyakumari"
     },
     {
+      "id": "attr-7",
       "name": "Vattakottai Circular Coastal Fort",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "18th-century granite coastal fort built by Dutch Captain Eustachius De Lannoy for the Travancore kingdom, featuring cannons overlooking the sea.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.080300000000001,
+        "lng": 77.5385
+      },
       "location": "6 km north along the coast"
     },
     {
+      "id": "attr-8",
       "name": "Mathur Hanging Trough (Aqueduct)",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "One of the longest and highest hanging aqueducts in Asia (1,240 ft long, 115 ft high), carrying irrigation water across a lush jungle river valley.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+      "coordinates": {
+        "lat": 8.0883,
+        "lng": 77.5465
+      },
       "location": "45 km from Kanyakumari"
     }
   ],
@@ -368,5 +456,29 @@
     "Binoculars for offshore views",
     "Camera with polarized lens"
   ],
-  "culture": "Kanyakumari embodies a harmonious synthesis of Tamil and Travancore-Malayalam cultures. It is celebrated as the meeting point of India's spiritual journey, where Vivekananda meditated and where Mahatma Gandhi's ashes were immersed in the Triveni Sangam."
+  "culture": "Kanyakumari embodies a harmonious synthesis of Tamil and Travancore-Malayalam cultures. It is celebrated as the meeting point of India's spiritual journey, where Vivekananda meditated and where Mahatma Gandhi's ashes were immersed in the Triveni Sangam.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg"
+    }
+  ]
 }

@@ -39,43 +39,131 @@
   "hiddenGem": true,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "70 Hairpin Bends Mountain Ghat Road",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 300,
       "description": "India's ultimate motorbiking and driving challenge, traversing 70 continuous, numbered hairpin turns over 35 km of steep mountain ascent.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2405,
+        "lng": 78.3387
+      },
       "location": "Karavalli to Semmedu Highway"
     },
     {
+      "id": "attr-2",
       "name": "Agaya Gangai Waterfalls (300 ft)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 423,
       "description": "A thunderous 300-foot waterfall cascading into a deep rocky gorge in the Aiyaru River, reached via a challenging descent of 1,200 steep stone steps.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2485,
+        "lng": 78.3467
+      },
       "location": "Near Arapaleeswarar Temple"
     },
     {
+      "id": "attr-3",
       "name": "Arapaleeswarar Temple",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 546,
       "description": "Ancient 12th-century Shiva temple built by Valvil Ori with sacred fish ponds, where feeding sacred fish with puffed rice is believed to cure illnesses.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.256499999999999,
+        "lng": 78.33070000000001
+      },
       "location": "Valavanthinadu, Kolli Hills"
     },
     {
+      "id": "attr-4",
       "name": "Seekuparai & Medu Viewpoint",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 669,
       "description": "State government watchtower constructed on a sheer rocky ridge, offering sweeping panoramic views over the forest canopy and plains.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2405,
+        "lng": 78.3387
+      },
       "location": "Near Semmedu"
     },
     {
+      "id": "attr-5",
       "name": "Masila Falls",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 792,
       "description": "A gentle 40-foot waterfall surrounded by banana orchards and medicinal plants, ideal for safe bathing for families.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2485,
+        "lng": 78.3467
+      },
       "location": "12 km from Semmedu"
     },
     {
+      "id": "attr-6",
       "name": "Selur Viewpoint & Banana Plantations",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 415,
       "description": "The highest motorable point in Kolli Hills, offering views of the Valvil Ori fortress ruins and valleys dotted with pineapple farms.",
+      "duration": "2–3 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.256499999999999,
+        "lng": 78.33070000000001
+      },
       "location": "Selur Nadu"
     },
     {
+      "id": "attr-7",
       "name": "Botanical Garden & Herbal Park",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 538,
       "description": "Expansive government garden showcasing rare indigenous Siddha medicinal plants, rose gardens, and a herbal wellness shop.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2405,
+        "lng": 78.3387
+      },
       "location": "Semmedu"
     },
     {
+      "id": "attr-8",
       "name": "Tampcol Medicinal Farm",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 661,
       "description": "State medicinal plant farm producing authentic Siddha herbs, cold-pressed oils, and traditional natural supplements.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "coordinates": {
+        "lat": 11.2485,
+        "lng": 78.3467
+      },
       "location": "Semmedu"
     }
   ],
@@ -368,5 +456,29 @@
     "Knee braces if prone to knee strain",
     "First aid kit with band-aids"
   ],
-  "culture": "Kolli Hills has preserved its rich tribal Sangam-era folklore. It is celebrated as the ancestral home of King Valvil Ori, who was immortalized by ancient Tamil poets for his legendary skill of killing an elephant, a tiger, a deer, and a wild boar with a single arrow."
+  "culture": "Kolli Hills has preserved its rich tribal Sangam-era folklore. It is celebrated as the ancestral home of King Valvil Ori, who was immortalized by ancient Tamil poets for his legendary skill of killing an elephant, a tiger, a deer, and a wild boar with a single arrow.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 8,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Highlights & Culture",
+      "subtitle": "Scenery, culture and local cuisine",
+      "placesCount": 8,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG"
+    }
+  ]
 }

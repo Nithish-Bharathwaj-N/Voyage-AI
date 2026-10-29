@@ -39,44 +39,132 @@
   "hiddenGem": false,
   "topAttractions": [
     {
-      "name": "UNESCO Shore Temple",
-      "description": "Iconic 8th-century granite temple standing directly on the shores of the Bay of Bengal, built during King Rajasimha's reign to withstand oceanic salt sprays and tsunamis.",
-      "location": "Beach Road"
+      "id": "shore-temple",
+      "name": "Shore Temple",
+      "category": "Temple",
+      "rating": 4.8,
+      "reviewCount": 862,
+      "description": "Iconic 8th-century temple complex located on the shore of the Bay of Bengal, known for its stunning architecture and ocean views.",
+      "duration": "1–2 hours",
+      "entryFee": "₹20 – ₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
+      "coordinates": {
+        "lat": 12.6163,
+        "lng": 80.1983
+      },
+      "location": "Beach Road, Mahabalipuram"
     },
     {
-      "name": "Pancha Rathas (Five Chariots)",
-      "description": "Five monolithic stone temples carved out of single pink granite boulders in the 7th century, named after the Pandavas and Draupadi, flanked by monolithic elephant and lion statues.",
+      "id": "pancha-rathas",
+      "name": "Pancha Rathas",
+      "category": "Monument",
+      "rating": 4.7,
+      "reviewCount": 650,
+      "description": "Five monolithic rock-cut temples carved from single pink granite boulders, showcasing extraordinary Pallava craftsmanship and monolithic animal sculptures.",
+      "duration": "1–2 hours",
+      "entryFee": "₹25",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FFive_Rathas_at_Mahaballipuram%252CTamil_Nadu.jpg",
+      "coordinates": {
+        "lat": 12.6094,
+        "lng": 80.1917
+      },
       "location": "1 km south of town center"
     },
     {
-      "name": "Arjuna's Penance (Descent of the Ganges)",
-      "description": "The world's largest open-air stone bas-relief (96 ft x 43 ft), depicting celestial beings, elephants, and ascetics celebrating the descent of the sacred river Ganges.",
+      "id": "arjunas-penance",
+      "name": "Arjuna's Penance",
+      "category": "Heritage Site",
+      "rating": 4.6,
+      "reviewCount": 488,
+      "description": "A massive open-air rock relief depicting scenes from the Mahabharata and the descent of the holy river Ganges, considered one of the largest in the world.",
+      "duration": "45 min – 1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2FDescent_of_the_Ganges_01.jpg%2F1920px-Descent_of_the_Ganges_01.jpg",
+      "coordinates": {
+        "lat": 12.6186,
+        "lng": 80.1936
+      },
       "location": "West of main road"
     },
     {
+      "id": "krishnas-butterball",
       "name": "Krishna's Butterball",
-      "description": "A gigantic 250-ton granite boulder balancing precariously on a 45-degree smooth rock slope for over 1,200 years, defying gravity.",
+      "category": "Natural Wonder",
+      "rating": 4.5,
+      "reviewCount": 412,
+      "description": "A giant 250-ton granite boulder balancing on a 45-degree smooth rock slope, known for its mystery and impressive natural formation.",
+      "duration": "30 min",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F83%2FKrishna_Butterball_Below_Mahabalipuram_Sep22_A7C_02490.jpg%2F1920px-Krishna_Butterball_Below_Mahabalipuram_Sep22_A7C_02490.jpg",
+      "coordinates": {
+        "lat": 12.6198,
+        "lng": 80.1932
+      },
       "location": "Town Monument Complex"
     },
     {
-      "name": "Mahishasuramardini Cave Temple",
-      "description": "Rock-cut cave sanctuary containing extraordinary carvings of Goddess Durga slaying the buffalo demon Mahishasura, regarded as the pinnacle of Indian relief sculpture.",
-      "location": "Lighthouse hill"
-    },
-    {
+      "id": "tiger-cave",
       "name": "Tiger Cave (Saluvankuppam)",
+      "category": "Monuments",
+      "rating": 4.4,
+      "reviewCount": 290,
       "description": "Secluded 8th-century coastal rock-cut mandapa crowned by an elaborate amphitheater of 11 carved tiger heads, surrounded by casuarina groves.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FTiger_Cave_rocky_outcrop.jpg",
+      "coordinates": {
+        "lat": 12.6586,
+        "lng": 80.2033
+      },
       "location": "5 km north of Mahabalipuram"
     },
     {
-      "name": "Olakkannesvara Temple & Historic Lighthouse",
-      "description": "Historic 1887 circular stone lighthouse and 8th-century clifftop shrine offering panoramic views over the Coromandel coastline.",
-      "location": "Lighthouse hill"
+      "id": "mahabalipuram-beach",
+      "name": "Mahabalipuram Beach",
+      "category": "Beaches",
+      "rating": 4.5,
+      "reviewCount": 520,
+      "description": "Golden sand beach with gentle waves, seafood shacks, and active surf breaks right behind the famous Shore Temple.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3b%2FCovelong_beach.jpg",
+      "coordinates": {
+        "lat": 12.618,
+        "lng": 80.199
+      },
+      "location": "Beach Road"
     },
     {
-      "name": "Mahabalipuram Beach & Surf School",
-      "description": "Golden sand beach with consistent right-hand point breaks, making it one of India's premier surfing and paddleboarding destinations.",
-      "location": "Shore Temple beach"
+      "id": "varaha-cave",
+      "name": "Varaha Cave Temple",
+      "category": "Temples",
+      "rating": 4.6,
+      "reviewCount": 310,
+      "description": "A rock-cut cave temple from late 7th century featuring intricate bas-relief carvings of Lord Vishnu as Varaha rescuing Goddess Bhudevi.",
+      "duration": "45 min",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F01%2FVsvarahacave.jpg",
+      "coordinates": {
+        "lat": 12.618,
+        "lng": 80.1928
+      },
+      "location": "Lighthouse Hill road"
+    },
+    {
+      "id": "monument-complex",
+      "name": "Olakkannesvara Temple & Lighthouse",
+      "category": "Activities",
+      "rating": 4.6,
+      "reviewCount": 380,
+      "description": "Climb the circular stone lighthouse built in 1887 for a panoramic 360-degree view of the Coromandel coast and ancient temple spires.",
+      "duration": "1 hour",
+      "entryFee": "₹10",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg",
+      "coordinates": {
+        "lat": 12.616,
+        "lng": 80.1925
+      },
+      "location": "Lighthouse Hill"
     }
   ],
   "itineraries": [
@@ -367,5 +455,29 @@
     "Slip-on walking shoes for rocks",
     "Sunglasses"
   ],
-  "culture": "Every January-February, the Department of Tourism organizes the Mamallapuram Dance Festival, where exponents of Bharatanatyam, Kuchipudi, Kathakali, and Odissi perform against the floodlit backdrop of Arjuna's Penance."
+  "culture": "Every January-February, the Department of Tourism organizes the Mamallapuram Dance Festival, where exponents of Bharatanatyam, Kuchipudi, Kathakali, and Odissi perform against the floodlit backdrop of Arjuna's Penance.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2FDescent_of_the_Ganges_01.jpg%2F1920px-Descent_of_the_Ganges_01.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3b%2FCovelong_beach.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FFive_Rathas_at_Mahaballipuram%252CTamil_Nadu.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F83%2FKrishna_Butterball_Below_Mahabalipuram_Sep22_A7C_02490.jpg%2F1920px-Krishna_Butterball_Below_Mahabalipuram_Sep22_A7C_02490.jpg"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Cover the top attractions",
+      "placesCount": 9,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2 Days Cultural Escape",
+      "subtitle": "Heritage, beaches and local food",
+      "placesCount": 14,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3b%2FCovelong_beach.jpg"
+    }
+  ]
 }
