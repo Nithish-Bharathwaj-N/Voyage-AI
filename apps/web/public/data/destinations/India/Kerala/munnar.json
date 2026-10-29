@@ -13,16 +13,16 @@
     "lng": 77.0595
   },
   "altitude": 1600,
-  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb9%2FMunnar_Overview.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
   ],
-  "description": "Munnar \u2014 nestled in Kerala's Western Ghats at 1,600m \u2014 is a breathtaking landscape of endless emerald tea gardens, misty peaks, rare wildlife, and the Neelakurinji flowers that bloom once every 12 years. One of India's most photogenic hill stations.",
+  "description": "Munnar — nestled in Kerala's Western Ghats at 1,600m — is a breathtaking landscape of endless emerald tea gardens, misty peaks, rare wildlife, and the Neelakurinji flowers that bloom once every 12 years. One of India's most photogenic hill stations.",
   "history": "Developed by British planter John Daniel Munro in the 1870s as a tea and coffee growing region. The name means 'three rivers' (Mudrapuzha, Nallathanni, Kundaly). Tata Global Beverages owns the vast majority of plantations.",
-  "bestSeason": "Sep\u2013May",
-  "idealDuration": "3\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Cochin International Airport (COK) \u2014 110 km (3 hrs drive)",
+  "bestSeason": "Sep–May",
+  "idealDuration": "3–4 days",
+  "temperature": "8°C–35°C (varies by season)",
+  "nearestAirport": "Cochin International Airport (COK) — 110 km (3 hrs drive)",
   "nearestRailwayStation": "Aluva (90 km) or Ernakulam Junction (Kochi, 110 km)",
   "nearestBusStand": "Munnar Town Bus Stand (KSRTC)",
   "tags": [
@@ -43,37 +43,37 @@
   "topAttractions": [
     {
       "name": "Kolukkumalai Tea Estate",
-      "description": "World's highest tea estate at 2,100m. Jeep safari from Munnar (\u20b92,500/jeep). Spectacular sunrise views. Oldest working tea factory (1930s hand-operated machines). Tea tasting \u20b9150.",
+      "description": "World's highest tea estate at 2,100m. Jeep safari from Munnar (₹2,500/jeep). Spectacular sunrise views. Oldest working tea factory (1930s hand-operated machines). Tea tasting ₹150.",
       "location": "40 km from Munnar"
     },
     {
       "name": "Eravikulam National Park",
-      "description": "UNESCO tentative heritage site, home to endangered Nilgiri Tahr. Shuttle bus from gate (\u20b980). Entry \u20b9125/Indian, \u20b9390/foreign. Home to Anamudi (2,695m, South India's highest peak). Closed Feb\u2013Mar for calving season.",
+      "description": "UNESCO tentative heritage site, home to endangered Nilgiri Tahr. Shuttle bus from gate (₹80). Entry ₹125/Indian, ₹390/foreign. Home to Anamudi (2,695m, South India's highest peak). Closed Feb–Mar for calving season.",
       "location": "13 km from Munnar"
     },
     {
       "name": "Mattupetty Dam & Lake",
-      "description": "Picturesque reservoir for boating (\u20b9100\u2013300/person) surrounded by tea estates and shola forests. Indo-Swiss livestock project. Echo Point (natural echo) nearby.",
+      "description": "Picturesque reservoir for boating (₹100–300/person) surrounded by tea estates and shola forests. Indo-Swiss livestock project. Echo Point (natural echo) nearby.",
       "location": "13 km from Munnar"
     },
     {
       "name": "Top Station",
-      "description": "Highest motorable point (1,700m+) in Munnar circuit. Sweeping views of Tamil Nadu plains. Neelakurinji blooms here once every 12 years. Shared jeep \u20b9200\u2013300.",
+      "description": "Highest motorable point (1,700m+) in Munnar circuit. Sweeping views of Tamil Nadu plains. Neelakurinji blooms here once every 12 years. Shared jeep ₹200–300.",
       "location": "32 km from Munnar"
     },
     {
       "name": "Attukal & Lakkam Waterfalls",
-      "description": "Two stunning cascading waterfalls accessible by a short walk through lush forest. Ideal for a refreshing dip in summer. Best visited after the monsoon (Sep\u2013Nov) when water levels are high.",
+      "description": "Two stunning cascading waterfalls accessible by a short walk through lush forest. Ideal for a refreshing dip in summer. Best visited after the monsoon (Sep–Nov) when water levels are high.",
       "location": "9 km & 22 km from Munnar"
     }
   ],
   "activities": [
-    "Tea plantation walk (\u20b9150)",
-    "Jeep safari to Kolukkumalai sunrise (\u20b92,500)",
-    "Rock climbing (\u20b9500\u20131,000)",
-    "Boating at Mattupetty (\u20b9150\u2013300)",
+    "Tea plantation walk (₹150)",
+    "Jeep safari to Kolukkumalai sunrise (₹2,500)",
+    "Rock climbing (₹500–1,000)",
+    "Boating at Mattupetty (₹150–300)",
     "Trekking to Anamudi base",
-    "Bamboo rafting (\u20b9300\u2013500)",
+    "Bamboo rafting (₹300–500)",
     "Photography sunrise tours"
   ],
   "localFood": [
@@ -86,10 +86,10 @@
     "Munnar estate tea"
   ],
   "shopping": [
-    "Munnar estate tea (KDH brand \u2014 \u20b9100\u2013500)",
-    "Forest honey (\u20b9250\u2013500)",
+    "Munnar estate tea (KDH brand — ₹100–500)",
+    "Forest honey (₹250–500)",
     "Cardamom and spice mixes",
-    "Jackfruit & banana chips (\u20b9100\u2013300)",
+    "Jackfruit & banana chips (₹100–300)",
     "Handwoven shawls"
   ],
   "hotels": [
@@ -113,8 +113,8 @@
     }
   ],
   "travelTips": [
-    "Avoid monsoon (Jun\u2013Aug) for clearer views",
-    "Eravikulam NP closes Feb\u2013Mar \u2014 plan accordingly",
+    "Avoid monsoon (Jun–Aug) for clearer views",
+    "Eravikulam NP closes Feb–Mar — plan accordingly",
     "Book tea factory tours in the morning"
   ],
   "packingTips": [
@@ -124,9 +124,9 @@
   ],
   "culture": "Munnar's culture reflects Kerala's Christian and Hindu heritage blended with plantation (British) influence. Tea estate workers preserve tribal traditions.",
   "festivals": [
-    "Vishu (Kerala New Year \u2014 Apr)",
+    "Vishu (Kerala New Year — Apr)",
     "Onam (Aug/Sep)",
-    "Christmas (Dec \u2014 big in tea estate communities)"
+    "Christmas (Dec — big in tea estate communities)"
   ],
   "travelFromMajorCities": {
     "Delhi": {

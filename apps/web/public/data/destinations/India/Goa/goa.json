@@ -13,19 +13,19 @@
     "lng": 74.124
   },
   "altitude": 7,
-  "coverImage": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F31%2FOur_Lady_of_the_Immaculate_Conception_Church%252C_Goa.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1544551763-46a013bb70d5?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1509233725247-49e657c54213?w=1200&auto=format&fit=crop"
   ],
-  "description": "Goa, India's smallest state, is the undisputed beach capital of the country \u2014 101 km of coastline stretching along the Arabian Sea, adorned with palm-fringed beaches, Portuguese colonial churches, verdant spice plantations, and some of India's most vibrant nightlife. North Goa buzzes with energy, trance music, and backpacker culture; South Goa is quieter, more upscale, and naturally beautiful. The unique Luso-Indian culture pervades everything from its architecture to its cuisine.",
-  "history": "Goa was a Portuguese colony from 1510 (when Afonso de Albuquerque captured it from the Bijapur Sultanate) until 1961, when India annexed it through Operation Vijay. This 450-year Portuguese presence left an indelible mark \u2014 the Catholic churches, Portuguese-style architecture of Panaji's Latin Quarter, the syncretic Goan cuisine, and the Catholic communities still found across the state.",
-  "bestSeason": "November to February (Winter \u2014 perfect weather, 22\u201330\u00b0C). Monsoon (June\u2013September) is lush and beautiful but beach shacks close. Avoid peak season (Dec 20\u2013Jan 5) unless you book months ahead.",
-  "idealDuration": "5\u20137 days",
-  "temperature": "20\u00b0C to 35\u00b0C",
-  "nearestAirport": "Goa International Airport, Dabolim (GOI) \u2014 29 km from Panaji. Mopa International Airport (North Goa) also opened in 2022.",
+  "description": "Goa, India's smallest state, is the undisputed beach capital of the country — 101 km of coastline stretching along the Arabian Sea, adorned with palm-fringed beaches, Portuguese colonial churches, verdant spice plantations, and some of India's most vibrant nightlife. North Goa buzzes with energy, trance music, and backpacker culture; South Goa is quieter, more upscale, and naturally beautiful. The unique Luso-Indian culture pervades everything from its architecture to its cuisine.",
+  "history": "Goa was a Portuguese colony from 1510 (when Afonso de Albuquerque captured it from the Bijapur Sultanate) until 1961, when India annexed it through Operation Vijay. This 450-year Portuguese presence left an indelible mark — the Catholic churches, Portuguese-style architecture of Panaji's Latin Quarter, the syncretic Goan cuisine, and the Catholic communities still found across the state.",
+  "bestSeason": "November to February (Winter — perfect weather, 22–30°C). Monsoon (June–September) is lush and beautiful but beach shacks close. Avoid peak season (Dec 20–Jan 5) unless you book months ahead.",
+  "idealDuration": "5–7 days",
+  "temperature": "20°C to 35°C",
+  "nearestAirport": "Goa International Airport, Dabolim (GOI) — 29 km from Panaji. Mopa International Airport (North Goa) also opened in 2022.",
   "nearestRailwayStation": "Madgaon (Margao) Junction (South Goa) and Thivim (North Goa) on the Konkan Railway",
   "nearestBusStand": "Kadamba Bus Terminal, Panaji (state capital)",
   "tags": [
@@ -46,17 +46,17 @@
   "topAttractions": [
     {
       "name": "Basilica of Bom Jesus (UNESCO)",
-      "description": "The most famous church in Goa and a UNESCO World Heritage Site (1986). Built in 1605, it enshrines the mortal remains of St. Francis Xavier in an ornate silver casket. Open Mon\u2013Sat 9 AM\u20136:30 PM, Sun 10:30 AM\u20136:30 PM. Free entry.",
+      "description": "The most famous church in Goa and a UNESCO World Heritage Site (1986). Built in 1605, it enshrines the mortal remains of St. Francis Xavier in an ornate silver casket. Open Mon–Sat 9 AM–6:30 PM, Sun 10:30 AM–6:30 PM. Free entry.",
       "location": "Old Goa, 9 km east of Panaji"
     },
     {
       "name": "Dudhsagar Waterfalls",
-      "description": "India's 5th tallest waterfall (310 m) on the Goa\u2013Karnataka border within Bhagwan Mahaveer Sanctuary. Best during and after monsoon (July\u2013December). Accessible by jeep safari from Mollem (\u20b9450/person). Swimming in the pool below is permitted when safe.",
+      "description": "India's 5th tallest waterfall (310 m) on the Goa–Karnataka border within Bhagwan Mahaveer Sanctuary. Best during and after monsoon (July–December). Accessible by jeep safari from Mollem (₹450/person). Swimming in the pool below is permitted when safe.",
       "location": "Sanguem taluk, 60 km from Panaji"
     },
     {
       "name": "Anjuna Flea Market",
-      "description": "The legendary Wednesday flea market (9 AM\u20135 PM) drawing artisans, hippies, and sellers from across India and the world. Best for tie-dye clothing, Rajasthani textiles, brasswork, beaded jewelry, and Goa-specific souvenirs. Bargain hard \u2014 prices start at 3x.",
+      "description": "The legendary Wednesday flea market (9 AM–5 PM) drawing artisans, hippies, and sellers from across India and the world. Best for tie-dye clothing, Rajasthani textiles, brasswork, beaded jewelry, and Goa-specific souvenirs. Bargain hard — prices start at 3x.",
       "location": "Anjuna Beach, North Goa"
     },
     {
@@ -66,7 +66,7 @@
     },
     {
       "name": "Palolem Beach",
-      "description": "Goa's most photogenic beach \u2014 a crescent of golden sand flanked by coconut palms and rocky headlands. Quieter and cleaner than North Goa beaches. Known for \"Silent Noise\" headphone parties, kayaking, and boat trips to Butterfly Beach. South Goa.",
+      "description": "Goa's most photogenic beach — a crescent of golden sand flanked by coconut palms and rocky headlands. Quieter and cleaner than North Goa beaches. Known for \"Silent Noise\" headphone parties, kayaking, and boat trips to Butterfly Beach. South Goa.",
       "location": "Canacona, South Goa (38 km south of Margao)"
     },
     {
@@ -77,7 +77,7 @@
     {
       "name": "Fort Aguada",
       "description": "A well-preserved 17th-century Portuguese fort at the northern bank of the Mandovi River mouth. Lighthouse from 1864 still stands. Stunning views of the Arabian Sea. A Taj hotel is within the fort complex. Free entry.",
-      "location": "Sinquerim Beach, North Goa \u2014 18 km from Panaji"
+      "location": "Sinquerim Beach, North Goa — 18 km from Panaji"
     }
   ],
   "activities": [
@@ -125,13 +125,13 @@
     "Shigmo (Spring)"
   ],
   "hotels": [
-    "Taj Exotica Resort & Spa, Goa (5-star, \u20b925,000\u201360,000, Benaulim, South Goa)",
-    "Park Hyatt Goa Resort & Spa (5-star, \u20b918,000\u201345,000, Arossim Beach)",
-    "Aloft North Goa (4-star, \u20b95,000\u201312,000, Vagator)",
-    "The Crown Goa (4-star, \u20b96,000\u201314,000, Panaji)",
-    "W Goa (Ultra-luxury, \u20b920,000\u201350,000, Vagator)",
-    "Zostel Goa (Hostel, \u20b9500\u2013800/dorm, Anjuna)",
-    "Reported Guest House (Budget, \u20b91,500\u20133,000, near Palolem)"
+    "Taj Exotica Resort & Spa, Goa (5-star, ₹25,000–60,000, Benaulim, South Goa)",
+    "Park Hyatt Goa Resort & Spa (5-star, ₹18,000–45,000, Arossim Beach)",
+    "Aloft North Goa (4-star, ₹5,000–12,000, Vagator)",
+    "The Crown Goa (4-star, ₹6,000–14,000, Panaji)",
+    "W Goa (Ultra-luxury, ₹20,000–50,000, Vagator)",
+    "Zostel Goa (Hostel, ₹500–800/dorm, Anjuna)",
+    "Reported Guest House (Budget, ₹1,500–3,000, near Palolem)"
   ],
   "restaurants": [
     {
@@ -169,8 +169,8 @@
     "Flip flops and sandals",
     "Light cotton clothing"
   ],
-  "weather": "Winter (Nov\u2013Feb): 22\u201330\u00b0C, low humidity, gentle breeze \u2014 perfect. Spring (Mar\u2013May): 28\u201335\u00b0C, humid and hot. Monsoon (Jun\u2013Sep): 25\u201332\u00b0C, heavy rainfall (3,000 mm/year), lush green but beaches are rough and most shacks close. Post-monsoon (Oct): 28\u201333\u00b0C, beaches re-open, slightly fewer crowds.",
-  "transport": "By Air: Dabolim Airport (GOI) with daily flights from all major cities. Mopa Airport (North Goa, 2022) for North Goa access. By Rail: Konkan Railway \u2014 Madgaon and Thivim stations. Train from Mumbai (8\u201312 hrs, \u20b9500\u20131,500). By Bus: Karnataka KSRTC and Goa KTC buses from Bengaluru, Mumbai, Pune. Within Goa: Rent scooter (\u20b9250\u2013400), hire autorickshaw (\u20b950\u2013200), Goa Miles app-based taxis, or rent a car.",
+  "weather": "Winter (Nov–Feb): 22–30°C, low humidity, gentle breeze — perfect. Spring (Mar–May): 28–35°C, humid and hot. Monsoon (Jun–Sep): 25–32°C, heavy rainfall (3,000 mm/year), lush green but beaches are rough and most shacks close. Post-monsoon (Oct): 28–33°C, beaches re-open, slightly fewer crowds.",
+  "transport": "By Air: Dabolim Airport (GOI) with daily flights from all major cities. Mopa Airport (North Goa, 2022) for North Goa access. By Rail: Konkan Railway — Madgaon and Thivim stations. Train from Mumbai (8–12 hrs, ₹500–1,500). By Bus: Karnataka KSRTC and Goa KTC buses from Bengaluru, Mumbai, Pune. Within Goa: Rent scooter (₹250–400), hire autorickshaw (₹50–200), Goa Miles app-based taxis, or rent a car.",
   "itineraries": [
     {
       "name": "Classic Goa Break",

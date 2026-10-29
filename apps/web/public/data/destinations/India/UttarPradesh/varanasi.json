@@ -13,7 +13,7 @@
     "lng": 82.31130943956522
   },
   "altitude": "Various",
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FVaranasi%252C_India%252C_Ghats%252C_Cremation_ceremony_in_progress.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
@@ -21,7 +21,7 @@
   "history": "The history of Varanasi is deeply rooted in ancient traditions and significant historical events that shaped the region. Over the centuries, it has witnessed the rise and fall of various empires, each leaving its indelible mark on the local culture and architecture.",
   "bestSeason": "October to March",
   "idealDuration": "3-4 Days",
-  "temperature": "15\u00b0C to 30\u00b0C",
+  "temperature": "15°C to 30°C",
   "nearestAirport": "XYZ 50km",
   "nearestRailwayStation": "Varanasi Junction",
   "nearestBusStand": "Varanasi Central Bus Stand",
@@ -139,27 +139,27 @@
   "hotels": [
     {
       "name": "Luxury Resort",
-      "priceRange": "\u20b910000 - \u20b920000"
+      "priceRange": "₹10000 - ₹20000"
     },
     {
       "name": "Heritage Hotel",
-      "priceRange": "\u20b98000 - \u20b915000"
+      "priceRange": "₹8000 - ₹15000"
     },
     {
       "name": "Boutique Stay",
-      "priceRange": "\u20b95000 - \u20b910000"
+      "priceRange": "₹5000 - ₹10000"
     },
     {
       "name": "Comfort Inn",
-      "priceRange": "\u20b93000 - \u20b96000"
+      "priceRange": "₹3000 - ₹6000"
     },
     {
       "name": "Backpacker Hostel",
-      "priceRange": "\u20b9800 - \u20b91500"
+      "priceRange": "₹800 - ₹1500"
     },
     {
       "name": "Homestay",
-      "priceRange": "\u20b91500 - \u20b93000"
+      "priceRange": "₹1500 - ₹3000"
     }
   ],
   "restaurants": [
@@ -188,22 +188,22 @@
   "transport": [
     {
       "type": "Taxi",
-      "price": "\u20b915/km"
+      "price": "₹15/km"
     },
     {
       "type": "Auto Rickshaw",
-      "price": "\u20b910/km"
+      "price": "₹10/km"
     },
     {
       "type": "Local Bus",
-      "price": "\u20b920 flat"
+      "price": "₹20 flat"
     }
   ],
   "itineraries": [
     {
       "type": "Cultural Exploration",
       "durationDays": 3,
-      "estimatedCost": "\u20b915000",
+      "estimatedCost": "₹15000",
       "days": [
         {
           "day": 1,
@@ -231,7 +231,7 @@
     {
       "type": "Adventure Getaway",
       "durationDays": 4,
-      "estimatedCost": "\u20b920000",
+      "estimatedCost": "₹20000",
       "days": [
         {
           "day": 1,

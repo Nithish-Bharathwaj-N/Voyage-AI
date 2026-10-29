@@ -1,7 +1,7 @@
 {
   "id": "leh-01",
   "slug": "leh-ladakh",
-  "name": "Leh \u2014 Ladakh",
+  "name": "Leh — Ladakh",
   "state": "Ladakh",
   "country": "India",
   "category": "Adventure",
@@ -13,21 +13,21 @@
     "lng": 77.5771
   },
   "altitude": 3500,
-  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG",
   "galleryImages": [
     "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
   ],
-  "description": "Leh \u2014 the capital of Ladakh at 3,500m \u2014 is India's last frontier. A lunar landscape of colossal mountains, turquoise river confluences, ancient Buddhist gompas perched on clifftops, and high-altitude passes (Khardung La, Chang La) make Ladakh the dream destination for motorcyclists, trekkers, and adventurers worldwide.",
-  "history": "Ladakh was an independent Buddhist kingdom until being absorbed into Dogra-ruled Jammu in 1834, then into British India, then into independent India. Its culture is almost identical to Tibet \u2014 Buddhist monasteries, Tibetan script, and Tibetan Buddhism dominate life here.",
-  "bestSeason": "Jun\u2013Sep",
-  "idealDuration": "7\u201310 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Kushok Bakula Rimpochee Airport (IXL), Leh \u2014 direct flights from Delhi, Mumbai, Srinagar",
+  "description": "Leh — the capital of Ladakh at 3,500m — is India's last frontier. A lunar landscape of colossal mountains, turquoise river confluences, ancient Buddhist gompas perched on clifftops, and high-altitude passes (Khardung La, Chang La) make Ladakh the dream destination for motorcyclists, trekkers, and adventurers worldwide.",
+  "history": "Ladakh was an independent Buddhist kingdom until being absorbed into Dogra-ruled Jammu in 1834, then into British India, then into independent India. Its culture is almost identical to Tibet — Buddhist monasteries, Tibetan script, and Tibetan Buddhism dominate life here.",
+  "bestSeason": "Jun–Sep",
+  "idealDuration": "7–10 days",
+  "temperature": "8°C–35°C (varies by season)",
+  "nearestAirport": "Kushok Bakula Rimpochee Airport (IXL), Leh — direct flights from Delhi, Mumbai, Srinagar",
   "nearestRailwayStation": "No railway in Ladakh. Nearest: Jammu Tawi (700 km via Srinagar) or Chandigarh (via Manali)",
-  "nearestBusStand": "Leh Bus Stand (J&K SRTC \u2014 Srinagar via NH1, Manali via NH3 \u2014 both 2-day routes)",
+  "nearestBusStand": "Leh Bus Stand (J&K SRTC — Srinagar via NH1, Manali via NH3 — both 2-day routes)",
   "tags": [
     "High Altitude",
     "Buddhist",
@@ -48,12 +48,12 @@
   "topAttractions": [
     {
       "name": "Pangong Tso Lake",
-      "description": "The iconic 134 km long glacier lake at 4,350m \u2014 the highest saltwater lake in the world. Famously featured in 3 Idiots. Colors shift from azure to emerald to violet through the day. Camping on the banks (\u20b91,500\u20133,000). Permits required.",
+      "description": "The iconic 134 km long glacier lake at 4,350m — the highest saltwater lake in the world. Famously featured in 3 Idiots. Colors shift from azure to emerald to violet through the day. Camping on the banks (₹1,500–3,000). Permits required.",
       "location": "150 km from Leh"
     },
     {
       "name": "Nubra Valley via Khardung La",
-      "description": "Khardung La (5,359m) \u2014 once claimed world's highest motorable road \u2014 leads to the Nubra Valley: white sand dunes, double-humped Bactrian camels, and orchid gardens. Diskit Monastery has a 32m Maitreya Buddha statue.",
+      "description": "Khardung La (5,359m) — once claimed world's highest motorable road — leads to the Nubra Valley: white sand dunes, double-humped Bactrian camels, and orchid gardens. Diskit Monastery has a 32m Maitreya Buddha statue.",
       "location": "120 km from Leh"
     },
     {
@@ -68,17 +68,17 @@
     },
     {
       "name": "Magnetic Hill & Sangam Confluence",
-      "description": "Magnetic Hill (3,198m) \u2014 an optical illusion where vehicles appear to roll uphill. 3 km away: Sangam, the dramatic confluence of the turquoise Zanskar and brown Indus rivers. Rafting on the Zanskar available (\u20b9800).",
+      "description": "Magnetic Hill (3,198m) — an optical illusion where vehicles appear to roll uphill. 3 km away: Sangam, the dramatic confluence of the turquoise Zanskar and brown Indus rivers. Rafting on the Zanskar available (₹800).",
       "location": "30 km from Leh"
     }
   ],
   "activities": [
-    "Motorcycle road trip on Manali\u2013Leh or Srinagar\u2013Leh",
-    "Pangong Lake camping (\u20b91,500)",
-    "Snow leopard trekking (Jan\u2013Mar, \u20b915,000+ with guide)",
-    "Rafting on Zanskar (\u20b9800)",
-    "Chadar Frozen River Trek (Jan\u2013Feb)",
-    "Markha Valley Trek (5\u201310 days)",
+    "Motorcycle road trip on Manali–Leh or Srinagar–Leh",
+    "Pangong Lake camping (₹1,500)",
+    "Snow leopard trekking (Jan–Mar, ₹15,000+ with guide)",
+    "Rafting on Zanskar (₹800)",
+    "Chadar Frozen River Trek (Jan–Feb)",
+    "Markha Valley Trek (5–10 days)",
     "Stargazing in Diskit"
   ],
   "localFood": [
@@ -91,12 +91,12 @@
     "Ladakhi bread (khambir) with butter"
   ],
   "shopping": [
-    "Pashmina shawls (genuine \u2014 \u20b95,000\u201325,000)",
+    "Pashmina shawls (genuine — ₹5,000–25,000)",
     "Thangka paintings",
     "Buddhist prayer flags and wheels",
     "Lapis lazuli and turquoise jewelry",
     "Tibetan carpets",
-    "Apricot oil and dried apricots (Leh is famous for these \u2014 \u20b9300\u2013600)"
+    "Apricot oil and dried apricots (Leh is famous for these — ₹300–600)"
   ],
   "hotels": [
     {
@@ -120,8 +120,8 @@
   ],
   "travelTips": [
     "ACCLIMATIZE: spend 2 full days in Leh doing nothing strenuous before any activity",
-    "Inner Line Permit required for Nubra, Pangong, Tso Moriri (\u20b9400 \u2014 get in Leh DC office)",
-    "Altitude sickness is real \u2014 carry Diamox",
+    "Inner Line Permit required for Nubra, Pangong, Tso Moriri (₹400 — get in Leh DC office)",
+    "Altitude sickness is real — carry Diamox",
     "June has best road conditions and clearest skies"
   ],
   "packingTips": [
@@ -131,12 +131,12 @@
     "Altitude sickness medicine",
     "Portable charger (power cuts frequent)"
   ],
-  "culture": "Ladakh is culturally Tibetan \u2014 the language, script, food, music, and religion (Vajrayana Buddhism) are all Tibetan. The Ladakhi people are warm, honest, and deeply spiritual. The monastery festivals (Hemis Tsechu, Losar) are spectacular cultural events.",
+  "culture": "Ladakh is culturally Tibetan — the language, script, food, music, and religion (Vajrayana Buddhism) are all Tibetan. The Ladakhi people are warm, honest, and deeply spiritual. The monastery festivals (Hemis Tsechu, Losar) are spectacular cultural events.",
   "festivals": [
-    "Hemis Tsechu (Jun \u2014 largest Ladakhi festival with masked dances)",
-    "Losar (Dec/Jan \u2014 Tibetan New Year)",
-    "Ladakh Festival (Sep \u2014 Leh \u2014 cultural shows, polo)",
-    "Dosmoche Festival (Mar \u2014 Leh Palace)"
+    "Hemis Tsechu (Jun — largest Ladakhi festival with masked dances)",
+    "Losar (Dec/Jan — Tibetan New Year)",
+    "Ladakh Festival (Sep — Leh — cultural shows, polo)",
+    "Dosmoche Festival (Mar — Leh Palace)"
   ],
   "travelFromMajorCities": {
     "Delhi": {

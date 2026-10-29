@@ -13,16 +13,16 @@
     "lng": 76.46
   },
   "altitude": 467,
-  "coverImage": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&auto=format&fit=crop"
   ],
-  "description": "Hampi \u2014 UNESCO World Heritage \u2014 the spectacular ruins of the Vijayanagara Empire (14th\u201316th century). 500+ temples, royal elephant stables, the Vittala Temple with musical pillars, and surreal boulder-strewn landscapes.",
+  "description": "Hampi — UNESCO World Heritage — the spectacular ruins of the Vijayanagara Empire (14th–16th century). 500+ temples, royal elephant stables, the Vittala Temple with musical pillars, and surreal boulder-strewn landscapes.",
   "history": "Hampi has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "Oct–Mar",
+  "temperature": "8°C–35°C (varies by season)",
   "nearestAirport": "Contact local tourism office for transport",
   "nearestRailwayStation": "Check local transport",
   "nearestBusStand": "Check local transport",

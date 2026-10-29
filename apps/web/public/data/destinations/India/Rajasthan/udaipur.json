@@ -13,14 +13,14 @@
     "lng": 73.7125
   },
   "altitude": 577,
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
   ],
-  "description": "The 'City of Lakes' \u2014 the most romantic city in India. City Palace on Lake Pichola, Lake Palace Hotel (floating on water), Jagdish Temple, Saheliyon ki Bari, and havelis.",
+  "description": "The 'City of Lakes' — the most romantic city in India. City Palace on Lake Pichola, Lake Palace Hotel (floating on water), Jagdish Temple, Saheliyon ki Bari, and havelis.",
   "history": "Udaipur has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "Oct–Mar",
   "temperature": "varies by season",
   "nearestAirport": "Contact local tourism board for transport details",
   "nearestRailwayStation": "Check local transport options",

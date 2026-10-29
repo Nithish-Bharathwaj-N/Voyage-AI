@@ -13,18 +13,18 @@
     "lng": 75.7873
   },
   "altitude": 431,
-  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
   ],
-  "description": "Jaipur \u2014 the 'Pink City' \u2014 is Rajasthan's spectacular capital, famed for its rose-pink sandstone forts and palaces. Amber Fort, Hawa Mahal, City Palace, Jantar Mantar (UNESCO), and bazaars overflowing with gems, textiles, and handicrafts make it one of India's unmissable destinations.",
+  "description": "Jaipur — the 'Pink City' — is Rajasthan's spectacular capital, famed for its rose-pink sandstone forts and palaces. Amber Fort, Hawa Mahal, City Palace, Jantar Mantar (UNESCO), and bazaars overflowing with gems, textiles, and handicrafts make it one of India's unmissable destinations.",
   "history": "Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur was one of India's first planned cities (grid layout, pink-painted buildings). The pink color was chosen in 1876 to welcome Prince Albert (later King Edward VII). The Jaipur palaces represent the pinnacle of Rajput architecture.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "3\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Jaipur International Airport (JAI) \u2014 12 km",
-  "nearestRailwayStation": "Jaipur Railway Station \u2014 central, direct trains to Delhi/Mumbai",
-  "nearestBusStand": "Sindhi Camp Bus Station \u2014 RSRTC Volvo buses to Delhi (5.5 hrs)",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "3–4 days",
+  "temperature": "8°C–35°C (varies by season)",
+  "nearestAirport": "Jaipur International Airport (JAI) — 12 km",
+  "nearestRailwayStation": "Jaipur Railway Station — central, direct trains to Delhi/Mumbai",
+  "nearestBusStand": "Sindhi Camp Bus Station — RSRTC Volvo buses to Delhi (5.5 hrs)",
   "tags": [
     "Pink City",
     "Forts",
@@ -45,38 +45,38 @@
   "topAttractions": [
     {
       "name": "Amber (Amer) Fort",
-      "description": "Majestic 16th-century Rajput fort on a ridge with ornate Diwan-e-Khas, Sheesh Mahal (Hall of Mirrors), and Ganesh Pol. Elephant rides (\u20b91,100/elephant, early morning). Entry \u20b9200/Indian, \u20b9550/foreign.",
+      "description": "Majestic 16th-century Rajput fort on a ridge with ornate Diwan-e-Khas, Sheesh Mahal (Hall of Mirrors), and Ganesh Pol. Elephant rides (₹1,100/elephant, early morning). Entry ₹200/Indian, ₹550/foreign.",
       "location": "11 km from Jaipur"
     },
     {
       "name": "Hawa Mahal (Palace of Winds)",
-      "description": "Jaipur's icon \u2014 a stunning 5-storey honeycomb of 953 small windows (jharokhas) through which royal ladies watched street life. Best photographed at sunrise from the tea stalls opposite. Entry \u20b950.",
+      "description": "Jaipur's icon — a stunning 5-storey honeycomb of 953 small windows (jharokhas) through which royal ladies watched street life. Best photographed at sunrise from the tea stalls opposite. Entry ₹50.",
       "location": "Old City, Jaipur"
     },
     {
       "name": "City Palace & Museum",
-      "description": "The royal family's seat \u2014 opulent palace complex with Mubarak Mahal, Chandra Mahal (still royal residence), courtyards, and a superb museum of Mughal and Rajput art and arms. Entry \u20b9200.",
+      "description": "The royal family's seat — opulent palace complex with Mubarak Mahal, Chandra Mahal (still royal residence), courtyards, and a superb museum of Mughal and Rajput art and arms. Entry ₹200.",
       "location": "Old City, Jaipur"
     },
     {
       "name": "Jantar Mantar (UNESCO)",
-      "description": "An extraordinary 18th-century astronomical observatory with 14 major geometric instruments, including the Samrat Yantra \u2014 world's largest stone sundial (accurate to 2 seconds). Entry \u20b950.",
+      "description": "An extraordinary 18th-century astronomical observatory with 14 major geometric instruments, including the Samrat Yantra — world's largest stone sundial (accurate to 2 seconds). Entry ₹50.",
       "location": "Adjacent to City Palace"
     },
     {
       "name": "Nahargarh Fort",
-      "description": "Perched on Aravalli Hills, offers stunning panoramic views of Jaipur city \u2014 best at sunset. The fort has a wax museum, Padao Restaurant (great views), and a fun secret passage.",
+      "description": "Perched on Aravalli Hills, offers stunning panoramic views of Jaipur city — best at sunset. The fort has a wax museum, Padao Restaurant (great views), and a fun secret passage.",
       "location": "15 km from Jaipur centre"
     }
   ],
   "activities": [
-    "Elephant ride at Amber Fort (\u20b91,100)",
-    "Hot air balloon ride over Jaipur (\u20b98,000\u201312,000)",
+    "Elephant ride at Amber Fort (₹1,100)",
+    "Hot air balloon ride over Jaipur (₹8,000–12,000)",
     "Heritage walk of Old City bazaars",
     "Gem & jewelry shopping (Johari Bazaar)",
-    "Block printing workshop (\u20b9500)",
-    "Cooking class (\u20b91,500)",
-    "Chokhi Dhani village experience (\u20b9600)"
+    "Block printing workshop (₹500)",
+    "Cooking class (₹1,500)",
+    "Chokhi Dhani village experience (₹600)"
   ],
   "localFood": [
     "Dal Baati Churma (lentils + baked wheat balls + sweet crumble)",
@@ -88,12 +88,12 @@
     "Mirchi Bada (chili fritters)"
   ],
   "shopping": [
-    "Jaipur Blue Pottery (\u20b9200\u20135,000)",
-    "Kundan & Meenakari jewelry (\u20b9500\u201350,000+)",
-    "Block-printed fabric (Bagru/Sanganer \u2014 \u20b9300\u20133,000)",
+    "Jaipur Blue Pottery (₹200–5,000)",
+    "Kundan & Meenakari jewelry (₹500–50,000+)",
+    "Block-printed fabric (Bagru/Sanganer — ₹300–3,000)",
     "Rajasthani puppets (kathputli)",
     "Leheriya and Bandhani textiles",
-    "Jaipur rugs (hand-knotted \u2014 \u20b95,000+)"
+    "Jaipur rugs (hand-knotted — ₹5,000+)"
   ],
   "hotels": [
     {
@@ -121,16 +121,16 @@
     "Auto-rickshaws and cycle rickshaws are best for Old City"
   ],
   "packingTips": [
-    "Light cotton for day, thin shawl for evening (Oct\u2013Mar can be cool)",
+    "Light cotton for day, thin shawl for evening (Oct–Mar can be cool)",
     "Comfortable walking shoes",
     "Sunscreen"
   ],
-  "culture": "Jaipur is the heartland of Rajput culture \u2014 a rich tradition of martial valor, courtly art, poetry, miniature painting, and vibrant folk music. The city's bazaars are living museums of traditional crafts.",
+  "culture": "Jaipur is the heartland of Rajput culture — a rich tradition of martial valor, courtly art, poetry, miniature painting, and vibrant folk music. The city's bazaars are living museums of traditional crafts.",
   "festivals": [
-    "Elephant Festival (Holi \u2014 Mar)",
-    "Teej (Jul/Aug \u2014 women's festival)",
+    "Elephant Festival (Holi — Mar)",
+    "Teej (Jul/Aug — women's festival)",
     "Diwali (Oct/Nov)",
-    "Jaipur Literature Festival (Jan \u2014 world's largest)"
+    "Jaipur Literature Festival (Jan — world's largest)"
   ],
   "travelFromMajorCities": {
     "Delhi": {

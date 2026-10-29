@@ -13,21 +13,21 @@
     "lng": 78.2676
   },
   "altitude": 372,
-  "coverImage": "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg",
   "galleryImages": [
     "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop"
   ],
-  "description": "Rishikesh \u2014 the 'Yoga Capital of the World' \u2014 sits where the Ganges emerges from the Himalayas into the plains. Sacred ghats, suspension bridges, Beatles Ashram, world-class river rafting, bungee jumping, camping, and intense yoga retreats make it a magnet for spiritual seekers and thrill-seekers alike.",
+  "description": "Rishikesh — the 'Yoga Capital of the World' — sits where the Ganges emerges from the Himalayas into the plains. Sacred ghats, suspension bridges, Beatles Ashram, world-class river rafting, bungee jumping, camping, and intense yoga retreats make it a magnet for spiritual seekers and thrill-seekers alike.",
   "history": "Rishikesh is mentioned in ancient Sanskrit texts and was a major center of vedic learning. The Maharishi Mahesh Yogi Ashram (Beatles Ashram) became globally famous when The Beatles visited in 1968 to meditate. Rishikesh is a significant site for Garhwali and Shaivite pilgrimage traditions.",
-  "bestSeason": "Sep\u2013Jun",
-  "idealDuration": "3\u20135 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
+  "bestSeason": "Sep–Jun",
+  "idealDuration": "3–5 days",
+  "temperature": "8°C–35°C (varies by season)",
   "nearestAirport": "Jolly Grant Airport, Dehradun (35 km, 1 hr)",
   "nearestRailwayStation": "Haridwar (25 km, 45 min by shared tempo)",
-  "nearestBusStand": "Rishikesh ISBT \u2014 connects Delhi (6 hrs), Haridwar (45 min), Dehradun (1.5 hrs)",
+  "nearestBusStand": "Rishikesh ISBT — connects Delhi (6 hrs), Haridwar (45 min), Dehradun (1.5 hrs)",
   "tags": [
     "Yoga",
     "Rafting",
@@ -49,52 +49,52 @@
     {
       "name": "Laxman Jhula & Ram Jhula",
       "description": "Two iconic iron suspension bridges across the Ganges with yoga ashrams, temples, cafes, and monkeys. Laxman Jhula (1939) is 450 ft long. The riverside promenade is the soul of Rishikesh.",
-      "location": "3\u20135 km from main Rishikesh"
+      "location": "3–5 km from main Rishikesh"
     },
     {
       "name": "White Water Rafting (Grade IV)",
-      "description": "The Ganges offers India's best and most accessible white-water rafting \u2014 from beginner (Brahmpuri, 9 km, \u20b9650) to expert (Marine Drive, 35 km, \u20b91,200). Best season: Sep\u2013Nov & Feb\u2013May.",
+      "description": "The Ganges offers India's best and most accessible white-water rafting — from beginner (Brahmpuri, 9 km, ₹650) to expert (Marine Drive, 35 km, ₹1,200). Best season: Sep–Nov & Feb–May.",
       "location": "Starts from Marine Drive, 25 km upstream"
     },
     {
       "name": "Beatles Ashram (Maharishi Mahesh Yogi Ashram)",
-      "description": "The Maharishi's abandoned ashram where The Beatles composed most of the White Album (1968). Now a surreal graffiti-art gallery set in jungle. Entry \u20b9600/Indian, \u20b91,000/foreign.",
+      "description": "The Maharishi's abandoned ashram where The Beatles composed most of the White Album (1968). Now a surreal graffiti-art gallery set in jungle. Entry ₹600/Indian, ₹1,000/foreign.",
       "location": "Near Laxman Jhula"
     },
     {
       "name": "Bungee Jumping (83m)",
-      "description": "India's highest fixed bungee jump (83m) by Jumpin Heights \u2014 the only certified operator in Uttarakhand. Also offers giant swing and flying fox. Bungee \u20b93,550. Book online in advance.",
+      "description": "India's highest fixed bungee jump (83m) by Jumpin Heights — the only certified operator in Uttarakhand. Also offers giant swing and flying fox. Bungee ₹3,550. Book online in advance.",
       "location": "Mohan Chatti, 16 km from Rishikesh"
     },
     {
       "name": "Parmarth Niketan Ashram Aarti",
-      "description": "The most spectacular Ganga Aarti in India (bigger than Haridwar Har Ki Pauri for atmosphere). Held at the Ganges bank at sunset daily \u2014 thousands of lamps float down the river. Free to attend.",
+      "description": "The most spectacular Ganga Aarti in India (bigger than Haridwar Har Ki Pauri for atmosphere). Held at the Ganges bank at sunset daily — thousands of lamps float down the river. Free to attend.",
       "location": "Parmarth Niketan Ghat, Ram Jhula area"
     }
   ],
   "activities": [
-    "White-water rafting (\u20b9650\u20131,200)",
-    "Bungee jumping 83m (\u20b93,550)",
-    "Yoga & meditation retreat (\u20b92,000\u201315,000/week)",
-    "Camping at Shivpuri (\u20b9800\u20131,500/night)",
-    "Kayaking lessons (\u20b91,500)",
+    "White-water rafting (₹650–1,200)",
+    "Bungee jumping 83m (₹3,550)",
+    "Yoga & meditation retreat (₹2,000–15,000/week)",
+    "Camping at Shivpuri (₹800–1,500/night)",
+    "Kayaking lessons (₹1,500)",
     "Beatles Ashram graffiti tour",
     "Ganga Aarti at sunset (free)"
   ],
   "localFood": [
     "Pure-veg cafes (no meat/eggs in most of Rishikesh)",
-    "Thali at Little Buddha Cafe (\u20b9150)",
+    "Thali at Little Buddha Cafe (₹150)",
     "Banana pancakes & lassi (backpacker staples)",
-    "Ayurvedic prasad meals at ashrams (\u20b950\u2013100)",
-    "Herbal chai (\u20b920)",
+    "Ayurvedic prasad meals at ashrams (₹50–100)",
+    "Herbal chai (₹20)",
     "Fresh fruit juices"
   ],
   "shopping": [
-    "Rudraksha beads (\u20b9100\u201310,000)",
+    "Rudraksha beads (₹100–10,000)",
     "Yoga mats, straps, blocks",
     "Herbal medicines and oils",
     "Incense and essential oils",
-    "Tibetan singing bowls (\u20b9500\u20133,000)"
+    "Tibetan singing bowls (₹500–3,000)"
   ],
   "hotels": [
     {
@@ -118,7 +118,7 @@
   ],
   "travelTips": [
     "Alcohol and non-veg food prohibited in Rishikesh (it's a holy city)",
-    "Monday and Friday evenings \u2014 avoid Laxman Jhula bridge (extremely crowded)",
+    "Monday and Friday evenings — avoid Laxman Jhula bridge (extremely crowded)",
     "Ganga Aarti timings change with seasons"
   ],
   "packingTips": [
@@ -127,9 +127,9 @@
     "Quick-dry clothes",
     "Warm layer for cool mornings"
   ],
-  "culture": "Rishikesh is one of Hinduism's most sacred cities \u2014 the gateway to the Char Dham (four pilgrimage sites). It has an atmosphere of genuine spiritual seeking alongside its adventure tourism. The gurukul tradition is still alive here.",
+  "culture": "Rishikesh is one of Hinduism's most sacred cities — the gateway to the Char Dham (four pilgrimage sites). It has an atmosphere of genuine spiritual seeking alongside its adventure tourism. The gurukul tradition is still alive here.",
   "festivals": [
-    "International Yoga Festival (Mar 1\u20137)",
+    "International Yoga Festival (Mar 1–7)",
     "Ganga Dussehra (Jun)",
     "Diwali celebrations on the Ganges (Oct/Nov)"
   ],
