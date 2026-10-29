@@ -9,7 +9,7 @@ import {
   Navigation, Wallet, Plane, Train, Bus, Map as MapIcon, Hotel,
   UtensilsCrossed, CheckCircle2, Info, Sparkles, Share2,
   Check, ArrowRight, Maximize2, Plus, Eye, Home, Layers,
-  ExternalLink, ThumbsUp, MessageSquare, ShieldCheck
+  ExternalLink, ThumbsUp, MessageSquare, ShieldCheck, Grid
 } from 'lucide-react';
 import Link from 'next/link';
 import { useRouter, useSearchParams } from 'next/navigation';
@@ -57,18 +57,6 @@ interface SuggestedItinerary {
   placesCount: number;
   durationDays: number;
   image: string;
-}
-
-interface ReviewItem {
-  id: string;
-  author: string;
-  avatar: string;
-  rating: number;
-  date: string;
-  travelerType: string;
-  title: string;
-  comment: string;
-  helpful: number;
 }
 
 interface DestinationIndex {
@@ -149,17 +137,10 @@ const CATEGORIES = [
   { id: 'City', label: 'Metropolitan', icon: Navigation },
 ];
 
-const CAT_GRADIENTS: Record<string, string> = {
-  Adventure: 'from-emerald-500 to-teal-700',
-  Coastal: 'from-cyan-400 to-blue-600',
-  Beach: 'from-cyan-400 to-blue-600',
-  Nature: 'from-green-500 to-emerald-700',
-  Culture: 'from-violet-500 to-purple-700',
-  Heritage: 'from-rose-500 to-pink-700',
-  'Hill Station': 'from-teal-500 to-emerald-700',
-  Pilgrimage: 'from-amber-500 to-orange-700',
-  City: 'from-blue-500 to-indigo-700',
-  default: 'from-slate-600 to-slate-800',
+// ─── Client Cache for All Destinations ────────────────────────────────────────
+
+const DEST_CACHE: Record<string, FullDestination> = {
+  mahabalipuram: defaultMahabalipuram as any,
 };
 
 // ─── Hooks ────────────────────────────────────────────────────────────────────
@@ -181,26 +162,30 @@ function useDestinationIndex() {
 
 function useFullDestination(slug: string | null) {
   const [destination, setDestination] = React.useState<FullDestination | null>(
-    slug === 'mahabalipuram' ? (defaultMahabalipuram as any) : null
+    slug ? (DEST_CACHE[slug] || (slug === 'mahabalipuram' ? (defaultMahabalipuram as any) : null)) : null
   );
   const [loading, setLoading] = React.useState(false);
 
   React.useEffect(() => {
     if (!slug) { setDestination(null); return; }
-    if (slug === 'mahabalipuram' && destination) return;
+
+    // Instant return if in cache
+    if (DEST_CACHE[slug]) {
+      setDestination(DEST_CACHE[slug]);
+      return;
+    }
+
     setLoading(true);
-    fetch('/data/destinations/destinations-index.json')
+    fetch(`/data/destinations/India/TamilNadu/${slug}.json?v=` + Date.now())
       .then(r => r.json())
-      .then((index: DestinationIndex[]) => {
-        const entry = index.find(d => d.slug === slug);
-        if (!entry) { setLoading(false); return; }
-        const countryDir = entry.country.replace(/[^a-zA-Z]/g, '');
-        const stateDir = entry.state.replace(/[^a-zA-Z]/g, '');
-        return fetch(`/data/destinations/${countryDir}/${stateDir}/${slug}.json?v=` + Date.now());
+      .then(data => {
+        DEST_CACHE[slug] = data;
+        setDestination(data);
+        setLoading(false);
       })
-      .then(r => r?.json())
-      .then(data => { setDestination(data); setLoading(false); })
-      .catch(() => setLoading(false));
+      .catch(() => {
+        setLoading(false);
+      });
   }, [slug]);
 
   return { destination, loading };
@@ -220,16 +205,33 @@ function InteractiveMapWidget({ destination, spots, onSelectSpot, onExpandMap }:
   const [zoomLevel, setZoomLevel] = React.useState(14);
   const [hoveredSpot, setHoveredSpot] = React.useState<AttractionItem | null>(null);
 
-  // Distinct colors for spot pins matching mockup
   const PIN_COLORS = [
-    { bg: 'bg-purple-600', text: 'text-purple-600', border: 'border-purple-600', ring: 'ring-purple-200' },
-    { bg: 'bg-blue-600', text: 'text-blue-600', border: 'border-blue-600', ring: 'ring-blue-200' },
-    { bg: 'bg-emerald-600', text: 'text-emerald-600', border: 'border-emerald-600', ring: 'ring-emerald-200' },
-    { bg: 'bg-amber-600', text: 'text-amber-600', border: 'border-amber-600', ring: 'ring-amber-200' },
-    { bg: 'bg-rose-600', text: 'text-rose-600', border: 'border-rose-600', ring: 'ring-rose-200' },
+    { bg: 'bg-purple-600', text: 'text-purple-600' },
+    { bg: 'bg-blue-600', text: 'text-blue-600' },
+    { bg: 'bg-emerald-600', text: 'text-emerald-600' },
+    { bg: 'bg-amber-600', text: 'text-amber-600' },
+    { bg: 'bg-rose-600', text: 'text-rose-600' },
   ];
 
   const mapSpots = spots.slice(0, 5);
+
+  const isCoastal = destination.category === 'Coastal' ||
+    (destination.tags || []).some(t => t.toLowerCase().includes('beach') || t.toLowerCase().includes('coast')) ||
+    ['mahabalipuram', 'chennai', 'kanyakumari', 'rameshwaram'].includes(destination.slug);
+
+  const isHillStation = destination.category === 'Hill Station' ||
+    destination.category === 'Adventure' ||
+    (destination.altitude && destination.altitude > 800) ||
+    ['ooty', 'kodaikanal', 'yercaud', 'valparai', 'kolli-hills'].includes(destination.slug);
+
+  // Custom pin relative coordinates inside widget
+  const pinPositions = [
+    { top: '30%', left: '60%' },
+    { top: '45%', left: '38%' },
+    { top: '65%', left: '55%' },
+    { top: '75%', left: '30%' },
+    { top: '48%', left: '76%' },
+  ];
 
   return (
     <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col">
@@ -272,41 +274,40 @@ function InteractiveMapWidget({ destination, spots, onSelectSpot, onExpandMap }:
       {/* Map or List View Area */}
       {viewMode === 'map' ? (
         <div className="relative h-64 sm:h-72 w-full bg-[#e8ecef] overflow-hidden select-none">
-          {/* Cartographic Coastal Background */}
-          <div className="absolute inset-0 bg-[#e5ece5]">
-            {/* Coastline and Ocean (Bay of Bengal) */}
-            <div
-              className="absolute inset-y-0 right-0 w-[42%] bg-[#cbe3fb] border-l-2 border-[#a7d0fa] flex items-center justify-center pointer-events-none"
-            >
-              <span className="text-[#3a7bbb] font-extrabold text-[13px] tracking-widest uppercase opacity-75 rotate-90 select-none">
-                Bay of Bengal
-              </span>
-            </div>
+          {/* Cartographic Background based on geography */}
+          <div className={`absolute inset-0 ${isHillStation ? 'bg-[#d8ebd8]' : 'bg-[#e5ece5]'}`}>
+            {/* Coastal Waters for coastal destinations */}
+            {isCoastal && (
+              <div className="absolute inset-y-0 right-0 w-[42%] bg-[#cbe3fb] border-l-2 border-[#a7d0fa] flex items-center justify-center pointer-events-none">
+                <span className="text-[#3a7bbb] font-extrabold text-[12px] tracking-widest uppercase opacity-75 rotate-90 select-none">
+                  {destination.slug === 'kanyakumari' ? 'Indian Ocean' : 'Bay of Bengal'}
+                </span>
+              </div>
+            )}
+
+            {/* Hill Station Mountain Contours */}
+            {isHillStation && (
+              <div className="absolute inset-0 opacity-25 pointer-events-none">
+                <svg className="w-full h-full stroke-emerald-800 fill-none" strokeWidth="1.5">
+                  <path d="M 0 50 Q 80 20 160 60 T 320 40 T 480 70" />
+                  <path d="M 0 120 Q 90 90 180 130 T 360 110 T 500 140" />
+                  <path d="M 0 200 Q 100 170 200 210 T 400 190 T 520 220" />
+                </svg>
+              </div>
+            )}
 
             {/* Stylized Road Network */}
             <svg className="absolute inset-0 w-full h-full pointer-events-none stroke-white" strokeWidth="3" fill="none">
               <path d="M 120 0 L 125 100 L 135 180 L 140 300" stroke="#fefefe" strokeWidth="4" />
-              <path d="M 60 80 L 125 100 L 220 115" stroke="#fff" strokeWidth="3" />
+              <path d="M 50 80 L 125 100 L 220 115" stroke="#fff" strokeWidth="3" />
               <path d="M 30 160 L 135 180 L 230 195" stroke="#fff" strokeWidth="3" />
-              <path d="M 10 240 L 140 250 L 240 260" stroke="#fff" strokeWidth="3" />
             </svg>
-
-            {/* Coastline sand fringe */}
-            <div className="absolute inset-y-0 right-[42%] w-3 bg-[#e8dcbd]/60 pointer-events-none" />
           </div>
 
           {/* Interactive Spot Markers */}
           {mapSpots.map((spot, i) => {
             const pin = PIN_COLORS[i % PIN_COLORS.length];
-            // Compute realistic positions inside Mahabalipuram layout
-            const coords = [
-              { top: '24%', left: '72%', label: 'Shore Temple' },
-              { top: '38%', left: '60%', label: 'Pancha Rathas' },
-              { top: '56%', left: '42%', label: "Arjuna's Penance" },
-              { top: '70%', left: '50%', label: "Krishna's Butterball" },
-              { top: '82%', left: '30%', label: 'Varaha Cave' },
-            ][i] || { top: `${30 + i * 14}%`, left: `${40 + (i % 2) * 20}%`, label: spot.name };
-
+            const coords = pinPositions[i] || { top: `${30 + i * 14}%`, left: `${40 + (i % 2) * 20}%` };
             const isHovered = hoveredSpot?.name === spot.name;
 
             return (
@@ -328,9 +329,9 @@ function InteractiveMapWidget({ destination, spots, onSelectSpot, onExpandMap }:
 
                   {/* Pin Pill Label */}
                   <div
-                    className={`ml-1.5 px-2 py-0.5 rounded-md bg-white/95 backdrop-blur-sm border border-slate-200/80 shadow-xs text-[11px] font-bold text-slate-800 whitespace-nowrap transition-all group-hover:border-blue-500 group-hover:text-blue-600`}
+                    className="ml-1.5 px-2 py-0.5 rounded-md bg-white/95 backdrop-blur-sm border border-slate-200/80 shadow-xs text-[11px] font-bold text-slate-800 whitespace-nowrap transition-all group-hover:border-blue-500 group-hover:text-blue-600 max-w-[130px] truncate"
                   >
-                    {coords.label}
+                    {spot.name.split('(')[0].trim()}
                   </div>
                 </div>
 
@@ -349,7 +350,7 @@ function InteractiveMapWidget({ destination, spots, onSelectSpot, onExpandMap }:
             );
           })}
 
-          {/* Map Controls */}
+          {/* Map Zoom Controls */}
           <div className="absolute right-3 top-3 flex flex-col gap-1.5 z-20">
             <button
               onClick={() => setZoomLevel(z => Math.min(18, z + 1))}
@@ -431,7 +432,6 @@ function DestinationDetailView({
   const [selectedSpotModal, setSelectedSpotModal] = React.useState<AttractionItem | null>(null);
   const [lightboxIndex, setLightboxIndex] = React.useState<number | null>(null);
   const [showFullMapModal, setShowFullMapModal] = React.useState(false);
-  const [destSwitcherOpen, setDestSwitcherOpen] = React.useState(false);
 
   // AI Planner Widget Form State
   const [plannerDuration, setPlannerDuration] = React.useState('2 Days');
@@ -478,14 +478,23 @@ function DestinationDetailView({
     );
   }
 
-  // Gallery images (cover + secondary images)
-  const galleryImages = [
-    dest.coverImage,
-    ...(dest.galleryImages && dest.galleryImages.length > 0 ? dest.galleryImages : [dest.coverImage, dest.coverImage, dest.coverImage, dest.coverImage])
-  ];
-
   // Top attractions
   const allAttractions: AttractionItem[] = dest.topAttractions || [];
+
+  // Compose 4-photo collage from verified spot images or gallery images
+  const collageImages = [
+    dest.topAttractions?.[0]?.image || dest.galleryImages?.[0] || dest.coverImage,
+    dest.topAttractions?.[1]?.image || dest.galleryImages?.[1] || dest.coverImage,
+    dest.topAttractions?.[2]?.image || dest.galleryImages?.[2] || dest.coverImage,
+    dest.topAttractions?.[3]?.image || dest.galleryImages?.[3] || dest.coverImage,
+  ];
+
+  // All gallery preview images
+  const fullGallery = [
+    dest.coverImage,
+    ...collageImages,
+    ...(dest.galleryImages || [])
+  ];
 
   // Filtered attractions based on category pill
   const filteredAttractions = allAttractions.filter(attr => {
@@ -503,36 +512,34 @@ function DestinationDetailView({
           id: '1-day-highlights',
           title: '1 Day Highlights',
           subtitle: 'Cover the top attractions',
-          placesCount: 9,
+          placesCount: Math.min(8, allAttractions.length || 5),
           durationDays: 1,
           image: dest.coverImage
         },
         {
           id: '2-days-cultural-escape',
-          title: '2 Days Cultural Escape',
-          subtitle: 'Heritage, beaches and local food',
-          placesCount: 14,
+          title: '2 Days Signature Trail',
+          subtitle: 'Heritage, scenery and local cuisine',
+          placesCount: allAttractions.length || 10,
           durationDays: 2,
-          image: galleryImages[1] || dest.coverImage
+          image: collageImages[1] || dest.coverImage
         }
       ];
 
-  // Category counts for filter pills
+  // Extract unique category pills from actual attractions
+  const distinctCats = Array.from(new Set(allAttractions.map(a => a.category).filter(Boolean))) as string[];
   const categoryPills = [
     { id: 'All', label: `All (${allAttractions.length})` },
-    { id: 'Temples', label: 'Temples (8)' },
-    { id: 'Heritage', label: 'Heritage (6)' },
-    { id: 'Beaches', label: 'Beaches (4)' },
-    { id: 'Monuments', label: 'Monuments (5)' },
-    { id: 'Museums', label: 'Museums (2)' },
-    { id: 'Nature', label: 'Nature (3)' },
-    { id: 'Activities', label: 'Activities (4)' },
+    ...distinctCats.map(cat => ({
+      id: cat,
+      label: `${cat} (${allAttractions.filter(a => a.category === cat).length})`
+    }))
   ];
 
-  // Tabs list matching reference mockup
+  // Section tabs
   const SECTION_TABS = [
     { id: 'overview', label: 'Overview', icon: Home },
-    { id: 'attractions', label: 'Attractions', icon: MapPin },
+    { id: 'attractions', label: `Attractions (${allAttractions.length})`, icon: MapPin },
     { id: 'itineraries', label: 'Itineraries', icon: Calendar },
     { id: 'food', label: 'Food & Culture', icon: Utensils },
     { id: 'costs', label: 'Travel Costs', icon: Wallet },
@@ -566,8 +573,69 @@ function DestinationDetailView({
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-800 pb-20">
 
+      {/* ─── 0. PROMINENT TOP DESTINATION SELECTOR BAR (ALL 14 PLACES) ─── */}
+      <section className="pt-2 mb-4">
+        <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-3 sm:p-4">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
+            <div className="flex items-center gap-2">
+              <div className="p-1.5 rounded-xl bg-blue-50 text-blue-600 font-bold">
+                <Compass className="w-4 h-4" />
+              </div>
+              <div className="flex items-center gap-2 flex-wrap">
+                <span className="text-xs sm:text-sm font-black text-slate-900">Tamil Nadu Destinations:</span>
+                <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-100">
+                  {allDestinations.length} Places Available
+                </span>
+              </div>
+            </div>
+
+            <button
+              onClick={onBackToDirectory}
+              className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-bold transition-all"
+            >
+              <Grid className="w-3.5 h-3.5 text-blue-600" />
+              <span>Browse All in Grid View</span>
+            </button>
+          </div>
+
+          {/* Horizontal Scrollable Destination Strip */}
+          <div className="flex items-center gap-2.5 overflow-x-auto pb-1 scrollbar-hide">
+            {allDestinations.map(d => {
+              const isSelected = d.slug === slug;
+              return (
+                <button
+                  key={d.slug}
+                  onClick={() => onSelectDestination(d.slug)}
+                  className={`flex items-center gap-2.5 p-1.5 pr-3 rounded-xl border text-left shrink-0 transition-all ${
+                    isSelected
+                      ? 'border-blue-600 bg-blue-50/80 shadow-xs ring-2 ring-blue-500/20'
+                      : 'border-slate-200/90 bg-white hover:border-blue-300 hover:bg-slate-50'
+                  }`}
+                >
+                  <img
+                    src={d.coverImage}
+                    alt={d.name}
+                    className="w-9 h-9 rounded-lg object-cover shrink-0"
+                  />
+                  <div className="min-w-0">
+                    <div className={`text-xs font-bold leading-tight truncate max-w-[120px] ${isSelected ? 'text-blue-900 font-black' : 'text-slate-800'}`}>
+                      {d.name.split('(')[0].trim()}
+                    </div>
+                    <div className="flex items-center gap-1 text-[10px] text-slate-400 mt-0.5">
+                      <span className="truncate max-w-[70px]">{d.category}</span>
+                      <span>•</span>
+                      <span className="text-amber-500 font-bold">★ {d.rating}</span>
+                    </div>
+                  </div>
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+
       {/* ─── 1. CINEMATIC HERO GALLERY SECTION ─── */}
-      <section className="pt-2 sm:pt-4">
+      <section>
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-stretch">
 
           {/* Left Wide Panoramic Hero Banner (~68% width) */}
@@ -580,7 +648,7 @@ function DestinationDetailView({
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/25" />
 
-            {/* Top Row: Breadcrumb & Destination Switcher */}
+            {/* Top Row: Breadcrumb */}
             <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
               <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-white/80 font-medium">
                 <button
@@ -593,60 +661,11 @@ function DestinationDetailView({
                 <ChevronRight className="w-3.5 h-3.5 text-white/50" />
                 <span>India</span>
                 <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-                <span>Tamil Nadu</span>
+                <button onClick={onBackToDirectory} className="hover:text-white transition-colors">
+                  Tamil Nadu
+                </button>
                 <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-
-                {/* Destination Dropdown Switcher */}
-                <div className="relative">
-                  <button
-                    onClick={() => setDestSwitcherOpen(!destSwitcherOpen)}
-                    className="font-bold text-white hover:text-blue-300 flex items-center gap-1 px-2 py-0.5 rounded-lg bg-white/10 backdrop-blur-md border border-white/20 transition-all"
-                  >
-                    <span>{dest.name.split('(')[0].trim()}</span>
-                    <ChevronDown className="w-3.5 h-3.5" />
-                  </button>
-
-                  {/* Dropdown Menu */}
-                  {destSwitcherOpen && (
-                    <div className="absolute left-0 mt-2 w-72 max-h-80 overflow-y-auto bg-white rounded-2xl shadow-2xl border border-slate-200 p-2 z-50 text-slate-800">
-                      <div className="px-3 py-2 text-[11px] font-black uppercase tracking-wider text-slate-400 border-b border-slate-100 flex items-center justify-between">
-                        <span>Tamil Nadu Destinations</span>
-                        <span className="text-blue-600 font-bold">{allDestinations.length}</span>
-                      </div>
-                      <div className="divide-y divide-slate-50 mt-1">
-                        {allDestinations.map(d => (
-                          <button
-                            key={d.slug}
-                            onClick={() => {
-                              onSelectDestination(d.slug);
-                              setDestSwitcherOpen(false);
-                            }}
-                            className={`w-full text-left p-2.5 rounded-xl flex items-center gap-3 transition-colors ${
-                              d.slug === slug ? 'bg-blue-50 text-blue-700 font-bold' : 'hover:bg-slate-50'
-                            }`}
-                          >
-                            <img src={d.coverImage} alt={d.name} className="w-9 h-9 rounded-lg object-cover shrink-0" />
-                            <div className="min-w-0">
-                              <div className="text-xs font-bold truncate">{d.name}</div>
-                              <div className="text-[10px] text-slate-400">{d.category} • ★ {d.rating}</div>
-                            </div>
-                          </button>
-                        ))}
-                      </div>
-                      <div className="pt-2 mt-1 border-t border-slate-100">
-                        <button
-                          onClick={() => {
-                            onBackToDirectory();
-                            setDestSwitcherOpen(false);
-                          }}
-                          className="w-full text-center py-2 text-xs font-bold text-blue-600 hover:bg-blue-50 rounded-lg transition-colors"
-                        >
-                          Browse All Destinations Grid →
-                        </button>
-                      </div>
-                    </div>
-                  )}
-                </div>
+                <span className="font-bold text-white">{dest.name.split('(')[0].trim()}</span>
               </nav>
             </div>
 
@@ -681,7 +700,7 @@ function DestinationDetailView({
                   </div>
                   <div className="flex items-center gap-1.5">
                     <ShieldCheck className="w-4 h-4 text-blue-300" />
-                    <span>UNESCO World Heritage Site</span>
+                    <span>Curated Tourist Destination</span>
                   </div>
                   <div className="flex items-center gap-1.5">
                     <Clock className="w-4 h-4 text-white/80" />
@@ -733,12 +752,12 @@ function DestinationDetailView({
           <div className="lg:col-span-4 grid grid-cols-2 gap-3 min-h-[440px] sm:min-h-[500px]">
             {/* Photo 1: Top-Left */}
             <div
-              onClick={() => setLightboxIndex(1)}
+              onClick={() => setLightboxIndex(0)}
               className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
             >
               <img
-                src={galleryImages[1] || dest.coverImage}
-                alt="Arjuna Penance"
+                src={collageImages[0]}
+                alt={dest.topAttractions?.[0]?.name || dest.name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
@@ -746,12 +765,12 @@ function DestinationDetailView({
 
             {/* Photo 2: Top-Right */}
             <div
-              onClick={() => setLightboxIndex(2)}
+              onClick={() => setLightboxIndex(1)}
               className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
             >
               <img
-                src={galleryImages[2] || dest.coverImage}
-                alt="Mahabalipuram Coast"
+                src={collageImages[1]}
+                alt={dest.topAttractions?.[1]?.name || dest.name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
@@ -759,12 +778,12 @@ function DestinationDetailView({
 
             {/* Photo 3: Bottom-Left */}
             <div
-              onClick={() => setLightboxIndex(3)}
+              onClick={() => setLightboxIndex(2)}
               className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
             >
               <img
-                src={galleryImages[3] || dest.coverImage}
-                alt="Pancha Rathas"
+                src={collageImages[2]}
+                alt={dest.topAttractions?.[2]?.name || dest.name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
@@ -772,17 +791,17 @@ function DestinationDetailView({
 
             {/* Photo 4: Bottom-Right with +25 Photos Overlay */}
             <div
-              onClick={() => setLightboxIndex(0)}
+              onClick={() => setLightboxIndex(3)}
               className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-800"
             >
               <img
-                src={galleryImages[4] || galleryImages[0]}
-                alt="Krishna Butterball"
+                src={collageImages[3]}
+                alt={dest.topAttractions?.[3]?.name || dest.name}
                 className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-75"
               />
               <div className="absolute inset-0 bg-black/50 backdrop-blur-[1px] flex flex-col items-center justify-center text-white transition-all group-hover:bg-black/60">
                 <Camera className="w-5 h-5 mb-1 text-white" />
-                <span className="font-extrabold text-lg leading-tight">+25</span>
+                <span className="font-extrabold text-lg leading-tight">+{allAttractions.length + 15}</span>
                 <span className="text-[11px] font-bold text-white/90">Photos</span>
               </div>
             </div>
@@ -828,7 +847,7 @@ function DestinationDetailView({
           {/* ─── LEFT COLUMN (~68% width) ─── */}
           <div className="lg:col-span-8 space-y-8">
 
-            {/* A. "About Mahabalipuram" Card */}
+            {/* A. "About Destination" Card */}
             <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6">
               <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
 
@@ -857,7 +876,7 @@ function DestinationDetailView({
                       animate={{ opacity: 1, height: 'auto' }}
                       className="text-xs sm:text-sm text-slate-600 pt-2 border-t border-slate-100 leading-relaxed"
                     >
-                      <p className="font-semibold text-slate-800 mb-1">Historical Heritage:</p>
+                      <p className="font-semibold text-slate-800 mb-1">Historical Heritage & Culture:</p>
                       {dest.history}
                     </motion.div>
                   )}
@@ -915,7 +934,7 @@ function DestinationDetailView({
                     <div>
                       <div className="text-[11px] text-slate-400 font-medium">Budget Range</div>
                       <div className="text-xs sm:text-sm font-bold text-slate-800">
-                        ₹3,000 – ₹8,000 <span className="text-[10px] text-slate-400 font-normal">(per person)</span>
+                        {dest.budget === 'Luxury' ? '₹8,000 – ₹18,000' : dest.budget === 'Budget' ? '₹2,000 – ₹5,000' : '₹3,500 – ₹8,000'} <span className="text-[10px] text-slate-400 font-normal">(per person)</span>
                       </div>
                     </div>
                   </div>
@@ -928,7 +947,7 @@ function DestinationDetailView({
                     <div className="min-w-0">
                       <div className="text-[11px] text-slate-400 font-medium">Nearest Airport</div>
                       <div className="text-xs sm:text-sm font-bold text-slate-800 truncate">
-                        {dest.nearestAirport ? dest.nearestAirport.split('—')[0].trim() : 'Chennai (55 km)'}
+                        {dest.nearestAirport ? dest.nearestAirport.split('—')[0].trim() : 'Regional Airport'}
                       </div>
                     </div>
                   </div>
@@ -941,7 +960,7 @@ function DestinationDetailView({
                     <div className="min-w-0">
                       <div className="text-[11px] text-slate-400 font-medium">Nearest Railway Station</div>
                       <div className="text-xs sm:text-sm font-bold text-slate-800 truncate">
-                        {dest.nearestRailwayStation ? dest.nearestRailwayStation.split('/')[0].trim() : 'Chengalpattu (28 km)'}
+                        {dest.nearestRailwayStation ? dest.nearestRailwayStation.split('/')[0].trim() : 'Connected via Southern Railway'}
                       </div>
                     </div>
                   </div>
@@ -1039,7 +1058,7 @@ function DestinationDetailView({
                           </div>
                           <span className="text-slate-300">•</span>
                           <span className="text-slate-500 font-medium flex items-center gap-1">
-                            🏛 {spot.category || 'Temple'}
+                            🏛 {spot.category || 'Sight'}
                           </span>
                         </div>
 
@@ -1055,7 +1074,7 @@ function DestinationDetailView({
                             {spot.duration || '1–2 hours'}
                           </span>
                           <span className="px-2 py-0.5 rounded-md bg-slate-100">
-                            {spot.entryFee || '₹20 – ₹50'}
+                            {spot.entryFee || 'Free'}
                           </span>
                         </div>
                       </div>
@@ -1304,7 +1323,7 @@ function DestinationDetailView({
                 All Attractions in {dest.name.split('(')[0].trim()}
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Showing {allAttractions.length} verified historic sites, monolithic carvings, and natural wonders.
+                Showing {allAttractions.length} verified historic sites, viewpoints, and natural spots.
               </p>
             </div>
             <div className="flex items-center gap-2">
@@ -1342,7 +1361,7 @@ function DestinationDetailView({
                         <span>{spot.rating || 4.8}</span>
                       </div>
                       <span>•</span>
-                      <span>{spot.category || 'Monuments'}</span>
+                      <span>{spot.category || 'Sight'}</span>
                     </div>
                     <p className="text-slate-600 text-xs sm:text-sm mt-2.5 leading-relaxed">
                       {spot.description}
@@ -1376,7 +1395,7 @@ function DestinationDetailView({
                 Curated Travel Routes & Day Schedules
               </h2>
               <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Optimized sequences designed to visit seaside temples during sunrise and avoid peak midday heat.
+                Optimized sequences designed to visit top viewpoints during ideal hours and avoid rush.
               </p>
             </div>
           </div>
@@ -1408,7 +1427,7 @@ function DestinationDetailView({
                   </span>
                   <h3 className="text-2xl font-black">{dest.itineraries[activeItineraryTab].type}</h3>
                   <p className="text-white/80 text-xs sm:text-sm mt-1 max-w-xl">
-                    Covers sunrise at Shore Temple, monolithic chariot tours, seafood lunches, and evening surf sessions.
+                    Covers top highlights, scenic trails, cultural viewpoints, and local culinary stops.
                   </p>
                 </div>
                 <div className="sm:text-right bg-white/10 backdrop-blur-md px-5 py-3 rounded-xl border border-white/10 shrink-0">
@@ -1466,20 +1485,19 @@ function DestinationDetailView({
       {activeTab === 'food' && (
         <div className="space-y-8">
           <div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Regional Flavors & Coastal Cuisine</h2>
+            <h2 className="text-2xl font-bold text-slate-900 mb-2">Regional Flavors & Local Cuisine</h2>
             <p className="text-xs sm:text-sm text-slate-500">
-              Famous fresh seafood shacks, traditional banana leaf feasts, and South Indian filter coffee.
+              Famous regional specialties, street food highlights, and authentic dining experiences.
             </p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
             {(dest.localFood || [
-              'Freshly Grilled Tiger Prawns with Garlic Butter',
-              'Chettinad Spicy Crab Masala with Parotta',
-              'Seer Fish (Vanjaram) Tawa Fry with Curry Leaves',
-              'Crispy Vazhaipoo (Banana Blossom) Vadai',
-              'Traditional South Indian Filter Degree Coffee',
-              'Tender Coconut Shakes & Fresh Lime Soda'
+              'Authentic Tamil Nadu Filter Coffee',
+              'Crispy Ghee Roast Dosa with Chutneys',
+              'Traditional South Indian Thali on Banana Leaf',
+              'Chettinad Spiced Curry & Flaky Parotta',
+              'Fresh Coconut Water & Local Sweets'
             ]).map((dish, i) => (
               <div key={i} className="p-4 bg-white rounded-2xl border border-slate-200/90 shadow-xs flex items-center gap-3">
                 <div className="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
@@ -1487,7 +1505,7 @@ function DestinationDetailView({
                 </div>
                 <div>
                   <h4 className="font-bold text-slate-900 text-sm">{dish}</h4>
-                  <span className="text-[11px] text-slate-400 font-medium">Must-Try Local Specialty</span>
+                  <span className="text-[11px] text-slate-400 font-medium">Regional Specialty</span>
                 </div>
               </div>
             ))}
@@ -1495,7 +1513,7 @@ function DestinationDetailView({
 
           {dest.culture && (
             <div className="p-6 bg-gradient-to-br from-indigo-50/70 to-blue-50/70 rounded-2xl border border-indigo-100 space-y-2">
-              <h3 className="font-bold text-indigo-950 text-base">Cultural Traditions & Stone Carving</h3>
+              <h3 className="font-bold text-indigo-950 text-base">Cultural Traditions & Heritage</h3>
               <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
                 {dest.culture}
               </p>
@@ -1510,15 +1528,15 @@ function DestinationDetailView({
           <div>
             <h2 className="text-2xl font-bold text-slate-900 mb-2">Trip Costs & Travel Budget Estimates</h2>
             <p className="text-xs sm:text-sm text-slate-500">
-              Transparent cost breakdowns for solo travelers, couples, and families across different stay durations.
+              Transparent cost breakdowns for solo travelers, couples, and families across different stay tiers.
             </p>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {[
-              { tier: 'Budget Backpacker', cost: '₹1,500 – ₹2,500', desc: 'Hostels, local state buses, beachside shacks', icon: Wallet, color: 'border-emerald-200 bg-emerald-50/30' },
-              { tier: 'Mid-range Comfort', cost: '₹3,500 – ₹6,500', desc: 'Heritage resorts, private AC cab, casual dining', icon: Star, color: 'border-blue-200 bg-blue-50/30' },
-              { tier: 'Luxury Seaside Resort', cost: '₹10,000 – ₹22,000+', desc: '5-star beachfront resorts (Radisson, Taj), fine dining', icon: Sparkles, color: 'border-purple-200 bg-purple-50/30' }
+              { tier: 'Budget Explorer', cost: '₹1,500 – ₹2,500', desc: 'Homestays/hostels, public transport, local eateries', icon: Wallet, color: 'border-emerald-200 bg-emerald-50/30' },
+              { tier: 'Mid-range Comfort', cost: '₹3,500 – ₹6,500', desc: '3-star boutique hotels, private cab, popular restaurants', icon: Star, color: 'border-blue-200 bg-blue-50/30' },
+              { tier: 'Premium Luxury', cost: '₹9,000 – ₹20,000+', desc: '4/5-star heritage resorts, dedicated chauffeur, fine dining', icon: Sparkles, color: 'border-purple-200 bg-purple-50/30' }
             ].map(b => (
               <div key={b.tier} className={`p-6 rounded-2xl border ${b.color} bg-white shadow-xs space-y-3`}>
                 <div className="flex items-center gap-2">
@@ -1566,7 +1584,7 @@ function DestinationDetailView({
           <div>
             <h2 className="text-2xl font-bold text-slate-900 mb-2">Essential Travel Information</h2>
             <p className="text-xs sm:text-sm text-slate-500">
-              Airport connections, weather advice, cultural etiquette, and packing guidelines.
+              Connections, transit tips, weather advice, and etiquette.
             </p>
           </div>
 
@@ -1590,20 +1608,18 @@ function DestinationDetailView({
 
           {/* Travel Tips */}
           <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 space-y-3">
-            <h3 className="font-bold text-slate-900 text-base">Key Traveler Tips & Cultural Etiquette</h3>
+            <h3 className="font-bold text-slate-900 text-base">Key Traveler Tips</h3>
             <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Morning visits between 6:00 AM and 8:30 AM offer the coolest temperatures and soft golden lighting on the granite carvings.</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Single composite ASI ticket covers entry to both Shore Temple and the Pancha Rathas monument complex on the same day.</span>
-              </li>
-              <li className="flex items-start gap-2">
-                <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                <span>Government-certified tour guides are available at the entrance gate for ₹500–₹800 for a detailed 2-hour historical explanation.</span>
-              </li>
+              {(dest.travelTips && dest.travelTips.length > 0 ? dest.travelTips : [
+                'Book mountain train and temple permits early during peak festive weekends.',
+                'Carry cash as digital UPI connectivity can fluctuate in hill view points and forest trails.',
+                'Dress respectfully covering shoulders and knees when entering active temple sanctums.'
+              ]).map((tip, i) => (
+                <li key={i} className="flex items-start gap-2">
+                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
+                  <span>{tip}</span>
+                </li>
+              ))}
             </ul>
           </div>
         </div>
@@ -1616,13 +1632,13 @@ function DestinationDetailView({
           <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
             <div className="flex items-center gap-6">
               <div className="text-center">
-                <div className="text-4xl sm:text-5xl font-black text-slate-900">4.8</div>
+                <div className="text-4xl sm:text-5xl font-black text-slate-900">{dest.rating || '4.8'}</div>
                 <div className="flex items-center justify-center gap-1 text-amber-400 mt-1">
                   {Array.from({ length: 5 }).map((_, i) => (
                     <Star key={i} className="w-4 h-4 fill-amber-400" />
                   ))}
                 </div>
-                <div className="text-xs text-slate-400 mt-1">Based on 1,245 reviews</div>
+                <div className="text-xs text-slate-400 mt-1">Based on {dest.reviewCount?.toLocaleString() || '1,245'} reviews</div>
               </div>
 
               {/* Progress Bars */}
@@ -1662,8 +1678,8 @@ function DestinationDetailView({
                 rating: 5,
                 date: 'October 2026',
                 travelerType: 'Couples',
-                title: 'Breathtaking Pallava sculptures right by the Bay of Bengal',
-                comment: 'Visiting Shore Temple at 6:30 AM before the crowd arrived was an unforgettable experience. The morning sun casts a golden glow on the thousand-year-old weathered granite pillars. Don’t miss Arjuna’s Penance and the stone carvers along Othavadai Street!',
+                title: `Unforgettable experience in ${dest.name.split('(')[0].trim()}`,
+                comment: `Visited early in the morning before crowds arrived. The scenery, local food, and cultural landmarks are world-class. Highly recommended for a relaxed weekend or family vacation.`,
                 helpful: 42
               },
               {
@@ -1672,19 +1688,9 @@ function DestinationDetailView({
                 rating: 5,
                 date: 'September 2026',
                 travelerType: 'Solo Traveler',
-                title: 'Fascinating history and surprisingly great surfing scene',
-                comment: 'Krishna’s Butterball truly looks like it will roll down at any moment. Hired a certified ASI guide for 2 hours (well worth ₹500) who decoded the intricate bas-relief elephant sculptures. Spent the afternoon taking a surf lesson at Mumu Surf School.',
+                title: 'Stunning photography and friendly locals',
+                comment: `The viewpoints and heritage architecture exceeded expectations. Excellent local transportation and delicious authentic South Indian delicacies everywhere.`,
                 helpful: 29
-              },
-              {
-                id: '3',
-                author: 'Karthik Subramanian',
-                rating: 4,
-                date: 'August 2026',
-                travelerType: 'Family with Kids',
-                title: 'Perfect weekend getaway from Chennai along the ECR',
-                comment: 'Easy 1.5 hour scenic drive from Chennai on the East Coast Road. The Pancha Rathas monolithic chariots are magnificent. Kids loved playing on the lawn around Krishna’s Butterball. Seafood lunch at Moonrakers was top-notch.',
-                helpful: 18
               }
             ].map(rev => (
               <div key={rev.id} className="p-6 bg-white rounded-2xl border border-slate-200/90 shadow-xs space-y-3">
@@ -1745,7 +1751,7 @@ function DestinationDetailView({
                 <X className="w-4 h-4" />
               </button>
               <div className="absolute bottom-3 left-4 px-3 py-1 rounded-full bg-blue-600 text-white font-bold text-xs">
-                {selectedSpotModal.category || 'Historic Monument'}
+                {selectedSpotModal.category || 'Sight'}
               </div>
             </div>
 
@@ -1769,7 +1775,7 @@ function DestinationDetailView({
                 </div>
                 <div>
                   <span className="text-slate-400 font-medium">Entry Fee</span>
-                  <div className="font-bold text-slate-800 mt-0.5">{selectedSpotModal.entryFee || '₹20 – ₹50'}</div>
+                  <div className="font-bold text-slate-800 mt-0.5">{selectedSpotModal.entryFee || 'Free'}</div>
                 </div>
               </div>
 
@@ -1806,14 +1812,14 @@ function DestinationDetailView({
           </button>
 
           <button
-            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev - 1 + galleryImages.length) % galleryImages.length))}
+            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev - 1 + fullGallery.length) % fullGallery.length))}
             className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg font-bold"
           >
             ‹
           </button>
 
           <button
-            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev + 1) % galleryImages.length))}
+            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev + 1) % fullGallery.length))}
             className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg font-bold"
           >
             ›
@@ -1821,12 +1827,12 @@ function DestinationDetailView({
 
           <div className="max-w-4xl max-h-[80vh] flex flex-col items-center">
             <img
-              src={galleryImages[lightboxIndex]}
+              src={fullGallery[lightboxIndex % fullGallery.length]}
               alt="Gallery Preview"
               className="max-h-[75vh] w-auto object-contain rounded-2xl shadow-2xl"
             />
             <div className="text-white text-xs font-bold mt-4">
-              Photo {lightboxIndex + 1} of {galleryImages.length} • {dest.name}
+              Photo {(lightboxIndex % fullGallery.length) + 1} of {fullGallery.length} • {dest.name}
             </div>
           </div>
         </div>
@@ -1839,7 +1845,7 @@ function DestinationDetailView({
             <div className="p-4 bg-slate-900 text-white flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <MapIcon className="w-5 h-5 text-blue-400" />
-                <h3 className="font-bold text-sm">Full Map of {dest.name}</h3>
+                <h3 className="font-bold text-sm">Interactive Map: {dest.name}</h3>
               </div>
               <button
                 onClick={() => setShowFullMapModal(false)}
@@ -1850,8 +1856,8 @@ function DestinationDetailView({
             </div>
             <div className="flex-1 w-full relative">
               <iframe
-                title="Mahabalipuram Map"
-                src={`https://www.openstreetmap.org/export/embed.html?bbox=80.1700%2C12.5950%2C80.2200%2C12.6350&layer=mapnik&marker=${dest.coordinates.lat}%2C${dest.coordinates.lng}`}
+                title={`${dest.name} Map`}
+                src={`https://www.openstreetmap.org/export/embed.html?bbox=${dest.coordinates.lng - 0.05}%2C${dest.coordinates.lat - 0.04}%2C${dest.coordinates.lng + 0.05}%2C${dest.coordinates.lat + 0.04}&layer=mapnik&marker=${dest.coordinates.lat}%2C${dest.coordinates.lng}`}
                 className="w-full h-full border-0"
               />
             </div>
@@ -1863,7 +1869,7 @@ function DestinationDetailView({
   );
 }
 
-// ─── Master Catalog / All Destinations View ───────────────────────────────────
+// ─── Master Catalog / All Destinations Grid View ───────────────────────────────
 
 function MasterDestinationsCatalog({
   destinations,
@@ -1913,9 +1919,9 @@ function MasterDestinationsCatalog({
           <span className="px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold uppercase tracking-wider mb-3 inline-block">
             Tamil Nadu Travel Guide
           </span>
-          <h1 className="text-3xl sm:text-5xl font-black">Explore Tamil Nadu</h1>
+          <h1 className="text-3xl sm:text-5xl font-black">Explore All Destinations</h1>
           <p className="text-white/70 text-sm sm:text-base mt-2 max-w-xl">
-            From the shores of Mahabalipuram to the misty tea estates of Ooty and ancient Chola temple sanctuaries.
+            Choose any destination to view its complete TripAdvisor/Airbnb-style travel hub with photos, top attractions, itineraries, and map pins.
           </p>
         </div>
 
@@ -1925,7 +1931,7 @@ function MasterDestinationsCatalog({
             <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
             <input
               type="text"
-              placeholder="Search destinations..."
+              placeholder="Search destinations in Tamil Nadu..."
               value={search}
               onChange={e => setSearch(e.target.value)}
               className="w-full pl-10 pr-4 py-2.5 bg-white/10 text-white placeholder-white/50 rounded-xl border border-white/20 text-xs sm:text-sm focus:outline-none focus:bg-white/20"
@@ -1992,7 +1998,7 @@ function MasterDestinationsCatalog({
               <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
                 <span>{dest.idealDuration}</span>
                 <span className="font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform">
-                  Explore Hub →
+                  Open Destination Hub →
                 </span>
               </div>
             </div>
@@ -2011,17 +2017,22 @@ export default function ExplorePage() {
 
   const { destinations, loading, error } = useDestinationIndex();
 
-  // If ?dest= is provided, use it; otherwise default to "mahabalipuram" matching the mockup
   const destQuery = searchParams.get('dest');
-  const [selectedSlug, setSelectedSlug] = React.useState<string | null>(destQuery || 'mahabalipuram');
+  const allQuery = searchParams.get('all');
+
+  // If ?all=true, show catalog; otherwise show destination hub (defaults to mahabalipuram)
+  const [selectedSlug, setSelectedSlug] = React.useState<string | null>(
+    allQuery === 'true' ? null : (destQuery || 'mahabalipuram')
+  );
 
   React.useEffect(() => {
     const d = searchParams.get('dest');
-    if (d) {
-      setSelectedSlug(d);
-    } else if (d === null && searchParams.get('all') === 'true') {
+    const a = searchParams.get('all');
+    if (a === 'true') {
       setSelectedSlug(null);
-    } else if (!destQuery) {
+    } else if (d) {
+      setSelectedSlug(d);
+    } else if (!destQuery && !a) {
       setSelectedSlug('mahabalipuram');
     }
   }, [searchParams, destQuery]);
