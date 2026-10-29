@@ -119,7 +119,7 @@ export const useUserStore = create<UserState>()(
             profile: {
               id: 'user_1',
               name: 'Nithish',
-              email: 'nithish@voyageai.com',
+              email: 'nithish@roamiq.com',
               avatar: '',
               preferences: {
                 budgetPreference: 'standard',

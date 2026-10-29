@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/app', '/api'],
     },
-    sitemap: 'https://voyageai.com/sitemap.xml',
+    sitemap: 'https://roamiq.com/sitemap.xml',
   };
 }

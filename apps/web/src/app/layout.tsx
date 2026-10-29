@@ -14,7 +14,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "VoyageAI — Plan Your Perfect Trip",
+  title: "ROAMIQ — AI Travel Planner",
   description: "AI-powered travel planning. Discover destinations, build itineraries, and manage every adventure in one place.",
 };
 

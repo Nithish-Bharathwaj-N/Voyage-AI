@@ -1,12 +1,23 @@
 'use client';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Search, Sparkles } from 'lucide-react';
+import { Sparkles } from 'lucide-react';
 import { useRouter } from 'next/navigation';
+import { useAuth } from '@/providers/AuthProvider';
 
 export function DashboardHero() {
   const router = useRouter();
+  const { user } = useAuth();
   const [query, setQuery] = React.useState('');
+
+  const displayName = user?.user_metadata?.full_name || user?.user_metadata?.name || user?.email?.split('@')[0] || 'Traveler';
+
+  const getGreeting = () => {
+    const h = new Date().getHours();
+    if (h < 12) return 'Good Morning';
+    if (h < 17) return 'Good Afternoon';
+    return 'Good Evening';
+  };
 
   const quickSearches = ['🏔 Leh', '🌴 Goa', '🌿 Munnar', '🏖 Andaman', '🕌 Jaipur'];
 
@@ -42,7 +53,7 @@ export function DashboardHero() {
           transition={{ duration: 0.8, ease: 'easeOut' }}
         >
           <h2 className="text-2xl md:text-3xl font-medium text-white/90 mb-2 tracking-wide drop-shadow-md">
-            Good Evening, <span className="font-bold text-white">Nithish 👋</span>
+            {getGreeting()}, <span className="font-bold text-white">{displayName} 👋</span>
           </h2>
           <h1 className="text-4xl md:text-6xl font-black text-white mb-10 tracking-tight drop-shadow-lg leading-tight">
             Where in India would you <br className="hidden md:block"/> like to travel next?

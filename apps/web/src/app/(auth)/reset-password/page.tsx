@@ -4,7 +4,7 @@ import { ResetPasswordForm } from '../../../components/auth/ResetPasswordForm';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Create New Password | VoyageAI',
+  title: 'Create New Password | ROAMIQ',
 };
 
 export default function ResetPasswordPage() {

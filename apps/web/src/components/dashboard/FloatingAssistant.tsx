@@ -9,11 +9,11 @@ export function FloatingAssistant() {
   const [isOpen, setIsOpen] = useState(false);
 
   const actions = [
-    { icon: Plus, label: 'New Trip', onClick: () => router.push('/planner') },
+    { icon: Plus, label: 'New Trip', onClick: () => router.push('/trips/new') },
     { icon: Search, label: 'Explore India', onClick: () => router.push('/explore') },
     { icon: Upload, label: 'Import Booking', onClick: () => alert('Import booking coming soon') },
-    { icon: Wallet, label: 'Travel Budget', onClick: () => router.push('/budget') },
-    { icon: PenTool, label: 'Packing List', onClick: () => router.push('/packing') },
+    { icon: Wallet, label: 'My Trips', onClick: () => router.push('/trips') },
+    { icon: PenTool, label: 'Collections', onClick: () => router.push('/collections') },
     { icon: Map, label: 'AI Planner', onClick: () => router.push('/planner') },
   ];
 
@@ -86,7 +86,7 @@ export function FloatingAssistant() {
               <div className="relative">
                 <input 
                   type="text" 
-                  placeholder="Ask VoyageAI..." 
+                  placeholder="Ask ROAMIQ AI..." 
                   className="w-full bg-slate-100 border-none py-3 pl-4 pr-10 rounded-2xl text-sm font-medium focus:ring-2 focus:ring-indigo-500/20 outline-none"
                 />
                 <button className="absolute right-2 top-2 w-8 h-8 rounded-full bg-indigo-600 text-white flex items-center justify-center shadow-md hover:bg-indigo-700 transition-colors">

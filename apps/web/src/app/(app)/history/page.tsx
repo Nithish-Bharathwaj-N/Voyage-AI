@@ -45,7 +45,7 @@ export default function HistoryPage() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4">
           <div>
             <h1 className="text-4xl font-black tracking-tight text-slate-900 mb-2">Activity History</h1>
-            <p className="text-slate-500">A timeline of your entire journey on VoyageAI.</p>
+            <p className="text-slate-500">A timeline of your entire journey on ROAMIQ.</p>
           </div>
           <button 
             onClick={() => { clearHistory(); toast.success('History cleared'); }}

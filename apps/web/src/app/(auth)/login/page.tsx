@@ -4,13 +4,13 @@ import { LoginForm } from '../../../components/auth/LoginForm';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Log in | VoyageAI',
+  title: 'Log in | ROAMIQ',
 };
 
 export default function LoginPage() {
   return (
     <AuthLayout 
-      quote="VoyageAI completely replaced my 20-tab Google Sheets setup. The spatial awareness when organizing days is mind-blowing."
+      quote="ROAMIQ completely replaced my 20-tab Google Sheets setup. The spatial awareness when organizing days is mind-blowing."
       author="Sarah Jenkins, Travel Blogger"
     >
       <LoginForm />

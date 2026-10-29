@@ -4,7 +4,7 @@ import { SignupForm } from '../../../components/auth/SignupForm';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Sign up | VoyageAI',
+  title: 'Sign up | ROAMIQ',
 };
 
 export default function SignupPage() {

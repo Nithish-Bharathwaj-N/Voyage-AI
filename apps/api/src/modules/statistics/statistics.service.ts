@@ -1,11 +1,28 @@
 import { Inject, Injectable } from '@nestjs/common';
 import { PrismaService } from '../../common/prisma/prisma.service';
 
+const MOCK_STATISTICS = {
+  id: 'stats-demo',
+  userId: 'demo-user-id',
+  countriesCount: 3,
+  citiesCount: 12,
+  totalTrips: 5,
+  budgetSaved: 18500,
+  daysTraveled: 47,
+  savedPlacesCount: 24,
+  collectionsCount: 2,
+  updatedAt: new Date(),
+};
+
 @Injectable()
 export class StatisticsService {
   constructor(@Inject(PrismaService) private readonly prisma: PrismaService) {}
 
   async getStatistics(userId: string) {
+    if (!this.prisma.isConnected) {
+      return { ...MOCK_STATISTICS, userId };
+    }
+
     let stats = await this.prisma.tripStatistics.findUnique({
       where: { userId }
     });
@@ -34,12 +51,14 @@ export class StatisticsService {
   }
 
   async recalculateStatistics(userId: string) {
-    // Basic recalculation logic
+    if (!this.prisma.isConnected) {
+      return { ...MOCK_STATISTICS, userId };
+    }
+
     const trips = await this.prisma.trip.findMany({ where: { ownerId: userId, deletedAt: null } });
     const saved = await this.prisma.savedDestination.count({ where: { userId } });
     const colls = await this.prisma.collection.count({ where: { userId } });
 
-    // Sum days traveled from completed trips
     const completedTrips = trips.filter(t => t.status === 'COMPLETED');
     const daysTraveled = completedTrips.reduce((acc, t) => {
       const diffTime = Math.abs(t.endDate.getTime() - t.startDate.getTime());

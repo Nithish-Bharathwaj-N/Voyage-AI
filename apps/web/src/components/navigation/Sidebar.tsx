@@ -85,7 +85,7 @@ export function Sidebar({ user }: { user?: { name: string, email: string } }) {
               initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}
               className="font-black text-foreground text-lg tracking-tight"
             >
-              VoyageAI
+              ROAMIQ
             </motion.span>
           )}
         </Link>

@@ -4,7 +4,7 @@ import { TripsWorkspace } from '@/components/trips/TripsWorkspace';
 import { TripGridSkeleton } from '@/components/trips/skeleton/TripGridSkeleton';
 
 export const metadata: Metadata = {
-  title: 'My Trips | VoyageAI',
+  title: 'My Trips | ROAMIQ',
   description: 'Plan, track, and manage all your travel adventures in one premium workspace.',
 };
 

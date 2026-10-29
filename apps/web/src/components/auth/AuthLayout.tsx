@@ -24,7 +24,7 @@ export function AuthLayout({
             <div className="flex h-8 w-8 items-center justify-center rounded-md bg-primary">
               <Icon name="Plane" size={18} className="text-primary-foreground" />
             </div>
-            <span className="font-bold tracking-tight text-xl">VoyageAI</span>
+            <span className="font-bold tracking-tight text-xl">ROAMIQ</span>
           </Link>
           
           {children}

@@ -4,7 +4,7 @@ import { ForgotPasswordForm } from '../../../components/auth/ForgotPasswordForm'
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Reset Password | VoyageAI',
+  title: 'Reset Password | ROAMIQ',
 };
 
 export default function ForgotPasswordPage() {

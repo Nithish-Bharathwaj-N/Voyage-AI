@@ -12,8 +12,8 @@ import { TransportationStep } from '@/components/trips/wizard/steps/Transportati
 import { ReviewStep } from '@/components/trips/wizard/steps/ReviewStep';
 
 export const metadata: Metadata = {
-  title: 'Plan a New Trip | VoyageAI',
-  description: 'Create a new trip itinerary with VoyageAI.',
+  title: 'Plan a New Trip | ROAMIQ',
+  description: 'Create a new trip itinerary with ROAMIQ.',
 };
 
 const WIZARD_STEPS = [

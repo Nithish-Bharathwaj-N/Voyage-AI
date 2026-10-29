@@ -36,7 +36,7 @@ export function TopNavbar({ user: propUser }: TopNavbarProps) {
           onClick={() => router.push('/dashboard')}
           className="font-semibold tracking-tight text-sm text-foreground hidden sm:inline-flex items-center gap-2 hover:opacity-80 transition-opacity"
         >
-          Voyage Workspace
+          ROAMIQ
         </button>
       </div>
 
