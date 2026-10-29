@@ -1,135 +1,372 @@
 {
-  "id": "kolli-hills-01",
+  "id": "tn-kolli-01",
   "slug": "kolli-hills",
-  "name": "Kolli Hills",
-  "state": "TamilNadu",
+  "name": "Kolli Hills (Kolli Malai)",
+  "state": "Tamil Nadu",
   "country": "India",
-  "category": "Hidden Gem",
+  "category": "Adventure",
   "budget": "Budget",
-  "rating": 4.5,
-  "reviewCount": 850,
+  "rating": 4.7,
+  "reviewCount": 45000,
   "coordinates": {
-    "lat": 11.2721,
-    "lng": 78.3371
+    "lat": 11.2485,
+    "lng": 78.3387
   },
   "altitude": 1300,
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Kolli Hills is known for its pristine beauty and the famous 70 hairpin bends.",
-  "history": "Associated with the myth of Kollipavai.",
-  "bestSeason": "August to December",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+  "description": "The 'Mountain of Death' renowned for India's most thrilling mountain drive of 70 continuous hairpin bends. A mystical wilderness famed for the thunderous 300-foot Agaya Gangai waterfall, ancient Siddha medicine lore, and sacred Arapaleeswarar Temple.",
+  "history": "Celebrated in ancient Sangam literature (Silappathikaram) for its guardian spirit 'Kolli Paavai' (Maiden of Kolli Hills), the hills were ruled by the benevolent king Valvil Ori, famed for his archery prowess. The mountains have been a revered retreat for Siddha medical sages for centuries.",
+  "bestSeason": "Sep–Mar",
   "idealDuration": "2 days",
-  "temperature": "15\u00b0C - 28\u00b0C",
-  "rainfall": "High",
-  "climate": "Cool",
-  "nearestAirport": "Trichy (90 km)",
-  "nearestRailwayStation": "Salem (90 km)",
-  "nearestBusStand": "Semmedu",
-  "roadConnectivity": "Good",
-  "publicTransport": "Buses available",
-  "localTransport": "Autos, Taxis",
+  "temperature": "14°C–26°C (Cool, refreshing, misty)",
+  "nearestAirport": "Trichy International Airport (TRZ) — 95 km (2.5 hrs)",
+  "nearestRailwayStation": "Salem Junction (SA) — 85 km / Namakkal (55 km)",
+  "nearestBusStand": "Semmedu Bus Stand (Kolli Hills) — Direct buses from Namakkal & Salem",
+  "transport": "Motorcycles and private cars are popular for conquering the 70 hairpin bends. Taxis can be hired at Namakkal or Semmedu.",
+  "weather": "Unspoiled and cool throughout the year; monsoons fill the waterfalls with roaring cascades; winters bring morning mist across the valley.",
   "tags": [
-    "Hill Station",
-    "Hidden Gem"
+    "70 Hairpin Bends",
+    "Agaya Gangai Waterfalls",
+    "Siddha Medicine",
+    "Valvil Ori",
+    "Arapaleeswarar Temple",
+    "Trekking"
   ],
-  "familyFriendly": true,
+  "familyFriendly": false,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "seniorFriendly": false,
-  "wheelchairAccessibility": false,
-  "hiddenGem": true,
   "adventureScore": 9,
-  "luxuryScore": 2,
-  "budgetScore": 9,
-  "travelWarnings": [
-    "70 continuous hairpin bends, can cause motion sickness"
-  ],
-  "emergencyContacts": [
-    "112"
-  ],
-  "nearbyHospitals": [
-    "Semmedu PHC"
-  ],
-  "touristPolice": "Available",
-  "commonScams": [],
-  "droneRegulations": "Check local rules",
-  "environmentalGuidelines": "No plastics.",
-  "localEtiquette": "Dress modestly",
-  "language": "Tamil, English",
-  "currency": "INR",
-  "photographyTips": "Agaya Gangai falls",
-  "internetQuality": "Poor",
-  "networkAvailability": "Patchy",
-  "crowdLevel": "Low",
-  "peakSeason": "Aug-Dec",
-  "offSeason": "Mar-May",
+  "hiddenGem": true,
   "topAttractions": [
     {
-      "name": "Agaya Gangai",
-      "description": "Waterfall",
-      "location": "Arappaleeswarar Temple"
-    }
-  ],
-  "activities": [
+      "name": "70 Hairpin Bends Mountain Ghat Road",
+      "description": "India's ultimate motorbiking and driving challenge, traversing 70 continuous, numbered hairpin turns over 35 km of steep mountain ascent.",
+      "location": "Karavalli to Semmedu Highway"
+    },
     {
-      "name": "Trekking",
-      "price": "Free"
+      "name": "Agaya Gangai Waterfalls (300 ft)",
+      "description": "A thunderous 300-foot waterfall cascading into a deep rocky gorge in the Aiyaru River, reached via a challenging descent of 1,200 steep stone steps.",
+      "location": "Near Arapaleeswarar Temple"
+    },
+    {
+      "name": "Arapaleeswarar Temple",
+      "description": "Ancient 12th-century Shiva temple built by Valvil Ori with sacred fish ponds, where feeding sacred fish with puffed rice is believed to cure illnesses.",
+      "location": "Valavanthinadu, Kolli Hills"
+    },
+    {
+      "name": "Seekuparai & Medu Viewpoint",
+      "description": "State government watchtower constructed on a sheer rocky ridge, offering sweeping panoramic views over the forest canopy and plains.",
+      "location": "Near Semmedu"
+    },
+    {
+      "name": "Masila Falls",
+      "description": "A gentle 40-foot waterfall surrounded by banana orchards and medicinal plants, ideal for safe bathing for families.",
+      "location": "12 km from Semmedu"
+    },
+    {
+      "name": "Selur Viewpoint & Banana Plantations",
+      "description": "The highest motorable point in Kolli Hills, offering views of the Valvil Ori fortress ruins and valleys dotted with pineapple farms.",
+      "location": "Selur Nadu"
+    },
+    {
+      "name": "Botanical Garden & Herbal Park",
+      "description": "Expansive government garden showcasing rare indigenous Siddha medicinal plants, rose gardens, and a herbal wellness shop.",
+      "location": "Semmedu"
+    },
+    {
+      "name": "Tampcol Medicinal Farm",
+      "description": "State medicinal plant farm producing authentic Siddha herbs, cold-pressed oils, and traditional natural supplements.",
+      "location": "Semmedu"
     }
   ],
+  "itineraries": [
+    {
+      "type": "2-Day 70-Hairpin Adrenaline & Waterfall Trail",
+      "durationDays": 2,
+      "estimatedCost": 3800,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "08:00 AM",
+              "activity": "Conquering the 70 Hairpin Bends",
+              "description": "Drive up the legendary 70 hairpin curves with stops at hairpin viewpoints.",
+              "costEstimate": 0
+            },
+            {
+              "time": "11:30 AM",
+              "activity": "Arapaleeswarar Temple & Sacred Fish Pond",
+              "description": "Seek blessings at the ancient Shiva temple and feed the sacred fish in the river.",
+              "costEstimate": 20
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Local Hill Lunch at Semmedu",
+              "description": "Authentic country chicken curry with fresh rice and herbal rasam.",
+              "costEstimate": 200
+            },
+            {
+              "time": "02:30 PM",
+              "activity": "Agaya Gangai 1,200 Steps Trek",
+              "description": "Trek down 1,200 steep stone steps into the gorge to the base of the roaring 300-ft waterfall.",
+              "costEstimate": 50
+            },
+            {
+              "time": "06:00 PM",
+              "activity": "Seekuparai Viewpoint Sunset",
+              "description": "Watch sunset over the deep valleys from the government watchtower.",
+              "costEstimate": 20
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Masila Falls Morning Bath",
+              "description": "Enjoy a safe, refreshing splash under the cascade surrounded by lush greenery.",
+              "costEstimate": 30
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Selur Viewpoint & King Valvil Ori Fort Ruins",
+              "description": "Take in 360-degree views from the highest point in Kolli Hills.",
+              "costEstimate": 20
+            },
+            {
+              "time": "01:30 PM",
+              "activity": "Botanical Garden & Herbal Medicine Shopping",
+              "description": "Buy authentic mountain honey, black pepper, and herbal pain oils at the Tampcol farm.",
+              "costEstimate": 300
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Descent through the Ghats",
+              "description": "Drive down the scenic ghats stopping for fresh mountain pineapples.",
+              "costEstimate": 50
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 1400,
+        "max": 4000
+      },
+      "food": {
+        "min": 600,
+        "max": 1500
+      },
+      "activities": {
+        "min": 200,
+        "max": 600
+      },
+      "totalPerPerson": {
+        "min": 2200,
+        "max": 6100
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 2800,
+        "max": 8000
+      },
+      "food": {
+        "min": 1200,
+        "max": 3200
+      },
+      "activities": {
+        "min": 400,
+        "max": 1200
+      },
+      "totalPerPerson": {
+        "min": 4400,
+        "max": 12400
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 5000,
+        "max": 14000
+      },
+      "food": {
+        "min": 2200,
+        "max": 5500
+      },
+      "activities": {
+        "min": 800,
+        "max": 2200
+      },
+      "totalPerPerson": {
+        "min": 8000,
+        "max": 21700
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Namakkal": {
+      "distanceKm": 55,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "Train to Namakkal"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 45,
+        "duration": "2h (Direct buses to Semmedu)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1600,
+        "duration": "1h 30m"
+      }
+    },
+    "Salem": {
+      "distanceKm": 85,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 65,
+        "duration": "Train to Salem Jn"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 85,
+        "duration": "2h 45m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "2h"
+      }
+    },
+    "Trichy": {
+      "distanceKm": 95,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 70,
+        "duration": "1h to Namakkal + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 110,
+        "duration": "3h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2500,
+        "duration": "2h 15m"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 395,
+      "flight": {
+        "available": true,
+        "priceMin": 2400,
+        "duration": "Fly to Trichy + 2h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 240,
+        "duration": "6h to Salem/Namakkal"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 550,
+        "duration": "8h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6000,
+        "duration": "7h"
+      }
+    }
+  },
   "localFood": [
-    "Millets"
+    "Authentic Kolli Hills Country Chicken Curry (Naatu Kozhi Varuval)",
+    "Sweet Kolli Mountain Pineapples (Exceptionally sweet and juicy)",
+    "Fresh Jackfruit and Mountain Bananas (Sevvaazhai)",
+    "Herbal Pepper Rasam brewed with mountain medicinal leaves",
+    "Piping hot milagai bajjis and tea at Agaya Gangai entrance",
+    "Traditional South Indian Thali with steaming rice and sambar"
   ],
   "shopping": [
-    "Spices",
-    "Honey"
-  ],
-  "culture": "Tribal",
-  "festivals": [
-    "Valvil Ori Festival"
+    "Pure Wild Rock Honey harvested from deep forest beehives",
+    "Tampcol Authentic Siddha Medicinal Oils & Herbal Formulations",
+    "Hill-Grown Black Pepper, Cardamom, and Cinnamon Bark",
+    "Organic Fresh Farm Pineapples and Jackfruit",
+    "Coffee Beans from smallholder hill estates"
   ],
   "hotels": [
     {
-      "name": "Silverline Retreat",
-      "price": "INR 2000"
+      "name": "Silverline Retreat Hotel (Valley Facing Resort)",
+      "price": "₹3,500/night"
+    },
+    {
+      "name": "Nallathambi Resort (Pioneer Resort in Semmedu)",
+      "price": "₹2,800/night"
+    },
+    {
+      "name": "Kolli Hills Resort (Eco Cottages)",
+      "price": "₹2,200/night"
+    },
+    {
+      "name": "PA Resort (Budget Hill Stay)",
+      "price": "₹1,400/night"
     }
   ],
   "restaurants": [
     {
-      "name": "Local stalls",
-      "cuisine": "South Indian"
+      "name": "Silverline In-House Restaurant (Country Chicken & Thali)",
+      "cuisine": "Kongu & South Indian"
+    },
+    {
+      "name": "Nallathambi Dining Hall (Traditional Homestyle Meals)",
+      "cuisine": "South Indian Vegetarian & Non-Veg"
+    },
+    {
+      "name": "Semmedu Local Mess (Famed for Pepper Chicken)",
+      "cuisine": "Local Tamil Mess"
+    },
+    {
+      "name": "Agaya Gangai Tea Stalls (Snacks & Hot Beverages)",
+      "cuisine": "Tea & Snacks"
     }
   ],
   "travelTips": [
-    "Carry medicines for motion sickness"
+    "The trek to Agaya Gangai waterfall involves 1,200 steep stone steps each way; climbing back up is physically demanding and not recommended for elderly travelers or people with knee problems.",
+    "Conquering the 70 hairpin bends requires careful low-gear driving; avoid overtaking on blind curves.",
+    "Fuel stations in Kolli Hills are scarce; fill your vehicle tank completely at Namakkal or Karavalli foothills before ascending."
   ],
   "packingTips": [
-    "Trekking shoes",
-    "Raincoat"
+    "Trekking shoes with solid grip",
+    "Energy bars & hydration pack for Agaya Gangai climb",
+    "Sweater / windcheater",
+    "Knee braces if prone to knee strain",
+    "First aid kit with band-aids"
   ],
-  "weather": {
-    "summer": "Pleasant",
-    "monsoon": "Heavy rain",
-    "winter": "Cold"
-  },
-  "transport": [
-    "Bus",
-    "Taxi"
-  ],
-  "itineraries": [
-    {
-      "name": "Nature escape",
-      "days": 2,
-      "activities": [
-        "Agaya gangai visit"
-      ]
-    }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "culture": "Kolli Hills has preserved its rich tribal Sangam-era folklore. It is celebrated as the ancestral home of King Valvil Ori, who was immortalized by ancient Tamil poets for his legendary skill of killing an elephant, a tiger, a deer, and a wild boar with a single arrow."
 }

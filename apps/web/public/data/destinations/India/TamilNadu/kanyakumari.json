@@ -1,331 +1,372 @@
 {
-  "id": "kanyakumari-01",
+  "id": "tn-kanya-01",
   "slug": "kanyakumari",
-  "name": "Kanyakumari",
+  "name": "Kanyakumari (Cape Comorin)",
   "state": "Tamil Nadu",
   "country": "India",
-  "category": "Pilgrimage",
+  "category": "Coastal",
   "budget": "Budget",
-  "rating": 4.6,
-  "reviewCount": 89000,
+  "rating": 4.8,
+  "reviewCount": 210000,
   "coordinates": {
     "lat": 8.0883,
     "lng": 77.5385
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
-  ],
-  "description": "India's southernmost tip \u2014 where the Bay of Bengal, Arabian Sea, and Indian Ocean meet. Sunrise and sunset from the same point. Vivekananda Rock Memorial, Thiruvalluvar Statue.",
-  "history": "Kanyakumari has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 10,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F5b%2FVivekananda_Rock_Memorial%252C_Kanyakumari.jpg%2F1920px-Vivekananda_Rock_Memorial%252C_Kanyakumari.jpg",
+  "description": "The southernmost tip of the Indian subcontinent where the Arabian Sea, the Indian Ocean, and the Bay of Bengal converge (Triveni Sangam). Famous for magical simultaneous sunrises and sunsets, the colossal 133-foot Thiruvalluvar Statue, and the Vivekananda Rock Memorial.",
+  "history": "Known as Cape Comorin during British rule, the city is steeped in the legend of Goddess Kanya Kumari, a virgin incarnation of Parvati who performed penance to slay the demon Banasura. Swami Vivekananda meditated on the offshore rock in December 1892 before his historic Chicago address.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "24°C–32°C (Pleasant ocean breeze)",
+  "nearestAirport": "Trivandrum International Airport (TRV) — 90 km (2.5 hrs)",
+  "nearestRailwayStation": "Kanyakumari Railway Station (CAPE) — Southernmost terminus in India",
+  "nearestBusStand": "Kanyakumari State Central Bus Stand",
+  "transport": "Sightseeing within town is easily covered on foot or by auto-rickshaw. Government ferry boats operate continuously between the mainland and the offshore rock memorials.",
+  "weather": "Tropical maritime climate; coastal breezes keep it comfortable throughout the year. Full moon evenings (Chitra Pournami) reveal the sun setting and moon rising simultaneously.",
   "tags": [
     "Southernmost Tip",
-    "3 Seas",
-    "Sunrise+Sunset",
-    "Vivekananda",
-    "Pilgrimage"
+    "Triveni Sangam",
+    "Vivekananda Rock",
+    "Thiruvalluvar Statue",
+    "Simultaneous Sunset-Sunrise",
+    "Padmanabhapuram Palace"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 4,
-  "budgetScore": 4,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Kanyakumari has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2283,
-      "flight": {
-        "priceMin": 10271,
-        "priceMax": 15978,
-        "duration": "2.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2739,
-        "priceMax": 6391,
-        "duration": "28h 31m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1826,
-        "priceMax": 4108,
-        "duration": "38h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 27391,
-        "priceMax": 41086,
-        "duration": "32h",
-        "available": false
-      }
+  "topAttractions": [
+    {
+      "name": "Vivekananda Rock Memorial",
+      "description": "Sacred monument erected on two offshore rocky islands in 1970 where Swami Vivekananda attained enlightenment; features the Shripada Mandapam and meditation hall.",
+      "location": "500m off the mainland shore (ferry ride)"
     },
-    "Mumbai": {
-      "distanceKm": 1321,
-      "flight": {
-        "priceMin": 5945,
-        "priceMax": 9248,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1585,
-        "priceMax": 3699,
-        "duration": "16h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1056,
-        "priceMax": 2378,
-        "duration": "22h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15854,
-        "priceMax": 23781,
-        "duration": "18h",
-        "available": false
-      }
+    {
+      "name": "133-ft Thiruvalluvar Statue",
+      "description": "Colossal 133-foot stone statue dedicated to Tamil saint-philosopher Thiruvalluvar, representing the 133 chapters of the ancient ethical treatise 'Thirukkural'.",
+      "location": "Offshore rock adjacent to Vivekananda Memorial"
     },
-    "Bengaluru": {
-      "distanceKm": 543,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 651,
-        "priceMax": 1520,
-        "duration": "6h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 434,
-        "priceMax": 977,
-        "duration": "9h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6516,
-        "priceMax": 9774,
-        "duration": "7h",
-        "available": true
-      }
+    {
+      "name": "Triveni Sangam Confluence",
+      "description": "The sacred confluence where the waters of the Arabian Sea, Bay of Bengal, and Indian Ocean meet with distinct oceanic color bands.",
+      "location": "Main beach point"
     },
-    "Chennai": {
-      "distanceKm": 631,
-      "flight": {
-        "priceMin": 2837,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 756,
-        "priceMax": 1765,
-        "duration": "7h 52m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 504,
-        "priceMax": 1134,
-        "duration": "10h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7566,
-        "priceMax": 11349,
-        "duration": "9h",
-        "available": true
-      }
+    {
+      "name": "Padmanabhapuram Wooden Palace",
+      "description": "Exquisite 16th-century wooden palace of the Travancore kings, showcasing intricate teakwood carvings, Chinese carved thrones, and polished Belgian mirrors.",
+      "location": "35 km northwest in Thuckalay"
     },
-    "Kolkata": {
-      "distanceKm": 1983,
-      "flight": {
-        "priceMin": 8923,
-        "priceMax": 13881,
-        "duration": "2.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2379,
-        "priceMax": 5552,
-        "duration": "24h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1586,
-        "priceMax": 3569,
-        "duration": "33h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23796,
-        "priceMax": 35695,
-        "duration": "28h",
-        "available": false
-      }
+    {
+      "name": "Sunset View Point & Hidden Beach",
+      "description": "Scenic coastal viewpoint providing an unhindered horizon view of the glowing evening sun dipping directly into the ocean.",
+      "location": "1.5 km southwest of main temple"
     },
-    "Hyderabad": {
-      "distanceKm": 1039,
-      "flight": {
-        "priceMin": 4674,
-        "priceMax": 7271,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1246,
-        "priceMax": 2908,
-        "duration": "12h 59m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 831,
-        "priceMax": 1869,
-        "duration": "17h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12466,
-        "priceMax": 18699,
-        "duration": "14h",
-        "available": false
-      }
+    {
+      "name": "Bhagavathy Amman Temple (3,000-year-old Shrine)",
+      "description": "Ancient seashore temple dedicated to the virgin goddess Kanya Kumari, famed for her sparkling diamond nose-ring that once guided ships at sea.",
+      "location": "Seashore, Kanyakumari"
     },
-    "Ahmedabad": {
-      "distanceKm": 1743,
-      "flight": {
-        "priceMin": 7844,
-        "priceMax": 12202,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2091,
-        "priceMax": 4880,
-        "duration": "21h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1394,
-        "priceMax": 3137,
-        "duration": "29h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20918,
-        "priceMax": 31377,
-        "duration": "24h",
-        "available": false
-      }
+    {
+      "name": "Vattakottai Circular Coastal Fort",
+      "description": "18th-century granite coastal fort built by Dutch Captain Eustachius De Lannoy for the Travancore kingdom, featuring cannons overlooking the sea.",
+      "location": "6 km north along the coast"
     },
-    "Pune": {
-      "distanceKm": 1226,
-      "flight": {
-        "priceMin": 5518,
-        "priceMax": 8584,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1471,
-        "priceMax": 3433,
-        "duration": "15h 19m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 981,
-        "priceMax": 2207,
-        "duration": "20h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 14715,
-        "priceMax": 22073,
-        "duration": "17h",
-        "available": false
-      }
+    {
+      "name": "Mathur Hanging Trough (Aqueduct)",
+      "description": "One of the longest and highest hanging aqueducts in Asia (1,240 ft long, 115 ft high), carrying irrigation water across a lush jungle river valley.",
+      "location": "45 km from Kanyakumari"
     }
-  },
+  ],
+  "itineraries": [
+    {
+      "type": "2-Day Lands End Coastal Discovery",
+      "durationDays": 2,
+      "estimatedCost": 4600,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "06:00 AM",
+              "activity": "Triveni Sangam Sunrise",
+              "description": "Watch the golden sun rise over the three merging oceans from the rocky shoreline.",
+              "costEstimate": 0
+            },
+            {
+              "time": "08:00 AM",
+              "activity": "Bhagavathy Amman Temple Darshan",
+              "description": "Visit the 3,000-year-old seaside shrine and see the goddess's sparkling diamond nose ring.",
+              "costEstimate": 20
+            },
+            {
+              "time": "09:30 AM",
+              "activity": "Ferry Ride to Vivekananda Rock & Thiruvalluvar Statue",
+              "description": "Board the government ferry and meditate inside the serene Dhyana Mandapam on the rock.",
+              "costEstimate": 50
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Coastal Fish Curry Meals at Saravana or TTDC",
+              "description": "Taste fresh coastal fish curry with unpolished red Kerala rice and avial.",
+              "costEstimate": 250
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Sunset Viewpoint & Gandhi Memorial Mandapam",
+              "description": "Visit the pink Gandhi memorial where the sun illuminates his ashes urn every Oct 2.",
+              "costEstimate": 20
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Sea Shell & Conch Market Shopping",
+              "description": "Browse thousands of multi-colored sea shells, mirrors, and personalized conch engravings.",
+              "costEstimate": 250
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Drive to Padmanabhapuram Wooden Palace",
+              "description": "Marvel at the antique black granite floors, secret escape tunnels, and ornate teak carvings.",
+              "costEstimate": 50
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Mathur Hanging Aqueduct & Valley Walk",
+              "description": "Walk high above the lush green rubber plantations and coconut tree canopy.",
+              "costEstimate": 30
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Vattakottai Circular Fort & Black Sand Beach",
+              "description": "Explore the 18th-century granite sea bastion and watch sunset over the Western Ghats.",
+              "costEstimate": 25
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
-        "min": 800,
-        "max": 1500
+        "min": 1800,
+        "max": 5000
       },
       "food": {
-        "min": 1600,
-        "max": 3200
+        "min": 700,
+        "max": 1800
       },
       "activities": {
-        "min": 600,
-        "max": 1600
+        "min": 300,
+        "max": 1000
       },
       "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
+        "min": 2800,
+        "max": 7800
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 2400,
-        "max": 4500
+        "min": 3600,
+        "max": 10500
       },
       "food": {
-        "min": 3200,
-        "max": 6400
+        "min": 1500,
+        "max": 3800
       },
       "activities": {
-        "min": 1200,
-        "max": 3200
+        "min": 600,
+        "max": 2000
       },
       "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
+        "min": 5700,
+        "max": 16300
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 4800,
-        "max": 9000
+        "min": 6500,
+        "max": 19000
       },
       "food": {
-        "min": 5600,
-        "max": 11200
+        "min": 2600,
+        "max": 6800
       },
       "activities": {
-        "min": 2100,
-        "max": 5600
+        "min": 1100,
+        "max": 3500
       },
       "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
+        "min": 10200,
+        "max": 29300
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Trivandrum": {
+      "distanceKm": 90,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 60,
+        "duration": "2h (Frequent trains)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 95,
+        "duration": "2h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "2h"
+      }
+    },
+    "Madurai": {
+      "distanceKm": 245,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 145,
+        "duration": "4h (Ananthapuri Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 260,
+        "duration": "4h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3800,
+        "duration": "3h 45m"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 700,
+      "flight": {
+        "available": true,
+        "priceMin": 3100,
+        "duration": "Fly to Trivandrum + 2h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 395,
+        "duration": "12h (Kanyakumari Superfast)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 850,
+        "duration": "13h (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 11000,
+        "duration": "11h"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 665,
+      "flight": {
+        "available": true,
+        "priceMin": 3200,
+        "duration": "Fly to Trivandrum + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 390,
+        "duration": "14h (Island Express)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 900,
+        "duration": "12h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 10500,
+        "duration": "10h 30m"
+      }
+    }
+  },
+  "localFood": [
+    "Kanyakumari Red Banana (Sevvaazhai - GI-tagged sweet aromatic red bananas)",
+    "Nagercoil Special Fish Curry with Cassava (Tapioca / Maravalli Kizhangu)",
+    "Traditional Kerala-Tamil Fusion Sadya on Banana Leaf (Avial, Thoran, Sambaram)",
+    "Fresh Seashore Fried Fish (Seer, Squid, Anchovies seasoned with chili garlic)",
+    "Crispy Pazham Pori (Golden ripe banana fritters) with Evening Cardamom Tea",
+    "Kothu Parotta tossed with eggs, spiced chicken, and salna gravy"
+  ],
+  "shopping": [
+    "Natural Multi-Color Sea Shells, Chanks & Custom Engraved Shell Souvenirs",
+    "Handcrafted Palm Leaf Baskets and Decorative Wall Mats",
+    "Spices from the Western Ghats: Nutmeg, Clove, Cinnamon & Black Pepper",
+    "Authentic Nagercoil Gold-Plated Temple Jewelry",
+    "Bunches of Sweet Red Mountain Bananas (Sevvaazhai)"
+  ],
+  "hotels": [
+    {
+      "name": "Anantya by the Lake (Chittar Lake Eco Luxury)",
+      "price": "₹8,500/night"
+    },
+    {
+      "name": "Sparsa Resort Kanyakumari (Eco-friendly Seafront)",
+      "price": "₹5,400/night"
+    },
+    {
+      "name": "Hotel Seaface (Right Opposite Sunrise Point)",
+      "price": "₹3,200/night"
+    },
+    {
+      "name": "Hotel Tamil Nadu - TTDC (Direct View of Vivekananda Rock)",
+      "price": "₹2,400/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "The Ocean Restaurant at Sparsa (Multi-Cuisine Seafood)",
+      "cuisine": "South Indian & Coastal"
+    },
+    {
+      "name": "Hotel Saravana Pure Veg (Authentic Tamil Breakfast)",
+      "cuisine": "Vegetarian South Indian"
+    },
+    {
+      "name": "Triveni Restaurant (Catch-of-the-day Fish Curry)",
+      "cuisine": "Regional Coastal Seafood"
+    },
+    {
+      "name": "Archana Restaurant (Budget Vegetarian Meals)",
+      "cuisine": "Thali & Dosa"
+    }
+  ],
+  "travelTips": [
+    "To avoid long queues for the Vivekananda Rock ferry, arrive at the ticket counter by 7:30 AM before tourist coaches arrive.",
+    "Dress code for Bhagavathy Amman Temple: Men must remove their shirts; women must be in sarees or modest salwar kameez.",
+    "Plan your visit around Chitra Pournami (Full Moon in April/May) to see the sun setting and the full moon rising simultaneously from the same ocean horizon."
+  ],
+  "packingTips": [
+    "Cotton breezy clothing",
+    "Sturdy slip-on walking sandals",
+    "Sun hat and SPF 50+ sunscreen",
+    "Binoculars for offshore views",
+    "Camera with polarized lens"
+  ],
+  "culture": "Kanyakumari embodies a harmonious synthesis of Tamil and Travancore-Malayalam cultures. It is celebrated as the meeting point of India's spiritual journey, where Vivekananda meditated and where Mahatma Gandhi's ashes were immersed in the Triveni Sangam."
 }

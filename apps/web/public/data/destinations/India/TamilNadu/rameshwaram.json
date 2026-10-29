@@ -1,331 +1,383 @@
 {
-  "id": "rameshwaram-01",
+  "id": "tn-ramesh-01",
   "slug": "rameshwaram",
-  "name": "Rameshwaram",
+  "name": "Rameshwaram & Dhanushkodi",
   "state": "Tamil Nadu",
   "country": "India",
   "category": "Pilgrimage",
   "budget": "Budget",
-  "rating": 4.6,
-  "reviewCount": 134000,
+  "rating": 4.9,
+  "reviewCount": 195000,
   "coordinates": {
-    "lat": 9.2881,
+    "lat": 9.2876,
     "lng": 79.3129
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
-  ],
-  "description": "One of the holiest Char Dhams \u2014 Ramanathaswamy Temple with 22 sacred wells (each with different mineral composition). Adam's Bridge (Ram Setu) to Sri Lanka is visible. Ancient Rama-Ravana war site.",
-  "history": "Rameshwaram has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 10,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+  "description": "Sacred island sanctuary in the Gulf of Mannar. Celebrated for Ramanathaswamy Temple's record-breaking third corridor of 1,212 carved pillars, the engineering marvel Pamban Sea Bridge, and the haunting ghost town of Dhanushkodi where the Indian Ocean meets the Bay of Bengal.",
+  "history": "According to the Ramayana, Lord Rama built the Ram Setu (Adam's Bridge) from Dhanushkodi to Lanka to rescue Sita. In 1914, India's first sea bridge—the Pamban rail bridge—was opened. The thriving port town of Dhanushkodi was submerged during the devastating 1964 cyclone.",
+  "bestSeason": "Oct–Apr",
+  "idealDuration": "2–3 days",
+  "temperature": "23°C–31°C (Coastal sea breeze)",
+  "nearestAirport": "Madurai International Airport (IXM) — 175 km (3.5 hrs)",
+  "nearestRailwayStation": "Rameswaram Railway Station (RMM) / Mandapam",
+  "nearestBusStand": "Rameshwaram Central Bus Station (Direct buses from Chennai, Madurai, Trichy)",
+  "transport": "Auto-rickshaws and state buses ply across the island. 4x4 tourist jeeps and buses take travelers along the sand spit to Dhanushkodi ruins and Arichal Munai.",
+  "weather": "Breezy oceanic weather. Pleasantly mild during winter months; dramatic winds and blue water along the Adam's bridge sandbar.",
   "tags": [
-    "Char Dham",
-    "Ramayan",
-    "Adam's Bridge",
-    "Pilgrimage",
-    "Sacred"
+    "Char Dham Pilgrimage",
+    "Pamban Sea Bridge",
+    "Dhanushkodi Ghost Town",
+    "Longest Corridor",
+    "Ram Setu",
+    "Dr APJ Abdul Kalam"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 7,
   "hiddenGem": false,
-  "adventureScore": 3,
-  "luxuryScore": 9,
-  "budgetScore": 5,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Rameshwaram has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2160,
-      "flight": {
-        "priceMin": 9720,
-        "priceMax": 15121,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2592,
-        "priceMax": 6048,
-        "duration": "27h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1728,
-        "priceMax": 3888,
-        "duration": "36h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25921,
-        "priceMax": 38882,
-        "duration": "30h",
-        "available": false
-      }
+  "topAttractions": [
+    {
+      "name": "Ramanathaswamy Temple & 22 Theerthams",
+      "description": "One of the 12 sacred Jyotirlinga shrines, renowned for the world's longest pillared corridor (1,212 intricately carved stone pillars) and 22 sacred wells with distinct water tastes.",
+      "location": "Island Center"
     },
-    "Mumbai": {
-      "distanceKm": 1290,
-      "flight": {
-        "priceMin": 5805,
-        "priceMax": 9030,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1548,
-        "priceMax": 3612,
-        "duration": "16h 7m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1032,
-        "priceMax": 2322,
-        "duration": "21h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15481,
-        "priceMax": 23222,
-        "duration": "18h",
-        "available": false
-      }
+    {
+      "name": "Pamban Sea Bridge (Cantilever Rail Bridge)",
+      "description": "India's legendary 2-km railway bridge over the turquoise ocean, featuring a Scherzer rolling lift span that opens to let ocean ships pass beneath.",
+      "location": "Connecting mainland Mandapam to Pamban Island"
     },
-    "Bengaluru": {
-      "distanceKm": 450,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 540,
-        "priceMax": 1261,
-        "duration": "5h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 360,
-        "priceMax": 810,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5405,
-        "priceMax": 8107,
-        "duration": "6h",
-        "available": true
-      }
+    {
+      "name": "Dhanushkodi Ghost Town Ruins",
+      "description": "Haunting ruins of the railway station, church, post office, and water tank submerged by the catastrophic 1964 cyclone, frozen in sand dunes.",
+      "location": "18 km south of Rameshwaram"
     },
-    "Chennai": {
-      "distanceKm": 435,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 521,
-        "priceMax": 1217,
-        "duration": "5h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 347,
-        "priceMax": 782,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5216,
-        "priceMax": 7824,
-        "duration": "6h",
-        "available": true
-      }
+    {
+      "name": "Arichal Munai (Southern Tip / End of India)",
+      "description": "The dramatic sand spit point where the turbulent waves of the Indian Ocean meet the calm waters of the Bay of Bengal; Sri Lanka lies just 18 miles across.",
+      "location": "Tip of Dhanushkodi"
     },
-    "Kolkata": {
-      "distanceKm": 1764,
-      "flight": {
-        "priceMin": 7939,
-        "priceMax": 12351,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2117,
-        "priceMax": 4940,
-        "duration": "22h 3m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1411,
-        "priceMax": 3175,
-        "duration": "29h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21173,
-        "priceMax": 31759,
-        "duration": "25h",
-        "available": false
-      }
+    {
+      "name": "Agni Theertham Holy Beach",
+      "description": "Sacred calm sea bay located opposite the eastern gopuram of Ramanathaswamy Temple, where pilgrims take holy purification dips before entering.",
+      "location": "East Gate, Rameshwaram"
     },
-    "Hyderabad": {
-      "distanceKm": 905,
-      "flight": {
-        "priceMin": 4071,
-        "priceMax": 6333,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1085,
-        "priceMax": 2533,
-        "duration": "11h 18m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 723,
-        "priceMax": 1628,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10857,
-        "priceMax": 16285,
-        "duration": "12h",
-        "available": false
-      }
+    {
+      "name": "Dr. A.P.J. Abdul Kalam National Memorial",
+      "description": "Grand architectural mausoleum honoring India's 'Missile Man' and former President, exhibiting his personal possessions, missile replicas, and hand-written letters.",
+      "location": "Peikarumbu, 4 km from town"
     },
-    "Ahmedabad": {
-      "distanceKm": 1687,
-      "flight": {
-        "priceMin": 7593,
-        "priceMax": 11812,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2024,
-        "priceMax": 4724,
-        "duration": "21h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1349,
-        "priceMax": 3037,
-        "duration": "28h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20249,
-        "priceMax": 30374,
-        "duration": "24h",
-        "available": false
-      }
+    {
+      "name": "Kothandaramaswamy Temple",
+      "description": "500-year-old temple surrounded by shallow turquoise lagoons, the sole standing structure to survive the devastating 1964 Dhanushkodi cyclone intact.",
+      "location": "Enroute to Dhanushkodi"
     },
-    "Pune": {
-      "distanceKm": 1183,
-      "flight": {
-        "priceMin": 5324,
-        "priceMax": 8281,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1419,
-        "priceMax": 3312,
-        "duration": "14h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 946,
-        "priceMax": 2129,
-        "duration": "19h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 14197,
-        "priceMax": 21296,
-        "duration": "16h",
-        "available": false
-      }
+    {
+      "name": "Lakshmana Theertham & Floating Stones",
+      "description": "Sacred temple pond holding famous porous volcanic limestone 'floating stones' believed to have been used to construct Rama's bridge to Lanka.",
+      "location": "1 km from main temple"
+    },
+    {
+      "name": "Gulf of Mannar Marine National Park (Kurushadai Island)",
+      "description": "Biodiverse marine reserve supporting endangered sea cows (Dugongs), coral reefs, sea turtles, and pristine shallow sandbanks.",
+      "location": "Mandapam coast"
     }
-  },
+  ],
+  "itineraries": [
+    {
+      "type": "2-Day Sacred Island & Ghost Town Trail",
+      "durationDays": 2,
+      "estimatedCost": 4800,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "06:00 AM",
+              "activity": "Agni Theertham Holy Dip & 22 Wells Purification",
+              "description": "Take a sacred sea dip followed by bathing in all 22 holy freshwater temple wells.",
+              "costEstimate": 50
+            },
+            {
+              "time": "08:30 AM",
+              "activity": "Ramanathaswamy Temple & 1,212-Pillar Corridor",
+              "description": "Wander through the breathtaking 400-foot-long sculpted Dravidian stone corridor.",
+              "costEstimate": 0
+            },
+            {
+              "time": "12:30 PM",
+              "activity": "Traditional South Indian Brahmin Meals",
+              "description": "Relish hot sambar, rasam, kootu, and appalam at Gujarati / Tamil Bhojanalayas.",
+              "costEstimate": 150
+            },
+            {
+              "time": "03:30 PM",
+              "activity": "Dr. APJ Abdul Kalam National Memorial",
+              "description": "Explore the tributes, missile models, and library dedicated to India's beloved president.",
+              "costEstimate": 0
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Pamban Bridge Sunset & Train Spotting",
+              "description": "Watch a train chugging across the cantilever rail bridge with fishermen boats beneath.",
+              "costEstimate": 0
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "07:00 AM",
+              "activity": "Early Drive to Dhanushkodi & Arichal Munai",
+              "description": "Drive down the dramatic marine highway flanked by sea on both sides to the end of India.",
+              "costEstimate": 100
+            },
+            {
+              "time": "09:30 AM",
+              "activity": "Explore the Ghost Town Church & Railway Ruins",
+              "description": "Walk through the wind-swept sand dunes and brick arches of the submerged town.",
+              "costEstimate": 0
+            },
+            {
+              "time": "12:00 PM",
+              "activity": "Kothandaramaswamy Temple in the Lagoon",
+              "description": "Visit the island shrine where Vibhishana surrendered to Lord Rama.",
+              "costEstimate": 0
+            },
+            {
+              "time": "02:30 PM",
+              "activity": "Fresh Coastal Fish Fry / Vegetarian Thali",
+              "description": "Sample locally seasoned seer fish fry or traditional banana leaf meal.",
+              "costEstimate": 300
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Floating Stones & Sea Shell Souvenir Market",
+              "description": "Witness the buoyant limestone rocks and buy conch shells and pearl ornaments.",
+              "costEstimate": 350
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
-        "min": 800,
-        "max": 1500
+        "min": 1800,
+        "max": 5000
       },
       "food": {
-        "min": 1600,
-        "max": 3200
+        "min": 700,
+        "max": 1800
       },
       "activities": {
-        "min": 600,
-        "max": 1600
+        "min": 300,
+        "max": 1000
       },
       "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
+        "min": 2800,
+        "max": 7800
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 2400,
-        "max": 4500
+        "min": 3600,
+        "max": 11000
       },
       "food": {
-        "min": 3200,
-        "max": 6400
+        "min": 1500,
+        "max": 3800
       },
       "activities": {
-        "min": 1200,
-        "max": 3200
+        "min": 700,
+        "max": 2200
       },
       "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
+        "min": 5800,
+        "max": 17000
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 4800,
-        "max": 9000
+        "min": 6500,
+        "max": 20000
       },
       "food": {
-        "min": 5600,
-        "max": 11200
+        "min": 2600,
+        "max": 7000
       },
       "activities": {
-        "min": 2100,
-        "max": 5600
+        "min": 1200,
+        "max": 3800
       },
       "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
+        "min": 10300,
+        "max": 30800
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Madurai": {
+      "distanceKm": 175,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 95,
+        "duration": "3h 15m (RMM Passenger / Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 180,
+        "duration": "3h 45m (Frequent TNSTC)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3200,
+        "duration": "3h"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 560,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "Fly to Madurai + 3h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 340,
+        "duration": "11h (Rameswaram Express via Pamban)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 750,
+        "duration": "12h (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 8500,
+        "duration": "10h"
+      }
+    },
+    "Trichy": {
+      "distanceKm": 230,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 140,
+        "duration": "4h 30m"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 250,
+        "duration": "5h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 4200,
+        "duration": "4h"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 600,
+      "flight": {
+        "available": true,
+        "priceMin": 2900,
+        "duration": "Fly to Madurai + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 385,
+        "duration": "14h"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 850,
+        "duration": "12h (KSRTC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 9500,
+        "duration": "11h"
+      }
+    }
+  },
+  "localFood": [
+    "Traditional South Indian Temple Prasadam (Curd Rice, Puliyodarai, Sakkarai Pongal)",
+    "Fresh Rameswaram Tawa Fried Fish (Seer, Parai, Pomfret caught by local fishermen)",
+    "Piping Hot Idli, Vada, and Crispy Ghee Roast with Spicy Coconut Chutney",
+    "Authentic Madurai Style Jigarthanda & Nannari Sarbath at Temple Bazaar",
+    "Fresh Palm Fruit (Nungu) and Sweet Palm Candy (Panakarkandu)",
+    "Steaming Filter Coffee in brass dabara"
+  ],
+  "shopping": [
+    "Sacred Natural Conch Shells (Valampuri & Idampuri Shankh)",
+    "Handcrafted Pearl Necklaces & Coral Ornaments from the Gulf of Mannar",
+    "Palm-Leaf Handwoven Baskets & Home Decor",
+    "Porous Volcanic 'Floating Stones' Replicas",
+    "Spices and Traditional Tamil Cooking Herbs"
+  ],
+  "hotels": [
+    {
+      "name": "Daiwik Hotels Rameswaram (Holistic Luxury & Spa)",
+      "price": "₹5,200/night"
+    },
+    {
+      "name": "Hyatt Place Rameswaram (Modern Premium Comfort)",
+      "price": "₹6,800/night"
+    },
+    {
+      "name": "Hotel MCM Towers (Central Location near Temple)",
+      "price": "₹2,200/night"
+    },
+    {
+      "name": "Hotel Tamil Nadu - TTDC (Beachfront Heritage)",
+      "price": "₹2,600/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Ahaan Restaurant at Daiwik (Multi-Cuisine Vegetarian)",
+      "cuisine": "South & North Indian Thali"
+    },
+    {
+      "name": "Sri Murugan Mess (Famous for Authentic Tamil Meals)",
+      "cuisine": "Traditional Vegetarian"
+    },
+    {
+      "name": "The Curry at Hyatt Place (Refined Indian Flavours)",
+      "cuisine": "Regional & Coastal"
+    },
+    {
+      "name": "Ambiga Mess (Popular Seafood & Fish Fry)",
+      "cuisine": "Fresh Local Seafood"
+    }
+  ],
+  "travelTips": [
+    "Dress code for Ramanathaswamy Temple: Traditional attire is strictly enforced (dhotis/pyjamas for men; sarees/salwars for women).",
+    "To bathe in the 22 holy wells (Theerthams), hire a temple helper inside who will pour water from each well sequentially using small buckets.",
+    "Carry water, hats, and sunscreen when visiting Dhanushkodi as there are no trees or shelters on the open sand bar."
+  ],
+  "packingTips": [
+    "Extra set of dry clothes for the 22 wells bath",
+    "Quick-dry towel",
+    "Sun hat and sunglasses",
+    "Modest temple apparel",
+    "Waterproof pouch for phone/money"
+  ],
+  "culture": "Rameswaram is one of the four cardinal Char Dham pilgrimage shrines in Hinduism and the only one located in South India. It is traditionally considered incomplete to visit Kashi (Varanasi) without completing the pilgrimage in Rameswaram."
 }

@@ -1,136 +1,372 @@
 {
-  "id": "valparai-01",
+  "id": "tn-valparai-01",
   "slug": "valparai",
   "name": "Valparai",
-  "state": "TamilNadu",
+  "state": "Tamil Nadu",
   "country": "India",
   "category": "Hill Station",
-  "budget": "Mid-range",
+  "budget": "Budget",
   "rating": 4.8,
-  "reviewCount": 420,
+  "reviewCount": 62000,
   "coordinates": {
-    "lat": 10.3283,
-    "lng": 76.9547
+    "lat": 10.3267,
+    "lng": 76.9554
   },
   "altitude": 1193,
-  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Valparai is a high-altitude hill station and municipality in the Coimbatore district, surrounded by Anamalai Tiger Reserve.",
-  "history": "Developed into tea and coffee estates by the British.",
-  "bestSeason": "September to March",
-  "idealDuration": "3 Days",
-  "temperature": "15-25\u00b0C",
-  "rainfall": "High",
-  "climate": "Cool and misty",
-  "nearestAirport": "Coimbatore (120km)",
-  "nearestRailwayStation": "Pollachi (64km)",
-  "nearestBusStand": "Valparai",
-  "roadConnectivity": "Good, involves 40 hairpin bends",
-  "publicTransport": "Available",
-  "localTransport": "Jeeps, Taxis",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+  "description": "The emerald tea paradise of the Anamalai Tiger Reserve in the Western Ghats. Famous for 40 thrilling hairpin bends, endless rolling tea carpet hills, roaming wild Asian elephants, and the endangered Nilgiri Tahr.",
+  "history": "Covered by dense tropical rainforests until 1864 when the British pioneer Ramaswamy Mudaliar established the first commercial coffee plantation. The Carnatic National Bank subsequently cleared land for expansive tea plantations in 1897, preserving wildlife corridors between Tamil Nadu and Kerala.",
+  "bestSeason": "Sep–May",
+  "idealDuration": "2–3 days",
+  "temperature": "15°C–24°C (Pleasant, misty, cool breeze)",
+  "nearestAirport": "Coimbatore International Airport (CJB) — 115 km (3.5 hrs)",
+  "nearestRailwayStation": "Pollachi Junction (POY) — 64 km / Coimbatore (105 km)",
+  "nearestBusStand": "Valparai Bus Stand (Regular buses from Pollachi across the 40 hairpin bends)",
+  "transport": "Taxis, self-drive cars, or rental motorcycles from Pollachi. The ghat drive features 40 numbered hairpin turns with stunning vistas at each bend.",
+  "weather": "Receives torrential rainfall during the southwest monsoon (earning it the name 'Cherrapunji of Tamil Nadu'); winters and summers are delightfully cool, misty, and scenic.",
   "tags": [
-    "Tea Estates",
-    "Wildlife",
-    "Mist"
+    "40 Hairpin Bends",
+    "Anamalai Tiger Reserve",
+    "Tea Plantations",
+    "Wild Elephants",
+    "Nilgiri Tahr",
+    "Offbeat Hill Station"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "seniorFriendly": false,
-  "wheelchairAccessibility": false,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 7,
-  "luxuryScore": 5,
-  "budgetScore": 7,
-  "travelWarnings": [
-    "Frequent wildlife crossings (elephants, leopards)"
-  ],
-  "emergencyContacts": [
-    "112"
-  ],
-  "nearbyHospitals": [
-    "Valparai GH"
-  ],
-  "touristPolice": "Available",
-  "commonScams": [],
-  "droneRegulations": "Not allowed due to tiger reserve proximity",
-  "environmentalGuidelines": "Strictly no plastic",
-  "localEtiquette": "Avoid horn usage on the ghats",
-  "language": "Tamil, Malayalam, English",
-  "currency": "INR",
-  "photographyTips": "Great for macro and mist photography",
-  "internetQuality": "Moderate",
-  "networkAvailability": "Patchy",
-  "crowdLevel": "Low",
-  "peakSeason": "Summer",
-  "offSeason": "Monsoon",
   "topAttractions": [
     {
-      "name": "Aliyar Dam View",
-      "description": "Scenic view from the hairpin bends",
-      "location": "En route to Valparai"
-    }
-  ],
-  "activities": [
+      "name": "40 Hairpin Bends Mountain Ghat Road",
+      "description": "Spectacular 64-km scenic ghat road climbing from Pollachi plains up to 1,200 meters through 40 numbered hairpin turns with valley vistas.",
+      "location": "Pollachi to Valparai Highway"
+    },
     {
-      "name": "Tea Estate Walk",
-      "price": "Free"
+      "name": "Sholayar Dam (Second Deepest in Asia)",
+      "description": "Majestic hydroelectric reservoir dam holding back 160 feet of water amidst dense evergreen rainforests, with panoramic boat vistas.",
+      "location": "20 km from Valparai town"
+    },
+    {
+      "name": "Nallamudi Poonjolai (Nallamudi Viewpoint)",
+      "description": "Stunning clifftop viewpoint overlooking deep gorges, thunderous waterfalls falling into Kerala, and tribal settlements in the deep valleys.",
+      "location": "15 km from town (through tea estate)"
+    },
+    {
+      "name": "Loam's Viewpoint (Hairpin Bend 9)",
+      "description": "Iconic scenic stop at the 9th hairpin bend offering a dramatic aerial view of Aliyar Dam reservoir and the coconut groves of Pollachi plains.",
+      "location": "9th Hairpin Bend"
+    },
+    {
+      "name": "Aliyar Dam & Reservoir Park",
+      "description": "Picturesque foothill dam surrounded by Anamalai mountains, featuring manicured gardens, aquarium, and boating.",
+      "location": "Foothills of Valparai ghats"
+    },
+    {
+      "name": "Koolangal River (Pebble River)",
+      "description": "Shallow, crystal-clear mountain stream flowing over smooth colorful pebbles through tea estates, ideal for relaxed wading and family picnics.",
+      "location": "4 km from town"
+    },
+    {
+      "name": "Balaji Temple (Karumalai)",
+      "description": "Private temple dedicated to Lord Venkateshwara set inside a pristine tea estate valley; vehicles are stopped 500m away to preserve silence.",
+      "location": "10 km from Valparai"
+    },
+    {
+      "name": "Monkey Falls (Chinnakallar)",
+      "description": "Natural waterfall cascading along the entrance ghat road, popular for refreshing cold dips before beginning the mountain climb.",
+      "location": "Near Aliyar checkpost"
     }
   ],
+  "itineraries": [
+    {
+      "type": "2-Day Hairpin Bends & Tea Wilderness Trail",
+      "durationDays": 2,
+      "estimatedCost": 4500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "08:00 AM",
+              "activity": "Aliyar Dam & Monkey Falls",
+              "description": "Stop at the foothills for photos of Aliyar reservoir and the cool cascade.",
+              "costEstimate": 50
+            },
+            {
+              "time": "09:30 AM",
+              "activity": "Drive Through 40 Hairpin Bends",
+              "description": "Ascend through 40 hairpin turns, stopping at Loam's Viewpoint (Bend 9) and Carver Marsh statue.",
+              "costEstimate": 0
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Kongunadu Lunch in Valparai Town",
+              "description": "Hot rice with spiced country chicken (nattu kozhi) and fish curry.",
+              "costEstimate": 250
+            },
+            {
+              "time": "03:30 PM",
+              "activity": "Koolangal River Pebble Walk",
+              "description": "Wade into the gentle crystal mountain stream flowing through tea hills.",
+              "costEstimate": 0
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Nallamudi Poonjolai Sunset Viewpoint",
+              "description": "Walk through green tea bushes to the cliff edge overlooking misty Kerala waterfalls.",
+              "costEstimate": 30
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Drive to Sholayar Dam",
+              "description": "Scenic drive through tea estates and elephant corridors to the vast reservoir.",
+              "costEstimate": 20
+            },
+            {
+              "time": "11:30 AM",
+              "activity": "Balaji Temple & Karumalai Tea Valley",
+              "description": "Peaceful nature walk through manicured tea bushes to the hilltop shrine.",
+              "costEstimate": 0
+            },
+            {
+              "time": "02:30 PM",
+              "activity": "Tea Factory Tour & Fresh Pekoe Tasting",
+              "description": "See fresh green leaves converted to black orthodox and CTC tea.",
+              "costEstimate": 50
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Wildlife Spotting on Return Ghat Drive",
+              "description": "Keep watch for Lion-Tailed Macaques, Nilgiri Tahrs, and wild elephants crossing the road.",
+              "costEstimate": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 1800,
+        "max": 4800
+      },
+      "food": {
+        "min": 700,
+        "max": 1800
+      },
+      "activities": {
+        "min": 200,
+        "max": 700
+      },
+      "totalPerPerson": {
+        "min": 2700,
+        "max": 7300
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 3600,
+        "max": 10000
+      },
+      "food": {
+        "min": 1400,
+        "max": 3600
+      },
+      "activities": {
+        "min": 500,
+        "max": 1500
+      },
+      "totalPerPerson": {
+        "min": 5500,
+        "max": 15100
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 6500,
+        "max": 18000
+      },
+      "food": {
+        "min": 2500,
+        "max": 6500
+      },
+      "activities": {
+        "min": 900,
+        "max": 2800
+      },
+      "totalPerPerson": {
+        "min": 9900,
+        "max": 27300
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Pollachi": {
+      "distanceKm": 64,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "Train to Pollachi Jn"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 55,
+        "duration": "2h 30m (Regular TNSTC)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1800,
+        "duration": "2h across 40 bends"
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 105,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 75,
+        "duration": "1h 15m to Pollachi + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 110,
+        "duration": "3h 45m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "3h"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 580,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "Fly to Coimbatore + 3h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 320,
+        "duration": "8h to Pollachi (Palani Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 750,
+        "duration": "11h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 8500,
+        "duration": "9h 30m"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 450,
+      "flight": {
+        "available": true,
+        "priceMin": 2900,
+        "duration": "Fly to Coimbatore + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 280,
+        "duration": "7h to Coimbatore"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 700,
+        "duration": "9h to Pollachi"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 7200,
+        "duration": "8h"
+      }
+    }
+  },
   "localFood": [
-    "Tea",
-    "Fresh Bakes"
+    "Valparai High-Elevation Organic Green & Black Orthodox Tea",
+    "Kongunadu Nattu Kozhi Curry (Free-range country chicken with shallots & pepper)",
+    "Steaming Hot Flaky Parotta with Spicy Salna Gravy",
+    "Hot Masala Vadais and Banana Fritters at Ghat Viewpoint Kiosks",
+    "Crispy Dosa with Fresh Coconut and Tomato Chutneys",
+    "Traditional South Indian Thali with Hot Rasam & Buttermilk"
   ],
   "shopping": [
-    "Tea Leaves"
-  ],
-  "culture": "Plantation culture",
-  "festivals": [
-    "Summer Festival"
+    "Single-Origin High Elevation Valparai Tea (Estate Factory Direct)",
+    "Pure Cardamom, Black Peppercorns, and Nutmeg from plantation shops",
+    "Wild Forest Honey gathered by Kadar tribal people",
+    "Cold-Pressed Eucalyptus and Lemongrass Essential Oils",
+    "Home-made Dark Chocolates and Spiced Cashews"
   ],
   "hotels": [
     {
-      "name": "Tea Bungalow",
-      "price": "\u20b93500"
+      "name": "Briar Tea Bungalows (Historic 1910 British Colonial Luxury)",
+      "price": "₹9,500/night"
+    },
+    {
+      "name": "Sinna Dorai's Bungalow (Heritage Tea Estate Sanctuary)",
+      "price": "₹12,000/night"
+    },
+    {
+      "name": "Stanmore Garden Bungalow (Surrounded by Wildlife Corridors)",
+      "price": "₹7,200/night"
+    },
+    {
+      "name": "Hotel Green Hill Valparai (Town Center Budget Choice)",
+      "price": "₹2,200/night"
     }
   ],
   "restaurants": [
     {
-      "name": "Green Hill Eats",
-      "cuisine": "Indian"
+      "name": "Hotel Green Hill Restaurant (Multi-Cuisine Non-Veg)",
+      "cuisine": "Kongunadu & South Indian"
+    },
+    {
+      "name": "Sri Lakshmi Mess (Authentic Vegetarian Banana Leaf Meals)",
+      "cuisine": "South Indian Vegetarian"
+    },
+    {
+      "name": "Valparai Tea Point (Fresh Tea & Hot Snacks)",
+      "cuisine": "Tea & Bakery"
+    },
+    {
+      "name": "Woodbriar Dining Hall (Plantation Colonial Cuisine)",
+      "cuisine": "Anglo-Indian & Regional"
     }
   ],
   "travelTips": [
-    "Drive slowly and enjoy the journey"
+    "Driving after 6:00 PM is restricted by the Forest Department across the ghat section for wildlife safety.",
+    "Valparai is an active elephant corridor; never honk, never step out of your vehicle near wild elephants, and give them right of way.",
+    "Check vehicle brakes, coolant, and tire pressure before starting the 40 hairpin bend climb from Pollachi."
   ],
   "packingTips": [
-    "Raincoat, Warm clothes"
+    "Rain jacket / poncho (sudden showers are frequent)",
+    "Warm sweater for evenings",
+    "Binoculars for wildlife spotting",
+    "Camera with zoom lens",
+    "Motion sickness medicine for hairpin curves"
   ],
-  "weather": {
-    "summer": "Pleasant",
-    "monsoon": "Very Heavy Rain",
-    "winter": "Cold"
-  },
-  "transport": [
-    "Car",
-    "Bus"
-  ],
-  "itineraries": [
-    {
-      "name": "Plantation Tour",
-      "days": 3,
-      "activities": [
-        "Tea factory visit",
-        "Sholayar Dam"
-      ]
-    }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "culture": "Valparai is located inside the Anamalai Tiger Reserve and is home to six indigenous tribes: the Kadars, Malasars, Malai Malasars, Muduvars, Pulaiyars, and Eravalars, who hold ancient knowledge of the medicinal forest flora."
 }

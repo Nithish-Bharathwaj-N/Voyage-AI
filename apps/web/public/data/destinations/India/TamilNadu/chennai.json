@@ -1,228 +1,487 @@
 {
-  "id": "chennai-01",
+  "id": "tn-chennai-01",
   "slug": "chennai",
-  "name": "Chennai",
-  "state": "TamilNadu",
+  "name": "Chennai (Madras)",
+  "state": "Tamil Nadu",
   "country": "India",
-  "category": "Popular",
+  "category": "City",
   "budget": "Mid-range",
-  "rating": 4.5,
-  "reviewCount": 6800,
+  "rating": 4.7,
+  "reviewCount": 320000,
   "coordinates": {
-    "lat": 21.8,
-    "lng": 78.8
+    "lat": 13.0827,
+    "lng": 80.2707
   },
-  "altitude": 500,
-  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Chennai is a magnificent destination in TamilNadu, India. Known for its remarkable blend of history, culture, and natural beauty. Visitors flock here to experience its unique atmosphere, vibrant local markets, and iconic landmarks. Whether you are seeking spiritual peace, thrilling adventures, or simply a relaxing holiday, Chennai offers a memorable experience that captures the true essence of Indian heritage. The city's charm lies in its timeless appeal and warm hospitality.",
-  "history": "Chennai boasts a rich history spanning several centuries, serving as a prominent center for trade, culture, and power under various dynasties.",
-  "bestSeason": "October to March",
-  "idealDuration": "2-4 Days",
-  "temperature": "15\u00b0C to 30\u00b0C",
-  "nearestAirport": "Local Airport (15km)",
-  "nearestRailwayStation": "Chennai Junction",
-  "nearestBusStand": "Chennai Central Bus Stand",
+  "altitude": 6,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+  "description": "The cultural gateway of South India and capital of Tamil Nadu. Renowned for Marina Beach (one of the world's longest urban beaches), ancient Dravidian temple architecture, Carnatic classical music, and colonial British history.",
+  "history": "Originating around the fishing village of Madraspatnam, Chennai was leased to the British East India Company in 1639, who constructed Fort St. George. It grew into the premier administrative and cultural hub of South India while preserving ancient temple traditions in Mylapore and Triplicane.",
+  "bestSeason": "Nov–Feb",
+  "idealDuration": "3–4 days",
+  "temperature": "22°C–31°C (Warm tropical, pleasant winter)",
+  "nearestAirport": "Chennai International Airport (MAA) — In the city (Metro connected)",
+  "nearestRailwayStation": "Chennai Central (MAS) & Chennai Egmore (MS)",
+  "nearestBusStand": "Puratchi Thalaivar Dr. MGR Bus Terminus (KILAMBAKKAM / CMBT)",
+  "transport": "Chennai Metro Rail connects airport, Central, and key hubs. City buses (MTC), local suburban EMU trains, and auto-rickshaws (Ola/Uber) provide extensive connectivity.",
+  "weather": "Tropical maritime climate. Pleasantly breezy during November to February; warm and humid during summer; northeast monsoon brings coastal rains in October-November.",
   "tags": [
-    "Metropolis",
-    "Marina",
-    "Culture",
-    "Temples"
+    "Gateway of South India",
+    "Marina Beach",
+    "Mylapore Heritage",
+    "Carnatic Music",
+    "Dravidian Temples",
+    "Filter Coffee"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "hiddenGem": false,
   "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 7,
+  "hiddenGem": false,
   "topAttractions": [
     {
-      "name": "Marina Beach",
-      "description": "At 13km, the world's second longest urban beach (after Cox's Bazar in Bangladesh). The beach promenade (Beach Road) passes the Lighthouse, the Anna Memorial, and statues of Tamil leaders. Swimming is hazardous (strong undercurrent). Best at sunrise and sunset when thousands of Tamil families and joggers gather.",
-      "location": "South of Fort St. George, Central Chennai"
+      "name": "Marina Beach & Lighthouse",
+      "description": "The world's second-longest natural urban beach, spanning 13 km along the Bay of Bengal, famous for sundown walks, fried fish stalls, and the Chennai Lighthouse elevator view.",
+      "location": "Kamarajar Salai, Marina"
     },
     {
-      "name": "Kapaleeshwarar Temple",
-      "description": "A 7th-century Dravidian Shiva temple in the Mylapore neighborhood \u2014 the spiritual heart of Chennai. The 37m gopuram (entrance tower) is encrusted with 1000+ colorful sculptures of Hindu deities. The inner tank (Kapali Theertham) reflects the tower's image. This is a living, active temple \u2014 arrive for the 6AM or 6PM abhishekam.",
-      "location": "Mylapore, Central Chennai"
+      "name": "Kapaleeshwarar Temple (Mylapore)",
+      "description": "Magnificent 7th-century Dravidian temple dedicated to Lord Shiva, featuring a 37-meter rainbow gopuram, peacock legend carvings, and a sacred water tank.",
+      "location": "Mylapore"
     },
     {
-      "name": "Fort St. George (1644)",
-      "description": "The first English fortress in India, built in 1644 by the British East India Company on the Coromandel Coast. Houses the Fort Museum with the oldest surviving examples of British Indian military uniform, weapons, and colonial artifacts. St. Mary's Church (1680, oldest surviving Anglican church in India) is inside the fort. Entry: \u20b915 (Indian), \u20b9200 (foreign).",
-      "location": "North Chennai, on the seafront"
+      "name": "Fort St. George & Museum",
+      "description": "The first English fortress constructed in India (1644), housing St. Mary's Church (the oldest Anglican church in the East) and rare colonial artifacts.",
+      "location": "Rajaji Salai"
     },
     {
-      "name": "Government Museum Chennai",
-      "description": "One of the oldest museums in India (1851, second oldest public museum in Asia). Contains the finest collection of South Indian bronzes in the world \u2014 the National Art Gallery section has 11th-15th century Chola bronzes of extraordinary quality. The Amravati collection documents 2nd century BCE Buddhist art. Entry: \u20b915 (Indian), \u20b9250 (foreign).",
-      "location": "Egmore, Central Chennai"
+      "name": "San Thome Basilica",
+      "description": "Neo-Gothic Roman Catholic cathedral built over the tomb of St. Thomas the Apostle, one of only three churches worldwide erected over an apostle's relics.",
+      "location": "Santhome High Road"
     },
     {
-      "name": "Mahabalipuram (Mamallapuram) Day Trip",
-      "description": "A UNESCO World Heritage Site 60km south \u2014 7th-8th century Pallava dynasty shore temples, rathas (chariot-shaped temples), and the enormous Arjuna's Penance rock carving (27m \u00d7 9m bas-relief). The Shore Temple (7th century) is the oldest structural stone temple in South India. Bus from Chennai (2 hrs) or taxi.",
-      "location": "60km south of Chennai"
+      "name": "Government Museum & National Art Gallery (Egmore)",
+      "description": "India's second-oldest museum, housing the world's most exquisite collection of Chola bronze sculptures including the iconic Nataraja, alongside rare Roman coins.",
+      "location": "Pantheon Road, Egmore"
     },
     {
-      "name": "Santhome Basilica",
-      "description": "A Roman Catholic Basilica (1896) on the Marina Beach seafront, built over the tomb of St. Thomas the Apostle (who is believed to have lived and died in Chennai/Mylapore in 72 CE). One of 3 churches in the world built over an apostle's tomb (the others being Rome and Spain). Open daily.",
-      "location": "Santhome, South Chennai, on Marina Beach"
+      "name": "Guindy National Park & Snake Park",
+      "description": "One of the very few national parks situated entirely within city limits, preserving tropical dry evergreen scrub, free-roaming spotted deer, blackbucks, and rare reptiles.",
+      "location": "Guindy"
+    },
+    {
+      "name": "Besant Nagar (Elliot's) Beach",
+      "description": "Clean, relaxed seaside promenade featuring the Karl Schmidt Memorial, vibrant coastal cafes, and sunrise yoga gatherings.",
+      "location": "Besant Nagar"
+    },
+    {
+      "name": "DakshinaChitra Heritage Museum",
+      "description": "Living history museum showcasing 18 authentic reconstructed ancestral houses representing the crafts, architecture, and performing arts of South India.",
+      "location": "East Coast Road (Muttukadu)"
+    },
+    {
+      "name": "Kalakshetra Foundation",
+      "description": "Renowned classical academy founded by Rukmini Devi Arundale in 1936, preserving pure Bharatanatyam dance, Carnatic music, and traditional handloom weaving.",
+      "location": "Thiruvanmiyur"
+    },
+    {
+      "name": "Theosophical Society International Headquarters & 450-yr Banyan Tree",
+      "description": "Lush 260-acre peaceful woodland retreat on the Adyar River estuary, featuring migratory birds and the legendary Adyar Banyan Tree spanning 40,000 sq ft.",
+      "location": "Adyar"
+    },
+    {
+      "name": "Parthasarathy Temple (Triplicane)",
+      "description": "8th-century Vaishnavite shrine celebrated for its inscriptions and five distinct avatar forms of Lord Krishna, displaying original Pallava stone architecture.",
+      "location": "Triplicane"
+    },
+    {
+      "name": "Cholamandal Artists' Village",
+      "description": "India's largest self-supporting artists' commune founded in 1966 along the scenic East Coast Road, displaying contemporary Indian sculptures and paintings.",
+      "location": "Injambakkam, ECR"
     }
   ],
-  "activities": [
+  "itineraries": [
     {
-      "name": "City Sightseeing Tour",
-      "price": "INR 500"
+      "type": "2-Day City & Coastal Highlights",
+      "durationDays": 2,
+      "estimatedCost": 5200,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "07:30 AM",
+              "activity": "Mylapore Temple Walk & Filter Coffee",
+              "description": "Seek blessings at Kapaleeshwarar Temple and enjoy authentic filter coffee and crispy ghee roast at Rayar's Mess.",
+              "costEstimate": 120
+            },
+            {
+              "time": "10:30 AM",
+              "activity": "San Thome Cathedral & Museum",
+              "description": "Visit the tomb of St. Thomas Apostle and explore the neo-gothic coastal basilica.",
+              "costEstimate": 0
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Government Museum Egmore Bronze Gallery",
+              "description": "Admire the world's finest Chola bronze sculptures, including the cosmic dancer Nataraja.",
+              "costEstimate": 50
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Marina Beach Promenade & Lighthouse",
+              "description": "Take the elevator to the top of Chennai Lighthouse for an aerial view of the coastline, then sample sundal and chili bhajji on the sand.",
+              "costEstimate": 150
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "09:00 AM",
+              "activity": "Fort St. George & St. Mary's Church",
+              "description": "Tour the 17th-century British bastion and oldest British building in India.",
+              "costEstimate": 25
+            },
+            {
+              "time": "11:30 AM",
+              "activity": "DakshinaChitra Cultural Village (ECR)",
+              "description": "Immerse in traditional South Indian wooden homes, pottery, and silk weaving.",
+              "costEstimate": 175
+            },
+            {
+              "time": "02:30 PM",
+              "activity": "Chettinad Feast at Anjappar or Raintree",
+              "description": "Relish spicy Chettinad chicken, mutton chukka, and flaky parotta.",
+              "costEstimate": 600
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Besant Nagar (Elliot's Beach) Sunset & Cafes",
+              "description": "Relax at Elliot's beach by Karl Schmidt Memorial and enjoy sea-view gelatos.",
+              "costEstimate": 250
+            }
+          ]
+        }
+      ]
     },
     {
-      "name": "Heritage Walk",
-      "price": "INR 300"
-    },
-    {
-      "name": "Local Market Shopping",
-      "price": "Variable"
-    },
-    {
-      "name": "Food Tasting Trail",
-      "price": "INR 800"
-    },
-    {
-      "name": "Cultural Evening Show",
-      "price": "INR 400"
-    },
-    {
-      "name": "Museum Visit",
-      "price": "INR 50"
-    },
-    {
-      "name": "Sunset Viewpoint",
-      "price": "Free"
-    },
-    {
-      "name": "Nature Trek/Walk",
-      "price": "Free"
+      "type": "4-Day Deep Heritage & Cultural Immersion",
+      "durationDays": 4,
+      "estimatedCost": 11000,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Heritage Mylapore & Kapaleeshwarar Temple",
+              "description": "Sacred Dravidian towers, temple tank, and heritage street markets.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Traditional Banana Leaf Lunch at Murugan Idli Shop",
+              "description": "Podi idlis drenched in ghee, onion uthappam, and 4 varieties of chutney.",
+              "costEstimate": 300
+            },
+            {
+              "time": "Evening",
+              "activity": "Marina Beach Sunset & Lighthouse Observation Deck",
+              "description": "Panoramic coastlines and street seafood on the sands.",
+              "costEstimate": 100
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Fort St. George, Clive House & St. Mary's",
+              "description": "Colonial origins of Madras and East India Company museum.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Egmore Museum Chola Bronzes & Amaravati Sculptures",
+              "description": "Rare historical archaeological artifacts and Chola bronzes.",
+              "costEstimate": 100
+            },
+            {
+              "time": "Evening",
+              "activity": "Shopping at T. Nagar (Ranganathan Street)",
+              "description": "Shop for Kanchipuram silk sarees, temple jewelry, and brass lamps.",
+              "costEstimate": 500
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Theosophical Society Gardens & Adyar Banyan Tree",
+              "description": "Tranquil green sanctuary with a 450-year-old sprawling banyan.",
+              "costEstimate": 0
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Kalakshetra Classical Dance Academy Tour",
+              "description": "Witness Bharatanatyam students practicing under banyan canopies.",
+              "costEstimate": 150
+            },
+            {
+              "time": "Evening",
+              "activity": "Besant Nagar Beach & Seaside Dinner",
+              "description": "Evening stroll along Elliot's Beach and fresh seafood dining.",
+              "costEstimate": 700
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "DakshinaChitra Heritage Village (ECR)",
+              "description": "Hands-on heritage craft workshops and folk dance performances.",
+              "costEstimate": 200
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Cholamandal Artists' Village & Art Galleries",
+              "description": "Modern Indian sculpture gardens and painter studios.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Evening",
+              "activity": "Carnatic Music Concert at The Music Academy",
+              "description": "Attend an evening classical Carnatic vocal or veena recital.",
+              "costEstimate": 400
+            }
+          ]
+        }
+      ]
     }
   ],
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 2400,
+        "max": 8000
+      },
+      "food": {
+        "min": 1000,
+        "max": 2800
+      },
+      "activities": {
+        "min": 400,
+        "max": 1500
+      },
+      "totalPerPerson": {
+        "min": 3800,
+        "max": 12300
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 4800,
+        "max": 16000
+      },
+      "food": {
+        "min": 2200,
+        "max": 6000
+      },
+      "activities": {
+        "min": 1000,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 8000,
+        "max": 25200
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 8400,
+        "max": 28000
+      },
+      "food": {
+        "min": 3800,
+        "max": 10500
+      },
+      "activities": {
+        "min": 1800,
+        "max": 5500
+      },
+      "totalPerPerson": {
+        "min": 14000,
+        "max": 44000
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Bangalore": {
+      "distanceKm": 345,
+      "flight": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "1h"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 180,
+        "duration": "4h 30m (Vande Bharat / Shatabdi)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 550,
+        "duration": "6h (KSRTC Flybus / Private)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 4800,
+        "duration": "5h 30m"
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 505,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "1h 10m"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 275,
+        "duration": "6h (Vande Bharat Express)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 650,
+        "duration": "8h (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 7500,
+        "duration": "7h 30m"
+      }
+    },
+    "Madurai": {
+      "distanceKm": 460,
+      "flight": {
+        "available": true,
+        "priceMin": 2900,
+        "duration": "1h 15m"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 245,
+        "duration": "5h 30m (Tejas Express)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 600,
+        "duration": "7h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6800,
+        "duration": "6h 45m"
+      }
+    },
+    "Trichy": {
+      "distanceKm": 330,
+      "flight": {
+        "available": true,
+        "priceMin": 2400,
+        "duration": "55m"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 190,
+        "duration": "4h (Rockfort Express)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 420,
+        "duration": "5h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 4800,
+        "duration": "5h"
+      }
+    }
+  },
   "localFood": [
-    "Idli",
-    "Dosa",
-    "Filter Coffee",
-    "Local Sweets",
-    "Street Food Chaat",
-    "Traditional Thali"
+    "Madras Filter Coffee (Degree Kaapi in brass dabara-tumbler)",
+    "Mylapore Rayar's Mess Ghee Podi Idli & Crispy Medu Vada",
+    "Murugan Idli Shop 4-Chutney Platter with Ghee Roast Dosa",
+    "Authentic Chettinad Pepper Chicken & Mutton Chukka",
+    "Marina Beach Fresh Sundal (Tempered Spiced Chickpeas)",
+    "Crispy Hot Chili and Plantain Bajjis on the Beach",
+    "Thalappakatti Mutton Biryani (Seeraga Samba Rice)",
+    "Traditional South Indian Banana Leaf Meals with Rasam & Payasam"
   ],
   "shopping": [
-    "Main Bazaar",
-    "Handicraft Emporium",
-    "Spice Market",
-    "Local Artisans Street",
-    "Textile Market"
-  ],
-  "culture": "The culture of Chennai is a vibrant tapestry of traditional arts, festivals, and culinary delights, deeply influenced by its historical roots.",
-  "festivals": [
-    "Diwali (Oct-Nov)",
-    "Holi (March)",
-    "Local State Festival",
-    "Navratri"
+    "Authentic Kanchipuram Pure Mulberry Silk Sarees (Nalli, Kumaran)",
+    "Mylapore Temple Tank Brass Diyas, Bronze Statues & Tanjore Art",
+    "Traditional Kumbakonam Degree Coffee Powder (Chicory blend)",
+    "DakshinaChitra Handmade Terracotta Pottery & Handlooms",
+    "Carnatic Music Instruments & Classical Silk Dhotis"
   ],
   "hotels": [
     {
-      "name": "Taj Heritage",
-      "price": "INR 10000-15000"
+      "name": "Taj Connemara (1891 Colonial Heritage Luxury)",
+      "price": "₹11,000/night"
     },
     {
-      "name": "The Grand Resort",
-      "price": "INR 6000-10000"
+      "name": "The Leela Palace Chennai (Sea-facing Ultra Luxury)",
+      "price": "₹16,500/night"
     },
     {
-      "name": "Boutique Stay",
-      "price": "INR 4000-7000"
+      "name": "Clarion Hotel President (Central Mylapore Comfort)",
+      "price": "₹4,200/night"
     },
     {
-      "name": "City Central Hotel",
-      "price": "INR 3000-5000"
-    },
-    {
-      "name": "Backpacker Hostel",
-      "price": "INR 800-1500"
-    },
-    {
-      "name": "Budget Inn",
-      "price": "INR 1500-2500"
+      "name": "Zostel Chennai (Central Solo Backpacker)",
+      "price": "₹1,000/night"
     }
   ],
   "restaurants": [
     {
-      "name": "The Royal Feast",
-      "cuisine": "Fine Dining"
+      "name": "Rayar's Mess (Mylapore's 1935 Legend for Idlis & Ghee Pongal)",
+      "cuisine": "Traditional Tamil Breakfast"
     },
     {
-      "name": "Local Flavours Cafe",
-      "cuisine": "Traditional Authentic"
+      "name": "Murugan Idli Shop (Iconic Idli & Chutneys)",
+      "cuisine": "South Indian Vegetarian"
     },
     {
-      "name": "Street Bite",
-      "cuisine": "Street Food"
+      "name": "Annalakshmi Restaurant (Spiritual Fine Dining Meals)",
+      "cuisine": "Pure South Indian Thali"
     },
     {
-      "name": "Ocean/Hill View Resto",
-      "cuisine": "Multi-cuisine"
-    },
-    {
-      "name": "Heritage Thali",
-      "cuisine": "Regional Thali"
+      "name": "Dakshin at Crowne Plaza (Master Chefs of South India)",
+      "cuisine": "Coastal & Heritage South Indian"
     }
   ],
   "travelTips": [
-    "Book accommodations in advance during peak season",
-    "Try the local street food but ensure it is hot and fresh",
-    "Bargain politely at local markets",
-    "Use authorized taxis or rideshare apps",
-    "Respect local customs and dress modestly at religious sites",
-    "Carry cash for small purchases"
+    "Use Chennai Metro Rail directly from Airport terminals into Central, Egmore, and AG-DMS to avoid peak highway traffic.",
+    "Dress conservatively with shoulders and knees covered when visiting Kapaleeshwarar and Parthasarathy temples; footwear must be left at the temple token counters.",
+    "Visit Marina Beach either at sunrise (6 AM for peaceful walks) or after 5 PM for the lively evening carnival atmosphere."
   ],
   "packingTips": [
-    "Comfortable walking shoes",
-    "Weather-appropriate clothing",
-    "Power bank",
-    "Sunscreen and sunglasses",
-    "Basic first-aid kit"
+    "Lightweight cotton apparel",
+    "Comfortable slip-on walking sandals",
+    "Sun hat and sunglasses",
+    "Umbrella for sudden coastal showers",
+    "Reusable water bottle"
   ],
-  "weather": {
-    "summer": "30\u00b0C to 42\u00b0C",
-    "monsoon": "25\u00b0C to 35\u00b0C",
-    "winter": "10\u00b0C to 25\u00b0C"
-  },
-  "transport": [
-    "Auto Rickshaw (INR 50-150)",
-    "Taxi (INR 200-500)",
-    "Local Bus (INR 15-40)",
-    "Rideshare Apps"
-  ],
-  "itineraries": [
-    {
-      "name": "Highlights Tour",
-      "days": 2,
-      "activities": [
-        "Day 1: Arrival, City Center Attractions, Evening Market",
-        "Day 2: Historical Sites, Local Food Tasting, Departure"
-      ]
-    },
-    {
-      "name": "Deep Dive Experience",
-      "days": 3,
-      "activities": [
-        "Day 1: Essential Monuments",
-        "Day 2: Culture, Arts, and Shopping",
-        "Day 3: Nature/Surroundings and Relaxation"
-      ]
-    }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "culture": "Chennai is the world capital of Carnatic classical music and Bharatanatyam dance, peaking each December-January during the legendary 'Margazhi Music Season' with over 2,000 live performances across sabhas."
 }

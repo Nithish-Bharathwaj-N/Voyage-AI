@@ -1,332 +1,371 @@
 {
-  "id": "mahabalipuram-01",
+  "id": "tn-mahabs-01",
   "slug": "mahabalipuram",
-  "name": "Mahabalipuram",
+  "name": "Mahabalipuram (Mamallapuram)",
   "state": "Tamil Nadu",
   "country": "India",
   "category": "Heritage",
-  "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 56000,
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 145000,
   "coordinates": {
     "lat": 12.6269,
     "lng": 80.1927
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1596422846543-75c6fc197f07?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1200&auto=format&fit=crop"
-  ],
-  "description": "UNESCO World Heritage \u2014 Pallava dynasty 7th-century Shore Temple (on ocean's edge), Arjuna's Penance (world's largest bas-relief), and rock-cut rathas (stone chariots). Excellent surfing beach.",
-  "history": "Mahabalipuram has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 12,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd7%2FA_collage_of_Mamallapuram_town_Tamil_Nadu_India.jpg%2F1920px-A_collage_of_Mamallapuram_town_Tamil_Nadu_India.jpg",
+  "description": "UNESCO World Heritage seaside sanctuary of the 7th-century Pallava dynasty. Renowned for monolithic rock-cut cave temples, the coastal Shore Temple, Arjuna's Penance bas-relief, and a thriving granite sculpting and surfing culture.",
+  "history": "Flourishing under Pallava king Narasimhavarman I (Mamalla) in the 7th century, Mahabalipuram served as the premier maritime port connecting ancient India to Southeast Asia, Persia, and the Roman Empire. The rock-cut monuments established early Dravidian temple architecture.",
+  "bestSeason": "Nov–Feb",
+  "idealDuration": "2 days",
+  "temperature": "22°C–31°C (Coastal maritime)",
+  "nearestAirport": "Chennai International Airport (MAA) — 55 km (1.2 hrs along ECR)",
+  "nearestRailwayStation": "Chengalpattu Junction (CGL) — 29 km / Chennai Central (60 km)",
+  "nearestBusStand": "Mahabalipuram Bus Stand (Frequent buses from Chennai CMBT & Broadway)",
+  "transport": "Easily walkable; bicycle and scooter rentals are widely available for traveling between the Shore Temple, Krishna's Butterball, and the beach.",
+  "weather": "Breezy coastal weather; best visited from November to February during the annual Mamallapuram Indian Dance Festival.",
   "tags": [
-    "UNESCO",
-    "Pallava",
+    "UNESCO World Heritage",
     "Shore Temple",
-    "Heritage",
+    "Pancha Rathas",
+    "Rock Cut Architecture",
+    "Pallava Dynasty",
     "Surfing"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 7,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 5,
-  "budgetScore": 8,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Mahabalipuram has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1804,
-      "flight": {
-        "priceMin": 8119,
-        "priceMax": 12630,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2165,
-        "priceMax": 5052,
-        "duration": "22h 33m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1443,
-        "priceMax": 3247,
-        "duration": "30h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21652,
-        "priceMax": 32478,
-        "duration": "25h",
-        "available": false
-      }
+  "topAttractions": [
+    {
+      "name": "UNESCO Shore Temple",
+      "description": "Iconic 8th-century granite temple standing directly on the shores of the Bay of Bengal, built during King Rajasimha's reign to withstand oceanic salt sprays and tsunamis.",
+      "location": "Beach Road"
     },
-    "Mumbai": {
-      "distanceKm": 1061,
-      "flight": {
-        "priceMin": 4774,
-        "priceMax": 7426,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1273,
-        "priceMax": 2970,
-        "duration": "13h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 848,
-        "priceMax": 1909,
-        "duration": "17h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12731,
-        "priceMax": 19097,
-        "duration": "15h",
-        "available": false
-      }
+    {
+      "name": "Pancha Rathas (Five Chariots)",
+      "description": "Five monolithic stone temples carved out of single pink granite boulders in the 7th century, named after the Pandavas and Draupadi, flanked by monolithic elephant and lion statues.",
+      "location": "1 km south of town center"
     },
-    "Bengaluru": {
-      "distanceKm": 284,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 341,
-        "priceMax": 800,
-        "duration": "3h 33m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 227,
-        "priceMax": 600,
-        "duration": "4h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3411,
-        "priceMax": 5117,
-        "duration": "4h",
-        "available": true
-      }
+    {
+      "name": "Arjuna's Penance (Descent of the Ganges)",
+      "description": "The world's largest open-air stone bas-relief (96 ft x 43 ft), depicting celestial beings, elephants, and ascetics celebrating the descent of the sacred river Ganges.",
+      "location": "West of main road"
     },
-    "Chennai": {
-      "distanceKm": 51,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "0h 38m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "0h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 1500,
-        "priceMax": 3000,
-        "duration": "0h",
-        "available": true
-      }
+    {
+      "name": "Krishna's Butterball",
+      "description": "A gigantic 250-ton granite boulder balancing precariously on a 45-degree smooth rock slope for over 1,200 years, defying gravity.",
+      "location": "Town Monument Complex"
     },
-    "Kolkata": {
-      "distanceKm": 1404,
-      "flight": {
-        "priceMin": 6316,
-        "priceMax": 9826,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1684,
-        "priceMax": 3930,
-        "duration": "17h 32m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1123,
-        "priceMax": 2526,
-        "duration": "23h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16845,
-        "priceMax": 25267,
-        "duration": "20h",
-        "available": false
-      }
+    {
+      "name": "Mahishasuramardini Cave Temple",
+      "description": "Rock-cut cave sanctuary containing extraordinary carvings of Goddess Durga slaying the buffalo demon Mahishasura, regarded as the pinnacle of Indian relief sculpture.",
+      "location": "Lighthouse hill"
     },
-    "Hyderabad": {
-      "distanceKm": 560,
-      "flight": {
-        "priceMin": 2519,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 671,
-        "priceMax": 1567,
-        "duration": "6h 59m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 447,
-        "priceMax": 1007,
-        "duration": "9h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6718,
-        "priceMax": 10077,
-        "duration": "7h",
-        "available": true
-      }
+    {
+      "name": "Tiger Cave (Saluvankuppam)",
+      "description": "Secluded 8th-century coastal rock-cut mandapa crowned by an elaborate amphitheater of 11 carved tiger heads, surrounded by casuarina groves.",
+      "location": "5 km north of Mahabalipuram"
     },
-    "Ahmedabad": {
-      "distanceKm": 1409,
-      "flight": {
-        "priceMin": 6339,
-        "priceMax": 9861,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1690,
-        "priceMax": 3944,
-        "duration": "17h 36m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1127,
-        "priceMax": 2535,
-        "duration": "23h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16905,
-        "priceMax": 25357,
-        "duration": "20h",
-        "available": false
-      }
+    {
+      "name": "Olakkannesvara Temple & Historic Lighthouse",
+      "description": "Historic 1887 circular stone lighthouse and 8th-century clifftop shrine offering panoramic views over the Coromandel coastline.",
+      "location": "Lighthouse hill"
     },
-    "Pune": {
-      "distanceKm": 943,
-      "flight": {
-        "priceMin": 4244,
-        "priceMax": 6601,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1131,
-        "priceMax": 2640,
-        "duration": "11h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 754,
-        "priceMax": 1697,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11317,
-        "priceMax": 16976,
-        "duration": "13h",
-        "available": false
-      }
+    {
+      "name": "Mahabalipuram Beach & Surf School",
+      "description": "Golden sand beach with consistent right-hand point breaks, making it one of India's premier surfing and paddleboarding destinations.",
+      "location": "Shore Temple beach"
     }
-  },
+  ],
+  "itineraries": [
+    {
+      "type": "2-Day Weekend Coastal & Rock Art Trail",
+      "durationDays": 2,
+      "estimatedCost": 5500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "08:00 AM",
+              "activity": "Shore Temple Sunrise & Coastal Walk",
+              "description": "Watch golden sunrise lighting up the granite towers against the crashing waves of Bay of Bengal.",
+              "costEstimate": 40
+            },
+            {
+              "time": "10:30 AM",
+              "activity": "Arjuna's Penance & Krishna's Butterball",
+              "description": "Admire the massive open-air relief carvings and pose under the gravity-defying boulder.",
+              "costEstimate": 40
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Seafood Lunch at Moonrakers",
+              "description": "Grilled jumbo tiger prawns, calamari fry, and crab masala with garlic naan.",
+              "costEstimate": 650
+            },
+            {
+              "time": "03:30 PM",
+              "activity": "Pancha Rathas Monolithic Chariot Tour",
+              "description": "Examine five monolithic rock temples carved from single granite outcroppings.",
+              "costEstimate": 40
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Historic Lighthouse View & Sunset",
+              "description": "Climb the active 1887 masonry lighthouse for a 360-degree ocean and monument view.",
+              "costEstimate": 20
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "07:00 AM",
+              "activity": "Surfing Lesson at Mumu Surf School",
+              "description": "Catch point-break waves on the Coromandel coast with certified surf instructors.",
+              "costEstimate": 1200
+            },
+            {
+              "time": "10:30 AM",
+              "activity": "Tiger Cave Coastal Excursion (Saluvankuppam)",
+              "description": "Explore the rock-cut tiger pavilion and seaside casuarina pine grove.",
+              "costEstimate": 0
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Sculptors' Street Stone Carving Workshop",
+              "description": "Watch master granite sculptors chiseling temple deities using traditional chisel and hammer.",
+              "costEstimate": 100
+            },
+            {
+              "time": "05:00 PM",
+              "activity": "Beachside Sunset Café & Fresh Coconut Water",
+              "description": "Relax at a rooftop seaside shack watching fishing catamarans return with the daily catch.",
+              "costEstimate": 250
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
-        "min": 800,
-        "max": 1500
+        "min": 2500,
+        "max": 7500
       },
       "food": {
-        "min": 1600,
-        "max": 3200
+        "min": 1200,
+        "max": 3000
       },
       "activities": {
         "min": 600,
-        "max": 1600
+        "max": 2000
       },
       "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
+        "min": 4300,
+        "max": 12500
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 2400,
-        "max": 4500
+        "min": 5000,
+        "max": 15000
       },
       "food": {
-        "min": 3200,
-        "max": 6400
+        "min": 2400,
+        "max": 6200
       },
       "activities": {
-        "min": 1200,
-        "max": 3200
+        "min": 1400,
+        "max": 4000
       },
       "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
+        "min": 8800,
+        "max": 25200
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 4800,
-        "max": 9000
+        "min": 9000,
+        "max": 26000
       },
       "food": {
-        "min": 5600,
-        "max": 11200
+        "min": 4200,
+        "max": 11000
       },
       "activities": {
-        "min": 2100,
-        "max": 5600
+        "min": 2500,
+        "max": 7000
       },
       "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
+        "min": 15700,
+        "max": 44000
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 55,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "Suburban to Chengalpattu + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 45,
+        "duration": "1h 45m (Frequent ECR buses)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1400,
+        "duration": "1h 15m along East Coast Road"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 350,
+      "flight": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "Fly to Chennai + 1h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 180,
+        "duration": "5h to Chennai + cab"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 600,
+        "duration": "7h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 5500,
+        "duration": "6h"
+      }
+    },
+    "Pondicherry": {
+      "distanceKm": 95,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 85,
+        "duration": "2h (Direct ECR bus)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1800,
+        "duration": "1h 45m"
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 510,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "Fly to Chennai + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 275,
+        "duration": "7h to Chennai"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 700,
+        "duration": "9h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 7800,
+        "duration": "8h"
+      }
+    }
+  },
+  "localFood": [
+    "Fresh Bay of Bengal Grilled Tiger Prawns with Garlic Butter",
+    "Coromandel Fish Fry (Tawa fried vanjaram / seer fish with spicy marinade)",
+    "Crab Pepper Masala with Hot Malabar Parotta",
+    "Traditional South Indian Filter Coffee & Crispy Ghee Dosa",
+    "Chilled Tender Coconut Water from roadside groves",
+    "Seaside Shakshuka & Vegan Smoothie Bowls at Surf Cafes"
+  ],
+  "shopping": [
+    "Hand-chiseled Granite & Soapstone Sculptures (Ganesha, Buddha, Nataraja)",
+    "Traditional Sea-shell Wind Chimes & Decor",
+    "Handmade Leather Sandals & Bohemian Summer Beachwear",
+    "Handloom Silk Cotton Kurtas & Batik Printed Scarves"
+  ],
+  "hotels": [
+    {
+      "name": "Radisson Blu Resort Temple Bay (Beachfront Luxury)",
+      "price": "₹12,000/night"
+    },
+    {
+      "name": "InterContinental Chennai Mahabalipuram Resort",
+      "price": "₹15,500/night"
+    },
+    {
+      "name": "Grande Bay Resort and Spa (Boutique Poolside)",
+      "price": "₹6,500/night"
+    },
+    {
+      "name": "Mumu Surf Ashram / Homestay (Budget Surfer Haven)",
+      "price": "₹1,200/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Moonrakers Restaurant (Legendary 1980s Seafood Destination)",
+      "cuisine": "Seafood & Coastal"
+    },
+    {
+      "name": "The Wharf at Radisson Blu (Fine Coastal Dining over Waves)",
+      "cuisine": "Grilled Seafood & Wine"
+    },
+    {
+      "name": "Searock Restaurant (Oceanfront Catch-of-the-Day)",
+      "cuisine": "Tandoori & South Indian Fish"
+    },
+    {
+      "name": "Santana Beach Shack (Chilled Shakes & Continental)",
+      "cuisine": "Cafe & Continental"
+    }
+  ],
+  "travelTips": [
+    "One single composite ticket from ASI covers the Shore Temple, Pancha Rathas, and the monument complex on the same day.",
+    "Early mornings (before 8 AM) are the best time to photograph the Shore Temple and Arjuna's Penance before tour buses arrive.",
+    "The East Coast Road (ECR) between Chennai and Mahabalipuram is one of India's most scenic coastal driving routes."
+  ],
+  "packingTips": [
+    "Swimwear / rashguard for beach & surf",
+    "Sunscreen SPF 50+",
+    "Wide-brim hat",
+    "Slip-on walking shoes for rocks",
+    "Sunglasses"
+  ],
+  "culture": "Every January-February, the Department of Tourism organizes the Mamallapuram Dance Festival, where exponents of Bharatanatyam, Kuchipudi, Kathakali, and Odissi perform against the floodlit backdrop of Arjuna's Penance."
 }

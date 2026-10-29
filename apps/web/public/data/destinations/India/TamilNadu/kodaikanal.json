@@ -1,331 +1,486 @@
 {
-  "id": "kodaikanal-01",
+  "id": "tn-kodai-01",
   "slug": "kodaikanal",
   "name": "Kodaikanal",
   "state": "Tamil Nadu",
   "country": "India",
   "category": "Hill Station",
   "budget": "Budget",
-  "rating": 4.5,
-  "reviewCount": 67000,
+  "rating": 4.8,
+  "reviewCount": 160000,
   "coordinates": {
     "lat": 10.2381,
     "lng": 77.4892
   },
   "altitude": 2133,
-  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
-  ],
-  "description": "The 'Princess of Hill Stations' \u2014 a star-shaped lake, Bryant Park, Pine Forests, Pillar Rocks (85m vertical granite columns), and cycling around Kodaikanal Lake (5 km).",
-  "history": "Kodaikanal has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Mar\u2013Jun & Sep\u2013Nov",
-  "idealDuration": "Mar\u2013Jun & Sep\u2013Nov",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fda%2FBoating_in_Kodaikanal_Lake_with_Mist.jpg%2F1920px-Boating_in_Kodaikanal_Lake_with_Mist.jpg",
+  "description": "The 'Princess of Hill Stations' set atop the Palani Hills. Famed for its star-shaped central lake, towering Pillar Rocks, pine forest canopy walks, cliff-hanging Dolphin's Nose, and blooming Kurinji flowers.",
+  "history": "Settled in 1845 by American Christian missionaries and British civil servants seeking refuge from tropical malaria and heat in the Madurai plains. The lake was created in 1863 by Sir Vere Levinge, who stocked it with exotic fish.",
+  "bestSeason": "Sep–May",
+  "idealDuration": "3–4 days",
+  "temperature": "11°C–20°C (Pleasant mountain climate)",
+  "nearestAirport": "Madurai Airport (IXM) — 120 km (3 hrs) / Coimbatore (175 km)",
+  "nearestRailwayStation": "Kodai Road (KQN) — 80 km (2 hrs drive through ghats)",
+  "nearestBusStand": "Kodaikanal Central Bus Station (Buses to Chennai, Madurai, Trichy, Dindigul)",
+  "transport": "Local tourist taxis, bicycles around the lake, and walking. Hiking trails connect Vattakanal to Dolphin's Nose.",
+  "weather": "Misty and cool year-round. Monsoons bring thunderous waterfalls and rolling fog; winters are crisp and serene.",
   "tags": [
-    "Hill Station",
-    "Lake",
-    "Pine Forest",
-    "Pillars",
-    "Tamil Nadu"
+    "Princess of Hill Stations",
+    "Star Lake",
+    "Pillar Rocks",
+    "Pine Forests",
+    "Dolphin's Nose",
+    "Vattakanal"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": false,
-  "adventureScore": 5,
-  "luxuryScore": 7,
-  "budgetScore": 3,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Kodaikanal has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2044,
-      "flight": {
-        "priceMin": 9195,
-        "priceMax": 14304,
-        "duration": "2.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2452,
-        "priceMax": 5721,
-        "duration": "25h 32m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1634,
-        "priceMax": 3678,
-        "duration": "34h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 24522,
-        "priceMax": 36783,
-        "duration": "29h",
-        "available": false
-      }
+  "topAttractions": [
+    {
+      "name": "Pillar Rocks (85m Granite Columns)",
+      "description": "Three majestic vertical granite boulders standing shoulder-to-shoulder, rising 400 feet into the clouds with dramatic abyss viewpoints.",
+      "location": "8 km from lake"
     },
-    "Mumbai": {
-      "distanceKm": 1101,
-      "flight": {
-        "priceMin": 4952,
-        "priceMax": 7704,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1320,
-        "priceMax": 3081,
-        "duration": "13h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 880,
-        "priceMax": 1981,
-        "duration": "18h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13206,
-        "priceMax": 19810,
-        "duration": "15h",
-        "available": false
-      }
+    {
+      "name": "Kodaikanal Star-Shaped Lake",
+      "description": "Scenic 60-acre artificial lake built in 1863 with a 5-km walking and cycling perimeter path, row boating, and horse riding.",
+      "location": "Heart of Kodaikanal"
     },
-    "Bengaluru": {
-      "distanceKm": 304,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 365,
-        "priceMax": 851,
-        "duration": "3h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 243,
-        "priceMax": 600,
-        "duration": "5h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3650,
-        "priceMax": 5475,
-        "duration": "4h",
-        "available": true
-      }
+    {
+      "name": "Coaker's Walk & Misty Cloud View",
+      "description": "A 1-km paved pedestrian path constructed in 1872 along the steep mountain ridge, providing views of the plains below and occasional 'Brocken Spectre' rainbows.",
+      "location": "Near Bryant Park"
     },
-    "Chennai": {
-      "distanceKm": 438,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 525,
-        "priceMax": 1226,
-        "duration": "5h 28m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 350,
-        "priceMax": 788,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5255,
-        "priceMax": 7882,
-        "duration": "6h",
-        "available": true
-      }
+    {
+      "name": "Dolphin's Nose & Echo Rock",
+      "description": "Thrilling cliff edge with a flat, protruding rock resembling a dolphin's beak hanging over a 6,600-foot deep canyon.",
+      "location": "Vattakanal (3 km trek)"
     },
-    "Kolkata": {
-      "distanceKm": 1794,
-      "flight": {
-        "priceMin": 8074,
-        "priceMax": 12560,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2153,
-        "priceMax": 5024,
-        "duration": "22h 25m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1435,
-        "priceMax": 3229,
-        "duration": "29h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21532,
-        "priceMax": 32298,
-        "duration": "25h",
-        "available": false
-      }
+    {
+      "name": "Berijam Lake (Deep Forest Reserve)",
+      "description": "Crystal-clear secluded forest lake surrounded by acacia and pine trees, home to bison, leopards, and migratory waterbirds (permit required).",
+      "location": "21 km southwest of Kodai"
     },
-    "Hyderabad": {
-      "distanceKm": 802,
-      "flight": {
-        "priceMin": 3608,
-        "priceMax": 5613,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 962,
-        "priceMax": 2245,
-        "duration": "10h 1m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 641,
-        "priceMax": 1443,
-        "duration": "13h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9623,
-        "priceMax": 14435,
-        "duration": "11h",
-        "available": false
-      }
+    {
+      "name": "Vattakanal (Little Israel)",
+      "description": "Charming bohemian hamlet known for avocado orchards, cozy cafes, cloud-surfing viewpoints, and the secluded Fairy Falls.",
+      "location": "4 km from Kodai lake"
     },
-    "Ahmedabad": {
-      "distanceKm": 1515,
-      "flight": {
-        "priceMin": 6815,
-        "priceMax": 10601,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1817,
-        "priceMax": 4240,
-        "duration": "18h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1211,
-        "priceMax": 2726,
-        "duration": "25h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18174,
-        "priceMax": 27262,
-        "duration": "21h",
-        "available": false
-      }
+    {
+      "name": "Mannavanur Eco-Tourism Lake",
+      "description": "Serene highland meadow hamlet with rolling green pastures, a tranquil lake, and a central sheep and rabbit research farm.",
+      "location": "34 km from Kodaikanal"
     },
-    "Pune": {
-      "distanceKm": 1000,
-      "flight": {
-        "priceMin": 4502,
-        "priceMax": 7003,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1200,
-        "priceMax": 2801,
-        "duration": "12h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 800,
-        "priceMax": 1800,
-        "duration": "16h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12005,
-        "priceMax": 18008,
-        "duration": "14h",
-        "available": false
-      }
+    {
+      "name": "Guna Caves (Devil's Kitchen)",
+      "description": "Deep exposed tree-root fissures between Pillar Rocks formed by centuries of tectonic shifting, surrounded by towering Shola pine trees.",
+      "location": "Moir Point road"
+    },
+    {
+      "name": "Silver Cascade Falls",
+      "description": "Spectacular 180-foot waterfall cascading from the overflow of Kodai Lake over jagged rocks right along the entrance ghat road.",
+      "location": "8 km on Kodai ghat road"
+    },
+    {
+      "name": "Bryant Park & Glasshouse",
+      "description": "Manicured 20-acre botanical garden established in 1908, featuring 325 species of trees, shrubs, and a dazzling summer horticulture show.",
+      "location": "East of Kodai Lake"
+    },
+    {
+      "name": "Pine Forest Canopy Walk",
+      "description": "Lush symmetrical pine tree plantation planted by Mr. Bryant in 1906, offering a mystical atmosphere popular for morning strolls and photography.",
+      "location": "Near Moir Point"
+    },
+    {
+      "name": "Kurinji Andavar Temple",
+      "description": "Sacred shrine dedicated to Lord Murugan, celebrated for its association with the rare Neelakurinji flower that blooms once every 12 years.",
+      "location": "4 km northeast of Kodai"
     }
-  },
+  ],
+  "itineraries": [
+    {
+      "type": "2-Day Weekend Escape",
+      "durationDays": 2,
+      "estimatedCost": 5800,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "09:00 AM",
+              "activity": "Coaker's Walk & Morning Mist",
+              "description": "Pedestrian cliff walk with valley views over the Cumbum valley and cloud banks.",
+              "costEstimate": 30
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Bryant Park Botanical Stroll",
+              "description": "Wander through landscaped rose arbors and the glass greenhouse.",
+              "costEstimate": 40
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Pillar Rocks & Guna Caves",
+              "description": "Marvel at the 400-foot granite monoliths and mystical pine roots.",
+              "costEstimate": 50
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Star Lake Boating & Cycling",
+              "description": "Pedal-boat on the lake and rent a tandem bicycle to ride the perimeter road.",
+              "costEstimate": 200
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:00 AM",
+              "activity": "Vattakanal Trek to Dolphin's Nose",
+              "description": "Hike through eucalyptus woods down to the sheer cliff rock ledge jutting into the canyon.",
+              "costEstimate": 50
+            },
+            {
+              "time": "12:30 PM",
+              "activity": "Shola Café Lunch in Vattakanal",
+              "description": "Taste fresh wood-fired pizza and homemade hummus in a bohemian cloud café.",
+              "costEstimate": 450
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Pine Forest Walk & Moir Point",
+              "description": "Walk through the tall pine forest canopy with horse rides and roasted sweet corn.",
+              "costEstimate": 100
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Silver Cascade Waterfalls Stop",
+              "description": "Catch the thunderous spray of Silver Cascade before heading down the ghats.",
+              "costEstimate": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "4-Day Complete Wilderness & Meadow Trail",
+      "durationDays": 4,
+      "estimatedCost": 12500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Arrival & Coaker's Walk",
+              "description": "Take in morning views of the southern plains from the ridge.",
+              "costEstimate": 30
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Kodaikanal Lake Boating & Horse Riding",
+              "description": "Classic pedal boating and riding around the star lake.",
+              "costEstimate": 300
+            },
+            {
+              "time": "Evening",
+              "activity": "PT Road Café Hopping & Chocolate Tasting",
+              "description": "Indulge in artisanal chocolate truffles and hot cocoa.",
+              "costEstimate": 350
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Pillar Rocks, Guna Caves & Moir Point",
+              "description": "Explore the vertical granite cliffs and mist-filled chasms.",
+              "costEstimate": 100
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Pine Forest Photography Walk",
+              "description": "Stroll through the century-old pine tree plantation.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Evening",
+              "activity": "Kurinji Andavar Temple Sunset View",
+              "description": "Panoramic sunset view over the Palani Hills valley.",
+              "costEstimate": 20
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Mannavanur Meadow & Eco Lake",
+              "description": "Drive through terraced garlic hills to the rolling sheep farm and lake.",
+              "costEstimate": 300
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Coracle Boating in Mannavanur",
+              "description": "Ride circular coracles on the pristine highland water.",
+              "costEstimate": 200
+            },
+            {
+              "time": "Evening",
+              "activity": "Poombarai Village Terraced Valley Viewpoint",
+              "description": "Overlook the iconic 3,000-year-old terraced farming amphitheater.",
+              "costEstimate": 0
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Berijam Lake Safari (Forest Permit)",
+              "description": "Exclusive morning safari into the protected reserve forest.",
+              "costEstimate": 400
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Dolphin's Nose & Echo Rock Trek",
+              "description": "Clifftop adrenaline rush over a 6,600-foot chasm.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Evening",
+              "activity": "Herbal Oil, Homemade Chocolate & Spices Shopping",
+              "description": "Buy eucalyptus oil, cardamom, and mountain garlic.",
+              "costEstimate": 600
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
-        "min": 800,
-        "max": 1500
+        "min": 2000,
+        "max": 6000
       },
       "food": {
-        "min": 1600,
-        "max": 3200
+        "min": 800,
+        "max": 2200
       },
       "activities": {
-        "min": 600,
-        "max": 1600
+        "min": 400,
+        "max": 1400
       },
       "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
+        "min": 3200,
+        "max": 9600
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 2400,
-        "max": 4500
+        "min": 4500,
+        "max": 13000
       },
       "food": {
-        "min": 3200,
-        "max": 6400
+        "min": 1800,
+        "max": 4800
       },
       "activities": {
         "min": 1200,
         "max": 3200
       },
       "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
+        "min": 7500,
+        "max": 21000
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 4800,
-        "max": 9000
+        "min": 7500,
+        "max": 24000
       },
       "food": {
-        "min": 5600,
-        "max": 11200
+        "min": 3200,
+        "max": 8500
       },
       "activities": {
-        "min": 2100,
-        "max": 5600
+        "min": 2200,
+        "max": 5500
       },
       "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
+        "min": 12900,
+        "max": 38000
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Madurai": {
+      "distanceKm": 120,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 70,
+        "duration": "2h to Kodai Road + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 140,
+        "duration": "3h 30m (Direct TNSTC)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "3h"
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 175,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 120,
+        "duration": "3h to Dindigul + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 210,
+        "duration": "4h 30m (TNSTC/SETC)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3800,
+        "duration": "4h"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 525,
+      "flight": {
+        "available": true,
+        "priceMin": 2600,
+        "duration": "1h to Madurai + 3h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 320,
+        "duration": "8h 15m (Pandian Exp to Kodai Rd)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 750,
+        "duration": "10h 30m (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 8500,
+        "duration": "9h"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 460,
+      "flight": {
+        "available": true,
+        "priceMin": 2900,
+        "duration": "1h to Madurai + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 295,
+        "duration": "9h to Dindigul + bus"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 800,
+        "duration": "9h (KSRTC Airavat Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 7800,
+        "duration": "8h"
+      }
+    }
+  },
+  "localFood": [
+    "Kodaikanal Homemade Dark Chocolates (Fudge, Rum & Raisin, Almond)",
+    "Organic Hill-Grown Avocados & Guacamole",
+    "Wood-Fired Thin Crust Pizza at Vattakanal Cafes",
+    "Kodaikanal Spiced Mountain Corn on Cob",
+    "Tibetan Steamed Momos & Thukpa Noodle Soup",
+    "Chettinad Pepper Chicken with Steaming Malabar Parotta",
+    "Fresh Carrot Halwa & Steaming Filter Coffee"
+  ],
+  "shopping": [
+    "Artisanal Homemade Chocolates from Chocolate Factory",
+    "Locally Harvested Eucalyptus Oil & Pain Relief Oils",
+    "Kodaikanal Hill Garlic (Malai Poondu - GI Tagged)",
+    "Warm Woolen Shawls, Beanies & Handmade Sweaters",
+    "Spices: Green Cardamom, Cloves, Star Anise & Cinnamon"
+  ],
+  "hotels": [
+    {
+      "name": "The Tamara Kodai (Heritage Luxury in Pine Forest)",
+      "price": "₹16,000/night"
+    },
+    {
+      "name": "Sterling Kodai Lake (Lakefront Resort)",
+      "price": "₹6,800/night"
+    },
+    {
+      "name": "Villa Retreat (Boutique Heritage near Coaker's Walk)",
+      "price": "₹5,200/night"
+    },
+    {
+      "name": "Zostel Kodaikanal (Vattakanal Backpacker Haven)",
+      "price": "₹1,100/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Altaf's Café Vattakanal (Middle Eastern & Valley Views)",
+      "cuisine": "Falafel, Shakshuka & Chai"
+    },
+    {
+      "name": "Cloud Street (Wood-Fired Pizza & Lemon Meringue Pie)",
+      "cuisine": "Italian & European Bakery"
+    },
+    {
+      "name": "Tava (Homestyle North Indian Rotis & Curries)",
+      "cuisine": "North Indian Vegetarian"
+    },
+    {
+      "name": "Muncheez (Wraps, Burgers & Fresh Rolls)",
+      "cuisine": "Continental Fast Casual"
+    }
+  ],
+  "travelTips": [
+    "To visit Berijam Lake, obtain an entry permit early morning (from 8:30 AM) from the District Forest Office near the lake.",
+    "Vattakanal to Dolphin's Nose involves slippery tree roots; wear shoes with sturdy rubber grip.",
+    "Rent a bicycle to circle Kodaikanal lake in the early morning before tourist crowds arrive."
+  ],
+  "packingTips": [
+    "Trekking shoes with traction",
+    "Fleece jacket / windcheater",
+    "Rain poncho",
+    "Camera with zoom lens",
+    "Backpack for hikes"
+  ],
+  "culture": "Kodaikanal blends indigenous Palaiyar hill-tribe heritage, American missionary architecture (exemplified by Kodaikanal International School founded in 1901), and a vibrant bohemian backpacker culture in Vattakanal."
 }

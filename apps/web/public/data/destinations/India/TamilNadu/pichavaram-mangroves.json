@@ -1,146 +1,351 @@
 {
-  "id": "pichavaram-mangroves-01",
+  "id": "tn-pichavaram-01",
   "slug": "pichavaram-mangroves",
-  "name": "Pichavaram Mangroves",
-  "state": "TamilNadu",
+  "name": "Pichavaram Mangrove Forest",
+  "state": "Tamil Nadu",
   "country": "India",
   "category": "Nature",
   "budget": "Budget",
   "rating": 4.7,
-  "reviewCount": 4200,
+  "reviewCount": 42000,
   "coordinates": {
     "lat": 11.4285,
-    "lng": 79.7915
+    "lng": 79.782
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Pichavaram is the world's second-largest mangrove forest, located near Chidambaram. Intersected by a complex network of backwaters and connecting the Vellar and Coleroon rivers, it is a fascinating ecosystem.",
-  "history": "Formed over centuries by the accumulation of silt and sand from the rivers, providing a natural defense against cyclones and tsunamis.",
-  "bestSeason": "November to February",
-  "idealDuration": "Half to Full day",
-  "temperature": "24\u00b0C - 32\u00b0C",
-  "rainfall": "Heavy in NE Monsoon",
-  "climate": "Tropical",
-  "nearestAirport": "Puducherry Airport (75 km)",
-  "nearestRailwayStation": "Chidambaram Railway Station (16 km)",
-  "nearestBusStand": "Chidambaram Bus Stand",
-  "roadConnectivity": "Well connected to Chidambaram by road.",
-  "publicTransport": "Local buses from Chidambaram to Pichavaram.",
-  "localTransport": "Autos, Taxis",
+  "altitude": 3,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd1%2FPichavaram-Pno.png",
+  "description": "The world's second-largest mangrove forest ecosystem, spanning 1,100 hectares between the Vellar and Coleroon estuaries. Famous for peaceful rowboat journeys through 4,400 intricate tidal water canals under a canopy of stilt-rooted Rhizophora mangroves.",
+  "history": "Formed over millennia by the estuarine deposits of the Cauvery delta, Pichavaram features 177 species of birds and 20 mangrove species. The forest gained international attention during the 2004 tsunami when its dense stilt root network shielded coastal fishing hamlets from the catastrophic waves.",
+  "bestSeason": "Nov–Feb",
+  "idealDuration": "1–2 days",
+  "temperature": "22°C–31°C (Coastal estuarine breeze)",
+  "nearestAirport": "Puducherry Airport (PNY) — 65 km / Chennai (220 km)",
+  "nearestRailwayStation": "Chidambaram Railway Station (CDM) — 15 km (25 mins)",
+  "nearestBusStand": "Chidambaram Central Bus Stand (Direct town buses to Pichavaram every 30 mins)",
+  "transport": "Government TTDC boats (row boats and motor boats) navigate the mangrove canals. Local auto-rickshaws connect Chidambaram town to the boat jetty.",
+  "weather": "Breezy and pleasant during winter months (November to February) when thousands of migratory waterfowl from Siberia and Central Asia arrive.",
   "tags": [
-    "Mangroves",
-    "Boating",
-    "Eco-tourism"
+    "World Second Largest Mangrove",
+    "Canal Boating",
+    "Chidambaram Temple",
+    "Bird Watching",
+    "Rhizophora Roots",
+    "Eco Tourism"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "seniorFriendly": true,
-  "wheelchairAccessibility": false,
+  "adventureScore": 7,
   "hiddenGem": true,
-  "adventureScore": 6,
-  "luxuryScore": 2,
-  "budgetScore": 9,
-  "travelWarnings": [
-    "Avoid leaning out of the boats in narrow channels"
-  ],
-  "emergencyContacts": [
-    "Police: 100",
-    "Ambulance: 108"
-  ],
-  "nearbyHospitals": [
-    "Rajah Muthiah Medical College, Chidambaram"
-  ],
-  "touristPolice": "Available at TTDC Boat House",
-  "commonScams": [
-    "Boatmen asking for high tips to take you into deeper narrower channels"
-  ],
-  "droneRegulations": "Permit required from Forest Department.",
-  "environmentalGuidelines": "Zero plastic tolerance. Do not damage mangrove roots.",
-  "localEtiquette": "Be respectful of the local environment.",
-  "language": "Tamil, English",
-  "currency": "INR",
-  "photographyTips": "Best light is in the early morning or late afternoon. Wide-angle lens is useful.",
-  "internetQuality": "Moderate",
-  "networkAvailability": "Most networks work, may be patchy inside the deep forest",
-  "crowdLevel": "Moderate",
-  "peakSeason": "December to January",
-  "offSeason": "April to July",
   "topAttractions": [
     {
-      "name": "Mangrove Forest",
-      "description": "Labyrinth of backwaters and mangroves.",
-      "location": "Pichavaram"
-    }
-  ],
-  "activities": [
-    {
-      "name": "Row Boating",
-      "price": "INR 200 - 400"
+      "name": "Pichavaram Mangrove Canal Boat Safari",
+      "description": "Tranquil rowboat or motorboat tour through dense arched mangrove tunnels where tree branches meet overhead like living botanical cathedrals.",
+      "location": "TTDC Pichavaram Boat House"
     },
     {
-      "name": "Motor Boating",
-      "price": "INR 1000 - 1500"
+      "name": "Chidambaram Nataraja Golden Roof Temple",
+      "description": "One of the 5 Pancha Bhoota Shiva temples representing Space (Akasha), famous for its gold-plated sanctum roof, Chidambara Rahasyam, and 108 Bharatanatyam posture carvings.",
+      "location": "Chidambaram (15 km from Pichavaram)"
+    },
+    {
+      "name": "Pichavaram Waterfowl Bird Sanctuary",
+      "description": "Wetland haven hosting over 177 species of resident and migratory birds including painted storks, pelicans, white ibis, and kingfishers.",
+      "location": "Mangrove wetland reserve"
+    },
+    {
+      "name": "Killai Backwaters & Coastal Mudusalodai Beach",
+      "description": "Peaceful sandbar beach where the mangrove channels meet the Bay of Bengal, famous for fresh crab and fish auctioning by local fishermen.",
+      "location": "5 km east of Pichavaram"
     }
   ],
+  "itineraries": [
+    {
+      "type": "2-Day Mangrove Canals & Cosmic Dance Trail",
+      "durationDays": 2,
+      "estimatedCost": 3900,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "07:30 AM",
+              "activity": "Chidambaram Nataraja Temple Morning Puja",
+              "description": "Witness the sacred Spatika Lingam morning crystal abhishekam under the golden roof.",
+              "costEstimate": 20
+            },
+            {
+              "time": "10:00 AM",
+              "activity": "Drive to Pichavaram TTDC Boat House",
+              "description": "Scenic 15-km rural drive past paddy fields and coastal estuaries.",
+              "costEstimate": 0
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "2-Hour Row Boat Tunnel Safari",
+              "description": "Row deep into the narrowest natural canopy tunnels where motor boats cannot reach.",
+              "costEstimate": 350
+            },
+            {
+              "time": "01:30 PM",
+              "activity": "Seafood Lunch at Chidambaram / Pichavaram",
+              "description": "Taste fresh mud crabs, prawns, and parotta with spicy seafood gravy.",
+              "costEstimate": 350
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Watchtower Bird Watching & Sunset",
+              "description": "Climb the forest department watchtower to observe flocks of egrets and storks returning to roost.",
+              "costEstimate": 20
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Killai Estuary & Mudusalodai Fishing Wharf",
+              "description": "Watch local fishermen bringing in fresh catches of mud crabs and sea fish.",
+              "costEstimate": 0
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Annamalai University Marine Biology Aquarium",
+              "description": "Explore the coastal research facility and rare marine specimens.",
+              "costEstimate": 30
+            },
+            {
+              "time": "01:30 PM",
+              "activity": "Traditional Banana Leaf Lunch",
+              "description": "Homestyle South Indian meals with rasam and appalam.",
+              "costEstimate": 150
+            },
+            {
+              "time": "04:00 PM",
+              "activity": "Thillai Kali Amman Temple Visit",
+              "description": "Explore the ancient guardian temple on the northern edge of Chidambaram.",
+              "costEstimate": 20
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 1400,
+        "max": 4200
+      },
+      "food": {
+        "min": 600,
+        "max": 1600
+      },
+      "activities": {
+        "min": 300,
+        "max": 900
+      },
+      "totalPerPerson": {
+        "min": 2300,
+        "max": 6700
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 2800,
+        "max": 8500
+      },
+      "food": {
+        "min": 1200,
+        "max": 3200
+      },
+      "activities": {
+        "min": 500,
+        "max": 1800
+      },
+      "totalPerPerson": {
+        "min": 4500,
+        "max": 13500
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 5000,
+        "max": 15000
+      },
+      "food": {
+        "min": 2200,
+        "max": 5800
+      },
+      "activities": {
+        "min": 900,
+        "max": 3000
+      },
+      "totalPerPerson": {
+        "min": 8100,
+        "max": 23800
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Chidambaram": {
+      "distanceKm": 15,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "Train to Chidambaram Jn"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 20,
+        "duration": "30m (Regular town buses)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 450,
+        "duration": "25m"
+      }
+    },
+    "Pondicherry": {
+      "distanceKm": 65,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 65,
+        "duration": "1h 45m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1600,
+        "duration": "1h 20m"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 225,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 145,
+        "duration": "4h (Cholan Express to Chidambaram)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 280,
+        "duration": "5h along ECR"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3800,
+        "duration": "4h 30m"
+      }
+    },
+    "Trichy": {
+      "distanceKm": 150,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 110,
+        "duration": "3h to Chidambaram"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 180,
+        "duration": "3h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "2h 45m"
+      }
+    }
+  },
   "localFood": [
-    "South Indian Meals",
-    "Seafood"
+    "Fresh Pichavaram Mangrove Mud Crab Roast (Nandu Varuval)",
+    "Estuarine Fried Jumbo Prawns (Iral Thokku with curry leaves & shallots)",
+    "Traditional Chidambaram Steaming Ghee Idlis and Crispy Medu Vadas",
+    "Fresh Seer Fish (Vanjaram) Fry marinated in coastal spices",
+    "Traditional South Indian Banana Leaf Thali with Mor Kuzhambu",
+    "Cold Tender Coconut Water straight from coastal groves"
   ],
   "shopping": [
-    "Local souvenirs at Chidambaram"
-  ],
-  "culture": "Deeply connected with the nearby temple town of Chidambaram.",
-  "festivals": [
-    "Natyanjali at Chidambaram"
+    "Authentic Chidambaram Bronze Nataraja Statues",
+    "Fresh Dry Fish and Prawns from coastal Mudusalodai fishing wharf",
+    "Handcrafted Palm Leaf Hats (ideal for boat rides)",
+    "Handloom Cotton Dhotis and Sarees from Chidambaram weavers"
   ],
   "hotels": [
     {
-      "name": "TTDC Pichavaram",
-      "price": "INR 1500"
+      "name": "TTDC Pichavaram Arignar Anna Complex (Jetty-Side Resort)",
+      "price": "₹2,200/night"
+    },
+    {
+      "name": "Hotel Saradharam Chidambaram (Central City Comfort)",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "The Grand Park Chidambaram (Modern Hotel near Temple)",
+      "price": "₹2,400/night"
+    },
+    {
+      "name": "Vandayar Hotel Chidambaram (Budget Friendly)",
+      "price": "₹1,600/night"
     }
   ],
   "restaurants": [
     {
-      "name": "TTDC Restaurant",
-      "cuisine": "Indian"
+      "name": "TTDC Restaurant Pichavaram (Seafood & Meals)",
+      "cuisine": "South Indian & Fresh Fish"
+    },
+    {
+      "name": "Sri Krishna Bhavan Chidambaram (Pure Vegetarian Meals)",
+      "cuisine": "Traditional Tamil Vegetarian"
+    },
+    {
+      "name": "Gopi Non-Veg Restaurant (Famous for Crab Masala)",
+      "cuisine": "Coastal Non-Vegetarian"
+    },
+    {
+      "name": "Hotel Saradharam Restaurant (Multi-Cuisine)",
+      "cuisine": "Indian & Tandoori"
     }
   ],
   "travelTips": [
-    "Opt for a row boat to enter the narrowest, most beautiful canals."
+    "Opt for the manual rowboat instead of the motorboat; rowboats can enter the narrow, shallow mangrove tunnels where tree branches meet overhead.",
+    "Morning hours between 7:30 AM–10:00 AM offer the best bird-watching opportunities and cooler weather inside the canopy.",
+    "Carry water, a sun hat, and mosquito repellent; wearing life jackets provided at the TTDC counter is mandatory."
   ],
   "packingTips": [
-    "Hat",
-    "Sunscreen",
-    "Water bottle"
+    "Sun hat / cap (essential for open boat sections)",
+    "Sunscreen SPF 50+",
+    "Binoculars for bird watching",
+    "Camera with zoom lens",
+    "Insect repellent spray"
   ],
-  "weather": {
-    "summer": "Hot",
-    "monsoon": "Humid and rainy",
-    "winter": "Cool and pleasant"
-  },
-  "transport": [
-    "Boats",
-    "Taxis"
-  ],
-  "itineraries": [
-    {
-      "name": "Nature Trail",
-      "days": 1,
-      "activities": [
-        "Morning row boat ride through the mangroves",
-        "Lunch at TTDC",
-        "Visit nearby Chidambaram temple"
-      ]
-    }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "culture": "Pichavaram is internationally acclaimed by marine biologists as a prime bio-shield mangrove forest that protects the inland delta from catastrophic sea surges. Combined with Chidambaram's 1,000-year-old cosmic dance philosophy, it offers a blend of natural ecology and ancient spirituality."
 }

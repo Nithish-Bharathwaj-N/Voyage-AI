@@ -45,7 +45,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     // the current session, so this handles the initial auth state without a separate
     // getSession() call causing a race condition.
     const { data: { subscription } } = supabase.auth.onAuthStateChange(
-      (_event, session) => {
+      (_event: any, session: any) => {
         if (!mounted) return;
         setSession(session as Session | null);
         setUser((session as any)?.user ?? null);
@@ -55,7 +55,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
 
     // Also call getSession() as a fallback for real Supabase (where onAuthStateChange
     // may not fire immediately). We only update state if onAuthStateChange hasn't yet.
-    supabase.auth.getSession().then(({ data: { session } }) => {
+    supabase.auth.getSession().then(({ data }: any) => {
+      const session = data?.session;
       if (!mounted) return;
       // Only update if still loading (onAuthStateChange callback may have already run)
       setSession(prev => prev ?? (session as Session | null));

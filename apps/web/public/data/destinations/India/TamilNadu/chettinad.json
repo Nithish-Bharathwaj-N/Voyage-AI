@@ -1,153 +1,371 @@
 {
-  "id": "chettinad-01",
+  "id": "tn-chettinad-01",
   "slug": "chettinad",
-  "name": "Chettinad",
-  "state": "TamilNadu",
+  "name": "Chettinad (Karaikudi)",
+  "state": "Tamil Nadu",
   "country": "India",
-  "category": "Heritage",
+  "category": "Culture",
   "budget": "Mid-range",
-  "rating": 4.7,
-  "reviewCount": 1800,
+  "rating": 4.8,
+  "reviewCount": 78000,
   "coordinates": {
-    "lat": 10.0658,
-    "lng": 78.7844
+    "lat": 10.0734,
+    "lng": 78.7732
   },
-  "altitude": 15,
-  "coverImage": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Famous for its fortress-like mansions and spicy culinary heritage.",
-  "history": "Home to the Nattukottai Chettiars, a prosperous banking community.",
-  "bestSeason": "October to March",
-  "idealDuration": "1-2 Days",
-  "temperature": "24-34\u00b0C",
-  "rainfall": "Moderate",
-  "climate": "Tropical savanna",
-  "nearestAirport": "Madurai/Trichy Airport",
-  "nearestRailwayStation": "Karaikudi Junction",
-  "nearestBusStand": "Local Bus Stand",
-  "roadConnectivity": "Well connected by state highways.",
-  "publicTransport": "Buses available",
-  "localTransport": "Auto-rickshaws, Taxis",
+  "altitude": 82,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Chettinad_palace_karaikudi_2013-09-07_00-11.jpg",
+  "description": "The opulent heritage territory of the Nagarathar (Nattukottai Chettiar) merchant bankers. Famous for palatial mansions with 1,000 windows, handmade Athangudi patterned tiles, antique teakwood bazaars, and world-renowned fiery Chettinad cuisine.",
+  "history": "Chettiars were prosperous maritime trading tycoons in the 19th and early 20th centuries, financing enterprises across Burma, Ceylon, Malaysia, and Vietnam. They channeled their wealth into building colossal mansions featuring Italian marble, Burmese teak pillars, Belgian crystal mirrors, and handcrafted Athangudi floor tiles.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "22°C–32°C (Pleasant dry winter)",
+  "nearestAirport": "Tiruchirappalli International Airport (TRZ) — 85 km (1.5 hrs) / Madurai (90 km)",
+  "nearestRailwayStation": "Karaikkudi Junction (KKDI) — Connected to Chennai and Rameswaram",
+  "nearestBusStand": "Karaikudi New Bus Stand",
+  "transport": "Auto-rickshaws, rental cars, and bicycles for leisurely rides through the quiet mansion lanes of Kanadukathan and Kottaiyur.",
+  "weather": "Tropical dry climate; winter months (October to March) offer pleasant temperatures and mild sunny days.",
   "tags": [
-    "Heritage",
-    "TamilNadu",
-    "Travel",
-    "India"
+    "Heritage Mansions",
+    "Chettinad Cuisine",
+    "Athangudi Tiles",
+    "Nagarathar Heritage",
+    "Antiques",
+    "Burmese Teak"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "seniorFriendly": true,
-  "wheelchairAccessibility": false,
-  "hiddenGem": false,
-  "adventureScore": 3,
-  "luxuryScore": 8,
-  "budgetScore": 5,
-  "travelWarnings": [
-    "Stay hydrated",
-    "Respect local rules"
-  ],
-  "emergencyContacts": [
-    "112",
-    "100",
-    "108"
-  ],
-  "nearbyHospitals": [
-    "Local Government Hospital"
-  ],
-  "touristPolice": "Local Police Station",
-  "commonScams": [
-    "Overcharging by unmetered autos",
-    "Fake tour guides"
-  ],
-  "droneRegulations": "Requires permission in historical and sensitive zones.",
-  "environmentalGuidelines": "Carry your trash back. Avoid single-use plastics.",
-  "localEtiquette": "Dress modestly at religious and historical sites.",
-  "language": "Tamil, English",
-  "currency": "INR",
-  "photographyTips": "Early mornings are best for lighting and fewer crowds.",
-  "internetQuality": "Moderate to Good",
-  "networkAvailability": "Widely available; remote spots might have patchy networks",
-  "crowdLevel": "High",
-  "peakSeason": "December - January",
-  "offSeason": "April - June",
+  "adventureScore": 5,
+  "hiddenGem": true,
   "topAttractions": [
     {
-      "name": "Main Site",
-      "description": "The prime attraction of Chettinad.",
-      "location": "Center"
-    }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing",
-      "price": "Minimal entry fee/Free"
+      "name": "Kanadukathan 1000-Window Palace (Raja's Palace)",
+      "description": "The crown jewel of Chettinad architecture, featuring 1,000 windows, Italian marble floors, Burmese teak pillared courtyards, and Belgian chandeliers.",
+      "location": "Kanadukathan village"
     },
     {
-      "name": "Photography",
-      "price": "Free"
+      "name": "Athangudi Handcrafted Tile Workshops",
+      "description": "Traditional artisanal studios where colorful floral and geometric cement floor tiles are created individually by hand using glass plates and colored oxide slurries.",
+      "location": "Athangudi village, 10 km from Karaikudi"
+    },
+    {
+      "name": "Chettinad Antique Street (Muneeswaran Koil St)",
+      "description": "Bustling heritage market lined with antique emporiums selling salvaged Burmese teak furniture, Swedish enamel tiffins, Tanjore paintings, and brass kitchenware.",
+      "location": "Karaikudi town"
+    },
+    {
+      "name": "Vairavanpatti Temple",
+      "description": "Magnificent 19th-century Nagarathar clan temple dedicated to Lord Bhairava, featuring rare 200-year-old vegetable-dye Ramayana wall frescoes.",
+      "location": "15 km from Karaikudi"
+    },
+    {
+      "name": "Chidambara Vilas Heritage Palace",
+      "description": "A meticulously restored 110-year-old heritage palace in Kadiapatti showcasing authentic Chettinad luxury living and architectural museum tours.",
+      "location": "Kadiapatti"
+    },
+    {
+      "name": "Aayiram Jannal Veedu (1000 Windows House)",
+      "description": "Famous 1941 palatial mansion in Karaikudi boasting exactly 1,000 carved windows and 20 teak wood double-doors, built without a single iron nail.",
+      "location": "Karaikudi"
+    },
+    {
+      "name": "Kavuni Arisi & Chettinad Culinary Trail",
+      "description": "Hands-on culinary demonstration learning the secrets of hand-pounded Chettinad spices, kalpaasi (stone flower), and authentic clay pot cooking.",
+      "location": "Local heritage homestays"
+    },
+    {
+      "name": "Kundrakudi Shanmughanathar Hill Temple",
+      "description": "Historic 11th-century Murugan shrine perched atop a scenic granite hillock resembling a peacock, offering views across the Chettinad scrublands.",
+      "location": "12 km west of Karaikudi"
     }
   ],
+  "itineraries": [
+    {
+      "type": "2-Day Palaces, Crafts & Feast Trail",
+      "durationDays": 2,
+      "estimatedCost": 5500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "09:00 AM",
+              "activity": "Kanadukathan Heritage Mansion Walking Tour",
+              "description": "Stroll along the grand avenues of Kanadukathan exploring palatial facades and inner teak courtyards.",
+              "costEstimate": 100
+            },
+            {
+              "time": "11:30 AM",
+              "activity": "Athangudi Tile Workshop Experience",
+              "description": "Watch master craftsmen pour natural mineral oxides into patterned brass stencils to create tiles.",
+              "costEstimate": 50
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Grand Chettinad Banana Leaf Feast at The Bangala",
+              "description": "Experience the world-renowned 7-course Chettinad feast featuring pepper chicken and crab masala.",
+              "costEstimate": 1100
+            },
+            {
+              "time": "03:30 PM",
+              "activity": "Chettinad Antique Bazaar Hunt",
+              "description": "Browse antique shops on Muneeswaran Koil Street for vintage brass tiffins and teak mirrors.",
+              "costEstimate": 0
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Evening Tea & Seepu Seedai at Heritage Verandah",
+              "description": "Taste crispy Chettinad snacks like Seepu Seedai and Murukku with hot filter coffee.",
+              "costEstimate": 120
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Vairavanpatti Ancient Fresco Temple",
+              "description": "Examine 200-year-old organic vegetable-dye Ramayana murals and rock carvings.",
+              "costEstimate": 20
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Kandangi Handloom Cotton Saree Weaving Center",
+              "description": "Watch weavers make the vibrant checked and striped GI-tagged Kandangi cotton sarees.",
+              "costEstimate": 0
+            },
+            {
+              "time": "01:30 PM",
+              "activity": "Authentic Chettinad Non-Veg Lunch at Friends Mess",
+              "description": "Savor mutton chukka, nandu (crab) roast, and spicy parotta.",
+              "costEstimate": 450
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Kundrakudi Peacock Hill Temple Sunset",
+              "description": "Climb the steps to the hill temple for panoramic golden-hour views over the scrublands.",
+              "costEstimate": 30
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 2500,
+        "max": 8000
+      },
+      "food": {
+        "min": 1200,
+        "max": 3000
+      },
+      "activities": {
+        "min": 300,
+        "max": 1000
+      },
+      "totalPerPerson": {
+        "min": 4000,
+        "max": 12000
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 5000,
+        "max": 16000
+      },
+      "food": {
+        "min": 2400,
+        "max": 6200
+      },
+      "activities": {
+        "min": 600,
+        "max": 2000
+      },
+      "totalPerPerson": {
+        "min": 8000,
+        "max": 24200
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 9000,
+        "max": 28000
+      },
+      "food": {
+        "min": 4200,
+        "max": 11000
+      },
+      "activities": {
+        "min": 1100,
+        "max": 3500
+      },
+      "totalPerPerson": {
+        "min": 14300,
+        "max": 42500
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Trichy": {
+      "distanceKm": 85,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 65,
+        "duration": "1h 15m (Frequent trains)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 90,
+        "duration": "1h 45m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1800,
+        "duration": "1h 20m"
+      }
+    },
+    "Madurai": {
+      "distanceKm": 90,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 70,
+        "duration": "1h 30m"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 95,
+        "duration": "2h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1900,
+        "duration": "1h 30m"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 410,
+      "flight": {
+        "available": true,
+        "priceMin": 2400,
+        "duration": "Fly to Trichy + 1.2h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 240,
+        "duration": "7h (Rameswaram Exp to Karaikudi)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 550,
+        "duration": "7h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 5800,
+        "duration": "6h 30m"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 425,
+      "flight": {
+        "available": true,
+        "priceMin": 2600,
+        "duration": "Fly to Trichy + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 275,
+        "duration": "8h 30m"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 680,
+        "duration": "8h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6400,
+        "duration": "7h 30m"
+      }
+    }
+  },
   "localFood": [
-    "Chettinad Chicken",
-    "Paniyaram"
+    "Authentic Chettinad Pepper Chicken (Kozhi Milagu Masala cooked in hand-ground spices)",
+    "Mutton Uppu Kari (Succulent dry mutton braised with whole red chillies and shallots)",
+    "Chettinad Crab Curry (Nandu Masala rich in freshly roasted coriander and fennel)",
+    "Vellai Paniyaram (Pillow-soft fermented rice-urad dumplings fried in ghee)",
+    "Kavuni Arisi (Royal black glutinous rice pudding with cardamom and grated coconut)",
+    "Crispy Seepu Seedai and Chettinad Kai Murukku"
   ],
   "shopping": [
-    "Local Handicrafts",
-    "Souvenirs"
-  ],
-  "culture": "Rich in art, architecture, and spicy culinary traditions.",
-  "festivals": [
-    "Pongal",
-    "Tamil New Year"
+    "Handmade Athangudi Patterned Floor Tiles (Custom order or decorative single tiles)",
+    "Chettinad Kandangi Handloom Cotton Sarees (GI Tagged)",
+    "Salvaged Burmese Teakwood Furniture, Mirrors & Antique Brass Urulis",
+    "Authentic Hand-Pounded Chettinad Masala Powders & Dry Spices (Kalpasi, Marathi Mokku)",
+    "Traditional Palm Leaf Woven Baskets (Kottan - UNESCO recognized craft)"
   ],
   "hotels": [
     {
-      "name": "Standard Guesthouse",
-      "price": "INR 1500/night"
+      "name": "The Bangala Karaikudi (India's Pioneer Heritage Hotel)",
+      "price": "₹8,500/night"
+    },
+    {
+      "name": "Visalam - CGH Earth (1930s Restored Chettiar Mansion)",
+      "price": "₹10,500/night"
+    },
+    {
+      "name": "Chidambara Vilas (Luxury Heritage Palace Hotel)",
+      "price": "₹9,200/night"
+    },
+    {
+      "name": "Chettinadu Court (Traditional Homestay in Kanadukathan)",
+      "price": "₹3,400/night"
     }
   ],
   "restaurants": [
     {
-      "name": "Local Eatery",
-      "cuisine": "South Indian"
+      "name": "The Bangala Dining Room (World Renowned Chettinad Feast)",
+      "cuisine": "Chettinad Heritage Gourmet"
+    },
+    {
+      "name": "Visalam Restaurant (Organic Farm-to-Table Traditional Meals)",
+      "cuisine": "Chettinad Vegetarian & Non-Veg"
+    },
+    {
+      "name": "Friends Mess Karaikudi (Famed for Mutton Chukka & Biryani)",
+      "cuisine": "Local Mess Dining"
+    },
+    {
+      "name": "Priya Mess (Authentic Banana Leaf Meals)",
+      "cuisine": "South Indian Homestyle"
     }
   ],
   "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep cash handy."
+    "Hire a bicycle in Kanadukathan to explore the quiet heritage village streets; you will see dozens of towering mansion facades.",
+    "The antique shops on Muneeswaran Koil Street in Karaikudi bargain; inspect wood joints and brass stamps carefully.",
+    "Book your lunch at The Bangala at least 24 hours in advance, as seats for the multi-course meal fill up daily."
   ],
   "packingTips": [
-    "Cotton clothes",
-    "Sunscreen",
-    "Hat"
+    "Light cotton clothing (linen/cotton)",
+    "Walking shoes",
+    "Camera with wide-angle lens for mansion courtyards",
+    "Sun hat and sunglasses"
   ],
-  "weather": {
-    "summer": "Hot",
-    "monsoon": "Humid and rainy",
-    "winter": "Pleasant"
-  },
-  "transport": [
-    "Local buses and autos"
-  ],
-  "itineraries": [
-    {
-      "name": "Weekend in Chettinad",
-      "days": 2,
-      "activities": [
-        "Arrival",
-        "Local Tour",
-        "Departure"
-      ]
-    }
-  ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "culture": "Chettinad's architectural grandeur was made possible by the Nagarathar community's global mercantile trade. Their joint-family palatial homes were built with central open courtyards designed for monsoon rainwater harvesting, cooling natural ventilation, and lavish multi-day weddings."
 }

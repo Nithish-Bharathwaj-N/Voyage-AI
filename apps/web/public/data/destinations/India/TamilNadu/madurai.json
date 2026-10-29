@@ -1,331 +1,459 @@
 {
-  "id": "madurai-01",
+  "id": "tn-madurai-01",
   "slug": "madurai",
   "name": "Madurai",
   "state": "Tamil Nadu",
   "country": "India",
-  "category": "Culture",
+  "category": "Heritage",
   "budget": "Budget",
-  "rating": 4.6,
-  "reviewCount": 134000,
+  "rating": 4.9,
+  "reviewCount": 240000,
   "coordinates": {
     "lat": 9.9252,
     "lng": 78.1198
   },
   "altitude": 101,
-  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
-  ],
-  "description": "The cultural capital of Tamil Nadu \u2014 Meenakshi Amman Temple (14 gopurams, 33,000 sculptures) is a living city of devotion. The Gandhi Museum and Thirumalai Nayak Palace are outstanding.",
-  "history": "Madurai has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg",
+  "description": "The 'Athens of the East' and one of the oldest continuously inhabited cities in the world. Crowned by the awe-inspiring Meenakshi Amman Temple, famed for midnight food culture, fragrant jasmine flowers, and Nayak dynasty palaces.",
+  "history": "Dating back to the Sangam era (3rd century BCE), Madurai was the glorious capital of the Pandyan kings. It was celebrated in ancient Greek and Roman travelogues by Megasthenes. In the 16th-17th centuries, Thirumalai Nayak transformed the city into an architectural marvel.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2–3 days",
+  "temperature": "21°C–33°C (Tropical inland)",
+  "nearestAirport": "Madurai International Airport (IXM) — 12 km from city center",
+  "nearestRailwayStation": "Madurai Junction (MDU) — Major Southern Railway hub",
+  "nearestBusStand": "Mattuthavani Integrated Bus Terminus (MIBT) & Arappalayam Bus Stand",
+  "transport": "Auto-rickshaws, shared autos, and city buses connect all major sights. The temple heritage precinct around the 4 Chithirai streets is best explored on foot.",
+  "weather": "Warm and dry throughout the year; winter months (November to February) are mild, breezy, and the most comfortable for temple exploration.",
   "tags": [
-    "Meenakshi Temple",
-    "Tamil Culture",
-    "Gopuram",
-    "Heritage",
-    "Devotion"
+    "Meenakshi Amman Temple",
+    "Athens of the East",
+    "Thirumalai Nayak Palace",
+    "Jigarthanda",
+    "Madurai Malli",
+    "Pandyan Dynasty"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 8,
-  "budgetScore": 5,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Madurai has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2080,
-      "flight": {
-        "priceMin": 9361,
-        "priceMax": 14561,
-        "duration": "2.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2496,
-        "priceMax": 5824,
-        "duration": "26h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1664,
-        "priceMax": 3744,
-        "duration": "34h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 24963,
-        "priceMax": 37444,
-        "duration": "29h",
-        "available": false
-      }
+  "topAttractions": [
+    {
+      "name": "Meenakshi Amman Temple (14 Gopurams)",
+      "description": "Architectural wonder of the world spanning 14 acres with 14 towering gopurams encrusted with thousands of painted mythological figures, the Hall of 1000 Pillars, and golden lotus tank.",
+      "location": "Heart of Madurai old town"
     },
-    "Mumbai": {
-      "distanceKm": 1163,
-      "flight": {
-        "priceMin": 5234,
-        "priceMax": 8142,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1395,
-        "priceMax": 3256,
-        "duration": "14h 32m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 930,
-        "priceMax": 2093,
-        "duration": "19h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13958,
-        "priceMax": 20937,
-        "duration": "16h",
-        "available": false
-      }
+    {
+      "name": "Thirumalai Nayakkar Mahal",
+      "description": "1636 CE Indo-Saracenic palace renowned for its colossal 82-foot stucco pillars, painted dome ceilings, and the evening Light & Sound show narrating King Thirumalai's reign.",
+      "location": "2 km from Meenakshi Temple"
     },
-    "Bengaluru": {
-      "distanceKm": 344,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 412,
-        "priceMax": 961,
-        "duration": "4h 17m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 274,
-        "priceMax": 618,
-        "duration": "5h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4122,
-        "priceMax": 6183,
-        "duration": "4h",
-        "available": true
-      }
+    {
+      "name": "Gandhi Memorial Museum (Tamukkam Palace)",
+      "description": "Housed in the 17th-century palace of Rani Mangammal, exhibiting the blood-stained dhoti Mahatma Gandhi wore when assassinated, and tracing India's freedom struggle.",
+      "location": "Tamukkam"
     },
-    "Chennai": {
-      "distanceKm": 422,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 506,
-        "priceMax": 1181,
-        "duration": "5h 16m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 337,
-        "priceMax": 759,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5065,
-        "priceMax": 7598,
-        "duration": "6h",
-        "available": true
-      }
+    {
+      "name": "Alagar Kovil (Kallazhagar Temple)",
+      "description": "Historic Vishnu hill temple nestled at the foot of Alagar Hills, famous for gold-plated sanctum roofs and thousands of wild monkeys.",
+      "location": "21 km north of Madurai"
     },
-    "Kolkata": {
-      "distanceKm": 1780,
-      "flight": {
-        "priceMin": 8008,
-        "priceMax": 12457,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2135,
-        "priceMax": 4983,
-        "duration": "22h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1423,
-        "priceMax": 3203,
-        "duration": "29h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21356,
-        "priceMax": 32034,
-        "duration": "25h",
-        "available": false
-      }
+    {
+      "name": "Vandiyur Mariamman Teppakulam (Giant Tank)",
+      "description": "Sprawling 16-acre sacred square temple reservoir connected to the Vaigai River via underground stone channels, with a central Mandapam.",
+      "location": "East Madurai"
     },
-    "Hyderabad": {
-      "distanceKm": 830,
-      "flight": {
-        "priceMin": 3736,
-        "priceMax": 5813,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 996,
-        "priceMax": 2325,
-        "duration": "10h 22m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 664,
-        "priceMax": 1494,
-        "duration": "13h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9965,
-        "priceMax": 14947,
-        "duration": "11h",
-        "available": false
-      }
+    {
+      "name": "Samanar Jain Rock-Cut Hills (Keelakuyilkudi)",
+      "description": "Ancient 9th-century Jain rock-cut caves with bas-relief sculptures of Tirthankaras and Brahmi inscriptions perched atop granite boulders.",
+      "location": "15 km west of Madurai"
     },
-    "Ahmedabad": {
-      "distanceKm": 1571,
-      "flight": {
-        "priceMin": 7070,
-        "priceMax": 10999,
-        "duration": "2.0 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1885,
-        "priceMax": 4399,
-        "duration": "19h 38m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1257,
-        "priceMax": 2828,
-        "duration": "26h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18855,
-        "priceMax": 28283,
-        "duration": "22h",
-        "available": false
-      }
+    {
+      "name": "Pazhamudircholai Murugan Temple",
+      "description": "The last and 6th sacred abode (Arupadai Veedu) of Lord Murugan, set amidst lush green fruit orchards in the Alagar mountain range.",
+      "location": "4 km uphill from Alagar Kovil"
     },
-    "Pune": {
-      "distanceKm": 1060,
-      "flight": {
-        "priceMin": 4771,
-        "priceMax": 7421,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1272,
-        "priceMax": 2968,
-        "duration": "13h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 848,
-        "priceMax": 1908,
-        "duration": "17h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12722,
-        "priceMax": 19084,
-        "duration": "15h",
-        "available": false
-      }
+    {
+      "name": "Puthu Mandapam 16th-Century Arcade",
+      "description": "Vast stone hall built in 1635 with sculpted pillars depicting Pandyan and Nayak rulers, now a bustling bazaar of traditional tailors and brass artisans.",
+      "location": "Opposite Meenakshi East Tower"
+    },
+    {
+      "name": "Koodal Azhagar Temple",
+      "description": "Ancient Dravidian temple where Lord Vishnu is represented in three cosmic postures: seated, standing, and reclining on three tiers.",
+      "location": "Near Madurai Junction"
+    },
+    {
+      "name": "Vilakkuthoon (Lamp Post) & Night Food Street",
+      "description": "Historic 19th-century iron lantern junction famous for non-stop street food, piping hot parottas, and the original Famous Jigarthanda stalls.",
+      "location": "South Masi Street"
     }
-  },
+  ],
+  "itineraries": [
+    {
+      "type": "2-Day Heritage & Culinary Trail",
+      "durationDays": 2,
+      "estimatedCost": 4500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "06:30 AM",
+              "activity": "Meenakshi Amman Temple Morning Darshan",
+              "description": "Experience morning rituals at the Golden Lotus Tank and explore the Thousand Pillar Hall.",
+              "costEstimate": 50
+            },
+            {
+              "time": "09:30 AM",
+              "activity": "Traditional Breakfast at Murugan Idli Shop",
+              "description": "Soft steaming idlis with tomato, coconut, coriander, and mint chutneys.",
+              "costEstimate": 120
+            },
+            {
+              "time": "11:00 AM",
+              "activity": "Puthu Mandapam Tailors & Brass Bazaar",
+              "description": "Walk through the 400-year-old carved stone arcade filled with textile artisans.",
+              "costEstimate": 0
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Thirumalai Nayakkar Palace",
+              "description": "Marvel at the giant pillars, stucco archways, and royal throne courtyard.",
+              "costEstimate": 50
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Famous Jigarthanda & Night Parotta Feast",
+              "description": "Savor the legendary cold drink made of almond gum, nannari, and basundi, followed by Bun Parotta.",
+              "costEstimate": 250
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:00 AM",
+              "activity": "Alagar Kovil & Pazhamudircholai Hills",
+              "description": "Scenic morning drive up to Lord Murugan's 6th abode surrounded by dense forests.",
+              "costEstimate": 100
+            },
+            {
+              "time": "12:30 PM",
+              "activity": "Madurai Non-Veg Lunch at Amma Mess",
+              "description": "Iconic Bone Marrow Omelette, Kari Dosa, and Mutton Chukka.",
+              "costEstimate": 500
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Gandhi Memorial Museum & Freedom Gallery",
+              "description": "Reflect on history at Tamukkam Palace where Gandhi made his decision to wear only khadi.",
+              "costEstimate": 20
+            },
+            {
+              "time": "05:30 PM",
+              "activity": "Vandiyur Teppakulam Sunset & Jasmine Bazaar",
+              "description": "Watch sunset over the huge water tank and buy fragrant Madurai Malli garlands.",
+              "costEstimate": 150
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "3-Day Deep Ancient Temple & Rock Cut Trail",
+      "durationDays": 3,
+      "estimatedCost": 7500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Meenakshi Amman Temple Deep Exploration",
+              "description": "Marvel at all 4 main gateway gopurams and the celestial wedding hall.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Thirumalai Nayakkar Palace Stucco Walk",
+              "description": "Examine Indo-Saracenic ceiling murals and Italian stone arches.",
+              "costEstimate": 50
+            },
+            {
+              "time": "Evening",
+              "activity": "Meenakshi Night Ceremony (Palliarai Puja)",
+              "description": "Witness the sacred night procession where Lord Shiva is carried to Meenakshi's chamber.",
+              "costEstimate": 50
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Samanar Hills Jain Rock Cut Caves",
+              "description": "Hike up the granite hill for ancient 9th-century carved Jain bas-reliefs.",
+              "costEstimate": 30
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Koodal Azhagar 3-Tier Temple",
+              "description": "Ascend the 3 levels of the sanctum to witness standing, seated, and reclining Vishnu.",
+              "costEstimate": 20
+            },
+            {
+              "time": "Evening",
+              "activity": "Chithirai Street Sungudi Saree Shopping",
+              "description": "Shop authentic tie-and-dye Sungudi cotton sarees directly from weaving guilds.",
+              "costEstimate": 600
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Alagar Hills Forest & Pazhamudircholai Shrine",
+              "description": "Sacred mountain stream Noopura Gangai and jungle temple.",
+              "costEstimate": 80
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Gandhi Memorial Museum",
+              "description": "Explore the historic palace museum and freedom gallery.",
+              "costEstimate": 20
+            },
+            {
+              "time": "Evening",
+              "activity": "Simmakkal Street Food Trail & Jigarthanda",
+              "description": "Bun parotta, mutton kola urundai, and cold basundi Jigarthanda.",
+              "costEstimate": 400
+            }
+          ]
+        }
+      ]
+    }
+  ],
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
-        "min": 800,
-        "max": 1500
+        "min": 1800,
+        "max": 5500
       },
       "food": {
-        "min": 1600,
-        "max": 3200
+        "min": 800,
+        "max": 2000
       },
       "activities": {
-        "min": 600,
-        "max": 1600
+        "min": 300,
+        "max": 1000
       },
       "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
+        "min": 2900,
+        "max": 8500
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 2400,
-        "max": 4500
+        "min": 3600,
+        "max": 12000
       },
       "food": {
-        "min": 3200,
-        "max": 6400
+        "min": 1600,
+        "max": 4200
       },
       "activities": {
-        "min": 1200,
-        "max": 3200
+        "min": 700,
+        "max": 2200
       },
       "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
+        "min": 5900,
+        "max": 18400
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 4800,
-        "max": 9000
+        "min": 6500,
+        "max": 21000
       },
       "food": {
-        "min": 5600,
-        "max": 11200
+        "min": 2800,
+        "max": 7500
       },
       "activities": {
-        "min": 2100,
-        "max": 5600
+        "min": 1400,
+        "max": 4000
       },
       "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
+        "min": 10700,
+        "max": 32500
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 460,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "1h 10m"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 245,
+        "duration": "5h 30m (Tejas / Pandian Superfast)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 550,
+        "duration": "7h 30m (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6500,
+        "duration": "6h 30m"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 435,
+      "flight": {
+        "available": true,
+        "priceMin": 2900,
+        "duration": "1h 15m"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 260,
+        "duration": "7h (Tuticorin Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 700,
+        "duration": "8h (KSRTC Airavat Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6800,
+        "duration": "7h"
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 215,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 120,
+        "duration": "3h 45m"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 230,
+        "duration": "4h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3400,
+        "duration": "3h 45m"
+      }
+    },
+    "Trichy": {
+      "distanceKm": 135,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 85,
+        "duration": "2h"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 140,
+        "duration": "2h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "2h"
+      }
+    }
+  },
+  "localFood": [
+    "Famous Jigarthanda (Iconic rich cold dessert with badam pisin, nannari syrup & ice cream)",
+    "Madurai Bun Parotta (Fluffy, multi-layered spiral bread crisped in hot ghee)",
+    "Kari Dosa (Thick crispy dosa crowned with spicy minced mutton and egg)",
+    "Kola Urundai (Spiced melt-in-mouth mutton meatballs)",
+    "Idiyappam with Coconut Milk and spicy tomato kurma",
+    "Kalkandu Bath (Sweet jaggery-candy infused temple rice pudding)",
+    "Vellai Appam & Chettinad Mutton Chukka"
+  ],
+  "shopping": [
+    "Madurai Sungudi Sarees (Traditional handloom tie-and-dye cotton with zari borders)",
+    "Madurai Malli (GI-tagged Sambac jasmine flowers with intoxicating perfume)",
+    "Puthu Mandapam Handcrafted Brass & Bronze Diyas",
+    "Wood Carvings & Antique Chola Sculptures",
+    "Chettinad Masala Powders & Cold-Pressed Sesame Oil"
+  ],
+  "hotels": [
+    {
+      "name": "Heritage Madurai (Geoffrey Bawa Architecture Luxury)",
+      "price": "₹9,500/night"
+    },
+    {
+      "name": "The Gateway Hotel Pasumalai (Hilltop Peacock Sanctuary)",
+      "price": "₹7,200/night"
+    },
+    {
+      "name": "Courtyard by Marriott Madurai (Modern Central Comfort)",
+      "price": "₹5,000/night"
+    },
+    {
+      "name": "Astoria Hotels (Walking Distance to Temple)",
+      "price": "₹2,400/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Famous Jigarthanda (Original 1977 Bazzar Outlet on South Masi)",
+      "cuisine": "Iconic Madurai Desserts"
+    },
+    {
+      "name": "Amma Mess (Famed for Kari Dosa & Bone Marrow Omelette)",
+      "cuisine": "Madurai Non-Vegetarian"
+    },
+    {
+      "name": "Murugan Idli Shop (Original Branch on West Masi St)",
+      "cuisine": "South Indian Vegetarian"
+    },
+    {
+      "name": "Modern Restaurant (1930 Heritage South Indian Meals)",
+      "cuisine": "Traditional Vegetarian Thali"
+    }
+  ],
+  "travelTips": [
+    "Strict security at Meenakshi Amman Temple: Mobile phones and cameras are prohibited inside; free digital lockers are available outside each tower.",
+    "Dress code for temple: Men must wear dhotis or trousers; women must wear sarees or churidars (shorts and sleeveless tops not permitted).",
+    "Witness the Palliarai Puja (Lord Sundareswarar night procession to Meenakshi shrine) held every night at 9:30 PM."
+  ],
+  "packingTips": [
+    "Cotton dhotis / traditional modest attire",
+    "Easy slip-off sandals",
+    "Sun hat and wet wipes",
+    "Hand sanitizer",
+    "Camera for palace & streets"
+  ],
+  "culture": "Madurai is the historical nursery of the Tamil language, hosting all three ancient Tamil Sangams (literary assemblies). The annual Chithirai Festival in April draws over one million pilgrims celebrating Meenakshi's divine wedding."
 }

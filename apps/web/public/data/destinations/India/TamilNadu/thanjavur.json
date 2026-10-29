@@ -1,139 +1,128 @@
 {
-  "id": "thanjavur-01",
+  "id": "tn-thanjavur-01",
   "slug": "thanjavur",
-  "name": "Thanjavur",
+  "name": "Thanjavur (Tanjore)",
   "state": "Tamil Nadu",
   "country": "India",
-  "category": "Culture",
-  "description": "Thanjavur is a culturally rich destination steeped in history, art, and heritage in Tamil Nadu, India. Known for its Brihadeeswarar and UNESCO, it offers an unforgettable experience for every type of traveler.",
-  "history": "Thanjavur has centuries of history woven into its landscape, reflecting the culture and traditions of Tamil Nadu. Significant historical events and cultural exchanges have shaped this destination into what it is today.",
-  "bestSeason": "October to March",
-  "idealDuration": "3-4 days",
+  "category": "Heritage",
   "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 165000,
   "coordinates": {
-    "lat": 10.7905,
-    "lng": 79.1398
+    "lat": 10.787,
+    "lng": 79.1378
   },
-  "altitude": 50,
-  "temperature": "18 to 35 C",
-  "nearestAirport": "Thanjavur Airport or nearest city airport",
-  "nearestRailwayStation": "Thanjavur Railway Station",
-  "nearestBusStand": "Thanjavur Central Bus Stand",
-  "rating": 4.5,
-  "reviewCount": 10767,
-  "coverImage": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop"
+  "altitude": 57,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+  "description": "The imperial capital of the Great Chola Empire and cultural heartland of Tamil Nadu. Famous for the 1,000-year-old UNESCO Brihadisvara Temple (Big Temple), world-renowned Tanjore gold leaf paintings, bronze casting, and the Saraswathi Mahal Library.",
+  "history": "Rising to imperial prominence under Emperor Raja Raja Chola I (reigned 985–1014 CE), Thanjavur was the political and artistic powerhouse of South India. The Cholas constructed the monolithic Brihadisvara Temple entirely from granite, leaving behind architectural wonders that continue to baffle engineers today.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "21°C–32°C (Pleasant winter months)",
+  "nearestAirport": "Tiruchirappalli International Airport (TRZ) — 55 km (1 hr drive)",
+  "nearestRailwayStation": "Thanjavur Junction (TJ) — Well-connected to Chennai and Madurai",
+  "nearestBusStand": "Thanjavur New Bus Stand & Old Bus Stand",
+  "transport": "Auto-rickshaws, cycle rickshaws around the palace quarters, and local city buses connect all major heritage monuments.",
+  "weather": "Tropical inland plains; summers are warm, monsoons enrich the fertile Cauvery delta, and winters are mild, green, and perfect for walking tours.",
+  "tags": [
+    "UNESCO World Heritage",
+    "Brihadisvara Temple",
+    "Chola Bronzes",
+    "Tanjore Paintings",
+    "Maratha Palace",
+    "Cauvery Delta"
   ],
-  "topAttractions": [
-    {
-      "name": "Thanjavur Heritage Site",
-      "description": "An iconic landmark that defines the character of Thanjavur.",
-      "location": "Central Thanjavur"
-    },
-    {
-      "name": "Natural Viewpoint",
-      "description": "Breathtaking panoramic views of the surrounding landscape.",
-      "location": "Thanjavur outskirts"
-    },
-    {
-      "name": "Cultural Hub",
-      "description": "A vibrant center of local culture, crafts, and cuisine.",
-      "location": "Main market, Thanjavur"
-    },
-    {
-      "name": "Sacred Site",
-      "description": "A spiritually significant location visited by pilgrims and tourists alike.",
-      "location": "Tamil Nadu"
-    }
-  ],
-  "activities": [
-    "Brihadeeswarar experience in Thanjavur",
-    "UNESCO experience in Thanjavur",
-    "Chola experience in Thanjavur",
-    "Art experience in Thanjavur"
-  ],
-  "localFood": [
-    "Regional thali",
-    "Local street food",
-    "Traditional sweets",
-    "Seasonal delicacy"
-  ],
-  "shopping": [
-    "Local handicrafts",
-    "Regional textiles",
-    "Handmade jewelry",
-    "Souvenir items"
-  ],
-  "culture": "Thanjavur embodies the rich cultural heritage of Tamil Nadu, with its traditions, festivals, and way of life offering a window into the soul of India.",
-  "festivals": [
-    "Annual Thanjavur Festival",
-    "Regional fair",
-    "Harvest celebration",
-    "Religious festival"
-  ],
-  "hotels": [
-    "Grand Thanjavur Hotel",
-    "Thanjavur Heritage Resort",
-    "Budget Inn Thanjavur"
-  ],
-  "restaurants": [
-    "Thanjavur Kitchen",
-    "Regional Cuisine Restaurant",
-    "Street Food Corner"
-  ],
-  "travelTips": [
-    "Book accommodation 2-3 weeks in advance during peak season.",
-    "Hire a local guide for deeper insights.",
-    "Carry cash as ATMs may be limited in some areas."
-  ],
-  "packingTips": [
-    "Comfortable walking shoes",
-    "Light cotton clothes",
-    "Sunscreen SPF 50+",
-    "First aid kit"
-  ],
-  "weather": "Thanjavur has a pleasant semi-arid climate with the best time to visit being October to March.",
-  "transport": "Accessible by air (nearest airport), rail, and road. Local transport includes auto-rickshaws, taxis, and app-based cabs.",
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "adventureScore": 3,
-  "luxuryScore": 3,
-  "budgetScore": 9,
+  "adventureScore": 5,
   "hiddenGem": false,
-  "tags": [
-    "Brihadeeswarar",
-    "UNESCO",
-    "Chola",
-    "Art"
+  "topAttractions": [
+    {
+      "name": "Brihadisvara Temple (The Big Temple)",
+      "description": "UNESCO World Heritage marvel completed in 1010 CE by Raja Raja Chola I, featuring a 216-foot vimana tower crowned by an 80-ton single granite dome and a monolithic 20-ton Nandi bull.",
+      "location": "Membalam Road, Thanjavur"
+    },
+    {
+      "name": "Thanjavur Maratha Palace Complex",
+      "description": "Vast 16th-century palace complex developed by Nayak and Maratha rulers, housing royal courtyards, the 7-story bell tower, and the ornate Durbar Hall.",
+      "location": "East Main Street"
+    },
+    {
+      "name": "Saraswathi Mahal Ancient Library",
+      "description": "One of the oldest libraries in Asia, preserving over 60,000 rare palm-leaf and paper manuscripts written in Sanskrit, Tamil, Marathi, and Telugu.",
+      "location": "Inside Palace Complex"
+    },
+    {
+      "name": "Royal Art Gallery & Chola Bronzes",
+      "description": "Houses the world's most valuable collection of 9th-13th century Chola bronze sculptures, including the timeless Nataraja, Ardhanarishvara, and Raja Raja Chola portraits.",
+      "location": "Inside Palace Complex"
+    },
+    {
+      "name": "Sivaganga Little Fort & Water Tank",
+      "description": "Built by Sevappa Nayak in the 16th century, containing a scenic pleasure garden and a sacred stone water reservoir supplying fresh water to the temple.",
+      "location": "Opposite Big Temple"
+    },
+    {
+      "name": "Punnainallur Mariamman Temple",
+      "description": "Famous 17th-century temple established by Maratha king Venkoji, dedicated to Goddess Mariamman whose idol is crafted from anthill mud and sacred herbs.",
+      "location": "5 km east of Thanjavur"
+    },
+    {
+      "name": "Sangeetha Mahal (Acoustic Music Hall)",
+      "description": "17th-century acoustic auditorium constructed by Nayak kings with curved vaulted roofs designed to amplify and balance musical frequencies without echo.",
+      "location": "Inside Palace Complex"
+    },
+    {
+      "name": "Schwartz Church (1779 CE)",
+      "description": "Historic Danish-missionary church constructed by Maratha Raja Serfoji II in tribute to Rev. Christian Friedrich Schwarz, displaying fine marble carvings by John Flaxman.",
+      "location": "Sivaganga Park"
+    }
   ],
   "itineraries": [
     {
-      "type": "3 Day",
-      "durationDays": 3,
-      "estimatedCost": 5000,
+      "type": "2-Day Imperial Chola Art & Temple Trail",
+      "durationDays": 2,
+      "estimatedCost": 4400,
       "days": [
         {
           "day": 1,
           "activities": [
             {
-              "time": "Morning",
-              "activity": "Arrive in Thanjavur",
-              "description": "Check in to your hotel and explore the surrounding area.",
+              "time": "06:30 AM",
+              "activity": "Brihadisvara Temple Morning Heritage Exploration",
+              "description": "Marvel at the giant granite tower bathed in golden morning light before crowds arrive.",
               "costEstimate": 0
             },
             {
-              "time": "Afternoon",
-              "activity": "Visit main attraction",
-              "description": "Discover the top landmark of Thanjavur.",
-              "costEstimate": 500
+              "time": "09:30 AM",
+              "activity": "Traditional South Indian Breakfast & Filter Coffee",
+              "description": "Savor crispy ghee roast dosa and hot filter coffee at Hotel Gnanam.",
+              "costEstimate": 120
             },
             {
-              "time": "Evening",
-              "activity": "Local market & dinner",
-              "description": "Sample local cuisine and browse the market.",
-              "costEstimate": 800
+              "time": "11:00 AM",
+              "activity": "Maratha Palace & Saraswathi Mahal Library",
+              "description": "Inspect thousand-year-old palm-leaf astrological treatises and anatomical atlas drawings.",
+              "costEstimate": 50
+            },
+            {
+              "time": "02:00 PM",
+              "activity": "Royal Art Gallery Chola Bronze Masterpieces",
+              "description": "Gaze at the legendary bronze icons of Nataraja and Shiva-Parvati.",
+              "costEstimate": 50
+            },
+            {
+              "time": "04:30 PM",
+              "activity": "Tanjore Gold Foil Painting Atelier Visit",
+              "description": "Watch artisans apply 22k gold foil, Jaipur semi-precious stones, and natural dyes to teak panels.",
+              "costEstimate": 0
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Big Temple Evening Illumination & Nandi Darshan",
+              "description": "Witness the majestic golden floodlights illuminating the 216-foot vimana tower at dusk.",
+              "costEstimate": 0
             }
           ]
         },
@@ -141,276 +130,249 @@
           "day": 2,
           "activities": [
             {
-              "time": "Morning",
-              "activity": "Brihadeeswarar experience",
-              "description": "Immerse yourself in the signature experience of Thanjavur.",
-              "costEstimate": 1500
+              "time": "08:30 AM",
+              "activity": "Sivaganga Park & Historic Fort Walk",
+              "description": "Pleasant stroll through the 16th-century fortress gardens and stone water moats.",
+              "costEstimate": 20
             },
             {
-              "time": "Afternoon",
-              "activity": "Scenic exploration",
-              "description": "Visit a natural or cultural highlight in the region.",
-              "costEstimate": 800
+              "time": "11:00 AM",
+              "activity": "Bronze Casting Foundry in Swamimalai (Excursion)",
+              "description": "Witness the ancient 'lost wax' (cire perdue) bronze casting technique practiced since Chola times.",
+              "costEstimate": 150
             },
             {
-              "time": "Evening",
-              "activity": "Sunset viewpoint",
-              "description": "Catch golden hour at the best viewpoint.",
+              "time": "02:00 PM",
+              "activity": "Authentic Delta Vegetarian Feast (Thanjavur Meals)",
+              "description": "Banana leaf lunch with Thanjavur sambar, rasam, kootu, and payasam.",
               "costEstimate": 200
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Shopping & souvenirs",
-              "description": "Buy local crafts and gifts to take home.",
-              "costEstimate": 1500
             },
             {
-              "time": "Afternoon",
-              "activity": "Final sightseeing",
-              "description": "Visit any remaining spots on your list.",
-              "costEstimate": 500
-            },
-            {
-              "time": "Evening",
-              "activity": "Departure",
-              "description": "Transfer to airport or railway station.",
-              "costEstimate": 500
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "5 Day",
-      "durationDays": 5,
-      "estimatedCost": 9000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Arrive & settle",
-              "description": "Check in and orient yourself.",
-              "costEstimate": 0
-            },
-            {
-              "time": "Afternoon",
-              "activity": "City overview tour",
-              "description": "Get a feel for Thanjavur by exploring the center.",
-              "costEstimate": 600
-            },
-            {
-              "time": "Evening",
-              "activity": "Welcome dinner",
-              "description": "Enjoy local cuisine at a well-rated restaurant.",
-              "costEstimate": 1000
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Main heritage/nature site",
-              "description": "Full morning at the signature attraction.",
-              "costEstimate": 800
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Cultural immersion",
-              "description": "Workshop or cultural activity unique to the region.",
-              "costEstimate": 1000
-            },
-            {
-              "time": "Evening",
-              "activity": "Evening walk & local market",
-              "description": "Explore the market and evening life.",
-              "costEstimate": 500
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Brihadeeswarar adventure",
-              "description": "The signature activity of Thanjavur.",
-              "costEstimate": 2000
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Nearby attraction",
-              "description": "A day trip or excursion nearby.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "Evening",
-              "activity": "Sunset viewing",
-              "description": "Best sunset spot in Thanjavur.",
-              "costEstimate": 0
-            }
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Off-the-beaten-path visit",
-              "description": "Explore a lesser-known gem nearby.",
-              "costEstimate": 500
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Food tour",
-              "description": "Sample all the local specialties.",
-              "costEstimate": 800
-            },
-            {
-              "time": "Evening",
-              "activity": "Cultural show or event",
-              "description": "Local performance or festival activity.",
-              "costEstimate": 600
-            }
-          ]
-        },
-        {
-          "day": 5,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Relaxation & last site",
-              "description": "Leisurely morning visit.",
-              "costEstimate": 300
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Shopping",
-              "description": "Final souvenir shopping.",
-              "costEstimate": 2000
-            },
-            {
-              "time": "Evening",
-              "activity": "Departure",
-              "description": "Transfer and journey home.",
-              "costEstimate": 600
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "Family",
-      "durationDays": 4,
-      "estimatedCost": 7000,
-      "days": [
-        {
-          "day": 1,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Arrive and acclimatize",
-              "description": "Rest on first day.",
-              "costEstimate": 0
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Easy sightseeing",
-              "description": "Gentle introduction to Thanjavur.",
-              "costEstimate": 500
-            },
-            {
-              "time": "Evening",
-              "activity": "Welcome to Thanjavur",
-              "description": "Dinner at the best local restaurant.",
-              "costEstimate": 1000
-            }
-          ]
-        },
-        {
-          "day": 2,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Core experience",
-              "description": "The main highlight of this type of trip.",
-              "costEstimate": 2000
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Immersive activity",
-              "description": "A tailored experience for this trip type.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "Evening",
-              "activity": "Evening program",
-              "description": "Curated evening activity.",
-              "costEstimate": 800
-            }
-          ]
-        },
-        {
-          "day": 3,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Nearby day trip",
-              "description": "Excursion to a nearby attraction.",
-              "costEstimate": 2000
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Free exploration",
-              "description": "At your own pace.",
-              "costEstimate": 500
-            },
-            {
-              "time": "Evening",
-              "activity": "Farewell dinner",
-              "description": "Celebrate the trip.",
-              "costEstimate": 1500
-            }
-          ]
-        },
-        {
-          "day": 4,
-          "activities": [
-            {
-              "time": "Morning",
-              "activity": "Last morning",
-              "description": "Final walk or activity.",
-              "costEstimate": 300
-            },
-            {
-              "time": "Afternoon",
-              "activity": "Shopping",
-              "description": "Souvenirs to remember Thanjavur.",
-              "costEstimate": 1500
-            },
-            {
-              "time": "Evening",
-              "activity": "Departure",
-              "description": "Head home with memories.",
-              "costEstimate": 500
+              "time": "04:30 PM",
+              "activity": "Punnainallur Mariamman Temple",
+              "description": "Visit the revered Maratha royal shrine with its unique herbal sanctum.",
+              "costEstimate": 30
             }
           ]
         }
       ]
     }
   ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  }
+  "tripBudgetEstimates": {
+    "2day": {
+      "durationDays": 2,
+      "accommodation": {
+        "min": 1800,
+        "max": 5000
+      },
+      "food": {
+        "min": 700,
+        "max": 1800
+      },
+      "activities": {
+        "min": 250,
+        "max": 900
+      },
+      "totalPerPerson": {
+        "min": 2750,
+        "max": 7700
+      }
+    },
+    "4day": {
+      "durationDays": 4,
+      "accommodation": {
+        "min": 3600,
+        "max": 10500
+      },
+      "food": {
+        "min": 1500,
+        "max": 3800
+      },
+      "activities": {
+        "min": 600,
+        "max": 1800
+      },
+      "totalPerPerson": {
+        "min": 5700,
+        "max": 16100
+      }
+    },
+    "7day": {
+      "durationDays": 7,
+      "accommodation": {
+        "min": 6500,
+        "max": 19000
+      },
+      "food": {
+        "min": 2600,
+        "max": 6800
+      },
+      "activities": {
+        "min": 1000,
+        "max": 3200
+      },
+      "totalPerPerson": {
+        "min": 10100,
+        "max": 29000
+      }
+    }
+  },
+  "travelFromMajorCities": {
+    "Trichy": {
+      "distanceKm": 55,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 45,
+        "duration": "45m (Frequent express trains)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 60,
+        "duration": "1h (Every 10 minutes)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 1400,
+        "duration": "50m"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 345,
+      "flight": {
+        "available": true,
+        "priceMin": 2400,
+        "duration": "Fly to Trichy + 1h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 220,
+        "duration": "6h (Uzhavan / Cholan Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 450,
+        "duration": "6h 30m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 4800,
+        "duration": "5h 30m"
+      }
+    },
+    "Madurai": {
+      "distanceKm": 190,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 110,
+        "duration": "3h 30m"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 210,
+        "duration": "3h 45m"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 3200,
+        "duration": "3h"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 410,
+      "flight": {
+        "available": true,
+        "priceMin": 2600,
+        "duration": "Fly to Trichy + cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 260,
+        "duration": "8h (Mysuru-Mayiladuthurai Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 650,
+        "duration": "8h"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 6200,
+        "duration": "7h"
+      }
+    }
+  },
+  "localFood": [
+    "Thanjavur Royal Banana Leaf Meals with Drumstick Sambar & Mor Kuzhambu",
+    "Thanjavur Ash Gourd Halwa (Kasi Halwa glistening with pure ghee & cashews)",
+    "Traditional Kumbakonam Degree Filter Coffee brewed with chicory-rich blend",
+    "Kavuni Arisi (Royal black rice sweet pudding enriched with coconut milk)",
+    "Crispy Ghee Roast Masala Dosa with tangy shallot sambar",
+    "Madurai Style Mutton Chukka & Flaky Parotta at non-veg messes"
+  ],
+  "shopping": [
+    "Authentic Tanjore Gold Foil Paintings with 22k gold leaf & semi-precious gems",
+    "Thanjavur Dancing Dolls (Thalaiyatti Bommai - oscillating gravity-balanced clay dolls)",
+    "Bronze Statues sculpted using the Chola lost-wax technique",
+    "Thanjavur Handloom Silk Sarees & Brass Lamps (Kuthu Vilakku)",
+    "Traditional Tanjore Veena musical instruments carved from jackfruit wood"
+  ],
+  "hotels": [
+    {
+      "name": "Svatma - Relais & Châteaux (Heritage Luxury & Wellness)",
+      "price": "₹14,000/night"
+    },
+    {
+      "name": "Great Trails River View Thanjavur by GRT",
+      "price": "₹5,200/night"
+    },
+    {
+      "name": "Hotel Gnanam (Comfortable Downtown Choice)",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Hotel Tamil Nadu - TTDC (Near Big Temple)",
+      "price": "₹2,100/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Aaharam at Svatma (Traditional Vegetarian Chola Delta Cuisine)",
+      "cuisine": "Heritage Tamil Gourmet"
+    },
+    {
+      "name": "Hotel Gnanam Sri Saravana (Famous for Ghee Dosa & Filter Coffee)",
+      "cuisine": "South Indian Vegetarian"
+    },
+    {
+      "name": "Sathars Restaurant (Legendary 1970 Non-Veg Destination)",
+      "cuisine": "Mughlai & Biryani"
+    },
+    {
+      "name": "Diwan E Khas (Royal North & South Indian Curries)",
+      "cuisine": "Indian Multi-Cuisine"
+    }
+  ],
+  "travelTips": [
+    "The granite stones of Brihadisvara Temple heat up rapidly under direct sun; visit between 6:30 AM–9:00 AM or after 4:30 PM to walk comfortably barefoot on the stones.",
+    "Check out the Saraswathi Mahal Library museum inside the palace; it houses micro-calligraphy and original 18th-century medical illustrations.",
+    "Thanjavur is the best base for exploring the Great Living Chola Temples circuit: Gangaikonda Cholapuram (70 km) and Airavatesvara Temple in Darasuram (35 km)."
+  ],
+  "packingTips": [
+    "Cotton clothing for walking",
+    "Slip-on footwear for temple entry",
+    "Socks (useful for walking on warm stone courtyards)",
+    "Sun hat",
+    "Camera with wide-angle lens"
+  ],
+  "culture": "Thanjavur is the cradle of classical South Indian culture: it perfected Bharatanatyam dance under the Tanjore Quartet, nurtured the Trinity of Carnatic Music (Tyagaraja, Muthuswami Dikshitar, Syama Sastri), and gave birth to the distinctive Thanjavur painting style."
 }

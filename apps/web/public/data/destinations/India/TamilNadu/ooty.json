@@ -1,411 +1,485 @@
 {
-  "id": "ooty-01",
+  "id": "tn-ooty-01",
   "slug": "ooty",
   "name": "Ooty (Udhagamandalam)",
   "state": "Tamil Nadu",
   "country": "India",
   "category": "Hill Station",
   "budget": "Mid-range",
-  "rating": 4.4,
-  "reviewCount": 89000,
+  "rating": 4.8,
+  "reviewCount": 185000,
   "coordinates": {
     "lat": 11.4102,
     "lng": 76.695
   },
   "altitude": 2240,
-  "coverImage": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Ooty \u2014 'Queen of Hill Stations' \u2014 sits at 2,240m in the Nilgiri Hills, a UNESCO Biosphere Reserve. The Nilgiri Mountain Railway (UNESCO), vast tea estates, Botanical Gardens, Doddabetta Peak, and Ooty Lake make it Tamil Nadu's most beloved escape from the heat.",
-  "history": "Ooty was developed as a hill station by John Sullivan, a British administrator, in 1823. It became the summer headquarters of the Madras government. The Nilgiri Mountain Railway (Toy Train) was built in 1899 and is now a UNESCO World Heritage Site.",
-  "bestSeason": "Apr\u2013Jun & Sep\u2013Nov",
-  "idealDuration": "2\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Coimbatore Airport (CBE) \u2014 90 km (2.5 hrs)",
-  "nearestRailwayStation": "Mettupalayam (40 km by Toy Train \u2014 5 hrs up!) or Coimbatore (75 km + Toy Train)",
-  "nearestBusStand": "Ooty Bus Stand (TNSTC \u2014 Coimbatore, Mysore, Bangalore, Chennai)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg",
+  "description": "The 'Queen of Hill Stations' nestled in the blue Nilgiri Mountains. Famous for the UNESCO Nilgiri Mountain Railway, emerald tea estates, colonial bungalows, misty peaks, and dense shola forest reserves.",
+  "history": "Inhabited by the indigenous Toda tribe for millennia, Ooty was established as a British summer sanctuary in 1823 by John Sullivan. The iconic rack-and-pinion steam railway was completed in 1908 and granted UNESCO World Heritage status in 2005.",
+  "bestSeason": "Oct–May",
+  "idealDuration": "3–4 days",
+  "temperature": "10°C–22°C (Chilly nights, pleasant days)",
+  "nearestAirport": "Coimbatore International Airport (CJB) — 88 km (2.5 hrs)",
+  "nearestRailwayStation": "Udhagamandalam Railway Station (Toy Train) / Mettupalayam (46 km)",
+  "nearestBusStand": "Ooty Central Bus Stand (Direct buses from Chennai, Bangalore, Coimbatore)",
+  "transport": "Taxis, auto-rickshaws, rented scooters, and the Nilgiri Mountain Railway connect all sightseeing points. State buses run frequently between Ooty, Coonoor, and Kotagiri.",
+  "weather": "Cool and pleasant throughout summer; misty and romantic during monsoons; brisk winters with morning frost (Dec–Feb).",
   "tags": [
-    "Toy Train",
-    "Tea Gardens",
-    "Nilgiris",
-    "Botanical Gardens",
-    "UNESCO",
-    "Hill Station",
-    "Cycling"
+    "Queen of Hill Stations",
+    "Nilgiri Mountain Railway",
+    "Tea Estates",
+    "Hidden Waterfalls",
+    "Toda Culture",
+    "Colonial Heritage"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 7,
   "hiddenGem": false,
-  "adventureScore": 5,
-  "luxuryScore": 6,
-  "budgetScore": 6,
   "topAttractions": [
     {
-      "name": "Nilgiri Mountain Railway (Toy Train)",
-      "description": "A UNESCO World Heritage mountain railway (1899) climbing from Mettupalayam (325m) to Ooty (2,200m) via 16 tunnels, 250 bridges, and 208 curves in 46 km. The X-class steam engine runs on Saturdays. A magical 5-hour journey.",
-      "location": "Mettupalayam to Ooty"
+      "name": "Nilgiri Mountain Railway (UNESCO Toy Train)",
+      "description": "Century-old Swiss rack-and-pinion steam train traversing 208 curves, 16 tunnels, and 250 viaducts with jaw-dropping valley views.",
+      "location": "Mettupalayam to Ooty route"
     },
     {
       "name": "Doddabetta Peak (2,637m)",
-      "description": "The highest peak in the Nilgiris and Tamil Nadu, accessible by road. Clear days offer views of the entire Nilgiri range and plains of Coimbatore. Telescope house at summit. Entry \u20b915.",
-      "location": "9 km from Ooty"
+      "description": "The highest mountain summit in Tamil Nadu offering 360-degree telescope views across the Nilgiri plateau and Coimbatore plains.",
+      "location": "9 km east of Ooty"
     },
     {
-      "name": "Government Botanical Garden",
-      "description": "A magnificent terraced garden (22 ha) established in 1848, with over 650 species of exotic plants including a 20-million-year-old fossil tree. The annual Flower Show in May is spectacular. Entry \u20b930.",
-      "location": "1 km from Ooty bus stand"
+      "name": "Avalanche Lake & Forest Reserve",
+      "description": "Pristine untouched hidden lake surrounded by rhododendrons, trout fish hatcheries, and dense shola woods (safari permit required).",
+      "location": "28 km south of Ooty"
     },
     {
-      "name": "Ooty Lake",
-      "description": "A 2.5 km artificial lake (1824) ringed by eucalyptus trees and Nilgiri hills. Boating (paddle, row, motorboat \u2014 \u20b950\u2013200). One of Ooty's most pleasant areas for a leisurely afternoon.",
-      "location": "Central Ooty"
+      "name": "Government Botanical Gardens",
+      "description": "22-hectare terraced heritage garden established in 1848, home to a 20-million-year-old fossilized tree trunk and over 1,000 exotic species.",
+      "location": "Vannarapettai, Ooty"
     },
     {
-      "name": "Mudumalai National Park",
-      "description": "At the foothills of the Nilgiris, 67 km from Ooty \u2014 part of the Nilgiri Biosphere Reserve. Elephant, tiger, leopard, gaur, spotted deer. Jeep safari (\u20b93,000/4WD), elephant safari (\u20b9300). Best: dawn safaris.",
-      "location": "67 km from Ooty"
+      "name": "Pykara Lake & Waterfalls",
+      "description": "Sacred river of the Toda tribe flowing into stepped cascades and an expansive speed-boating lake amidst rolling pines.",
+      "location": "21 km on Ooty-Mysore Road"
+    },
+    {
+      "name": "Emerald Lake & Tea Village",
+      "description": "Peaceful offbeat lake untouched by mass tourism, famed for sunrise reflections, mountain biking trails, and tea estate walks.",
+      "location": "25 km southwest of Ooty"
+    },
+    {
+      "name": "Needle Rock Viewpoint (Gudalur)",
+      "description": "A dramatic cone-shaped cliff edge with a 360° panorama of the Mudumalai Tiger Reserve canopy and Kerala border slopes.",
+      "location": "Gudalur highway, 40 km from Ooty"
+    },
+    {
+      "name": "Government Rose Garden",
+      "description": "One of the largest rose collections in India, spanning 4 hectares with over 20,000 varieties of vibrant hybrid roses.",
+      "location": "Elk Hill slopes, Ooty"
+    },
+    {
+      "name": "Glenmorgan Tea Estate & Ropeway",
+      "description": "Historic 19th-century tea estate featuring a vintage 3-km electric ropeway dropping dramatically into the Moyar Valley powerhouse.",
+      "location": "25 km north of Ooty"
+    },
+    {
+      "name": "Toda Tribal Hamlets (Mund)",
+      "description": "Traditional barrel-shaped thatch and bamboo dwellings of the Toda pastoralists, featuring unique ancient embroidery art.",
+      "location": "Muthanad Mund / Botanical Garden hill"
+    },
+    {
+      "name": "Kalhatty Waterfalls & 36 Hairpin Bends",
+      "description": "Thrilling mountain road descent featuring 36 hairpin turns leading to a 120-foot waterfall frequented by wild elephants and panthers.",
+      "location": "Kalhatty ghat road, 13 km"
+    },
+    {
+      "name": "Ketti Valley Viewpoint",
+      "description": "Often called the 'Switzerland of South India' — the world's second-largest inhabited gorge dotted with 14 picturesque tribal villages.",
+      "location": "Coimbatore-Ooty highway"
     }
   ],
-  "activities": [
-    "Nilgiri Toy Train ride (\u20b9195\u20131,100)",
-    "Cycling to Lamb's Rock",
-    "Trekking to Avalanche Lake",
-    "Jeep safari in Mudumalai (\u20b93,000)",
-    "Boating on Ooty Lake (\u20b9100)",
-    "Kolkata horse races at Ooty Racecourse",
-    "Tea factory tour (\u20b950\u2013100)"
-  ],
-  "localFood": [
-    "Ooty Chocolate (famous \u2014 buy at Ooty Chocolate Factory, \u20b9150\u2013500)",
-    "Homemade cheese (Nilgiri Dairy \u2014 \u20b9200/block)",
-    "Ooty carrot halwa",
-    "Varkey (crispy Nilgiri bread)",
-    "Home-brewed tea (plantation-fresh)",
-    "Masala corn on the cob",
-    "Mutton chukka (from Mudumalai area)"
-  ],
-  "shopping": [
-    "Ooty Chocolates (\u20b9150\u2013500)",
-    "Handmade soaps and eucalyptus oil",
-    "Nilgiri tea (\u20b9100\u2013400)",
-    "Tribal honey",
-    "Embroidery and woolen products"
-  ],
-  "hotels": [
+  "itineraries": [
     {
-      "name": "Taj Savoy Hotel",
-      "tier": "Luxury",
-      "pricePerNight": 12000,
-      "rating": 4.5
+      "type": "2-Day Weekend Highlights",
+      "durationDays": 2,
+      "estimatedCost": 6500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "07:15 AM",
+              "activity": "Nilgiri Mountain Railway (Mettupalayam to Ooty)",
+              "description": "Experience the historic UNESCO steam train journey ascending through tunnels and mist-clad valleys.",
+              "costEstimate": 205
+            },
+            {
+              "time": "12:30 PM",
+              "activity": "Botanical Garden & Heritage Glasshouse",
+              "description": "Stroll through centuries-old exotic tree avenues and see the 20-million-year-old fossilized tree trunk.",
+              "costEstimate": 50
+            },
+            {
+              "time": "03:30 PM",
+              "activity": "Doddabetta Peak Telescope Summit",
+              "description": "Take in breathtaking 360° views from Tamil Nadu's highest summit over the Nilgiris.",
+              "costEstimate": 60
+            },
+            {
+              "time": "06:30 PM",
+              "activity": "Ooty Lake Promenade & Varkey Tasting",
+              "description": "Evening stroll around Ooty Lake and sample hot Nilgiri tea with fresh crispy Ooty varkey.",
+              "costEstimate": 150
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "08:30 AM",
+              "activity": "Avalanche Lake & Eco-Safari",
+              "description": "Take the forest department safari through dense shola forests to the pristine untouched Avalanche waters.",
+              "costEstimate": 350
+            },
+            {
+              "time": "01:00 PM",
+              "activity": "Lunch at Nahar's Sidewalk Café",
+              "description": "Wood-fired pizza, steaming pasta, and decadent hot chocolate at an iconic Charring Cross café.",
+              "costEstimate": 600
+            },
+            {
+              "time": "03:00 PM",
+              "activity": "Pykara Lake Speedboating & Cascades",
+              "description": "Speedboat across the pine-fringed lake followed by a short forest hike down to Pykara Waterfalls.",
+              "costEstimate": 450
+            },
+            {
+              "time": "06:00 PM",
+              "activity": "Nilgiri Tea & Homemade Chocolate Shopping",
+              "description": "Pick up artisanal dark chocolates and single-origin orthodox black tea at Commercial Road.",
+              "costEstimate": 500
+            }
+          ]
+        }
+      ]
     },
     {
-      "name": "Forest Hills Guest House",
-      "tier": "Mid-range",
-      "pricePerNight": 4500,
-      "rating": 4.2
-    },
-    {
-      "name": "YWCA Guest House",
-      "tier": "Budget",
-      "pricePerNight": 1500,
-      "rating": 3.9
+      "type": "4-Day Explorer & Hidden Gems",
+      "durationDays": 4,
+      "estimatedCost": 13500,
+      "days": [
+        {
+          "day": 1,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Heritage Toy Train Ride",
+              "description": "Board the UNESCO toy train through mist-draped mountain passes.",
+              "costEstimate": 205
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Government Botanical Gardens & Rose Garden",
+              "description": "Explore the terraced floral wonders with over 20,000 hybrid rose varieties.",
+              "costEstimate": 120
+            },
+            {
+              "time": "Evening",
+              "activity": "Charing Cross & Colonial Heritage Walk",
+              "description": "Walk past St. Stephen's Church (1829) and the Nilgiri Library.",
+              "costEstimate": 100
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Avalanche Sanctuary & Trout Fishery",
+              "description": "Explore remote shola woods and trout streams with a licensed forest guide.",
+              "costEstimate": 400
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Emerald Lake Quiet Picnic",
+              "description": "Enjoy the pristine silence and emerald-green waters away from mass crowds.",
+              "costEstimate": 150
+            },
+            {
+              "time": "Evening",
+              "activity": "Toda Tribal Village (Mund) Cultural Visit",
+              "description": "Learn about Toda pastoral heritage and witness authentic barrel-shaped huts.",
+              "costEstimate": 200
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Doddabetta Peak & Tea Factory Tour",
+              "description": "Witness sunrise from the summit and take an interactive tea-processing tour.",
+              "costEstimate": 150
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Glenmorgan Tea Estate & Moyar Valley View",
+              "description": "Explore historic rolling plantations and the dramatic Moyar canyon drop.",
+              "costEstimate": 250
+            },
+            {
+              "time": "Evening",
+              "activity": "Fine Dining at Earl's Secret",
+              "description": "Colonial dining inside a glass greenhouse with Anglo-Indian recipes.",
+              "costEstimate": 900
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "activities": [
+            {
+              "time": "Morning",
+              "activity": "Needle Rock Viewpoint (Gudalur)",
+              "description": "360-degree panorama of Mudumalai Tiger Reserve forest canopy.",
+              "costEstimate": 150
+            },
+            {
+              "time": "Afternoon",
+              "activity": "Pykara Falls & Reservoir Boating",
+              "description": "Cascading river vistas and speed boating through pine groves.",
+              "costEstimate": 400
+            },
+            {
+              "time": "Evening",
+              "activity": "Ooty Homemade Chocolate & Essential Oil Shopping",
+              "description": "Pick up freshly pressed eucalyptus oil, Toda shawls, and spices.",
+              "costEstimate": 800
+            }
+          ]
+        }
+      ]
     }
   ],
-  "travelTips": [
-    "Book Nilgiri Toy Train tickets well in advance (especially weekends)",
-    "Avoid May\u2013June long weekends (school holidays \u2014 very crowded)",
-    "Carry a light jacket year-round"
-  ],
-  "packingTips": [
-    "Light woolens (evenings are cool year-round)",
-    "Walking shoes",
-    "Rain jacket May\u2013Sep"
-  ],
-  "culture": "Ooty has a fascinating mix of Badaga tribal culture (the indigenous Nilgiri community), British colonial legacy, and Tamil tradition. The Toda tribal villages near Ooty preserve ancient pastoral customs.",
-  "festivals": [
-    "Summer Festival with Flower Show (May)",
-    "Ooty Tea & Tourism Festival (Jan/Feb)"
-  ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1914,
-      "flight": {
-        "priceMin": 8611,
-        "priceMax": 15178,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2296,
-        "priceMax": 5358,
-        "duration": "23h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1530,
-        "priceMax": 3444,
-        "duration": "31h 53m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 22964,
-        "priceMax": 34446,
-        "duration": "27h 20m",
-        "available": false
-      }
-    },
-    "Mumbai": {
-      "distanceKm": 946,
-      "flight": {
-        "priceMin": 4254,
-        "priceMax": 8459,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1134,
-        "priceMax": 2647,
-        "duration": "11h 49m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 756,
-        "priceMax": 1701,
-        "duration": "15h 45m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11346,
-        "priceMax": 17019,
-        "duration": "13h 30m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 199,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "2h 29m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "3h 19m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 2391,
-        "priceMax": 3586,
-        "duration": "2h 50m",
-        "available": true
-      }
-    },
-    "Chennai": {
-      "distanceKm": 431,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5391,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 516,
-        "priceMax": 1206,
-        "duration": "5h 23m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 344,
-        "priceMax": 775,
-        "duration": "7h 10m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5168,
-        "priceMax": 7753,
-        "duration": "6h 9m",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1753,
-      "flight": {
-        "priceMin": 7889,
-        "priceMax": 14397,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2103,
-        "priceMax": 4908,
-        "duration": "21h 54m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1402,
-        "priceMax": 3155,
-        "duration": "29h 13m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21038,
-        "priceMax": 31557,
-        "duration": "25h 2m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 692,
-      "flight": {
-        "priceMin": 3113,
-        "priceMax": 7228,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 830,
-        "priceMax": 1937,
-        "duration": "8h 38m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 553,
-        "priceMax": 1245,
-        "duration": "11h 31m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 8301,
-        "priceMax": 12452,
-        "duration": "9h 52m",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1363,
-      "flight": {
-        "priceMin": 6134,
-        "priceMax": 11216,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1635,
-        "priceMax": 3816,
-        "duration": "17h 2m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1090,
-        "priceMax": 2453,
-        "duration": "22h 43m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16358,
-        "priceMax": 24537,
-        "duration": "19h 28m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 847,
-      "flight": {
-        "priceMin": 3812,
-        "priceMax": 11566,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1016,
-        "priceMax": 2372,
-        "duration": "10h 35m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 677,
-        "priceMax": 1525,
-        "duration": "14h 7m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10167,
-        "priceMax": 15251,
-        "duration": "12h 6m",
-        "available": false
-      }
-    }
-  },
   "tripBudgetEstimates": {
     "2day": {
       "durationDays": 2,
-      "groupSize": 2,
       "accommodation": {
         "min": 2500,
-        "max": 6000
+        "max": 7000
       },
       "food": {
-        "min": 4800,
-        "max": 10000
+        "min": 1000,
+        "max": 2500
       },
       "activities": {
-        "min": 2000,
-        "max": 5000
+        "min": 600,
+        "max": 1800
       },
       "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
+        "min": 4100,
+        "max": 11300
       }
     },
     "4day": {
       "durationDays": 4,
-      "groupSize": 2,
       "accommodation": {
-        "min": 7500,
-        "max": 18000
+        "min": 5000,
+        "max": 15000
       },
       "food": {
-        "min": 9600,
-        "max": 20000
+        "min": 2200,
+        "max": 5500
       },
       "activities": {
-        "min": 4000,
-        "max": 10000
+        "min": 1500,
+        "max": 3800
       },
       "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
+        "min": 8700,
+        "max": 24300
       }
     },
     "7day": {
       "durationDays": 7,
-      "groupSize": 2,
       "accommodation": {
-        "min": 15000,
-        "max": 36000
+        "min": 9000,
+        "max": 28000
       },
       "food": {
-        "min": 16800,
-        "max": 35000
+        "min": 4000,
+        "max": 9500
       },
       "activities": {
-        "min": 7000,
-        "max": 17500
+        "min": 2800,
+        "max": 6500
       },
       "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
+        "min": 15800,
+        "max": 44000
       }
     }
-  }
+  },
+  "travelFromMajorCities": {
+    "Coimbatore": {
+      "distanceKm": 88,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 60,
+        "duration": "3h 30m (Toy Train from MTP)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 110,
+        "duration": "3h (Frequent TNSTC/SETC)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 2200,
+        "duration": "2h 30m"
+      }
+    },
+    "Bangalore": {
+      "distanceKm": 275,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "Fly to CJB (1h) then cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 280,
+        "duration": "7h 30m to Mettupalayam"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 650,
+        "duration": "7h (KSRTC Airavat / Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 5500,
+        "duration": "6h (via Mysore & Bandipur)"
+      }
+    },
+    "Chennai": {
+      "distanceKm": 540,
+      "flight": {
+        "available": true,
+        "priceMin": 2800,
+        "duration": "1h to Coimbatore + 2.5h cab"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 345,
+        "duration": "8h 45m (Nilgiri Superfast Exp)"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 850,
+        "duration": "11h (SETC AC Sleeper)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 9500,
+        "duration": "9h 30m"
+      }
+    },
+    "Madurai": {
+      "distanceKm": 290,
+      "flight": {
+        "available": false,
+        "priceMin": 0,
+        "duration": "N/A"
+      },
+      "train": {
+        "available": true,
+        "priceMin": 210,
+        "duration": "5h to Coimbatore"
+      },
+      "bus": {
+        "available": true,
+        "priceMin": 380,
+        "duration": "7h (TNSTC Direct)"
+      },
+      "cab": {
+        "available": true,
+        "priceMin": 5800,
+        "duration": "6h"
+      }
+    }
+  },
+  "localFood": [
+    "Ooty Varkey (Crispy layered puff pastry biscuit)",
+    "Nilgiri Handmade Dark Chocolates & Truffles",
+    "Traditional Toda Smoked Cheese & Buffalo Curd",
+    "Fresh Carrot & Beetroot Halwa made from mountain produce",
+    "Hot Nilgiri Spiced Masala Tea",
+    "South Indian Thali with Steaming Ghee Rice & Sambar",
+    "Mutton Chukka & Nilgiri Korma"
+  ],
+  "shopping": [
+    "Authentic Toda Embroidered Shawls & Pouches (GI Tagged)",
+    "Single-Origin Nilgiri Orthodox Orange Pekoe Tea",
+    "Cold-Pressed Eucalyptus & Clove Essential Oils",
+    "Locally Harvested Forest Honey & Spices"
+  ],
+  "hotels": [
+    {
+      "name": "Savoy - IHCL SeleQtions (Colonial Luxury)",
+      "price": "₹14,000/night"
+    },
+    {
+      "name": "Sterling Ooty Fern Hill (Panoramic Valley View)",
+      "price": "₹6,500/night"
+    },
+    {
+      "name": "Sinclairs Retreat Ooty (Highest Luxury Hill Resort)",
+      "price": "₹7,200/night"
+    },
+    {
+      "name": "Zostel Ooty (Backpacker & Solo Explorer)",
+      "price": "₹1,200/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Nahar's Sidewalk Café (Wood-fired Pizza & Hot Chocolate)",
+      "cuisine": "Italian & Continental"
+    },
+    {
+      "name": "Earl's Secret at King's Cliff (Colonial Glasshouse Dining)",
+      "cuisine": "Anglo-Indian & Mughlai"
+    },
+    {
+      "name": "Junior Kuppanna (Authentic Kongunadu Non-Veg)",
+      "cuisine": "Tamil Nadu Regional"
+    },
+    {
+      "name": "Shinkow's Chinese Restaurant (Legendary 1954 Eatery)",
+      "cuisine": "Chinese & Tibetan"
+    }
+  ],
+  "travelTips": [
+    "Book the Nilgiri Mountain Railway tickets at least 60 days in advance on IRCTC as tickets sell out immediately.",
+    "Avalanche Lake requires an entry permit from the forest department; arrive before 10 AM to get on the eco-safari bus.",
+    "Carry warm thermals and jackets year-round; temperatures drop sharply after sunset."
+  ],
+  "packingTips": [
+    "Warm fleece/jacket",
+    "Walking/trekking shoes with grip",
+    "Rain jacket or compact umbrella",
+    "Thermos flask",
+    "Moisturizer & lip balm"
+  ],
+  "culture": "The Nilgiris are the sacred ancestral domain of indigenous tribes including the Todas, Kotas, Kurumbas, and Irulas. Respect local customs and avoid trespassing onto sacred Toda temple enclosures."
 }
