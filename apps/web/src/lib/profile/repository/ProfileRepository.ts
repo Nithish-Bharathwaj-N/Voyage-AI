@@ -12,10 +12,14 @@ const DEFAULT_PREFERENCES: TravelPreference[] = [
   { id: 'pref_3', category: 'Transit', values: ['Southern Railway', 'Nilgiri Toy Train'] },
 ];
 
-function getStoredOverrides(): Partial<UserProfile> {
+function getOverridesKey(userId: string) {
+  return `roamiq.profile.overrides.${userId}`;
+}
+
+function getStoredOverrides(userId: string): Partial<UserProfile> {
   if (typeof window === 'undefined') return {};
   try {
-    const raw = localStorage.getItem(PROFILE_STORAGE_KEY);
+    const raw = localStorage.getItem(getOverridesKey(userId));
     return raw ? JSON.parse(raw) : {};
   } catch {
     return {};
@@ -56,6 +60,7 @@ class ProfileRepository {
       // Fall back to base profile when unauthenticated
     }
 
+    const overrides = getStoredOverrides(base.id);
     return {
       ...base,
       ...overrides,
@@ -63,9 +68,10 @@ class ProfileRepository {
   }
 
   async updateProfile(updates: Partial<Pick<UserProfile, 'displayName' | 'username' | 'location' | 'bio'>>): Promise<UserProfile> {
+    const currentProfile = await this.getProfile();
     if (typeof window !== 'undefined') {
-      const current = getStoredOverrides();
-      localStorage.setItem(PROFILE_STORAGE_KEY, JSON.stringify({ ...current, ...updates }));
+      const current = getStoredOverrides(currentProfile.id);
+      localStorage.setItem(getOverridesKey(currentProfile.id), JSON.stringify({ ...current, ...updates }));
     }
     try {
       const supabase = createClient();
