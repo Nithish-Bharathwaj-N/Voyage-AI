@@ -5,6 +5,7 @@
   "description": "VoyageAI Travel Intelligence Platform V2",
   "scripts": {
     "build": "turbo run build",
+    "start": "pnpm --filter web start",
     "dev": "turbo run dev",
     "lint": "turbo run lint",
     "test": "tsx --test scripts/*.test.ts",

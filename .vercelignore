@@ -1,0 +1,8 @@
+node_modules
+.next
+dist
+.git
+.turbo
+coverage
+.cache
+*.log
