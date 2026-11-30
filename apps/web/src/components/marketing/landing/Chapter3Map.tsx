@@ -43,35 +43,14 @@ export function Chapter3Map() {
         {/* Left Side: Map Interactive Container */}
         <div className="w-full lg:w-1/2 relative aspect-square max-w-lg mx-auto">
           {/* Outline Map */}
-          <svg
-            viewBox="0 0 400 460"
-            className="w-full h-full object-contain drop-shadow-[0_12px_32px_rgba(79,70,229,0.12)]"
-            aria-label="Map of India"
-          >
-            <defs>
-              <linearGradient id="indiaMapGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                <stop offset="0%" stopColor="#e0e7ff" />
-                <stop offset="50%" stopColor="#f1f5f9" />
-                <stop offset="100%" stopColor="#dbeafe" />
-              </linearGradient>
-            </defs>
-            <path
-              d="M158 18 L182 14 L205 26 L218 46 L208 66 L228 84 L248 96 L278 104 L305 112 L328 106 L348 118 L362 138 L346 154 L326 148 L314 164 L298 158 L286 174 L268 186 L254 206 L236 228 L224 254 L206 286 L192 318 L178 356 L166 392 L156 426 L146 436 L138 412 L128 380 L118 342 L110 304 L102 268 L84 244 L62 232 L46 216 L54 196 L74 192 L82 174 L68 154 L84 134 L106 122 L122 98 L136 74 L144 46 Z"
-              fill="url(#indiaMapGrad)"
-              stroke="#6366f1"
-              strokeOpacity="0.35"
-              strokeWidth="2.5"
-              strokeLinejoin="round"
+          <div className="w-full h-full rounded-3xl overflow-hidden border border-slate-200 shadow-2xl bg-slate-100 relative">
+            <iframe
+              title="Interactive Map of India"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=68.0%2C6.5%2C97.5%2C37.0&layer=mapnik"
+              className="w-full h-full border-0"
+              loading="lazy"
             />
-            <path
-              d="M180 78 Q 160 150 130 205 T 165 360"
-              fill="none"
-              stroke="#6366f1"
-              strokeWidth="2"
-              strokeDasharray="5 5"
-              strokeOpacity="0.45"
-            />
-          </svg>
+          </div>
           
           {/* Points */}
           {MAP_DESTINATIONS.map((dest) => (
