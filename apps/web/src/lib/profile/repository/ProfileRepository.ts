@@ -28,7 +28,6 @@ function getStoredOverrides(userId: string): Partial<UserProfile> {
 
 class ProfileRepository {
   async getProfile(): Promise<UserProfile> {
-    const overrides = getStoredOverrides();
     let base: UserProfile = {
       id: 'demo_explorer',
       username: 'explorer',
