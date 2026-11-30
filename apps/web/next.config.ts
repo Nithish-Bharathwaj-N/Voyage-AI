@@ -40,10 +40,15 @@ const nextConfig: NextConfig = {
     ],
   },
   async rewrites() {
+    const isDev = process.env.NODE_ENV === 'development';
+    const backendUrl = process.env.NEXT_PUBLIC_API_URL || (isDev ? 'http://localhost:3001' : '');
+
+    if (!backendUrl) return [];
+
     return [
       {
         source: '/api/:path*',
-        destination: 'http://localhost:3001/api/:path*', // Proxy to NestJS backend
+        destination: `${backendUrl}/api/:path*`,
       },
     ];
   },

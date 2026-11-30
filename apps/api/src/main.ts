@@ -13,11 +13,21 @@ async function bootstrap() {
   
   // Security
   app.use(helmet());
+  // CORS configuration allowing Vercel frontend and Railway deployments
+  const allowedOrigins = process.env.CORS_ORIGIN
+    ? process.env.CORS_ORIGIN.split(',').map((o) => o.trim())
+    : [
+        /^https:\/\/.*\.vercel\.app$/,
+        /^https:\/\/.*\.up\.railway\.app$/,
+        /^https:\/\/.*\.trycloudflare\.com$/,
+        /^https:\/\/.*\.voyageai\.com$/,
+        'http://localhost:3000',
+        'http://localhost:3001',
+      ];
+
   app.enableCors({
-    origin: process.env.NODE_ENV === 'production' 
-      ? [/^https:\/\/.*\.voyageai\.com$/] // Strict CORS in prod
-      : '*',
-    methods: 'GET,HEAD,PUT,PATCH,POST,DELETE',
+    origin: allowedOrigins,
+    methods: 'GET,HEAD,PUT,PATCH,POST,DELETE,OPTIONS',
     credentials: true,
   });
   
