@@ -4,7 +4,8 @@
   "private": true,
   "description": "VoyageAI Travel Intelligence Platform V2",
   "scripts": {
-    "build": "turbo run build",
+    "build": "pnpm --filter web build",
+    "build:all": "turbo run build",
     "start": "pnpm --filter web start",
     "dev": "turbo run dev",
     "lint": "turbo run lint",

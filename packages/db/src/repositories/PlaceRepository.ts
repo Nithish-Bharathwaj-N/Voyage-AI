@@ -60,7 +60,7 @@ export class PrismaPlaceRepository implements PlaceRepository {
       args.push(type);
     }
 
-    const places = await this.prisma.$queryRawUnsafe<PrismaPlace[]>(rawQuery, ...args);
+    const places = (await (this.prisma as any).$queryRawUnsafe(rawQuery, ...args)) as PrismaPlace[];
     return places.map(this.mapToDomain);
   }
 
