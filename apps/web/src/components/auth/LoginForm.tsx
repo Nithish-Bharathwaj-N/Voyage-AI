@@ -81,6 +81,36 @@ export function LoginForm() {
         </Button>
       </form>
 
+      <div className="relative my-4">
+        <div className="absolute inset-0 flex items-center">
+          <span className="w-full border-t border-border" />
+        </div>
+        <div className="relative flex justify-center text-xs uppercase">
+          <span className="bg-background px-2 text-muted-foreground">Or explore instantly</span>
+        </div>
+      </div>
+
+      <Button
+        type="button"
+        variant="outline"
+        disabled={isLoading}
+        onClick={async () => {
+          setIsLoading(true);
+          try {
+            const supabase = createClient();
+            await supabase.auth.signInWithPassword({ email: 'demo@roamiq.app', password: 'demo-user-pass' });
+            router.push('/dashboard');
+            router.refresh();
+          } finally {
+            setIsLoading(false);
+          }
+        }}
+        className="w-full border-indigo-500/30 hover:bg-indigo-500/10 hover:text-indigo-500 font-semibold"
+      >
+        <Icon name="Sparkles" size={16} className="mr-2 text-indigo-500" />
+        Try as Demo User
+      </Button>
+
       <Text className="text-center text-sm mt-4">
         Don&apos;t have an account? <a href="/signup" className="font-semibold text-primary hover:underline">Sign up</a>
       </Text>

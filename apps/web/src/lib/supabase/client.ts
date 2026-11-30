@@ -18,7 +18,7 @@ function createMockSupabaseClient() {
         try { return JSON.parse(stored); } catch { /* ignore */ }
       }
     }
-    return DEFAULT_MOCK_USER;
+    return null;
   }
 
   function notifySubscribers(event: string, user: any) {
@@ -34,7 +34,8 @@ function createMockSupabaseClient() {
         mockAuthSubscribers.add(callback);
         // ✅ Immediately notify with current session so AuthProvider gets the user on mount
         Promise.resolve().then(() => {
-          callback('INITIAL_SESSION', { user: getStoredUser() });
+          const user = getStoredUser();
+          callback('INITIAL_SESSION', user ? { user } : null);
         });
         return {
           data: {
@@ -47,12 +48,14 @@ function createMockSupabaseClient() {
         };
       },
       async signUp({ email, password, options }: any) {
+        const cleanEmail = String(email || '').trim().toLowerCase();
         const user = {
-          id: 'mock-user-id-' + Math.random().toString(36).substr(2, 9),
-          email,
+          id: 'user-' + btoa(cleanEmail).replace(/[^a-zA-Z0-9]/g, '').slice(0, 12),
+          email: cleanEmail,
+          created_at: new Date().toISOString(),
           user_metadata: {
-            full_name: options?.data?.full_name || email.split('@')[0],
-            name: options?.data?.full_name || email.split('@')[0],
+            full_name: options?.data?.full_name || cleanEmail.split('@')[0],
+            name: options?.data?.full_name || cleanEmail.split('@')[0],
             ...options?.data,
           },
         };
@@ -64,14 +67,19 @@ function createMockSupabaseClient() {
         return { data: { user }, error: null };
       },
       async signInWithPassword({ email }: any) {
-        const user = {
-          id: 'mock-user-id',
-          email,
-          user_metadata: {
-            full_name: email.split('@')[0],
-            name: email.split('@')[0],
-          },
-        };
+        const cleanEmail = String(email || '').trim().toLowerCase();
+        const isDemo = cleanEmail === 'demo@roamiq.app';
+        const user = isDemo
+          ? DEFAULT_MOCK_USER
+          : {
+              id: 'user-' + btoa(cleanEmail).replace(/[^a-zA-Z0-9]/g, '').slice(0, 12),
+              email: cleanEmail,
+              created_at: new Date().toISOString(),
+              user_metadata: {
+                full_name: cleanEmail.split('@')[0],
+                name: cleanEmail.split('@')[0],
+              },
+            };
         if (typeof window !== 'undefined') {
           localStorage.setItem('supabase.auth.mock-user', JSON.stringify(user));
           document.cookie = `sb-mock-session=${JSON.stringify(user)}; path=/`;

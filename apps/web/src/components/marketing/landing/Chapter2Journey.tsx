@@ -4,7 +4,7 @@ import * as React from 'react';
 import { motion } from 'framer-motion';
 
 const DESTINATIONS = [
-  { name: 'LEH', subtitle: 'The Cold Desert', image: 'https://images.unsplash.com/photo-1626025345758-c290c0ef787f?q=80&w=2500' },
+  { name: 'LEH', subtitle: 'The Cold Desert', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F60%2FPangong_Tso_Ladakh.jpg%2F1600px-Pangong_Tso_Ladakh.jpg' },
   { name: 'KASHMIR', subtitle: 'Paradise on Earth', image: 'https://images.unsplash.com/photo-1595815771614-ade9d652a65d?q=80&w=2500' },
   { name: 'JAIPUR', subtitle: 'The Pink City', image: 'https://images.unsplash.com/photo-1599661046289-e31897846e41?q=80&w=2500' },
   { name: 'VARANASI', subtitle: 'The Spiritual Capital', image: 'https://images.unsplash.com/photo-1561359313-0639aad81cad?q=80&w=2500' },

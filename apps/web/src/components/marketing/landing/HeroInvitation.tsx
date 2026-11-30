@@ -27,15 +27,8 @@ export function HeroInvitation() {
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 1.2, ease: "easeOut" }}
-        className="relative z-10 w-full max-w-5xl px-6 flex flex-col items-center"
+        className="relative z-10 w-full max-w-5xl px-6 pt-24 flex flex-col items-center"
       >
-        {/* Logo */}
-        <div className="flex items-center space-x-3 mb-12">
-          <div className="w-8 h-8 bg-white/10 backdrop-blur-md rounded-xl flex items-center justify-center text-white border border-white/20">
-            <Sparkles className="w-4 h-4" />
-          </div>
-          <span className="font-black text-white text-xl tracking-widest uppercase">ROAMIQ</span>
-        </div>
 
         {/* Powerful Headline */}
         <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white leading-tight font-display tracking-tight mb-8 drop-shadow-2xl">
