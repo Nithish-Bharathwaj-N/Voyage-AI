@@ -6,6 +6,16 @@ const nextConfig: NextConfig = {
     root: path.resolve(import.meta.dirname, "../../"),
   },
   images: {
+    localPatterns: [
+      {
+        pathname: '/**',
+        search: '?url=*',
+      },
+      {
+        pathname: '/**',
+        search: '',
+      },
+    ],
     remotePatterns: [
       {
         protocol: 'https',
@@ -22,6 +32,10 @@ const nextConfig: NextConfig = {
       {
         protocol: 'https',
         hostname: 'commons.wikimedia.org',
+      },
+      {
+        protocol: 'https',
+        hostname: 'thumb.wikimedia.org',
       },
     ],
   },

@@ -1,0 +1,156 @@
+{
+  "id": "in-gandikota",
+  "slug": "gandikota",
+  "name": "Gandikota",
+  "state": "Andhra Pradesh",
+  "country": "India",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 42000,
+  "coordinates": {
+    "lat": 14.8153,
+    "lng": 78.2869
+  },
+  "altitude": 320,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa7%2FIndian_Grand_Canyon_Sudhakar_Bichali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Known as the \"Grand Canyon of India\", where the Pennar River carves a dramatic 300-foot red-sandstone gorge beside a 12th-century Pemmasani Nayaka fort.",
+  "history": "Gandikota holds centuries of cultural, ecological, and architectural heritage in Andhra Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Feb",
+  "idealDuration": "1–2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Kadapa Airport (CDP) — 77 km / Bengaluru (280 km)",
+  "nearestRailwayStation": "Jammalamadugu / Muddanuru (26 km)",
+  "nearestBusStand": "Gandikota Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Andhra Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Hidden Gem",
+    "Grand Canyon of India",
+    "Pennar Gorge",
+    "Fort",
+    "Stargazing"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 8,
+  "hiddenGem": true,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Pennar River Gorge Viewpoint",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Jaw-dropping sheer red-quartzite canyon carved by the Pennar River.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa7%2FIndian_Grand_Canyon_Sudhakar_Bichali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 14.7973,
+        "lng": 78.2689
+      },
+      "location": "Gandikota, Andhra Pradesh"
+    },
+    {
+      "id": "attr-2",
+      "name": "Gandikota Fort & Madhavaraya Temple",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "12th-century stone fortifications, granary, Jamia Masjid, and Vijayanagara carvings.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3e%2FMadhavaraya_Swamy_Temple_Gandikota_Kadapa_Andhra_Pradesh_PIC_0084.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 14.8093,
+        "lng": 78.2809
+      },
+      "location": "Gandikota, Andhra Pradesh"
+    },
+    {
+      "id": "attr-3",
+      "name": "Belum Caves (Nearby)",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "India’s second-largest natural underground limestone cave system 60 km away.",
+      "duration": "2 hours",
+      "entryFee": "₹65",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Main_Caves%252C_Belum%252C_Andhra_Pradesh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 14.8213,
+        "lng": 78.2929
+      },
+      "location": "Gandikota, Andhra Pradesh"
+    }
+  ],
+  "localFood": [
+    "Rayalaseema Ragi Sangati & Natukodi Pulusu",
+    "Uggani Bajji",
+    "Jowar Roti"
+  ],
+  "shopping": [
+    "Andhra Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Gandikota Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Andhra Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Gandikota",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gandikota Traditional Kitchen",
+      "cuisine": "Andhra Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Gandikota reflects the living traditions, festivals, and cuisine of Andhra Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa7%2FIndian_Grand_Canyon_Sudhakar_Bichali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3e%2FMadhavaraya_Swamy_Temple_Gandikota_Kadapa_Andhra_Pradesh_PIC_0084.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd0%2FThe_Main_Caves%252C_Belum%252C_Andhra_Pradesh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Gandikota route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa7%2FIndian_Grand_Canyon_Sudhakar_Bichali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3e%2FMadhavaraya_Swamy_Temple_Gandikota_Kadapa_Andhra_Pradesh_PIC_0084.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

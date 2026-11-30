@@ -5,7 +5,7 @@ import { Icon } from '@/components/icons/Icon';
 
 export function Suggestions() {
   const suggestions = [
-    { label: 'Plan a 3-day trip to Tokyo', icon: 'Map' },
+    { label: 'Plan a 3-day trip to Hampi', icon: 'Map' },
     { label: 'Best restaurants in Rome', icon: 'Coffee' },
   ];
 

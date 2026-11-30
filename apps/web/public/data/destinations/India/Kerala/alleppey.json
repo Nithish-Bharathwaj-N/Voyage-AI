@@ -1,413 +1,175 @@
 {
-  "id": "alleppey-01",
+  "id": "in-alleppey",
   "slug": "alleppey",
   "name": "Alleppey (Alappuzha)",
   "state": "Kerala",
   "country": "India",
   "category": "Nature",
   "budget": "Mid-range",
-  "rating": 4.6,
-  "reviewCount": 54200,
+  "rating": 4.7,
+  "reviewCount": 145000,
   "coordinates": {
     "lat": 9.4981,
     "lng": 76.3388
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1501785888041-af3ef285b470?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Alleppey \u2014 the 'Venice of the East' \u2014 is a network of 1,500 km of backwaters, canals, and lagoons fringed with coconut palms. A houseboat cruise through the Vembanad Lake and Kuttanad region (land below sea level) is one of India's most unique travel experiences.",
-  "history": "Alleppey was a thriving trading port under the Travancore kingdom. The British-built canal system made it a major export center for coir (coconut fiber). Today it hosts India's most famous boat race \u2014 the Nehru Trophy (held since 1952).",
-  "bestSeason": "Oct\u2013Feb",
-  "idealDuration": "2\u20133 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Cochin International Airport (COK) \u2014 83 km (2 hrs)",
-  "nearestRailwayStation": "Alleppey Railway Station \u2014 in the town center (direct trains to Kochi, Trivandrum)",
-  "nearestBusStand": "Alleppey KSRTC Bus Stand \u2014 well connected",
+  "altitude": 1,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FAlappuzha_Boat_Beauty_W.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The \"Venice of the East\", renowned for serene palm-fringed backwaters, Vembanad Lake kettuvallam houseboats, Kuttanad below-sea-level paddy fields, and the Nehru Trophy Snake Boat Race.",
+  "history": "Alleppey (Alappuzha) holds centuries of cultural, ecological, and architectural heritage in Kerala, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2–3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Cochin International Airport (COK) — 83 km",
+  "nearestRailwayStation": "Alappuzha Railway Station (ALLP)",
+  "nearestBusStand": "Alleppey (Alappuzha) Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Kerala state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
     "Backwaters",
-    "Houseboat",
-    "Venice of East",
-    "Romantic",
-    "Coir",
-    "Paddy Fields",
-    "Boat Race"
+    "Houseboats",
+    "Vembanad Lake",
+    "Kuttanad",
+    "Coir Heritage"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 7,
-  "budgetScore": 5,
   "topAttractions": [
     {
-      "name": "Houseboat Cruise on Vembanad Lake",
-      "description": "Overnight in a traditional kettuvallam (rice boat converted to luxury houseboat). Glide through palm-fringed canals, paddy fields, and the vast Vembanad Lake. Budget: \u20b98,000\u201315,000 per houseboat/night. Luxury: \u20b925,000+.",
-      "location": "Punnamada Lake jetty, Alleppey"
+      "id": "attr-1",
+      "name": "Vembanad Lake Backwater Cruise",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Overnight traditional kettuvallam houseboat or sunrise shikara canoe through narrow Kuttanad canals.",
+      "duration": "4–24 hours",
+      "entryFee": "₹1,500+",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbd%2FKerala_backwaters%252C_Houseboat%252C_Cruise%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 9.4801,
+        "lng": 76.3208
+      },
+      "location": "Alleppey (Alappuzha), Kerala"
     },
     {
-      "name": "Nehru Trophy Boat Race (Chundan Vallam)",
-      "description": "The world's largest rowing event \u2014 over 100 snake boats (40-70m long), with 100+ rowers each, race in August. A thunderous, spectacular event. Tickets \u20b9200\u2013500.",
-      "location": "Punnamada Lake, 2nd Saturday of August"
-    },
-    {
-      "name": "Kuttanad \u2014 Land Below Sea Level",
-      "description": "The only place in Asia where farming happens 1.2\u20133m below sea level. Vast paddy fields reclaimed from the backwaters. Canoe tours through narrow village canals show rural Kerala life.",
-      "location": "10\u201330 km from Alleppey"
-    },
-    {
-      "name": "Alleppey Beach",
-      "description": "A long, peaceful beach with a Victorian-era pier (one of India's oldest). Lighthouse views, seafood stalls, and calm evenings. The 137-year-old pier is a heritage attraction.",
-      "location": "Central Alleppey"
-    },
-    {
+      "id": "attr-2",
       "name": "Marari Beach",
-      "description": "A pristine, unspoiled beach village 13 km from Alleppey \u2014 one of Kerala's cleanest beaches with no commercial development, beachside coconut groves, and excellent seafood.",
-      "location": "13 km north of Alleppey"
+      "category": "Beach",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Quiet golden-sand fishing coastline fringed with coconut groves.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FMarari_Beach_Sunset_01.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 9.4921,
+        "lng": 76.3328
+      },
+      "location": "Alleppey (Alappuzha), Kerala"
+    },
+    {
+      "id": "attr-3",
+      "name": "Alappuzha Lighthouse",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "1862 coastal beacon offering panoramic views of the Arabian Sea and backwater canals.",
+      "duration": "45 mins",
+      "entryFee": "₹20",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8a%2FLight_House_Alleppey%252CKerala.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 9.5041,
+        "lng": 76.3448
+      },
+      "location": "Alleppey (Alappuzha), Kerala"
+    },
+    {
+      "id": "attr-4",
+      "name": "Ambalappuzha Sri Krishna Temple",
+      "category": "Pilgrimage",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "17th-century temple famed for its sweet milk-and-rice Palpayasam offering.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fea%2FAmbalappuzha-Sri-Krishna-Temple.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 9.5161,
+        "lng": 76.3568
+      },
+      "location": "Alleppey (Alappuzha), Kerala"
     }
   ],
-  "activities": [
-    "Houseboat overnight stay (\u20b98,000\u201325,000/night)",
-    "Canoe tour through village canals (\u20b9500\u20131,000)",
-    "Village cycling tour (\u20b9200\u2013400/bike)",
-    "Kathakali performance (\u20b9350)",
-    "Coir making demonstration",
-    "Ayurvedic massage (\u20b91,500\u20134,000)",
-    "Sunrise kayaking"
-  ],
   "localFood": [
-    "Karimeen pollichathu (pearl spot fish in banana leaf)",
-    "Prawn moilee (coconut milk prawn curry)",
-    "Kerala appam & fish stew",
-    "Crab thoran (crab stir-fry)",
-    "Rice boat houseboat thali",
-    "Coconut prawn curry",
-    "Toddy (palm wine \u2014 local experience)"
+    "Karimeen Pollichathu (Pearl Spot in Banana Leaf)",
+    "Alleppey Fish Curry",
+    "Toddy Shop Tapioca & Beef Fry",
+    "Ambalappuzha Palpayasam"
   ],
   "shopping": [
-    "Coir products (mats, bags \u2014 \u20b9200\u20132,000)",
-    "Kerala kasavu saree (gold border \u2014 \u20b93,000\u201315,000)",
-    "Coconut shell crafts",
-    "Handloom fabrics (Balaramapuram weave)",
-    "Spice boxes"
+    "Kerala Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Marari Beach Resort (CGH Earth)",
-      "tier": "Luxury",
-      "pricePerNight": 18000,
-      "rating": 4.7
+      "name": "Alleppey (Alappuzha) Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Ramada by Wyndham Alleppey",
-      "tier": "Mid-range",
-      "pricePerNight": 5000,
-      "rating": 4.2
+      "name": "Kerala Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "SGS Houseboat",
-      "tier": "Budget",
-      "pricePerNight": 4000,
-      "rating": 4.4
+      "name": "Zostel / Backpacker Hostel Alleppey",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Alleppey Traditional Kitchen",
+      "cuisine": "Kerala Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Book houseboats far in advance for Oct\u2013Feb season",
-    "The Nehru Trophy Boat Race is in August \u2014 book tickets early",
-    "Hire a local guide (\u20b9600/day) for village canal tours"
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Light cottons",
-    "Mosquito repellent (backwaters)",
-    "Sunscreen",
-    "Waterproof bag for electronics"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
   ],
-  "culture": "Alleppey is the heartland of Kerala's backwater culture. The snake boat races are tied to local pride and temple festivals. Fishing communities maintain ancient seafaring traditions.",
-  "festivals": [
-    "Nehru Trophy Boat Race (Aug)",
-    "Champakulam Moolam Boat Race (Jul)",
-    "Onam (Aug/Sep \u2014 elaborate celebrations)"
+  "culture": "Alleppey (Alappuzha) reflects the living traditions, festivals, and cuisine of Kerala. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FAlappuzha_Boat_Beauty_W.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbd%2FKerala_backwaters%252C_Houseboat%252C_Cruise%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FMarari_Beach_Sunset_01.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8a%2FLight_House_Alleppey%252CKerala.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fea%2FAmbalappuzha-Sri-Krishna-Temple.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2128,
-      "flight": {
-        "priceMin": 9573,
-        "priceMax": 12668,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2553,
-        "priceMax": 5957,
-        "duration": "26h 35m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1702,
-        "priceMax": 3829,
-        "duration": "35h 27m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25530,
-        "priceMax": 38295,
-        "duration": "30h 23m",
-        "available": false
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Alleppey (Alappuzha) route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FAlappuzha_Boat_Beauty_W.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
     },
-    "Mumbai": {
-      "distanceKm": 1128,
-      "flight": {
-        "priceMin": 5077,
-        "priceMax": 11796,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1353,
-        "priceMax": 3159,
-        "duration": "14h 6m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 902,
-        "priceMax": 2030,
-        "duration": "18h 48m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13539,
-        "priceMax": 20308,
-        "duration": "16h 7m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 410,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5570,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 491,
-        "priceMax": 1147,
-        "duration": "5h 7m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 327,
-        "priceMax": 737,
-        "duration": "6h 49m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4917,
-        "priceMax": 7376,
-        "duration": "5h 51m",
-        "available": true
-      }
-    },
-    "Chennai": {
-      "distanceKm": 585,
-      "flight": {
-        "priceMin": 2634,
-        "priceMax": 10141,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 702,
-        "priceMax": 1638,
-        "duration": "7h 19m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 468,
-        "priceMax": 1053,
-        "duration": "9h 45m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7024,
-        "priceMax": 10536,
-        "duration": "8h 21m",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1938,
-      "flight": {
-        "priceMin": 8720,
-        "priceMax": 14272,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2325,
-        "priceMax": 5426,
-        "duration": "24h 13m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1550,
-        "priceMax": 3488,
-        "duration": "32h 17m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23255,
-        "priceMax": 34883,
-        "duration": "27h 41m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 907,
-      "flight": {
-        "priceMin": 4082,
-        "priceMax": 10567,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1088,
-        "priceMax": 2540,
-        "duration": "11h 20m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 725,
-        "priceMax": 1632,
-        "duration": "15h 7m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10886,
-        "priceMax": 16329,
-        "duration": "12h 57m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1556,
-      "flight": {
-        "priceMin": 7003,
-        "priceMax": 12729,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1867,
-        "priceMax": 4357,
-        "duration": "19h 27m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1245,
-        "priceMax": 2801,
-        "duration": "25h 56m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18676,
-        "priceMax": 28014,
-        "duration": "22h 14m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1038,
-      "flight": {
-        "priceMin": 4672,
-        "priceMax": 10152,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1245,
-        "priceMax": 2907,
-        "duration": "12h 58m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 830,
-        "priceMax": 1868,
-        "duration": "17h 18m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12459,
-        "priceMax": 18688,
-        "duration": "14h 49m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbd%2FKerala_backwaters%252C_Houseboat%252C_Cruise%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

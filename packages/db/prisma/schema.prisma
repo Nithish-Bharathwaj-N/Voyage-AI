@@ -462,3 +462,89 @@ model TripStatistics {
   collectionsCount Int      @default(0)
   updatedAt        DateTime @updatedAt
 }
+
+// ─── COLLABORATIVE TRAVEL GROUPS ─────────────────────────────────────────────
+
+model TravelGroup {
+  id          String             @id @default(uuid())
+  name        String
+  destination String
+  coverImage  String?
+  startDate   String
+  endDate     String
+  description String?
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+  members     GroupMember[]
+  messages    GroupMessage[]
+  expenses    GroupExpense[]
+  polls       GroupPoll[]
+  packing     GroupPackingItem[]
+}
+
+model GroupMember {
+  id            String      @id @default(uuid())
+  groupId       String
+  group         TravelGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  name          String
+  email         String
+  avatar        String?
+  role          String      @default("member") // "organizer" | "member"
+  isCurrentUser Boolean     @default(false)
+}
+
+model GroupMessage {
+  id         String      @id @default(uuid())
+  groupId    String
+  group      TravelGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  senderId   String
+  senderName String
+  text       String
+  createdAt  DateTime    @default(now())
+}
+
+model GroupExpense {
+  id           String      @id @default(uuid())
+  groupId      String
+  group        TravelGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  title        String
+  amount       Float
+  paidById     String
+  paidByName   String
+  category     String      @default("general")
+  splitType    String      @default("equal")
+  splitBetween String[]
+  date         String
+  settled      Boolean     @default(false)
+  createdAt    DateTime    @default(now())
+}
+
+model GroupPoll {
+  id        String            @id @default(uuid())
+  groupId   String
+  group     TravelGroup       @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  question  String
+  createdBy String
+  isOpen    Boolean           @default(true)
+  createdAt DateTime          @default(now())
+  options   GroupPollOption[]
+}
+
+model GroupPollOption {
+  id     String    @id @default(uuid())
+  pollId String
+  poll   GroupPoll @relation(fields: [pollId], references: [id], onDelete: Cascade)
+  label  String
+  votes  String[]
+}
+
+model GroupPackingItem {
+  id         String      @id @default(uuid())
+  groupId    String
+  group      TravelGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  item       String
+  category   String      @default("essentials")
+  assignedTo String
+  completed  Boolean     @default(false)
+}
+

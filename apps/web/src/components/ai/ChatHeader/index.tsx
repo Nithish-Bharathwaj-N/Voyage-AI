@@ -17,7 +17,7 @@ export function ChatHeader({ title, onClose }: ChatHeaderProps) {
         </div>
         <div>
           <h3 className="font-semibold text-foreground text-sm">{title}</h3>
-          <p className="text-xs text-muted-foreground">VoyageAI Copilot</p>
+          <p className="text-xs text-muted-foreground">ROAMIQ Copilot</p>
         </div>
       </div>
       

@@ -1,0 +1,154 @@
+{
+  "id": "in-gavi",
+  "slug": "gavi",
+  "name": "Gavi Eco-Forest",
+  "state": "Kerala",
+  "country": "India",
+  "category": "Nature",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 18500,
+  "coordinates": {
+    "lat": 9.4358,
+    "lng": 77.1656
+  },
+  "altitude": 1040,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "An untouched ecotourism sanctuary inside Periyar Tiger Reserve with strict daily visitor limits, pristine evergreen shola forests, cardamom estates, and wild elephant corridors.",
+  "history": "Gavi Eco-Forest holds centuries of cultural, ecological, and architectural heritage in Kerala, making it one of India's most rewarding destinations.",
+  "bestSeason": "Sep–Apr",
+  "idealDuration": "1–2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Madurai (IXM) — 135 km / Cochin (COK) — 165 km",
+  "nearestRailwayStation": "Kottayam (114 km)",
+  "nearestBusStand": "Gavi Eco-Forest Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Kerala state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Sep–Apr. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Hidden Gem",
+    "Ecotourism",
+    "Periyar Reserve",
+    "Wildlife Safari",
+    "Cardamom Hills"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 8,
+  "hiddenGem": true,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "KFDC Gavi Forest Safari",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "40 km deep-forest drive from Vandiperiyar spotting Nilgiri Langurs, Gaur, and Malabar Giant Squirrels.",
+      "duration": "4 hours",
+      "entryFee": "₹300",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 9.4178,
+        "lng": 77.1476
+      },
+      "location": "Gavi Eco-Forest, Kerala"
+    },
+    {
+      "id": "attr-2",
+      "name": "Kochupamba Lake Boating",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Quiet forest lake paddling surrounded by mist-clad cardamom hills.",
+      "duration": "1 hour",
+      "entryFee": "₹150",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 9.4298,
+        "lng": 77.1596
+      },
+      "location": "Gavi Eco-Forest, Kerala"
+    },
+    {
+      "id": "attr-3",
+      "name": "Sabari Viewpoint",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Cliffside ridge overlooking the dense Sabarimala forest canopy.",
+      "duration": "45 mins",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 9.4418,
+        "lng": 77.1716
+      },
+      "location": "Gavi Eco-Forest, Kerala"
+    }
+  ],
+  "localFood": [
+    "Bamboo Rice Payasam",
+    "Estate Cardamom Black Coffee",
+    "Kerala Red Rice Sadhya"
+  ],
+  "shopping": [
+    "Kerala Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Gavi Eco-Forest Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Kerala Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Gavi",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gavi Traditional Kitchen",
+      "cuisine": "Kerala Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Sep–Apr for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Gavi Eco-Forest reflects the living traditions, festivals, and cuisine of Kerala. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Gavi Eco-Forest route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    }
+  ]
+}

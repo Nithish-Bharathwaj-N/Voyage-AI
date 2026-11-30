@@ -1,331 +1,139 @@
 {
-  "id": "valley-of-flowers-01",
+  "id": "in-valley-of-flowers",
   "slug": "valley-of-flowers",
   "name": "Valley of Flowers",
   "state": "Uttarakhand",
   "country": "India",
   "category": "Nature",
-  "budget": "Budget",
+  "budget": "Mid-range",
   "rating": 4.9,
-  "reviewCount": 18000,
+  "reviewCount": 52000,
   "coordinates": {
     "lat": 30.728,
-    "lng": 79.6052
+    "lng": 79.6053
   },
   "altitude": 3658,
-  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
-  ],
-  "description": "UNESCO World Heritage \u2014 a vast alpine valley that bursts into 500+ Himalayan wildflower species in July-August. Trek from Govindghat (13 km). Part of Nanda Devi Biosphere Reserve.",
-  "history": "Valley of Flowers has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Jul\u2013Sep",
-  "idealDuration": "Jul\u2013Sep only",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FValley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%2F3840px-Valley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "UNESCO World Heritage alpine valley in Chamoli that erupts into over 600 species of rare Himalayan wildflowers every monsoon beneath towering snow glaciers.",
+  "history": "Valley of Flowers holds centuries of cultural, ecological, and architectural heritage in Uttarakhand, making it one of India's most rewarding destinations.",
+  "bestSeason": "Jul–Sep",
+  "idealDuration": "4–5 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Dehradun (DED) — 295 km",
+  "nearestRailwayStation": "Rishikesh (275 km)",
+  "nearestBusStand": "Valley of Flowers Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Uttarakhand state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Jul–Sep. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "UNESCO",
-    "Alpine Flowers",
-    "Trek",
-    "Nanda Devi",
-    "Wildflowers"
+    "Hidden Gem",
+    "UNESCO Natural",
+    "Alpine Wildflowers",
+    "Hemkund Sahib",
+    "Trekking"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "hiddenGem": false,
-  "adventureScore": 6,
-  "luxuryScore": 9,
-  "budgetScore": 4,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Valley of Flowers has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 330,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
+  "adventureScore": 8,
+  "hiddenGem": true,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Valley of Flowers Core Trail",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "6 km glacial valley carpet of blue poppies, Brahma Kamal, and Himalayan orchids.",
+      "duration": "5–6 hours",
+      "entryFee": "₹200",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FValley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%2F3840px-Valley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 30.71,
+        "lng": 79.5873
       },
-      "train": {
-        "priceMin": 395,
-        "priceMax": 923,
-        "duration": "4h 7m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 263,
-        "priceMax": 600,
-        "duration": "5h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3958,
-        "priceMax": 5938,
-        "duration": "4h",
-        "available": true
-      }
+      "location": "Valley of Flowers, Uttarakhand"
     },
-    "Mumbai": {
-      "distanceKm": 1462,
-      "flight": {
-        "priceMin": 6577,
-        "priceMax": 10231,
-        "duration": "1.8 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Hemkund Sahib (4,329m)",
+      "category": "Pilgrimage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Sacred high-altitude star-shaped gurudwara beside a crystal glacial lake.",
+      "duration": "5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7f%2FHemkund_Sahib_Chamoli_Uttarakhand_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 30.722,
+        "lng": 79.5993
       },
-      "train": {
-        "priceMin": 1753,
-        "priceMax": 4092,
-        "duration": "18h 16m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1169,
-        "priceMax": 2630,
-        "duration": "24h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17539,
-        "priceMax": 26309,
-        "duration": "20h",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1985,
-      "flight": {
-        "priceMin": 8933,
-        "priceMax": 13896,
-        "duration": "2.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2382,
-        "priceMax": 5558,
-        "duration": "24h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1588,
-        "priceMax": 3573,
-        "duration": "33h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23822,
-        "priceMax": 35733,
-        "duration": "28h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1963,
-      "flight": {
-        "priceMin": 8834,
-        "priceMax": 13742,
-        "duration": "2.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2355,
-        "priceMax": 5497,
-        "duration": "24h 32m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1570,
-        "priceMax": 3533,
-        "duration": "32h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23559,
-        "priceMax": 35338,
-        "duration": "28h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1256,
-      "flight": {
-        "priceMin": 5651,
-        "priceMax": 8791,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1507,
-        "priceMax": 3516,
-        "duration": "15h 41m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1004,
-        "priceMax": 2260,
-        "duration": "20h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15071,
-        "priceMax": 22607,
-        "duration": "17h",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1488,
-      "flight": {
-        "priceMin": 6695,
-        "priceMax": 10415,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1785,
-        "priceMax": 4166,
-        "duration": "18h 35m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1190,
-        "priceMax": 2678,
-        "duration": "24h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17855,
-        "priceMax": 26783,
-        "duration": "21h",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1104,
-      "flight": {
-        "priceMin": 4969,
-        "priceMax": 7729,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1325,
-        "priceMax": 3091,
-        "duration": "13h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 883,
-        "priceMax": 1987,
-        "duration": "18h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13251,
-        "priceMax": 19876,
-        "duration": "15h",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1476,
-      "flight": {
-        "priceMin": 6641,
-        "priceMax": 10330,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1771,
-        "priceMax": 4132,
-        "duration": "18h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1180,
-        "priceMax": 2656,
-        "duration": "24h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17710,
-        "priceMax": 26565,
-        "duration": "21h",
-        "available": false
-      }
+      "location": "Valley of Flowers, Uttarakhand"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Langar at Gurudwara Govindghat",
+    "Aloo Paratha with Pahadi Mint Chutney",
+    "Ginger Honey Lemon Tea"
+  ],
+  "shopping": [
+    "Uttarakhand Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Valley of Flowers Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Uttarakhand Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Valley",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Valley Traditional Kitchen",
+      "cuisine": "Uttarakhand Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Jul–Sep for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Valley of Flowers reflects the living traditions, festivals, and cuisine of Uttarakhand. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FValley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%2F3840px-Valley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7f%2FHemkund_Sahib_Chamoli_Uttarakhand_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Valley of Flowers route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FValley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%2F3840px-Valley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7f%2FHemkund_Sahib_Chamoli_Uttarakhand_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

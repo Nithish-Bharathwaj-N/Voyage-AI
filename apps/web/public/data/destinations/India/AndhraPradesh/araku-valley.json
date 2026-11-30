@@ -1,331 +1,156 @@
 {
-  "id": "araku-01",
+  "id": "in-araku-valley",
   "slug": "araku-valley",
   "name": "Araku Valley",
   "state": "Andhra Pradesh",
   "country": "India",
-  "category": "Nature",
+  "category": "Hill Station",
   "budget": "Budget",
-  "rating": 4.6,
-  "reviewCount": 34000,
+  "rating": 4.7,
+  "reviewCount": 58000,
   "coordinates": {
-    "lat": 18.329,
-    "lng": 82.8757
+    "lat": 18.3273,
+    "lng": 82.8775
   },
-  "altitude": 1100,
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "A tribal valley in the Eastern Ghats \u2014 tribal cultural performances, organic coffee cultivation, Borra Caves (stalactites/stalagmites, 1 million years old), and the Araku toy train journey from Visakhapatnam.",
-  "history": "Araku Valley has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 910,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb0%2FAraku-valley.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Lush Eastern Ghats valley famous for tribal-grown organic Araku Coffee, million-year-old Borra Caves, and the scenic 58-tunnel Vistadome railway.",
+  "history": "Araku Valley holds centuries of cultural, ecological, and architectural heritage in Andhra Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2–3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Visakhapatnam Airport (VTZ) — 112 km",
+  "nearestRailwayStation": "Araku Railway Station (Vistadome Train from Vizag)",
+  "nearestBusStand": "Araku Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Andhra Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Tribal",
-    "Coffee",
+    "Hidden Gem",
+    "Araku Coffee",
     "Borra Caves",
-    "Toy Train",
+    "Vistadome Train",
     "Eastern Ghats"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 6,
-  "luxuryScore": 8,
-  "budgetScore": 4,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Araku Valley has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1281,
-      "flight": {
-        "priceMin": 5763,
-        "priceMax": 8965,
-        "duration": "1.6 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Borra Caves",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Million-year-old karstic limestone caves with glowing stalactites and stalagmites.",
+      "duration": "1.5 hours",
+      "entryFee": "₹80",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd9%2FBorra_caves_1.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 18.3093,
+        "lng": 82.8595
       },
-      "train": {
-        "priceMin": 1536,
-        "priceMax": 3586,
-        "duration": "16h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1024,
-        "priceMax": 2305,
-        "duration": "21h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15369,
-        "priceMax": 23054,
-        "duration": "18h",
-        "available": false
-      }
+      "location": "Araku Valley, Andhra Pradesh"
     },
-    "Mumbai": {
-      "distanceKm": 1056,
-      "flight": {
-        "priceMin": 4752,
-        "priceMax": 7393,
-        "duration": "1.3 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Araku Tribal Museum & Coffee House",
+      "category": "Culture",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Showcases 19 Eastern Ghats tribes and single-origin organic Araku espresso.",
+      "duration": "1.5 hours",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb0%2FAraku-valley.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 18.3213,
+        "lng": 82.8715
       },
-      "train": {
-        "priceMin": 1267,
-        "priceMax": 2957,
-        "duration": "13h 12m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 844,
-        "priceMax": 1901,
-        "duration": "17h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12673,
-        "priceMax": 19010,
-        "duration": "15h",
-        "available": false
-      }
+      "location": "Araku Valley, Andhra Pradesh"
     },
-    "Bengaluru": {
-      "distanceKm": 821,
-      "flight": {
-        "priceMin": 3695,
-        "priceMax": 5748,
-        "duration": "1 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Katiki Waterfalls",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Jungle waterfall trek near Borra Caves with fresh bamboo chicken stalls.",
+      "duration": "2 hours",
+      "entryFee": "₹20",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2d%2FKatiki_Waterfall.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 18.3333,
+        "lng": 82.8835
       },
-      "train": {
-        "priceMin": 985,
-        "priceMax": 2299,
-        "duration": "10h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 656,
-        "priceMax": 1478,
-        "duration": "13h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9854,
-        "priceMax": 14781,
-        "duration": "11h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 647,
-      "flight": {
-        "priceMin": 2909,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 775,
-        "priceMax": 1810,
-        "duration": "8h 4m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 517,
-        "priceMax": 1163,
-        "duration": "10h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7758,
-        "priceMax": 11637,
-        "duration": "9h",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 741,
-      "flight": {
-        "priceMin": 3335,
-        "priceMax": 5188,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 889,
-        "priceMax": 2075,
-        "duration": "9h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 592,
-        "priceMax": 1334,
-        "duration": "12h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 8894,
-        "priceMax": 13341,
-        "duration": "10h",
-        "available": true
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 476,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 571,
-        "priceMax": 1333,
-        "duration": "5h 57m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 380,
-        "priceMax": 857,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5714,
-        "priceMax": 8571,
-        "duration": "6h",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1192,
-      "flight": {
-        "priceMin": 5362,
-        "priceMax": 8342,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1430,
-        "priceMax": 3336,
-        "duration": "14h 53m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 953,
-        "priceMax": 2145,
-        "duration": "19h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 14300,
-        "priceMax": 21451,
-        "duration": "17h",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 952,
-      "flight": {
-        "priceMin": 4282,
-        "priceMax": 6661,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1141,
-        "priceMax": 2664,
-        "duration": "11h 53m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 761,
-        "priceMax": 1712,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11419,
-        "priceMax": 17128,
-        "duration": "13h",
-        "available": false
-      }
+      "location": "Araku Valley, Andhra Pradesh"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Bamboo Chicken (Bongulo Chicken)",
+    "Organic Araku Arabica Coffee",
+    "Pootharekulu"
+  ],
+  "shopping": [
+    "Andhra Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Araku Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Andhra Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Araku",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Araku Traditional Kitchen",
+      "cuisine": "Andhra Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Araku Valley reflects the living traditions, festivals, and cuisine of Andhra Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb0%2FAraku-valley.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd9%2FBorra_caves_1.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2d%2FKatiki_Waterfall.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Araku Valley route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb0%2FAraku-valley.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd9%2FBorra_caves_1.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

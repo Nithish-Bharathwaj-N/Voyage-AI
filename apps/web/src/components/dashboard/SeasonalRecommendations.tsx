@@ -5,6 +5,8 @@ import { ArrowRight, Map } from 'lucide-react';
 import { SEASONAL_RECOMMENDATIONS } from './dashboard-data';
 import { useRouter } from 'next/navigation';
 
+const FALLBACK_REC_IMG = '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg';
+
 export function SeasonalRecommendations() {
   const router = useRouter();
 
@@ -26,11 +28,17 @@ export function SeasonalRecommendations() {
             viewport={{ once: true }}
             transition={{ duration: 0.5, delay: i * 0.1 }}
             className="group relative h-80 rounded-3xl overflow-hidden cursor-pointer shadow-sm hover:shadow-xl transition-all duration-300"
-            onClick={() => router.push(`/collections/${rec.id}`)}
+            onClick={() => router.push(`/explore?q=${encodeURIComponent(rec.destinations)}`)}
           >
             <img 
               src={rec.image} 
               alt={rec.title}
+              onError={(e) => {
+                const target = e.currentTarget;
+                if (!target.src.includes('Ooty_lake.jpg')) {
+                  target.src = FALLBACK_REC_IMG;
+                }
+              }}
               className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
@@ -44,7 +52,7 @@ export function SeasonalRecommendations() {
               
               <div className="overflow-hidden h-0 group-hover:h-10 transition-all duration-300">
                 <button className="bg-white text-slate-900 px-5 py-2 rounded-xl font-bold text-sm shadow-lg flex items-center gap-2">
-                  <Map className="w-4 h-4" /> Open Collection <ArrowRight className="w-4 h-4" />
+                  <Map className="w-4 h-4" /> Explore Region <ArrowRight className="w-4 h-4" />
                 </button>
               </div>
             </div>

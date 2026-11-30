@@ -1,415 +1,174 @@
 {
-  "id": "jaipur-01",
+  "id": "in-jaipur",
   "slug": "jaipur",
   "name": "Jaipur",
   "state": "Rajasthan",
   "country": "India",
-  "category": "Culture",
+  "category": "Heritage",
   "budget": "Mid-range",
-  "rating": 4.6,
-  "reviewCount": 145000,
+  "rating": 4.8,
+  "reviewCount": 295000,
   "coordinates": {
     "lat": 26.9124,
     "lng": 75.7873
   },
   "altitude": 431,
-  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Jaipur — the 'Pink City' — is Rajasthan's spectacular capital, famed for its rose-pink sandstone forts and palaces. Amber Fort, Hawa Mahal, City Palace, Jantar Mantar (UNESCO), and bazaars overflowing with gems, textiles, and handicrafts make it one of India's unmissable destinations.",
-  "history": "Founded in 1727 by Maharaja Sawai Jai Singh II, Jaipur was one of India's first planned cities (grid layout, pink-painted buildings). The pink color was chosen in 1876 to welcome Prince Albert (later King Edward VII). The Jaipur palaces represent the pinnacle of Rajput architecture.",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The UNESCO-listed \"Pink City\" capital of Rajasthan, celebrated for hilltop Amer Fort, the honeycomb Hawa Mahal, astronomical Jantar Mantar, and vibrant Johari Bazaar.",
+  "history": "Jaipur holds centuries of cultural, ecological, and architectural heritage in Rajasthan, making it one of India's most rewarding destinations.",
   "bestSeason": "Oct–Mar",
-  "idealDuration": "3–4 days",
-  "temperature": "8°C–35°C (varies by season)",
-  "nearestAirport": "Jaipur International Airport (JAI) — 12 km",
-  "nearestRailwayStation": "Jaipur Railway Station — central, direct trains to Delhi/Mumbai",
-  "nearestBusStand": "Sindhi Camp Bus Station — RSRTC Volvo buses to Delhi (5.5 hrs)",
+  "idealDuration": "3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jaipur International Airport (JAI)",
+  "nearestRailwayStation": "Jaipur Junction (JP)",
+  "nearestBusStand": "Jaipur Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Rajasthan state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
     "Pink City",
-    "Forts",
-    "Palaces",
-    "Rajput",
-    "Heritage",
-    "Bazaars",
-    "Gems",
-    "Elephants"
+    "Amer Fort",
+    "Hawa Mahal",
+    "UNESCO Heritage",
+    "Palaces"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 8,
-  "budgetScore": 6,
   "topAttractions": [
     {
-      "name": "Amber (Amer) Fort",
-      "description": "Majestic 16th-century Rajput fort on a ridge with ornate Diwan-e-Khas, Sheesh Mahal (Hall of Mirrors), and Ganesh Pol. Elephant rides (₹1,100/elephant, early morning). Entry ₹200/Indian, ₹550/foreign.",
-      "location": "11 km from Jaipur"
+      "id": "attr-1",
+      "name": "Amer Fort & Sheesh Mahal",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "16th-century Rajput hill fortress famed for its Mirror Palace and Maota Lake views.",
+      "duration": "2.5 hours",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FPXL_20260305_040302328.MP_Sheesh_Mahal%252C_Amber_Fort_JAIGARH_FORT%252C_Devisinghpura%252C_Amer%252C_Jaipur%252C_Rajasthan_302028_01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.8944,
+        "lng": 75.7693
+      },
+      "location": "Jaipur, Rajasthan"
     },
     {
+      "id": "attr-2",
       "name": "Hawa Mahal (Palace of Winds)",
-      "description": "Jaipur's icon — a stunning 5-storey honeycomb of 953 small windows (jharokhas) through which royal ladies watched street life. Best photographed at sunrise from the tea stalls opposite. Entry ₹50.",
-      "location": "Old City, Jaipur"
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Iconic 953-window pink sandstone facade built in 1799.",
+      "duration": "1 hour",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F37%2FHawa_Mahal_2011.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.9064,
+        "lng": 75.7813
+      },
+      "location": "Jaipur, Rajasthan"
     },
     {
-      "name": "City Palace & Museum",
-      "description": "The royal family's seat — opulent palace complex with Mubarak Mahal, Chandra Mahal (still royal residence), courtyards, and a superb museum of Mughal and Rajput art and arms. Entry ₹200.",
-      "location": "Old City, Jaipur"
+      "id": "attr-3",
+      "name": "Jantar Mantar & City Palace",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "UNESCO astronomical observatory housing the world’s largest stone sundial.",
+      "duration": "2 hours",
+      "entryFee": "₹200",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F48%2FLascar_Jaipur%252C_the_Pink_City_%25284499845296%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.9184,
+        "lng": 75.7933
+      },
+      "location": "Jaipur, Rajasthan"
     },
     {
-      "name": "Jantar Mantar (UNESCO)",
-      "description": "An extraordinary 18th-century astronomical observatory with 14 major geometric instruments, including the Samrat Yantra — world's largest stone sundial (accurate to 2 seconds). Entry ₹50.",
-      "location": "Adjacent to City Palace"
-    },
-    {
-      "name": "Nahargarh Fort",
-      "description": "Perched on Aravalli Hills, offers stunning panoramic views of Jaipur city — best at sunset. The fort has a wax museum, Padao Restaurant (great views), and a fun secret passage.",
-      "location": "15 km from Jaipur centre"
+      "id": "attr-4",
+      "name": "Nahargarh Fort Sunset",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "Aravalli ridge fort overlooking the illuminated Pink City skyline.",
+      "duration": "1.5 hours",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3c%2FPXL_20260305_124730337.MP_Sunset_form_Nahargarh_Fort_Krishna_Nagar%252C_Brahampuri%252C_Jaipur%252C_Rajasthan_302001_05.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.9304,
+        "lng": 75.8053
+      },
+      "location": "Jaipur, Rajasthan"
     }
   ],
-  "activities": [
-    "Elephant ride at Amber Fort (₹1,100)",
-    "Hot air balloon ride over Jaipur (₹8,000–12,000)",
-    "Heritage walk of Old City bazaars",
-    "Gem & jewelry shopping (Johari Bazaar)",
-    "Block printing workshop (₹500)",
-    "Cooking class (₹1,500)",
-    "Chokhi Dhani village experience (₹600)"
-  ],
   "localFood": [
-    "Dal Baati Churma (lentils + baked wheat balls + sweet crumble)",
-    "Ghewar (honeycomb sweet soaked in ghee and sugar)",
-    "Laal Maas (fiery red mutton curry)",
-    "Ker Sangri (desert beans and berries)",
-    "Kachori with sabzi",
-    "Rabri lassi (thickened milk lassi)",
-    "Mirchi Bada (chili fritters)"
+    "Dal Baati Churma",
+    "Pyaaz Kachori at Rawat Mishthan Bhandar",
+    "Ghevar & Lassiwala Kulhad Lassi"
   ],
   "shopping": [
-    "Jaipur Blue Pottery (₹200–5,000)",
-    "Kundan & Meenakari jewelry (₹500–50,000+)",
-    "Block-printed fabric (Bagru/Sanganer — ₹300–3,000)",
-    "Rajasthani puppets (kathputli)",
-    "Leheriya and Bandhani textiles",
-    "Jaipur rugs (hand-knotted — ₹5,000+)"
+    "Rajasthan Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Rambagh Palace (Taj)",
-      "tier": "Luxury",
-      "pricePerNight": 35000,
-      "rating": 4.8
+      "name": "Jaipur Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Dera Mandawa Haveli",
-      "tier": "Mid-range",
-      "pricePerNight": 5500,
-      "rating": 4.3
+      "name": "Rajasthan Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Hotel Diggi Palace",
-      "tier": "Budget",
-      "pricePerNight": 2500,
-      "rating": 4.2
+      "name": "Zostel / Backpacker Hostel Jaipur",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Jaipur Traditional Kitchen",
+      "cuisine": "Rajasthan Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Start Amber Fort early (7 AM) to avoid crowds and heat",
-    "Haggle firmly in bazaars (start at 40% of asking price)",
-    "Auto-rickshaws and cycle rickshaws are best for Old City"
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Light cotton for day, thin shawl for evening (Oct–Mar can be cool)",
     "Comfortable walking shoes",
-    "Sunscreen"
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
   ],
-  "culture": "Jaipur is the heartland of Rajput culture — a rich tradition of martial valor, courtly art, poetry, miniature painting, and vibrant folk music. The city's bazaars are living museums of traditional crafts.",
-  "festivals": [
-    "Elephant Festival (Holi — Mar)",
-    "Teej (Jul/Aug — women's festival)",
-    "Diwali (Oct/Nov)",
-    "Jaipur Literature Festival (Jan — world's largest)"
+  "culture": "Jaipur reflects the living traditions, festivals, and cuisine of Rajasthan. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FPXL_20260305_040302328.MP_Sheesh_Mahal%252C_Amber_Fort_JAIGARH_FORT%252C_Devisinghpura%252C_Amer%252C_Jaipur%252C_Rajasthan_302028_01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F37%2FHawa_Mahal_2011.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F48%2FLascar_Jaipur%252C_the_Pink_City_%25284499845296%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3c%2FPXL_20260305_124730337.MP_Sunset_form_Nahargarh_Fort_Krishna_Nagar%252C_Brahampuri%252C_Jaipur%252C_Rajasthan_302001_05.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 235,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "2h 56m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "3h 55m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 2823,
-        "priceMax": 4235,
-        "duration": "3h 21m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Jaipur route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
     },
-    "Mumbai": {
-      "distanceKm": 921,
-      "flight": {
-        "priceMin": 4143,
-        "priceMax": 8955,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1104,
-        "priceMax": 2578,
-        "duration": "11h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 736,
-        "priceMax": 1657,
-        "duration": "15h 20m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11048,
-        "priceMax": 16573,
-        "duration": "13h 9m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1562,
-      "flight": {
-        "priceMin": 7026,
-        "priceMax": 12661,
-        "duration": "2.0 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1873,
-        "priceMax": 4372,
-        "duration": "19h 31m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1249,
-        "priceMax": 2810,
-        "duration": "26h 1m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18738,
-        "priceMax": 28107,
-        "duration": "22h 18m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1607,
-      "flight": {
-        "priceMin": 7231,
-        "priceMax": 14531,
-        "duration": "2.0 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1928,
-        "priceMax": 4499,
-        "duration": "20h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1285,
-        "priceMax": 2892,
-        "duration": "26h 47m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 19285,
-        "priceMax": 28927,
-        "duration": "22h 57m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1358,
-      "flight": {
-        "priceMin": 6109,
-        "priceMax": 8245,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1629,
-        "priceMax": 3801,
-        "duration": "16h 58m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1086,
-        "priceMax": 2443,
-        "duration": "22h 37m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16293,
-        "priceMax": 24439,
-        "duration": "19h 23m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1095,
-      "flight": {
-        "priceMin": 4928,
-        "priceMax": 8110,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1314,
-        "priceMax": 3066,
-        "duration": "13h 41m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 876,
-        "priceMax": 1971,
-        "duration": "18h 15m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13141,
-        "priceMax": 19712,
-        "duration": "15h 38m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 540,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 9491,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 648,
-        "priceMax": 1513,
-        "duration": "6h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 432,
-        "priceMax": 972,
-        "duration": "9h 0m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6485,
-        "priceMax": 9728,
-        "duration": "7h 43m",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 954,
-      "flight": {
-        "priceMin": 4292,
-        "priceMax": 6939,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1144,
-        "priceMax": 2670,
-        "duration": "11h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 763,
-        "priceMax": 1716,
-        "duration": "15h 53m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11446,
-        "priceMax": 17169,
-        "duration": "13h 37m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FPXL_20260305_040302328.MP_Sheesh_Mahal%252C_Amber_Fort_JAIGARH_FORT%252C_Devisinghpura%252C_Amer%252C_Jaipur%252C_Rajasthan_302028_01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

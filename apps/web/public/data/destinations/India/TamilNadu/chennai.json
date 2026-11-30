@@ -47,7 +47,7 @@
       "description": "The world's second-longest natural urban beach, spanning 13 km along the Bay of Bengal, famous for sundown walks, fried fish stalls, and the Chennai Lighthouse elevator view.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FChennai_Lighthouse%252C_Marina_Beach%252C_Chennai_01.jpg",
       "coordinates": {
         "lat": 13.074700000000002,
         "lng": 80.2707
@@ -63,7 +63,7 @@
       "description": "Magnificent 7th-century Dravidian temple dedicated to Lord Shiva, featuring a 37-meter rainbow gopuram, peacock legend carvings, and a sacred water tank.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FChennai_Kapaleeshwarar_Temple.jpg",
       "coordinates": {
         "lat": 13.0827,
         "lng": 80.2787
@@ -79,7 +79,7 @@
       "description": "The first English fortress constructed in India (1644), housing St. Mary's Church (the oldest Anglican church in the East) and rare colonial artifacts.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb7%2FFort_Museum%252C_Chennai%252C_an_ASI_protected_heritage_site_06.jpg",
       "coordinates": {
         "lat": 13.0907,
         "lng": 80.26270000000001
@@ -95,7 +95,7 @@
       "description": "Neo-Gothic Roman Catholic cathedral built over the tomb of St. Thomas the Apostle, one of only three churches worldwide erected over an apostle's relics.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe2%2FInterior_of_San_Thome_Basilica.jpg",
       "coordinates": {
         "lat": 13.074700000000002,
         "lng": 80.2707
@@ -111,7 +111,7 @@
       "description": "India's second-oldest museum, housing the world's most exquisite collection of Chola bronze sculptures including the iconic Nataraja, alongside rare Roman coins.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa9%2FNational_Art_Gallery_of_Government_Museum%252C_Chennai.jpg",
       "coordinates": {
         "lat": 13.0827,
         "lng": 80.2787
@@ -143,7 +143,7 @@
       "description": "Clean, relaxed seaside promenade featuring the Karl Schmidt Memorial, vibrant coastal cafes, and sunrise yoga gatherings.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FElliots_Beach_at_Besant_Nagar%252C_Chennai.JPG",
       "coordinates": {
         "lat": 13.074700000000002,
         "lng": 80.2707
@@ -159,7 +159,7 @@
       "description": "Living history museum showcasing 18 authentic reconstructed ancestral houses representing the crafts, architecture, and performing arts of South India.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fae%2FAmphitheatre_at_DakshinaChitra.jpg",
       "coordinates": {
         "lat": 13.0827,
         "lng": 80.2787
@@ -175,7 +175,7 @@
       "description": "Renowned classical academy founded by Rukmini Devi Arundale in 1936, preserving pure Bharatanatyam dance, Carnatic music, and traditional handloom weaving.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F66%2FKalakshetra_Academy_Office.jpg",
       "coordinates": {
         "lat": 13.0907,
         "lng": 80.26270000000001
@@ -191,7 +191,7 @@
       "description": "Lush 260-acre peaceful woodland retreat on the Adyar River estuary, featuring migratory birds and the legendary Adyar Banyan Tree spanning 40,000 sq ft.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9b%2FTheosophical_Society..JPG",
       "coordinates": {
         "lat": 13.074700000000002,
         "lng": 80.2707
@@ -207,7 +207,7 @@
       "description": "8th-century Vaishnavite shrine celebrated for its inscriptions and five distinct avatar forms of Lord Krishna, displaying original Pallava stone architecture.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd4%2FParthasarathy-Temple-Triplicane-Chennai-1.JPG",
       "coordinates": {
         "lat": 13.0827,
         "lng": 80.2787
@@ -223,7 +223,7 @@
       "description": "India's largest self-supporting artists' commune founded in 1966 along the scenic East Coast Road, displaying contemporary Indian sculptures and paintings.",
       "duration": "2–3 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6c%2FCholamandal-Center-for-Contemporary-Art-ECR-Chennai-5.JPG",
       "coordinates": {
         "lat": 13.0907,
         "lng": 80.26270000000001
@@ -617,10 +617,14 @@
   ],
   "culture": "Chennai is the world capital of Carnatic classical music and Bharatanatyam dance, peaking each December-January during the legendary 'Margazhi Music Season' with over 2,000 live performances across sabhas.",
   "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FChennai_Lighthouse%252C_Marina_Beach%252C_Chennai_01.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FChennai_Kapaleeshwarar_Temple.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb7%2FFort_Museum%252C_Chennai%252C_an_ASI_protected_heritage_site_06.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe2%2FInterior_of_San_Thome_Basilica.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa9%2FNational_Art_Gallery_of_Government_Museum%252C_Chennai.jpg",
     "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F32%2FChennai_Central.jpg"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FElliots_Beach_at_Besant_Nagar%252C_Chennai.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fae%2FAmphitheatre_at_DakshinaChitra.jpg"
   ],
   "suggestedItineraries": [
     {

@@ -45,7 +45,7 @@ export const CopilotPanel = () => {
       <div className="p-4 border-b border-border bg-muted/50 backdrop-blur-md">
         <h2 className="text-sm font-semibold flex items-center gap-2">
           <span className="w-2 h-2 rounded-full bg-primary animate-pulse" />
-          VoyageAI Copilot
+          ROAMIQ Copilot
         </h2>
       </div>
 

@@ -1,0 +1,138 @@
+{
+  "id": "in-gurez-valley",
+  "slug": "gurez-valley",
+  "name": "Gurez Valley",
+  "state": "Jammu and Kashmir",
+  "country": "India",
+  "category": "Hill Station",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 14000,
+  "coordinates": {
+    "lat": 34.6331,
+    "lng": 74.8322
+  },
+  "altitude": 2400,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Remote offbeat Dard-Shin valley along the Kishanganga River, crowned by the pyramid-shaped Habba Khatoon peak and traditional log cabins untouched by mass tourism.",
+  "history": "Gurez Valley holds centuries of cultural, ecological, and architectural heritage in Jammu and Kashmir, making it one of India's most rewarding destinations.",
+  "bestSeason": "May–Oct",
+  "idealDuration": "3 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Srinagar Airport (SXR) — 123 km via Razdan Pass",
+  "nearestRailwayStation": "Srinagar (125 km)",
+  "nearestBusStand": "Gurez Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Jammu and Kashmir state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during May–Oct. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Hidden Gem",
+    "Habba Khatoon Peak",
+    "Kishanganga River",
+    "Offbeat Kashmir",
+    "Dard Culture"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 8,
+  "hiddenGem": true,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Habba Khatoon Peak & Spring",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Dramatic limestone pyramid mountain named after the 16th-century Kashmiri poetess.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 34.6151,
+        "lng": 74.8142
+      },
+      "location": "Gurez Valley, Jammu and Kashmir"
+    },
+    {
+      "id": "attr-2",
+      "name": "Dawar & Tulail Log Villages",
+      "category": "Culture",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Walk among century-old pine-log homes along the turquoise Kishanganga River.",
+      "duration": "3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 34.6271,
+        "lng": 74.8262
+      },
+      "location": "Gurez Valley, Jammu and Kashmir"
+    }
+  ],
+  "localFood": [
+    "Buckwheat (Tromba) Roti",
+    "Gurez Trout & Wild Morel (Guchhi) Curry",
+    "Salted Pink Noon Chai"
+  ],
+  "shopping": [
+    "Jammu and Kashmir Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Gurez Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Jammu and Kashmir Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Gurez",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gurez Traditional Kitchen",
+      "cuisine": "Jammu and Kashmir Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during May–Oct for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Gurez Valley reflects the living traditions, festivals, and cuisine of Jammu and Kashmir. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Gurez Valley route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    }
+  ]
+}

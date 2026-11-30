@@ -11,7 +11,7 @@ export function PlannerEmpty() {
       </div>
       <h3 className="text-2xl font-bold text-foreground mb-3">No Trip Plan Generated Yet</h3>
       <p className="text-muted-foreground max-w-md mx-auto mb-8">
-        Tell VoyageAI where you want to go, when, and what you like to do. We&apos;ll generate a comprehensive, personalized itinerary.
+        Tell ROAMIQ where you want to go, when, and what you like to do. We&apos;ll generate a comprehensive, personalized itinerary.
       </p>
     </div>
   );

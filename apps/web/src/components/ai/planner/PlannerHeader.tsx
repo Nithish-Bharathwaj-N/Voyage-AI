@@ -10,7 +10,7 @@ export function PlannerHeader() {
         <div className="w-8 h-8 rounded-full bg-primary/20 flex items-center justify-center">
           <Icon name="Sparkles" size={16} className="text-primary" />
         </div>
-        <h2 className="font-semibold text-foreground">VoyageAI Trip Planner</h2>
+        <h2 className="font-semibold text-foreground">ROAMIQ Trip Planner</h2>
       </div>
       
       <div className="flex gap-2">

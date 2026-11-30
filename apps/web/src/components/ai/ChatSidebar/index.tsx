@@ -14,7 +14,7 @@ export function ChatSidebar({ activeId, onSelect, onNew }: ChatSidebarProps) {
   // For Sprint 11A, we're building the foundation, so we'll mock the UI.
   const history = [
     { id: 'conv_1', title: 'Trip to Rome' },
-    { id: 'conv_2', title: 'Tokyo Itinerary' },
+    { id: 'conv_2', title: 'Spiti Valley Itinerary' },
   ];
 
   return (

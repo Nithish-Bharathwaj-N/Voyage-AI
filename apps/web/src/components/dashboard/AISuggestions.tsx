@@ -10,11 +10,11 @@ interface AISuggestionsProps {
 }
 
 const DEFAULT_SUGGESTIONS = [
-  'Continue planning Japan trip',
-  'Optimize Paris itinerary for walking route',
-  'Find boutique hotels under $150 in Rome',
-  'Suggest local food spots near Kyoto station',
-  'Re-budget yesterday\'s Bali plans',
+  'Plan a 3-day Nilgiri Mountain Railway journey in Ooty',
+  'Find heritage Chettinad mansion stays in Karaikudi under ₹4,000',
+  'Recommend traditional South Indian breakfast spots near Madurai Meenakshi Temple',
+  'Design a sunset photo trail across Mahabalipuram Shore Temples',
+  'Suggest scenic coracle boat routes at Hogenakkal Falls',
 ];
 
 /**

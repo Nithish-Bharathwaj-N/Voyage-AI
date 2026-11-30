@@ -22,17 +22,37 @@ export class ExploreController {
           'Accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
         },
       });
-      if (!upstream.ok) {
-        return res.status(upstream.status).send(`Upstream status: ${upstream.status}`);
+      if (upstream.ok) {
+        const contentType = upstream.headers.get('content-type') || 'image/jpeg';
+        res.setHeader('Content-Type', contentType);
+        res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=86400');
+        const arrayBuffer = await upstream.arrayBuffer();
+        return res.send(Buffer.from(arrayBuffer));
       }
-      const contentType = upstream.headers.get('content-type') || 'image/jpeg';
-      res.setHeader('Content-Type', contentType);
-      res.setHeader('Cache-Control', 'public, max-age=86400, s-maxage=86400');
-      const arrayBuffer = await upstream.arrayBuffer();
-      return res.send(Buffer.from(arrayBuffer));
     } catch (err: any) {
-      return res.status(500).send(`Proxy error: ${err?.message || err}`);
+      // Fall through to fallback
     }
+
+    // Graceful fallback to verified Ooty Lake image if upstream fails
+    try {
+      const fallbackUrl = 'https://upload.wikimedia.org/wikipedia/commons/d/db/Ooty_lake.jpg';
+      const fallbackUpstream = await fetch(fallbackUrl, {
+        headers: {
+          'User-Agent': 'RoamIQ/1.0 (travel@roamiq.app; contact@roamiq.app)',
+          'Accept': 'image/avif,image/webp,image/apng,image/svg+xml,image/*,*/*;q=0.8',
+        },
+      });
+      if (fallbackUpstream.ok) {
+        res.setHeader('Content-Type', fallbackUpstream.headers.get('content-type') || 'image/jpeg');
+        res.setHeader('Cache-Control', 'public, max-age=3600');
+        const arrayBuffer = await fallbackUpstream.arrayBuffer();
+        return res.send(Buffer.from(arrayBuffer));
+      }
+    } catch {
+      // Ignore fallback fetch failure
+    }
+
+    return res.status(404).send('Image unavailable');
   }
 
   @Get('places')

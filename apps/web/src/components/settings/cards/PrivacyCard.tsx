@@ -37,7 +37,7 @@ export function PrivacyCard({ settings }: { settings: PrivacySettings }) {
         <div className="flex items-start justify-between">
           <div className="pr-4">
             <h4 className="text-sm font-semibold text-foreground">Analytics & Telemetry</h4>
-            <p className="text-xs text-muted-foreground mt-1">Help us improve VoyageAI by sending anonymous usage data.</p>
+            <p className="text-xs text-muted-foreground mt-1">Help us improve ROAMIQ by sending anonymous usage data.</p>
           </div>
           <label className="relative inline-flex items-center cursor-pointer shrink-0 mt-1">
             <input type="checkbox" defaultChecked={settings.analyticsEnabled} className="sr-only peer" />

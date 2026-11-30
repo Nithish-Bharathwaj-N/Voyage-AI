@@ -63,7 +63,7 @@
       "description": "Majestic hydroelectric reservoir dam holding back 160 feet of water amidst dense evergreen rainforests, with panoramic boat vistas.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd8%2FSholayar_Dam.jpg",
       "coordinates": {
         "lat": 10.3267,
         "lng": 76.9634
@@ -79,7 +79,7 @@
       "description": "Stunning clifftop viewpoint overlooking deep gorges, thunderous waterfalls falling into Kerala, and tribal settlements in the deep valleys.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F12%2FNallamudi_poonjolai.jpg",
       "coordinates": {
         "lat": 10.3347,
         "lng": 76.9474
@@ -95,7 +95,7 @@
       "description": "Iconic scenic stop at the 9th hairpin bend offering a dramatic aerial view of Aliyar Dam reservoir and the coconut groves of Pollachi plains.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F93%2FLoams_View_Point.jpg",
       "coordinates": {
         "lat": 10.318700000000002,
         "lng": 76.9554
@@ -111,7 +111,7 @@
       "description": "Picturesque foothill dam surrounded by Anamalai mountains, featuring manicured gardens, aquarium, and boating.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff5%2FAliyar_Dam_Sun_rise.jpg",
       "coordinates": {
         "lat": 10.3267,
         "lng": 76.9634
@@ -127,7 +127,7 @@
       "description": "Shallow, crystal-clear mountain stream flowing over smooth colorful pebbles through tea estates, ideal for relaxed wading and family picnics.",
       "duration": "2–3 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F33%2FKoolangal_river%252Cvalparai%252Ccoimbatore.jpg",
       "coordinates": {
         "lat": 10.3347,
         "lng": 76.9474
@@ -143,7 +143,7 @@
       "description": "Private temple dedicated to Lord Venkateshwara set inside a pristine tea estate valley; vehicles are stopped 500m away to preserve silence.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F69%2FKarumalai_Balaji_temple.jpg",
       "coordinates": {
         "lat": 10.318700000000002,
         "lng": 76.9554
@@ -159,7 +159,7 @@
       "description": "Natural waterfall cascading along the entrance ghat road, popular for refreshing cold dips before beginning the mountain climb.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2e%2FMonkey_Falls_8_Aug_2011.JPG",
       "coordinates": {
         "lat": 10.3267,
         "lng": 76.9634
@@ -459,9 +459,13 @@
   "culture": "Valparai is located inside the Anamalai Tiger Reserve and is home to six indigenous tribes: the Kadars, Malasars, Malai Malasars, Muduvars, Pulaiyars, and Eravalars, who hold ancient knowledge of the medicinal forest flora.",
   "galleryImages": [
     "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F12%2FTea_Estates_in_Valparai.jpg%2F1920px-Tea_Estates_in_Valparai.jpg"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd8%2FSholayar_Dam.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F12%2FNallamudi_poonjolai.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F93%2FLoams_View_Point.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff5%2FAliyar_Dam_Sun_rise.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F33%2FKoolangal_river%252Cvalparai%252Ccoimbatore.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F69%2FKarumalai_Balaji_temple.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2e%2FMonkey_Falls_8_Aug_2011.JPG"
   ],
   "suggestedItineraries": [
     {

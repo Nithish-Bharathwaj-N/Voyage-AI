@@ -1,0 +1,156 @@
+{
+  "id": "in-gangtok-yumthang",
+  "slug": "gangtok-yumthang",
+  "name": "Gangtok & Yumthang Valley",
+  "state": "Sikkim",
+  "country": "India",
+  "category": "Hill Station",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 115000,
+  "coordinates": {
+    "lat": 27.3389,
+    "lng": 88.6065
+  },
+  "altitude": 1650,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FKangch-Goechala.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Clean Himalayan capital gazing at Mount Kanchenjunga, leading north to the alpine rhododendron meadows of Yumthang (\"Valley of Flowers\") and sacred Gurudongmar Lake.",
+  "history": "Gangtok & Yumthang Valley holds centuries of cultural, ecological, and architectural heritage in Sikkim, making it one of India's most rewarding destinations.",
+  "bestSeason": "Mar–Jun, Oct–Dec",
+  "idealDuration": "5 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Pakyong (PYG) / Bagdogra (IXB) — 124 km",
+  "nearestRailwayStation": "New Jalpaiguri (NJP) — 120 km",
+  "nearestBusStand": "Gangtok & Yumthang Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Sikkim state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Mar–Jun, Oct–Dec. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Kanchenjunga Views",
+    "Yumthang Valley",
+    "Tsomgo Lake",
+    "Organic State",
+    "Monasteries"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Yumthang Valley & Zero Point (Lachung)",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Alpine river valley carpeted with 24 species of rhododendrons and snow peaks.",
+      "duration": "Half Day",
+      "entryFee": "Permit",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FLandscape_on_the_way_from_Yumthang_Valley_to_Yumsedong_Zero_point%252C_North_Sikkim_25.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 27.3209,
+        "lng": 88.5885
+      },
+      "location": "Gangtok & Yumthang Valley, Sikkim"
+    },
+    {
+      "id": "attr-2",
+      "name": "Tsomgo (Changu) Lake & Nathula",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Glacial lake at 3,753m reflecting snow ridges along the old Silk Route.",
+      "duration": "Half Day",
+      "entryFee": "Permit",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F63%2FTsomgo_Lake%252C_Sikkim%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 27.3329,
+        "lng": 88.6005
+      },
+      "location": "Gangtok & Yumthang Valley, Sikkim"
+    },
+    {
+      "id": "attr-3",
+      "name": "Rumtek Monastery & MG Marg",
+      "category": "Culture",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Seat of the Karmapa lineage and vibrant pedestrian Himalayan boulevard.",
+      "duration": "2 hours",
+      "entryFee": "₹10",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FKangch-Goechala.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 27.3449,
+        "lng": 88.6125
+      },
+      "location": "Gangtok & Yumthang Valley, Sikkim"
+    }
+  ],
+  "localFood": [
+    "Sikkimese Phagshapa & Gundruk Soup",
+    "Steamed Beef/Veg Momos",
+    "Chhurpi Cheese & Tongba"
+  ],
+  "shopping": [
+    "Sikkim Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Gangtok & Yumthang Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Sikkim Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Gangtok",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gangtok Traditional Kitchen",
+      "cuisine": "Sikkim Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Mar–Jun, Oct–Dec for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Gangtok & Yumthang Valley reflects the living traditions, festivals, and cuisine of Sikkim. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FKangch-Goechala.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FLandscape_on_the_way_from_Yumthang_Valley_to_Yumsedong_Zero_point%252C_North_Sikkim_25.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F63%2FTsomgo_Lake%252C_Sikkim%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Gangtok & Yumthang Valley route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FKangch-Goechala.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FLandscape_on_the_way_from_Yumthang_Valley_to_Yumsedong_Zero_point%252C_North_Sikkim_25.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

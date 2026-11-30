@@ -1,419 +1,156 @@
 {
-  "id": "manali-01",
+  "id": "in-manali",
   "slug": "manali",
-  "name": "Manali",
+  "name": "Manali & Solang Valley",
   "state": "Himachal Pradesh",
   "country": "India",
-  "category": "Adventure",
+  "category": "Hill Station",
   "budget": "Mid-range",
   "rating": 4.7,
-  "reviewCount": 89200,
+  "reviewCount": 240000,
   "coordinates": {
     "lat": 32.2396,
     "lng": 77.1887
   },
   "altitude": 2050,
-  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Manali is a high-altitude Himalayan resort town in the Kullu Valley at 2,050m. Framed by snow-capped peaks, lush deodar forests, and the rushing Beas River, it's India's gateway to adventure \u2014 offering skiing, paragliding, trekking to Rohtang Pass, and the mystical Spiti Valley beyond.",
-  "history": "Manali (Old Manali) was the summer capital of Kullu state. Named after Manu, the Hindu lawgiver, it has ancient traditions. The British developed it as a hill station in the 19th century. It became a hippie haven in the 1970s and is now India's most popular adventure destination.",
-  "bestSeason": "Oct\u2013Jun (Snow: Dec\u2013Mar)",
-  "idealDuration": "4\u20136 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Bhuntar Airport (KUU) \u2014 50 km (1.5 hrs drive)",
-  "nearestRailwayStation": "Joginder Nagar (130 km) or Chandigarh (310 km)",
-  "nearestBusStand": "Manali Bus Stand (HRTC \u2014 Delhi, Chandigarh, Shimla)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "High-altitude Kullu Valley adventure hub framed by cedar forests, the Beas River, Hadimba Devi Temple, Old Manali cafés, and Atal Tunnel gateway to Lahaul.",
+  "history": "Manali & Solang Valley holds centuries of cultural, ecological, and architectural heritage in Himachal Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Mar–Jun, Dec–Feb",
+  "idealDuration": "3–4 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Kullu–Manali Airport (KUU, Bhuntar) — 50 km",
+  "nearestRailwayStation": "Joginder Nagar / Chandigarh (300 km)",
+  "nearestBusStand": "Manali & Solang Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Himachal Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Mar–Jun, Dec–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Snow",
-    "Adventure",
-    "Trekking",
-    "Honeymoon",
-    "Skiing",
-    "Paragliding",
-    "Rohtang"
+    "Snow & Skiing",
+    "Solang Valley",
+    "Old Manali",
+    "Atal Tunnel",
+    "Hadimba Temple"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 9,
-  "luxuryScore": 6,
-  "budgetScore": 7,
   "topAttractions": [
     {
-      "name": "Rohtang Pass (3,978m)",
-      "description": "The iconic mountain pass connecting Kullu Valley to Lahaul-Spiti. Snow-covered most of the year. Open May\u2013Oct. Permits required (\u20b9550/car). Skiing, snowboarding, sledging. Base for Spiti Valley.",
-      "location": "51 km from Manali"
+      "id": "attr-1",
+      "name": "Solang Valley & Atal Tunnel",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Paragliding, winter skiing, and crossing the 9 km Atal Tunnel into snow-bound Sissu.",
+      "duration": "4 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 32.2216,
+        "lng": 77.1707
+      },
+      "location": "Manali & Solang Valley, Himachal Pradesh"
     },
     {
-      "name": "Solang Valley",
-      "description": "Adventure sports hub \u2014 skiing (Dec\u2013Mar), paragliding (May\u2013Oct), zorbing, ATV rides, rope courses. Gondola ride to 10,000 ft offers panoramic Himalayan views. \u20b9800\u20132,500 for activities.",
-      "location": "14 km from Manali"
+      "id": "attr-2",
+      "name": "Hadimba Devi Temple",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "1553 pagoda-style wooden temple nestled inside towering Dhungri cedar woods.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fde%2FHadimba_Temple%252C_Himachal_Pradesh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 32.2336,
+        "lng": 77.1827
+      },
+      "location": "Manali & Solang Valley, Himachal Pradesh"
     },
     {
-      "name": "Old Manali & Manu Temple",
-      "description": "The original village with cobblestone lanes, apple orchards, cafes, and the ancient Manu Rishi Temple dedicated to the lawgiver Manu. Hippy culture, guesthouses, live music.",
-      "location": "3 km from main Manali"
-    },
-    {
-      "name": "Hadimba Temple",
-      "description": "4-storey wooden temple (1553 AD) dedicated to Hadimba Devi, built amid a deodar cedar forest. Unique pagoda-style architecture. Site of the annual Dussehra fair. No entry fee.",
-      "location": "2 km from Manali"
-    },
-    {
-      "name": "Beas Kund Trek",
-      "description": "A moderate 15 km trek to the glacial source of the Beas River at 3,700m. Stunning alpine meadows (bugyals), glacier views, and wildflowers in summer. 2\u20133 day trek.",
-      "location": "Starts from Solang Valley"
+      "id": "attr-3",
+      "name": "Jogini Waterfall & Vashisht Hot Springs",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Scenic pine-trail waterfall hike ending at natural geothermal sulphur baths.",
+      "duration": "3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 32.2456,
+        "lng": 77.1947
+      },
+      "location": "Manali & Solang Valley, Himachal Pradesh"
     }
   ],
-  "activities": [
-    "Paragliding from Solang Valley (\u20b91,500\u20132,500)",
-    "Skiing at Rohtang/Solang (\u20b9500\u20131,500)",
-    "River rafting on Beas (\u20b9600\u20131,000)",
-    "Manali\u2013Spiti road trip (4WD jeep)",
-    "Snow scooter ride at Rohtang (\u20b9600)",
-    "Trekking to Chandrakhani Pass (\u20b93,000/guide)",
-    "ATV quad biking (\u20b9800/30 min)"
-  ],
   "localFood": [
-    "Sidu (local bread stuffed with walnuts/poppy seeds)",
-    "Dham (traditional feast \u2014 rice, dal, rajma, boor ki kari)",
-    "Trout fish curry",
-    "Chha Gosht (lamb curry in sour yogurt)",
-    "Aktori (buckwheat pancake)",
-    "Apple brandy and Kullu apple wine",
-    "Babru (black gram bread)"
+    "Himachali Dham",
+    "Fresh Kullu River Trout",
+    "Siddu (Steamed Stuffed Bread with Ghee)",
+    "Old Manali Apple Cider"
   ],
   "shopping": [
-    "Kullu shawls (pure wool \u2014 \u20b9800\u20135,000)",
-    "Silver Himachali jewelry",
-    "Tibetan carpets and thangkas",
-    "Hemp products from Old Manali",
-    "Dry fruits and Kullu apples (in season)",
-    "Himachali caps (topi \u2014 \u20b9200\u2013500)"
+    "Himachal Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "The Himalayan Hotel",
-      "tier": "Luxury",
-      "pricePerNight": 12000,
-      "rating": 4.5
+      "name": "Manali & Solang Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Manu Allaya Resort",
-      "tier": "Mid-range",
-      "pricePerNight": 5500,
-      "rating": 4.3
+      "name": "Himachal Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Drifters' Inn",
-      "tier": "Budget",
-      "pricePerNight": 1200,
-      "rating": 4.1
+      "name": "Zostel / Backpacker Hostel Manali",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Manali Traditional Kitchen",
+      "cuisine": "Himachal Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Book Rohtang Pass permit online at hptdc.in at least 1 day in advance",
-    "Carry warm clothes even in summer (temps drop to 5\u00b0C at night)",
-    "Avoid July\u2013August if not fond of rain and landslides",
-    "Best deals on hotels: book directly, not through OTAs"
+    "Visit during Mar–Jun, Dec–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Heavy woolens + rain jacket",
-    "Sunscreen SPF 50+ (UV is intense at altitude)",
-    "Altitude sickness pills (Diamox)",
-    "Trekking poles",
-    "Waterproof boots"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
   ],
-  "culture": "Manali's culture blends Himalayan Hindu traditions, Tibetan Buddhist influence, and the remnants of 1970s hippie counterculture. The Kullu Dussehra is one of India's most spectacular festivals.",
-  "festivals": [
-    "Kullu Dussehra (Oct \u2014 7-day international celebration)",
-    "Doongri Forest Festival (May)",
-    "Hadimba Devi Fair (May)"
+  "culture": "Manali & Solang Valley reflects the living traditions, festivals, and cuisine of Himachal Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fde%2FHadimba_Temple%252C_Himachal_Pradesh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 403,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5660,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 483,
-        "priceMax": 1128,
-        "duration": "5h 2m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 322,
-        "priceMax": 725,
-        "duration": "6h 43m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4837,
-        "priceMax": 7256,
-        "duration": "5h 45m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Manali & Solang Valley route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
     },
-    "Mumbai": {
-      "distanceKm": 1526,
-      "flight": {
-        "priceMin": 6865,
-        "priceMax": 11665,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1830,
-        "priceMax": 4271,
-        "duration": "19h 4m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1220,
-        "priceMax": 2746,
-        "duration": "25h 25m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18308,
-        "priceMax": 27462,
-        "duration": "21h 47m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 2143,
-      "flight": {
-        "priceMin": 9643,
-        "priceMax": 12102,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2571,
-        "priceMax": 6000,
-        "duration": "26h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1714,
-        "priceMax": 3857,
-        "duration": "35h 42m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25714,
-        "priceMax": 38572,
-        "duration": "30h 36m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 2153,
-      "flight": {
-        "priceMin": 9689,
-        "priceMax": 13860,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2583,
-        "priceMax": 6028,
-        "duration": "26h 54m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1722,
-        "priceMax": 3875,
-        "duration": "35h 53m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25837,
-        "priceMax": 38756,
-        "duration": "30h 45m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1538,
-      "flight": {
-        "priceMin": 6922,
-        "priceMax": 13718,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1845,
-        "priceMax": 4307,
-        "duration": "19h 13m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1230,
-        "priceMax": 2768,
-        "duration": "25h 38m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18459,
-        "priceMax": 27689,
-        "duration": "21h 58m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1657,
-      "flight": {
-        "priceMin": 7456,
-        "priceMax": 11522,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1988,
-        "priceMax": 4639,
-        "duration": "20h 42m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1325,
-        "priceMax": 2982,
-        "duration": "27h 36m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 19882,
-        "priceMax": 29824,
-        "duration": "23h 40m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1121,
-      "flight": {
-        "priceMin": 5044,
-        "priceMax": 7464,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1345,
-        "priceMax": 3138,
-        "duration": "14h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 896,
-        "priceMax": 2017,
-        "duration": "18h 40m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13451,
-        "priceMax": 20176,
-        "duration": "16h 0m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1562,
-      "flight": {
-        "priceMin": 7026,
-        "priceMax": 11429,
-        "duration": "2.0 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1873,
-        "priceMax": 4372,
-        "duration": "19h 31m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1249,
-        "priceMax": 2810,
-        "duration": "26h 1m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18738,
-        "priceMax": 28107,
-        "duration": "22h 18m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fde%2FHadimba_Temple%252C_Himachal_Pradesh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

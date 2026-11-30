@@ -90,45 +90,72 @@ export class DashboardService {
     return {
       upcomingTrips: [
         {
-          id: 'demo_trip_1',
-          title: 'Kerala Backwaters & Hills',
+          id: 'tn_trip_ooty',
+          title: 'Ooty & Nilgiri Mountain Railway Expedition',
           status: 'UPCOMING',
           startDate: new Date(),
-          endDate: new Date(Date.now() + 7 * 86400000),
-          date: 'Oct 15 - Oct 22',
-          durationLabel: '7 days',
-          coverImage: 'https://images.unsplash.com/photo-1602216056096-3b40cc0c9944?auto=format&fit=crop&q=80&w=800',
+          endDate: new Date(Date.now() + 4 * 86400000),
+          date: 'Nov 12 - Nov 16',
+          durationLabel: '4 days',
+          coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FNMR_Train_on_viaduct_05-02-26_33.jpeg',
         },
         {
-          id: 'demo_trip_2',
-          title: 'Himachal Road Trip',
+          id: 'tn_trip_madurai',
+          title: 'Madurai & Rameshwaram Coastal Heritage Trail',
           status: 'UPCOMING',
-          startDate: new Date(Date.now() + 14 * 86400000),
-          endDate: new Date(Date.now() + 21 * 86400000),
-          date: 'Nov 05 - Nov 12',
-          durationLabel: '7 days',
-          coverImage: 'https://images.unsplash.com/photo-1605649487212-4d4ce7ca9063?auto=format&fit=crop&q=80&w=800',
+          startDate: new Date(Date.now() + 10 * 86400000),
+          endDate: new Date(Date.now() + 14 * 86400000),
+          date: 'Nov 22 - Nov 26',
+          durationLabel: '4 days',
+          coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg',
+        },
+        {
+          id: 'tn_trip_chettinad',
+          title: 'Chettinad Mansions & Culinary Heritage',
+          status: 'UPCOMING',
+          startDate: new Date(Date.now() + 20 * 86400000),
+          endDate: new Date(Date.now() + 23 * 86400000),
+          date: 'Dec 02 - Dec 05',
+          durationLabel: '3 days',
+          coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9d%2FChettinad_Mansion_Kanadukathan.jpg',
         }
       ],
-      recentTrips: [],
+      recentTrips: [
+        {
+          id: 'tn_past_mahabs',
+          title: 'Mahabalipuram UNESCO Shore Temple & Coastal Trail',
+          status: 'COMPLETED',
+          startDate: new Date(Date.now() - 30 * 86400000),
+          endDate: new Date(Date.now() - 28 * 86400000),
+          date: 'Sep 28 - Sep 30',
+          durationLabel: '2 days',
+          coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg',
+        }
+      ],
       statistics: {
         id: 'mock-stats',
         userId,
         countriesCount: 1,
-        citiesCount: 6,
-        totalTrips: 2,
-        budgetSaved: 45000,
-        daysTraveled: 14,
-        savedPlacesCount: 18,
-        collectionsCount: 4,
+        citiesCount: 14,
+        totalTrips: 4,
+        budgetSaved: 48500,
+        daysTraveled: 13,
+        savedPlacesCount: 32,
+        collectionsCount: 6,
         updatedAt: new Date()
       },
       savedDestinations: [],
       collections: [
-        { id: 'c1', title: 'Weekend Getaways', coverImage: 'https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&q=80&w=800' },
-        { id: 'c2', title: 'Luxury Escapes', coverImage: 'https://images.unsplash.com/photo-1565349472302-36cce75fa98c?auto=format&fit=crop&q=80&w=800' },
+        { id: 'c1', title: 'Western Ghats Misty Hills', coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FNMR_Train_on_viaduct_05-02-26_33.jpeg' },
+        { id: 'c2', title: 'Great Living Chola Temples', coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg' },
+        { id: 'c3', title: 'Chettinad Palace Trails', coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9d%2FChettinad_Mansion_Kanadukathan.jpg' },
+        { id: 'c4', title: 'Coromandel Coastal Wonders', coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg' },
       ],
-      recentActivity: []
+      recentActivity: [
+        { id: 'act_1', action: 'viewed', entityType: 'destination', entityName: 'Mahabalipuram (Mamallapuram)', timestamp: new Date(Date.now() - 3600000).toISOString() },
+        { id: 'act_2', action: 'created', entityType: 'trip', entityName: 'Ooty & Nilgiri Mountain Railway Expedition', timestamp: new Date(Date.now() - 86400000).toISOString() },
+        { id: 'act_3', action: 'confirmed', entityType: 'reservation', entityName: 'Nilgiri Mountain Railway First Class', timestamp: new Date(Date.now() - 172800000).toISOString() }
+      ]
     };
   }
 }

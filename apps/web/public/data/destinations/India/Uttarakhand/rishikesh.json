@@ -1,416 +1,156 @@
 {
-  "id": "rishikesh-01",
+  "id": "in-rishikesh",
   "slug": "rishikesh",
   "name": "Rishikesh",
   "state": "Uttarakhand",
   "country": "India",
-  "category": "Adventure",
+  "category": "Pilgrimage",
   "budget": "Budget",
-  "rating": 4.6,
-  "reviewCount": 123000,
+  "rating": 4.8,
+  "reviewCount": 215000,
   "coordinates": {
     "lat": 30.0869,
     "lng": 78.2676
   },
   "altitude": 372,
-  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Rishikesh — the 'Yoga Capital of the World' — sits where the Ganges emerges from the Himalayas into the plains. Sacred ghats, suspension bridges, Beatles Ashram, world-class river rafting, bungee jumping, camping, and intense yoga retreats make it a magnet for spiritual seekers and thrill-seekers alike.",
-  "history": "Rishikesh is mentioned in ancient Sanskrit texts and was a major center of vedic learning. The Maharishi Mahesh Yogi Ashram (Beatles Ashram) became globally famous when The Beatles visited in 1968 to meditate. Rishikesh is a significant site for Garhwali and Shaivite pilgrimage traditions.",
-  "bestSeason": "Sep–Jun",
-  "idealDuration": "3–5 days",
-  "temperature": "8°C–35°C (varies by season)",
-  "nearestAirport": "Jolly Grant Airport, Dehradun (35 km, 1 hr)",
-  "nearestRailwayStation": "Haridwar (25 km, 45 min by shared tempo)",
-  "nearestBusStand": "Rishikesh ISBT — connects Delhi (6 hrs), Haridwar (45 min), Dehradun (1.5 hrs)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg%2F3840px-Trayambakeshwar_Temple_VK.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "The \"Yoga Capital of the World\" where the emerald Ganga emerges from the Himalayan foothills, blending evening Ganga Aarti, suspension bridges, Beatles Ashram, and white-water rafting.",
+  "history": "Rishikesh holds centuries of cultural, ecological, and architectural heritage in Uttarakhand, making it one of India's most rewarding destinations.",
+  "bestSeason": "Sep–Nov, Feb–May",
+  "idealDuration": "3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jolly Grant Airport, Dehradun (DED) — 21 km",
+  "nearestRailwayStation": "Yog Nagari Rishikesh (YNRK) / Haridwar (25 km)",
+  "nearestBusStand": "Rishikesh Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Uttarakhand state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Sep–Nov, Feb–May. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Yoga",
-    "Rafting",
-    "Ganga",
-    "Bungee Jump",
-    "Beatles",
-    "Ashram",
-    "Meditation",
-    "Adventure"
+    "Yoga Capital",
+    "Ganga Aarti",
+    "White Water Rafting",
+    "Beatles Ashram",
+    "Himalayan Foothills"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 9,
-  "luxuryScore": 5,
-  "budgetScore": 8,
   "topAttractions": [
     {
-      "name": "Laxman Jhula & Ram Jhula",
-      "description": "Two iconic iron suspension bridges across the Ganges with yoga ashrams, temples, cafes, and monkeys. Laxman Jhula (1939) is 450 ft long. The riverside promenade is the soul of Rishikesh.",
-      "location": "3–5 km from main Rishikesh"
+      "id": "attr-1",
+      "name": "Triveni Ghat Ganga Aarti",
+      "category": "Pilgrimage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Soul-stirring sunset river ritual with floating oil lamps and Vedic chants.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FHoly_Smokes%2521_02.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 30.0689,
+        "lng": 78.2496
+      },
+      "location": "Rishikesh, Uttarakhand"
     },
     {
-      "name": "White Water Rafting (Grade IV)",
-      "description": "The Ganges offers India's best and most accessible white-water rafting — from beginner (Brahmpuri, 9 km, ₹650) to expert (Marine Drive, 35 km, ₹1,200). Best season: Sep–Nov & Feb–May.",
-      "location": "Starts from Marine Drive, 25 km upstream"
+      "id": "attr-2",
+      "name": "Beatles Ashram (Chaurasi Kutia)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Abandoned 1968 forest meditation domes covered in vibrant murals where the Beatles composed.",
+      "duration": "1.5 hours",
+      "entryFee": "₹150",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe2%2FMeditation_chambers_at_the_old_Maharishi_Mahesh_Yogi_Ashram%252C_now_in_ruins%252C_Muni_Ki_Reti.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 30.0809,
+        "lng": 78.2616
+      },
+      "location": "Rishikesh, Uttarakhand"
     },
     {
-      "name": "Beatles Ashram (Maharishi Mahesh Yogi Ashram)",
-      "description": "The Maharishi's abandoned ashram where The Beatles composed most of the White Album (1968). Now a surreal graffiti-art gallery set in jungle. Entry ₹600/Indian, ₹1,000/foreign.",
-      "location": "Near Laxman Jhula"
-    },
-    {
-      "name": "Bungee Jumping (83m)",
-      "description": "India's highest fixed bungee jump (83m) by Jumpin Heights — the only certified operator in Uttarakhand. Also offers giant swing and flying fox. Bungee ₹3,550. Book online in advance.",
-      "location": "Mohan Chatti, 16 km from Rishikesh"
-    },
-    {
-      "name": "Parmarth Niketan Ashram Aarti",
-      "description": "The most spectacular Ganga Aarti in India (bigger than Haridwar Har Ki Pauri for atmosphere). Held at the Ganges bank at sunset daily — thousands of lamps float down the river. Free to attend.",
-      "location": "Parmarth Niketan Ghat, Ram Jhula area"
+      "id": "attr-3",
+      "name": "Shivpuri to Laxman Jhula River Rafting",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "16 km Grade III–IV white-water rafting on the glacial Ganga.",
+      "duration": "3 hours",
+      "entryFee": "₹600",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg%2F3840px-Trayambakeshwar_Temple_VK.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 30.0929,
+        "lng": 78.2736
+      },
+      "location": "Rishikesh, Uttarakhand"
     }
   ],
-  "activities": [
-    "White-water rafting (₹650–1,200)",
-    "Bungee jumping 83m (₹3,550)",
-    "Yoga & meditation retreat (₹2,000–15,000/week)",
-    "Camping at Shivpuri (₹800–1,500/night)",
-    "Kayaking lessons (₹1,500)",
-    "Beatles Ashram graffiti tour",
-    "Ganga Aarti at sunset (free)"
-  ],
   "localFood": [
-    "Pure-veg cafes (no meat/eggs in most of Rishikesh)",
-    "Thali at Little Buddha Cafe (₹150)",
-    "Banana pancakes & lassi (backpacker staples)",
-    "Ayurvedic prasad meals at ashrams (₹50–100)",
-    "Herbal chai (₹20)",
-    "Fresh fruit juices"
+    "Aloo Puri at Chotiwala",
+    "Organic Smoothie Bowls at Tapovan Cafés",
+    "Kulhad Masala Chai"
   ],
   "shopping": [
-    "Rudraksha beads (₹100–10,000)",
-    "Yoga mats, straps, blocks",
-    "Herbal medicines and oils",
-    "Incense and essential oils",
-    "Tibetan singing bowls (₹500–3,000)"
+    "Uttarakhand Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Ananda in the Himalayas",
-      "tier": "Luxury",
-      "pricePerNight": 40000,
-      "rating": 4.9
+      "name": "Rishikesh Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Aloha on the Ganges",
-      "tier": "Mid-range",
-      "pricePerNight": 5000,
-      "rating": 4.3
+      "name": "Uttarakhand Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Zostel Rishikesh",
-      "tier": "Budget",
-      "pricePerNight": 500,
-      "rating": 4.4
+      "name": "Zostel / Backpacker Hostel Rishikesh",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Rishikesh Traditional Kitchen",
+      "cuisine": "Uttarakhand Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Alcohol and non-veg food prohibited in Rishikesh (it's a holy city)",
-    "Monday and Friday evenings — avoid Laxman Jhula bridge (extremely crowded)",
-    "Ganga Aarti timings change with seasons"
+    "Visit during Sep–Nov, Feb–May for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Swimwear for rafting",
-    "Yoga clothes (light and comfortable)",
-    "Quick-dry clothes",
-    "Warm layer for cool mornings"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
   ],
-  "culture": "Rishikesh is one of Hinduism's most sacred cities — the gateway to the Char Dham (four pilgrimage sites). It has an atmosphere of genuine spiritual seeking alongside its adventure tourism. The gurukul tradition is still alive here.",
-  "festivals": [
-    "International Yoga Festival (Mar 1–7)",
-    "Ganga Dussehra (Jun)",
-    "Diwali celebrations on the Ganges (Oct/Nov)"
+  "culture": "Rishikesh reflects the living traditions, festivals, and cuisine of Uttarakhand. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg%2F3840px-Trayambakeshwar_Temple_VK.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FHoly_Smokes%2521_02.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe2%2FMeditation_chambers_at_the_old_Maharishi_Mahesh_Yogi_Ashram%252C_now_in_ruins%252C_Muni_Ki_Reti.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 193,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "2h 24m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "3h 13m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 2319,
-        "priceMax": 3478,
-        "duration": "2h 45m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Rishikesh route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg%2F3840px-Trayambakeshwar_Temple_VK.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
     },
-    "Mumbai": {
-      "distanceKm": 1340,
-      "flight": {
-        "priceMin": 6028,
-        "priceMax": 9357,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1607,
-        "priceMax": 3750,
-        "duration": "16h 44m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1071,
-        "priceMax": 2411,
-        "duration": "22h 19m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16075,
-        "priceMax": 24113,
-        "duration": "19h 8m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1904,
-      "flight": {
-        "priceMin": 8569,
-        "priceMax": 12395,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2285,
-        "priceMax": 5332,
-        "duration": "23h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1523,
-        "priceMax": 3427,
-        "duration": "31h 44m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 22852,
-        "priceMax": 34279,
-        "duration": "27h 12m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1902,
-      "flight": {
-        "priceMin": 8558,
-        "priceMax": 13589,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2282,
-        "priceMax": 5325,
-        "duration": "23h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1521,
-        "priceMax": 3423,
-        "duration": "31h 41m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 22823,
-        "priceMax": 34235,
-        "duration": "27h 10m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1307,
-      "flight": {
-        "priceMin": 5880,
-        "priceMax": 13034,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1568,
-        "priceMax": 3658,
-        "duration": "16h 20m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1045,
-        "priceMax": 2352,
-        "duration": "21h 46m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15680,
-        "priceMax": 23521,
-        "duration": "18h 40m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1413,
-      "flight": {
-        "priceMin": 6356,
-        "priceMax": 11808,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1695,
-        "priceMax": 3955,
-        "duration": "17h 39m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1130,
-        "priceMax": 2542,
-        "duration": "23h 32m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16950,
-        "priceMax": 25426,
-        "duration": "20h 10m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 968,
-      "flight": {
-        "priceMin": 4356,
-        "priceMax": 9141,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1161,
-        "priceMax": 2710,
-        "duration": "12h 6m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 774,
-        "priceMax": 1742,
-        "duration": "16h 8m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11617,
-        "priceMax": 17426,
-        "duration": "13h 49m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1361,
-      "flight": {
-        "priceMin": 6125,
-        "priceMax": 12134,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1633,
-        "priceMax": 3811,
-        "duration": "17h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1088,
-        "priceMax": 2450,
-        "duration": "22h 41m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16334,
-        "priceMax": 24501,
-        "duration": "19h 26m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FHoly_Smokes%2521_02.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

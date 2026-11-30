@@ -71,7 +71,7 @@ export const useUserStore = create<UserState>()(
       updateStats: (updates) => set((state) => ({ stats: { ...state.stats, ...updates } })),
 
       logHistory: (event) => set((state) => ({ 
-        history: [event, ...state.history].slice(0, 100) // Keep last 100
+        history: [event, ...state.history.filter((h) => h.id !== event.id)].slice(0, 100) // Keep last 100 unique events
       })),
       
       clearHistory: () => set({ history: [] }),
@@ -135,6 +135,16 @@ export const useUserStore = create<UserState>()(
     }),
     {
       name: 'voyage-user-storage',
+      onRehydrateStorage: () => (state) => {
+        if (state && Array.isArray(state.history)) {
+          const seen = new Set<string>();
+          state.history = state.history.filter((item) => {
+            if (seen.has(item.id)) return false;
+            seen.add(item.id);
+            return true;
+          });
+        }
+      },
     }
   )
 );

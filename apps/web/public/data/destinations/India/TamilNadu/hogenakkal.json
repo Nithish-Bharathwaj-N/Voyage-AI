@@ -47,7 +47,7 @@
       "description": "Thrilling ride in a traditional circular bamboo-and-plastic coracle boat spinning gently through narrow canyon walls right beneath the roaring falls.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9b%2FCoracle_ride_at_hogenakkal.jpg",
       "coordinates": {
         "lat": 12.1102,
         "lng": 77.7766
@@ -79,7 +79,7 @@
       "description": "Suspension footbridge spanning across the roaring river canyon, providing aerial panoramic vistas of the cascading falls and spinning coracles.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FHanging_Bridge_at_Hogenakkal.jpg",
       "coordinates": {
         "lat": 12.126199999999999,
         "lng": 77.7686
@@ -95,7 +95,7 @@
       "description": "Famous riverside fish stalls where freshly caught Kaveri carp, rohu, and catla fish are spiced with chili-ginger masala and fried in front of you.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7d%2FHogenakkal_Fish_Fry.jpg",
       "coordinates": {
         "lat": 12.1102,
         "lng": 77.7766
@@ -111,7 +111,7 @@
       "description": "Ancient generational masseurs using warm herbal sesame oils and deep acupressure techniques beside the rushing river waters.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9c%2FOil_massage_at_Hogenakkal.jpg",
       "coordinates": {
         "lat": 12.1182,
         "lng": 77.7846
@@ -380,10 +380,11 @@
   ],
   "culture": "Hogenakkal is steeped in Kaveri river reverence. In Tamil culture, the Kaveri is revered as 'Kaveri Thaai' (Mother Kaveri), whose life-giving waters have sustained agriculture and civilization across the Tamil plains for over two millennia.",
   "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9b%2FCoracle_ride_at_hogenakkal.jpg",
     "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FHanging_Bridge_at_Hogenakkal.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7d%2FHogenakkal_Fish_Fry.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9c%2FOil_massage_at_Hogenakkal.jpg"
   ],
   "suggestedItineraries": [
     {

@@ -1,0 +1,216 @@
+{
+  "id": "tn-chidambaram-01",
+  "slug": "chidambaram",
+  "name": "Chidambaram",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 130000,
+  "coordinates": {
+    "lat": 11.3992,
+    "lng": 79.6936
+  },
+  "altitude": 12,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FPutlur_Amman_Temple%252C_Main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The center of cosmic dance where Lord Shiva is worshipped as Nataraja performing the Anandatandava. Representing the Akasha (Space) element of the five cosmic Pancha Bhoota elements.",
+  "history": "Constructed and continually enriched by the Chola, Pandya, and Vijayanagara emperors, Chidambaram is governed by the hereditary Podu Dikshitars according to Vedic rituals.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "1–2 days",
+  "temperature": "22°C–33°C",
+  "nearestAirport": "Puducherry Airport (PNY) — 65 km / Chennai — 230 km",
+  "nearestRailwayStation": "Chidambaram Railway Station (CDM) — Well-connected to Chennai and Madurai",
+  "nearestBusStand": "Chidambaram Central Bus Stand",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
+  "tags": [
+    "Nataraja Temple",
+    "Cosmic Dance",
+    "Chidambara Rahasyam",
+    "Akasha Lingam",
+    "Chola Heritage"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 5,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Thillai Nataraja Temple",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "Golden-roofed sanctum honoring the cosmic dance of Shiva, featuring 108 Bharatnatyam posture carvings on towers.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F44%2FLe_temple_de_Shiva_Nataraja_%2528Chidambaram%252C_Inde%2529_%252814037020332%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 11.3992,
+        "lng": 79.6936
+      },
+      "location": "Chidambaram region"
+    },
+    {
+      "id": "attr-2",
+      "name": "Sivaganga Sacred Tank",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Expansive temple water reservoir surrounded by pillared stone corridors with views of all four Rajagopurams.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4b%2FGovernment_medical_college%252C_Sivaganga.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 11.404200000000001,
+        "lng": 79.6986
+      },
+      "location": "Chidambaram region"
+    },
+    {
+      "id": "attr-3",
+      "name": "Thillai Kali Amman Temple",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Ancient goddess temple located on the northern outskirts of town dating back to the legendary dance competition.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FPutlur_Amman_Temple%252C_Main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 11.4092,
+        "lng": 79.70360000000001
+      },
+      "location": "Chidambaram region"
+    }
+  ],
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F44%2FLe_temple_de_Shiva_Nataraja_%2528Chidambaram%252C_Inde%2529_%252814037020332%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4b%2FGovernment_medical_college%252C_Sivaganga.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FPutlur_Amman_Temple%252C_Main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+  ],
+  "suggestedItineraries": [
+    {
+      "days": 2,
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Thillai Nataraja Temple",
+        "Sivaganga Sacred Tank",
+        "Thillai Kali Amman Temple"
+      ]
+    }
+  ],
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
+      "train": {
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
+        "available": true
+      },
+      "bus": {
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
+      },
+      "cab": {
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
+        "priceMin": 2500,
+        "priceMax": 4000,
+        "available": true
+      }
+    },
+    "Madurai": {
+      "distanceKm": 140,
+      "train": {
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
+        "available": true
+      },
+      "bus": {
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
+        "available": true
+      }
+    }
+  }
+}

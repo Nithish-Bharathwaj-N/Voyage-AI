@@ -1,334 +1,140 @@
 {
-  "id": "gir-01",
+  "id": "in-gir-national-park",
   "slug": "gir-national-park",
   "name": "Gir National Park",
   "state": "Gujarat",
   "country": "India",
-  "category": "Wildlife",
+  "category": "Nature",
   "budget": "Mid-range",
-  "rating": 4.8,
-  "reviewCount": 34000,
+  "rating": 4.7,
+  "reviewCount": 84000,
   "coordinates": {
-    "lat": 21.1244,
-    "lng": 70.8241
+    "lat": 21.1243,
+    "lng": 70.8242
   },
-  "altitude": 100,
-  "coverImage": "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1549366021-9f761d450615?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop"
-  ],
-  "description": "The only habitat of the Asiatic Lion in the world (600+ lions). Jeep safari for lion spotting. Conservation success story \u2014 from 20 lions in 1900 to 600+ today.",
-  "history": "Gir National Park has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Dec\u2013Mar",
-  "idealDuration": "Dec\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 220,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGir_lion-Gir_forest%252Cjunagadh%252Cgujarat%252Cindia.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The last remaining wild habitat of the majestic Asiatic Lion in dry teak and acacia forests of Saurashtra.",
+  "history": "Gir National Park holds centuries of cultural, ecological, and architectural heritage in Gujarat, making it one of India's most rewarding destinations.",
+  "bestSeason": "Dec–Mar",
+  "idealDuration": "2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Rajkot (160 km) / Keshod (70 km)",
+  "nearestRailwayStation": "Junagadh (65 km) / Sasan Gir",
+  "nearestBusStand": "Gir National Park Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Gujarat state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Dec–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Asiatic Lion",
-    "Only in World",
-    "Wildlife",
-    "Gujarat",
-    "Jeep Safari"
+    "Asiatic Lions",
+    "Wildlife Safari",
+    "Saurashtra",
+    "Leopards",
+    "Birding"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 8,
-  "luxuryScore": 7,
-  "budgetScore": 7,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Gir National Park has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1052,
-      "flight": {
-        "priceMin": 4735,
-        "priceMax": 7366,
-        "duration": "1.3 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Sasan Gir Jeep Safari",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "3-hour guided open-gypsy forest trail spotting Asiatic lions, marsh crocodiles, and spotted deer.",
+      "duration": "3 hours",
+      "entryFee": "₹1,000+",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2c%2FRiver_Hiran_near_Sasan_Gir%252C_Gujarat%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 21.1063,
+        "lng": 70.8062
       },
-      "train": {
-        "priceMin": 1262,
-        "priceMax": 2946,
-        "duration": "13h 9m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 841,
-        "priceMax": 1894,
-        "duration": "17h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12628,
-        "priceMax": 18942,
-        "duration": "15h",
-        "available": false
-      }
+      "location": "Gir National Park, Gujarat"
     },
-    "Mumbai": {
-      "distanceKm": 313,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
+    {
+      "id": "attr-2",
+      "name": "Devalia Safari Park",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Compact fenced interpretation zone guaranteeing lion and leopard sightings.",
+      "duration": "1 hour",
+      "entryFee": "₹200",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FAsiatic_Lion_at_Devaliya_Gir.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 21.1183,
+        "lng": 70.8182
       },
-      "train": {
-        "priceMin": 375,
-        "priceMax": 875,
-        "duration": "3h 54m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 250,
-        "priceMax": 600,
-        "duration": "5h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3753,
-        "priceMax": 5630,
-        "duration": "4h",
-        "available": true
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1157,
-      "flight": {
-        "priceMin": 5206,
-        "priceMax": 8099,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1388,
-        "priceMax": 3239,
-        "duration": "14h 27m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 925,
-        "priceMax": 2082,
-        "duration": "19h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13884,
-        "priceMax": 20826,
-        "duration": "16h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1344,
-      "flight": {
-        "priceMin": 6046,
-        "priceMax": 9405,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1612,
-        "priceMax": 3762,
-        "duration": "16h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1074,
-        "priceMax": 2418,
-        "duration": "22h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16122,
-        "priceMax": 24184,
-        "duration": "19h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1816,
-      "flight": {
-        "priceMin": 8173,
-        "priceMax": 12714,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2179,
-        "priceMax": 5085,
-        "duration": "22h 42m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1453,
-        "priceMax": 3269,
-        "duration": "30h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21796,
-        "priceMax": 32694,
-        "duration": "25h",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 905,
-      "flight": {
-        "priceMin": 4073,
-        "priceMax": 6336,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1086,
-        "priceMax": 2534,
-        "duration": "11h 18m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 724,
-        "priceMax": 1629,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10863,
-        "priceMax": 16294,
-        "duration": "12h",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 277,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 332,
-        "priceMax": 800,
-        "duration": "3h 28m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 221,
-        "priceMax": 600,
-        "duration": "4h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3328,
-        "priceMax": 4993,
-        "duration": "3h",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 429,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 515,
-        "priceMax": 1202,
-        "duration": "5h 22m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 343,
-        "priceMax": 773,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5153,
-        "priceMax": 7730,
-        "duration": "6h",
-        "available": true
-      }
+      "location": "Gir National Park, Gujarat"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Kathiyawadi Sev Tameta & Bajri Rotlo",
+    "Kesar Mango Ras (Summer)",
+    "Masala Chaas"
+  ],
+  "shopping": [
+    "Gujarat Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Gir National Park Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Gujarat Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Gir",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Gir Traditional Kitchen",
+      "cuisine": "Gujarat Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Dec–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Gir National Park reflects the living traditions, festivals, and cuisine of Gujarat. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGir_lion-Gir_forest%252Cjunagadh%252Cgujarat%252Cindia.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2c%2FRiver_Hiran_near_Sasan_Gir%252C_Gujarat%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FAsiatic_Lion_at_Devaliya_Gir.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Gir National Park route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGir_lion-Gir_forest%252Cjunagadh%252Cgujarat%252Cindia.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2c%2FRiver_Hiran_near_Sasan_Gir%252C_Gujarat%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

@@ -18,6 +18,9 @@ import { SavedPlacesModule } from './modules/saved-places/saved-places.module';
 import { DashboardModule } from './modules/dashboard/dashboard.module';
 import { ActivityModule } from './modules/activity/activity.module';
 import { StatisticsModule } from './modules/statistics/statistics.module';
+import { ProfileModule } from './modules/profile/profile.module';
+import { SettingsModule } from './modules/settings/settings.module';
+import { GroupsModule } from './modules/groups/groups.module';
 
 @Module({
   imports: [
@@ -44,6 +47,9 @@ import { StatisticsModule } from './modules/statistics/statistics.module';
     DashboardModule,
     ActivityModule,
     StatisticsModule,
+    ProfileModule,
+    SettingsModule,
+    GroupsModule,
   ],
   providers: [
     {

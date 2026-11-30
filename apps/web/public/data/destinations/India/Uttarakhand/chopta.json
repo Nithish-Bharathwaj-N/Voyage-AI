@@ -1,332 +1,140 @@
 {
-  "id": "chopta-01",
+  "id": "in-chopta",
   "slug": "chopta",
   "name": "Chopta & Tungnath",
   "state": "Uttarakhand",
   "country": "India",
-  "category": "Adventure",
+  "category": "Hill Station",
   "budget": "Budget",
-  "rating": 4.8,
-  "reviewCount": 11000,
+  "rating": 4.9,
+  "reviewCount": 41000,
   "coordinates": {
-    "lat": 30.4948,
-    "lng": 79.224
+    "lat": 30.4876,
+    "lng": 79.2165
   },
   "altitude": 2680,
-  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Chopta \u2014 'Mini Switzerland of India' \u2014 is the base for the world's highest Shiva temple (Tungnath, 3,680m). Bugyals (alpine meadows), complete Himalayan solitude.",
-  "history": "Chopta & Tungnath has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Apr\u2013Jun & Sep\u2013Nov",
-  "idealDuration": "2\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FChopta%252C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Called the \"Mini Switzerland of India\", an alpine meadow base for trekking to Tungnath—the world’s highest Shiva temple (3,680m)—and Chandrashila Summit.",
+  "history": "Chopta & Tungnath holds centuries of cultural, ecological, and architectural heritage in Uttarakhand, making it one of India's most rewarding destinations.",
+  "bestSeason": "Apr–Jun, Sep–Nov",
+  "idealDuration": "2–3 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Dehradun (DED) — 220 km",
+  "nearestRailwayStation": "Haridwar / Rishikesh (200 km)",
+  "nearestBusStand": "Chopta & Tungnath Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Uttarakhand state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Apr–Jun, Sep–Nov. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Adventure",
-    "Uttarakhand",
-    "India"
+    "Hidden Gem",
+    "Highest Shiva Temple",
+    "Chandrashila Trek",
+    "Alpine Meadows",
+    "Himalayas"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 9,
-  "luxuryScore": 3,
-  "budgetScore": 7,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Chopta & Tungnath has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 286,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Tungnath & Chandrashila Peak (4,000m)",
+      "category": "Pilgrimage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "3.5 km trail through rhododendron forests to the ancient Panch Kedar shrine and 360° Himalayan summit.",
+      "duration": "5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F81%2FCairns_on_Chandrashila_Peak%252C_Tungnath%252C_Uttarakhand.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 30.4696,
+        "lng": 79.1985
       },
-      "train": {
-        "priceMin": 343,
-        "priceMax": 800,
-        "duration": "3h 34m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 228,
-        "priceMax": 600,
-        "duration": "4h 45m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3430,
-        "priceMax": 5145,
-        "duration": "4h 5m",
-        "available": true
-      }
+      "location": "Chopta & Tungnath, Uttarakhand"
     },
-    "Mumbai": {
-      "distanceKm": 1421,
-      "flight": {
-        "priceMin": 6396,
-        "priceMax": 13883,
-        "duration": "1.8 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Deoria Tal",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Emerald forest lake famously reflecting the Chaukhamba snow peaks.",
+      "duration": "2.5 hours",
+      "entryFee": "₹150",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F75%2FCamping_ground_on_Deoria_tal_in_Uttarakhand%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 30.4816,
+        "lng": 79.2105
       },
-      "train": {
-        "priceMin": 1705,
-        "priceMax": 3979,
-        "duration": "17h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1137,
-        "priceMax": 2558,
-        "duration": "23h 41m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17056,
-        "priceMax": 25584,
-        "duration": "20h 18m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1956,
-      "flight": {
-        "priceMin": 8800,
-        "priceMax": 11577,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2346,
-        "priceMax": 5475,
-        "duration": "24h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1564,
-        "priceMax": 3520,
-        "duration": "32h 35m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23467,
-        "priceMax": 35201,
-        "duration": "27h 56m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1939,
-      "flight": {
-        "priceMin": 8726,
-        "priceMax": 11050,
-        "duration": "2.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2326,
-        "priceMax": 5429,
-        "duration": "24h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1551,
-        "priceMax": 3490,
-        "duration": "32h 19m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23269,
-        "priceMax": 34904,
-        "duration": "27h 42m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1265,
-      "flight": {
-        "priceMin": 5692,
-        "priceMax": 13535,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1517,
-        "priceMax": 3541,
-        "duration": "15h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1011,
-        "priceMax": 2276,
-        "duration": "21h 4m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15179,
-        "priceMax": 22769,
-        "duration": "18h 4m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1460,
-      "flight": {
-        "priceMin": 6568,
-        "priceMax": 14227,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1751,
-        "priceMax": 4087,
-        "duration": "18h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1167,
-        "priceMax": 2627,
-        "duration": "24h 19m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17515,
-        "priceMax": 26273,
-        "duration": "20h 51m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1061,
-      "flight": {
-        "priceMin": 4773,
-        "priceMax": 11120,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1273,
-        "priceMax": 2970,
-        "duration": "13h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 848,
-        "priceMax": 1909,
-        "duration": "17h 40m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12730,
-        "priceMax": 19095,
-        "duration": "15h 9m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1437,
-      "flight": {
-        "priceMin": 6468,
-        "priceMax": 11893,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1724,
-        "priceMax": 4024,
-        "duration": "17h 58m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1149,
-        "priceMax": 2587,
-        "duration": "23h 57m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17248,
-        "priceMax": 25872,
-        "duration": "20h 32m",
-        "available": false
-      }
+      "location": "Chopta & Tungnath, Uttarakhand"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Garhwali Kafuli & Chainsoo",
+    "Mandua (Ragi) Roti with Ghee",
+    "Buransh (Rhododendron) Squash"
+  ],
+  "shopping": [
+    "Uttarakhand Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Chopta & Tungnath Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Uttarakhand Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Chopta",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Chopta Traditional Kitchen",
+      "cuisine": "Uttarakhand Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Apr–Jun, Sep–Nov for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Chopta & Tungnath reflects the living traditions, festivals, and cuisine of Uttarakhand. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FChopta%252C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F81%2FCairns_on_Chandrashila_Peak%252C_Tungnath%252C_Uttarakhand.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F75%2FCamping_ground_on_Deoria_tal_in_Uttarakhand%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Chopta & Tungnath route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FChopta%252C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F81%2FCairns_on_Chandrashila_Peak%252C_Tungnath%252C_Uttarakhand.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

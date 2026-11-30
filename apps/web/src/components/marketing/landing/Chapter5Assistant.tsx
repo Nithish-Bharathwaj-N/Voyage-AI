@@ -40,7 +40,7 @@ export function Chapter5Assistant() {
               <Wallet className="w-6 h-6" />
             </div>
             <h3 className="text-white font-bold text-xl mb-2">Budget Optimized</h3>
-            <p className="text-white/70">VoyageAI silently adjusts your itinerary to keep you ₹2,400 under budget while upgrading your stay.</p>
+            <p className="text-white/70">ROAMIQ silently adjusts your itinerary to keep you ₹2,400 under budget while upgrading your stay.</p>
           </motion.div>
 
           <motion.div 

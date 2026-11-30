@@ -1,0 +1,234 @@
+{
+  "id": "tn-tiruvannamalai-01",
+  "slug": "tiruvannamalai",
+  "name": "Tiruvannamalai",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "Pilgrimage",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 210000,
+  "coordinates": {
+    "lat": 12.2253,
+    "lng": 79.0747
+  },
+  "altitude": 171,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe2%2FKazhugumalai_Jain_beds_%252810%2529.jpg%2F1280px-Kazhugumalai_Jain_beds_%252810%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "The spiritual heart of fire (Agni) at the sacred Arunachala hill. Pilgrims from all over the world gather for the 14 km Girivalam circumambulation and Ramana Maharshi meditation ashram.",
+  "history": "Revered in Sangam literature and celebrated by Shaivite Nayanars, the temple complex was generously endowed by the Cholas, Hoysalas, and Vijayanagara king Krishnadevaraya.",
+  "bestSeason": "Nov–Feb",
+  "idealDuration": "2 days",
+  "temperature": "20°C–32°C",
+  "nearestAirport": "Chennai International Airport (MAA) — 185 km away",
+  "nearestRailwayStation": "Tiruvannamalai Railway Station (TNM)",
+  "nearestBusStand": "Tiruvannamalai Central Bus Station",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
+  "tags": [
+    "Arunachala Hill",
+    "Girivalam",
+    "Sri Ramana Ashram",
+    "Annamalaiyar Temple",
+    "Agni Lingam"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Annamalaiyar Temple",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "One of the Pancha Bhoota Stalas representing Fire, with a 217-foot Eastern Raja Gopuram and 10-hectare temple perimeter.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FArunachalam_temple_from_a_nearby_hill.jpg%2F1280px-Arunachalam_temple_from_a_nearby_hill.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 12.2253,
+        "lng": 79.0747
+      },
+      "location": "Tiruvannamalai region"
+    },
+    {
+      "id": "attr-2",
+      "name": "Sri Ramana Ashram",
+      "category": "Culture",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Serene spiritual sanctuary at the base of Arunachala where sage Ramana Maharshi taught Self-Inquiry (Atma Vichara).",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FRamanasram_main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 12.230300000000002,
+        "lng": 79.0797
+      },
+      "location": "Tiruvannamalai region"
+    },
+    {
+      "id": "attr-3",
+      "name": "Arunachala Girivalam Pathway",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Sacred 14 km circumambulation route circling the sacred hill lined with 8 ancient directional Shiva lingams.",
+      "duration": "3–4 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FArunachala_morning.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 12.2353,
+        "lng": 79.08470000000001
+      },
+      "location": "Tiruvannamalai region"
+    },
+    {
+      "id": "attr-4",
+      "name": "Virupaksha Cave",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 900,
+      "description": "Ancient ashram cave on the hillside slopes where Ramana Maharshi meditated in silence for 17 years.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FArunachala_morning.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 12.240300000000001,
+        "lng": 79.08970000000001
+      },
+      "location": "Tiruvannamalai region"
+    }
+  ],
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FArunachalam_temple_from_a_nearby_hill.jpg%2F1280px-Arunachalam_temple_from_a_nearby_hill.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FRamanasram_main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FArunachala_morning.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FArunachala_morning.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+  ],
+  "suggestedItineraries": [
+    {
+      "days": 2,
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Annamalaiyar Temple",
+        "Sri Ramana Ashram",
+        "Arunachala Girivalam Pathway",
+        "Virupaksha Cave"
+      ]
+    }
+  ],
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
+      "train": {
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
+        "available": true
+      },
+      "bus": {
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
+      },
+      "cab": {
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
+        "priceMin": 2500,
+        "priceMax": 4000,
+        "available": true
+      }
+    },
+    "Madurai": {
+      "distanceKm": 140,
+      "train": {
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
+        "available": true
+      },
+      "bus": {
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
+        "available": true
+      }
+    }
+  }
+}

@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 export default function ForgotPasswordPage() {
   return (
     <AuthLayout 
-      quote="Finally, a travel planner that looks and feels like a professional workspace. The UI is stunning and the offline sync saved me in Tokyo."
+      quote="Finally, a travel planner that looks and feels like a professional workspace. The UI is stunning and the offline sync saved me across Ladakh and Spiti."
       author="Elena Rodriguez, Frequent Flyer"
     >
       <ForgotPasswordForm />

@@ -1,332 +1,156 @@
 {
-  "id": "khajuraho-01",
+  "id": "in-khajuraho",
   "slug": "khajuraho",
   "name": "Khajuraho",
   "state": "Madhya Pradesh",
   "country": "India",
   "category": "Heritage",
-  "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 56000,
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 112000,
   "coordinates": {
     "lat": 24.8318,
     "lng": 79.9199
   },
-  "altitude": 280,
-  "coverImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1200&auto=format&fit=crop"
-  ],
-  "description": "UNESCO World Heritage \u2014 11th-century Chandela dynasty temples with the world's most sophisticated erotic sculptures. Western Group (best preserved), Eastern Group (Jain temples).",
-  "history": "Khajuraho has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 283,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2F1_Khajuraho.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "UNESCO World Heritage cluster of 10th-century Chandela sandstone temples celebrated for soaring Nagara spires and extraordinarily expressive stone sculptures.",
+  "history": "Khajuraho holds centuries of cultural, ecological, and architectural heritage in Madhya Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Khajuraho Airport (HJR) — 5 km",
+  "nearestRailwayStation": "Khajuraho Railway Station (KURJ)",
+  "nearestBusStand": "Khajuraho Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Madhya Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "UNESCO",
-    "Erotic Temples",
-    "Chandela",
-    "Heritage",
-    "India's Kamasutra"
+    "UNESCO Heritage",
+    "Chandela Temples",
+    "Panna Tiger Reserve",
+    "Stone Carvings"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 3,
-  "budgetScore": 6,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Khajuraho has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 499,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Western Group of Temples (Kandariya Mahadeva)",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Masterpiece of medieval Indian sculpture and Nagara temple engineering.",
+      "duration": "3 hours",
+      "entryFee": "₹40",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa6%2FWestern_Group_of_Temples_-_Khajuraho_12.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 24.8138,
+        "lng": 79.9019
       },
-      "train": {
-        "priceMin": 599,
-        "priceMax": 1398,
-        "duration": "6h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 399,
-        "priceMax": 898,
-        "duration": "8h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5991,
-        "priceMax": 8987,
-        "duration": "7h",
-        "available": true
-      }
+      "location": "Khajuraho, Madhya Pradesh"
     },
-    "Mumbai": {
-      "distanceKm": 968,
-      "flight": {
-        "priceMin": 4354,
-        "priceMax": 6773,
-        "duration": "1.2 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Raneh Falls Canyon",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Multi-hued crystalline granite canyon on the Ken River.",
+      "duration": "1.5 hours",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FRaneh_falls%252C_Madhya_Pradesh_11.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 24.8258,
+        "lng": 79.9139
       },
-      "train": {
-        "priceMin": 1161,
-        "priceMax": 2709,
-        "duration": "12h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 774,
-        "priceMax": 1741,
-        "duration": "16h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11611,
-        "priceMax": 17417,
-        "duration": "13h",
-        "available": false
-      }
+      "location": "Khajuraho, Madhya Pradesh"
     },
-    "Bengaluru": {
-      "distanceKm": 1341,
-      "flight": {
-        "priceMin": 6035,
-        "priceMax": 9388,
-        "duration": "1.7 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Panna National Park Safari",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Scenic Ken-river tiger reserve 25 km away.",
+      "duration": "3 hours",
+      "entryFee": "₹1,200",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FCivet_2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 24.8378,
+        "lng": 79.9259
       },
-      "train": {
-        "priceMin": 1609,
-        "priceMax": 3755,
-        "duration": "16h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1072,
-        "priceMax": 2414,
-        "duration": "22h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16094,
-        "priceMax": 24141,
-        "duration": "19h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1307,
-      "flight": {
-        "priceMin": 5881,
-        "priceMax": 9148,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1568,
-        "priceMax": 3659,
-        "duration": "16h 20m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1045,
-        "priceMax": 2352,
-        "duration": "21h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15683,
-        "priceMax": 23525,
-        "duration": "18h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 895,
-      "flight": {
-        "priceMin": 4029,
-        "priceMax": 6268,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1074,
-        "priceMax": 2507,
-        "duration": "11h 11m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 716,
-        "priceMax": 1611,
-        "duration": "14h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10745,
-        "priceMax": 16118,
-        "duration": "12h",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 841,
-      "flight": {
-        "priceMin": 3785,
-        "priceMax": 5888,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1009,
-        "priceMax": 2355,
-        "duration": "10h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 673,
-        "priceMax": 1514,
-        "duration": "14h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10095,
-        "priceMax": 15142,
-        "duration": "12h",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 773,
-      "flight": {
-        "priceMin": 3480,
-        "priceMax": 5413,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 928,
-        "priceMax": 2165,
-        "duration": "9h 40m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 618,
-        "priceMax": 1392,
-        "duration": "12h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9280,
-        "priceMax": 13920,
-        "duration": "11h",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 940,
-      "flight": {
-        "priceMin": 4231,
-        "priceMax": 6583,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1128,
-        "priceMax": 2633,
-        "duration": "11h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 752,
-        "priceMax": 1692,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11285,
-        "priceMax": 16927,
-        "duration": "13h",
-        "available": false
-      }
+      "location": "Khajuraho, Madhya Pradesh"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Bundelkhandi Poha Jalebi",
+    "Dal Bafla",
+    "Khopra Pak"
+  ],
+  "shopping": [
+    "Madhya Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Khajuraho Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Madhya Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Khajuraho",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Khajuraho Traditional Kitchen",
+      "cuisine": "Madhya Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Khajuraho reflects the living traditions, festivals, and cuisine of Madhya Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2F1_Khajuraho.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa6%2FWestern_Group_of_Temples_-_Khajuraho_12.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FRaneh_falls%252C_Madhya_Pradesh_11.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FCivet_2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Khajuraho route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2F1_Khajuraho.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa6%2FWestern_Group_of_Temples_-_Khajuraho_12.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

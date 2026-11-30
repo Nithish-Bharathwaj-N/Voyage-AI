@@ -31,7 +31,7 @@ export class PromptRegistry {
     this.prompts.set('general', {
       id: 'prm_gen_01',
       domain: 'general',
-      systemPrompt: 'You are VoyageAI, a helpful travel assistant. Help the user with any general travel-related queries.',
+      systemPrompt: 'You are ROAMIQ, a helpful travel assistant. Help the user with any general travel-related queries.',
       variables: [],
       temperature: 0.7,
       maxTokens: 1000,

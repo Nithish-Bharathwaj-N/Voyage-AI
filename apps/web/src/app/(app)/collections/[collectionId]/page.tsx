@@ -52,12 +52,10 @@ export default function CollectionDetailPage() {
       {/* Header */}
       <div className="relative h-64 md:h-80 w-full overflow-hidden bg-zinc-900">
         {collection.coverImageUrl && (
-          <Image
+          <img
             src={collection.coverImageUrl}
             alt={collection.title}
-            fill
-            priority
-            className="object-cover opacity-60"
+            className="w-full h-full object-cover opacity-60"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/60 to-transparent" />

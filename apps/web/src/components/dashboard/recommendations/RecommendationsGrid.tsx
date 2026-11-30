@@ -20,7 +20,7 @@ interface Recommendation {
 const FALLBACK_RECOMMENDATIONS: Recommendation[] = [
   {
     id: 'r-1',
-    destination: 'Kyoto',
+    destination: 'Udaipur',
     country: 'Japan',
     match: 94,
     imageUrl: 'https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?q=80&w=600&auto=format&fit=crop',

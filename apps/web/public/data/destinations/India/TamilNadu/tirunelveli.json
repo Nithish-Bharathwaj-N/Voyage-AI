@@ -1,0 +1,234 @@
+{
+  "id": "tn-tirunelveli-01",
+  "slug": "tirunelveli",
+  "name": "Tirunelveli",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 98000,
+  "coordinates": {
+    "lat": 8.7139,
+    "lng": 77.7567
+  },
+  "altitude": 47,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "An ancient gem on the perennial Thamirabarani river, celebrated for the twin Nellaiappar-Kanthimathi temple, world-famous wheat halwa, and breathtaking Western Ghats cascades.",
+  "history": "A vital secondary capital of the Early and Medieval Pandyan monarchs, Tirunelveli served as a citadel of Carnatic warfare and Tamil literary patronage.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "23°C–34°C",
+  "nearestAirport": "Tuticorin Airport (TCR) — 40 km / Madurai Airport — 150 km",
+  "nearestRailwayStation": "Tirunelveli Junction (TEN) — Major Southern Railway junction",
+  "nearestBusStand": "New Bus Stand (Vaeinthaankulam)",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
+  "tags": [
+    "Nellaiappar Temple",
+    "Iruttu Kadai Halwa",
+    "Thamirabarani River",
+    "Musical Pillars",
+    "Pandyan Heritage"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 5,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Nellaiappar Temple",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "Grand 7th-century complex sprawling 14 acres with the famous musical stone pillars and Tamra Sabha copper dance hall.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.7139,
+        "lng": 77.7567
+      },
+      "location": "Tirunelveli region"
+    },
+    {
+      "id": "attr-2",
+      "name": "Manimuthar Waterfalls & Dam",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Picturesque cascading falls originating in the Kalakkad Mundanthurai Tiger Reserve with natural swimming pools.",
+      "duration": "2–3 hours",
+      "entryFee": "₹30",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.718900000000001,
+        "lng": 77.76169999999999
+      },
+      "location": "Tirunelveli region"
+    },
+    {
+      "id": "attr-3",
+      "name": "District Science Centre",
+      "category": "Culture",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Popular science exploration park with digital planetarium on the banks of the Thamirabarani river.",
+      "duration": "1–2 hours",
+      "entryFee": "₹25",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FThamirabarani.jpg%2F1280px-Thamirabarani.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.7239,
+        "lng": 77.7667
+      },
+      "location": "Tirunelveli region"
+    },
+    {
+      "id": "attr-4",
+      "name": "Iruttu Kadai Heritage Halwa",
+      "category": "Food",
+      "rating": 4.5,
+      "reviewCount": 900,
+      "description": "Legendary 120-year-old evening shop famous across India for melt-in-mouth clarified-butter wheat halwa.",
+      "duration": "30 mins",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.728900000000001,
+        "lng": 77.7717
+      },
+      "location": "Tirunelveli region"
+    }
+  ],
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fae%2FThamirabarani.jpg%2F1280px-Thamirabarani.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+  ],
+  "suggestedItineraries": [
+    {
+      "days": 2,
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Nellaiappar Temple",
+        "Manimuthar Waterfalls & Dam",
+        "District Science Centre",
+        "Iruttu Kadai Heritage Halwa"
+      ]
+    }
+  ],
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
+      "train": {
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
+        "available": true
+      },
+      "bus": {
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
+      },
+      "cab": {
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
+        "priceMin": 2500,
+        "priceMax": 4000,
+        "available": true
+      }
+    },
+    "Madurai": {
+      "distanceKm": 140,
+      "train": {
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
+        "available": true
+      },
+      "bus": {
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
+        "available": true
+      }
+    }
+  }
+}

@@ -1,329 +1,139 @@
 {
-  "id": "lonar-01",
+  "id": "in-lonar-crater",
   "slug": "lonar-crater",
   "name": "Lonar Crater Lake",
   "state": "Maharashtra",
   "country": "India",
   "category": "Nature",
   "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 7600,
+  "rating": 4.8,
+  "reviewCount": 22000,
   "coordinates": {
-    "lat": 19.978,
-    "lng": 76.5121
+    "lat": 19.9759,
+    "lng": 76.5069
   },
-  "altitude": 463,
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "A 52,000-year-old meteor impact crater with a saline lake that changes color (green to pink) seasonally. Ancient temples, rare lake ecosystem, and almost zero tourists.",
-  "history": "Lonar Crater Lake has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "altitude": 560,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FLonar_Crater%252C_Panorama.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "A 50,000-year-old hyper-velocity meteor impact crater in basaltic Deccan rock—creating a unique saline-alkaline emerald lake ringed by 10th-century Chalukya temples.",
+  "history": "Lonar Crater Lake holds centuries of cultural, ecological, and architectural heritage in Maharashtra, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Feb",
+  "idealDuration": "1–2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Aurangabad Airport (IXU) — 140 km",
+  "nearestRailwayStation": "Jalna (90 km)",
+  "nearestBusStand": "Lonar Crater Lake Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Maharashtra state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Nature",
-    "Maharashtra",
-    "India"
+    "Hidden Gem",
+    "Meteor Crater",
+    "Geological Wonder",
+    "Daitya Sudan Temple",
+    "Stargazing"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 5,
-  "luxuryScore": 7,
-  "budgetScore": 9,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Lonar Crater Lake has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 963,
-      "flight": {
-        "priceMin": 4332,
-        "priceMax": 8291,
-        "duration": "1.2 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Lonar Crater Rim & Jungle Descent",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "1.8 km wide asteroid impact basin with unusual magnetic anomalies and saline ecology.",
+      "duration": "3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FLonar_Crater%252C_Panorama.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 19.9579,
+        "lng": 76.4889
       },
-      "train": {
-        "priceMin": 1155,
-        "priceMax": 2695,
-        "duration": "12h 2m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 770,
-        "priceMax": 1733,
-        "duration": "16h 2m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11554,
-        "priceMax": 17331,
-        "duration": "13h 45m",
-        "available": false
-      }
+      "location": "Lonar Crater Lake, Maharashtra"
     },
-    "Mumbai": {
-      "distanceKm": 394,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
+    {
+      "id": "attr-2",
+      "name": "Daitya Sudan Temple",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Intricately carved 10th-century Chalukya star-shaped Vishnu temple.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd4%2FDetail_of_carvings_on_a_temple_wall%252C_Lonar_in_the_1860s.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 19.9699,
+        "lng": 76.5009
       },
-      "train": {
-        "priceMin": 472,
-        "priceMax": 1102,
-        "duration": "4h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 315,
-        "priceMax": 708,
-        "duration": "6h 33m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4726,
-        "priceMax": 7089,
-        "duration": "5h 37m",
-        "available": true
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 788,
-      "flight": {
-        "priceMin": 3544,
-        "priceMax": 5882,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 945,
-        "priceMax": 2205,
-        "duration": "9h 50m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 630,
-        "priceMax": 1417,
-        "duration": "13h 7m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9450,
-        "priceMax": 14176,
-        "duration": "11h 15m",
-        "available": true
-      }
-    },
-    "Chennai": {
-      "distanceKm": 865,
-      "flight": {
-        "priceMin": 3892,
-        "priceMax": 6406,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1037,
-        "priceMax": 2421,
-        "duration": "10h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 691,
-        "priceMax": 1556,
-        "duration": "14h 24m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10379,
-        "priceMax": 15569,
-        "duration": "12h 21m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1261,
-      "flight": {
-        "priceMin": 5674,
-        "priceMax": 11934,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1513,
-        "priceMax": 3530,
-        "duration": "15h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1008,
-        "priceMax": 2269,
-        "duration": "21h 1m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15132,
-        "priceMax": 22698,
-        "duration": "18h 0m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 356,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 426,
-        "priceMax": 995,
-        "duration": "4h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 284,
-        "priceMax": 639,
-        "duration": "5h 55m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4266,
-        "priceMax": 6399,
-        "duration": "5h 4m",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 530,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 8827,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 635,
-        "priceMax": 1483,
-        "duration": "6h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 423,
-        "priceMax": 953,
-        "duration": "8h 49m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6358,
-        "priceMax": 9537,
-        "duration": "7h 34m",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 322,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 386,
-        "priceMax": 902,
-        "duration": "4h 1m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 257,
-        "priceMax": 600,
-        "duration": "5h 22m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3869,
-        "priceMax": 5803,
-        "duration": "4h 36m",
-        "available": true
-      }
+      "location": "Lonar Crater Lake, Maharashtra"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Vidarbha Saoji Curry & Bhakri",
+    "Pithla Bhakri",
+    "Masala Tak"
+  ],
+  "shopping": [
+    "Maharashtra Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Lonar Crater Lake Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Maharashtra Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Lonar",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Lonar Traditional Kitchen",
+      "cuisine": "Maharashtra Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Lonar Crater Lake reflects the living traditions, festivals, and cuisine of Maharashtra. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FLonar_Crater%252C_Panorama.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd4%2FDetail_of_carvings_on_a_temple_wall%252C_Lonar_in_the_1860s.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Lonar Crater Lake route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FLonar_Crater%252C_Panorama.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd4%2FDetail_of_carvings_on_a_temple_wall%252C_Lonar_in_the_1860s.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

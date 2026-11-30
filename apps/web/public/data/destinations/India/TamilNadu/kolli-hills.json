@@ -47,7 +47,7 @@
       "description": "India's ultimate motorbiking and driving challenge, traversing 70 continuous, numbered hairpin turns over 35 km of steep mountain ascent.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7a%2FKolli_Hills_Ghat_Road.jpg",
       "coordinates": {
         "lat": 11.2405,
         "lng": 78.3387
@@ -63,7 +63,7 @@
       "description": "A thunderous 300-foot waterfall cascading into a deep rocky gorge in the Aiyaru River, reached via a challenging descent of 1,200 steep stone steps.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAgaya_Gangai.JPG",
       "coordinates": {
         "lat": 11.2485,
         "lng": 78.3467
@@ -79,7 +79,7 @@
       "description": "Ancient 12th-century Shiva temple built by Valvil Ori with sacred fish ponds, where feeding sacred fish with puffed rice is believed to cure illnesses.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FArapaleeswarar_Temple_Kolli_hills_JEG3114.jpg",
       "coordinates": {
         "lat": 11.256499999999999,
         "lng": 78.33070000000001
@@ -111,7 +111,7 @@
       "description": "A gentle 40-foot waterfall surrounded by banana orchards and medicinal plants, ideal for safe bathing for families.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4f%2FMasila_Falls.jpg",
       "coordinates": {
         "lat": 11.2485,
         "lng": 78.3467
@@ -127,7 +127,7 @@
       "description": "The highest motorable point in Kolli Hills, offering views of the Valvil Ori fortress ruins and valleys dotted with pineapple farms.",
       "duration": "2–3 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FSelur_Nadu.jpg",
       "coordinates": {
         "lat": 11.256499999999999,
         "lng": 78.33070000000001
@@ -143,7 +143,7 @@
       "description": "Expansive government garden showcasing rare indigenous Siddha medicinal plants, rose gardens, and a herbal wellness shop.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FKolli_Hills_Botanical_Garden.jpg",
       "coordinates": {
         "lat": 11.2405,
         "lng": 78.3387
@@ -159,7 +159,7 @@
       "description": "State medicinal plant farm producing authentic Siddha herbs, cold-pressed oils, and traditional natural supplements.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fec%2FKolli_Hills_Coffee_Plantation.jpg",
       "coordinates": {
         "lat": 11.2485,
         "lng": 78.3467
@@ -458,10 +458,14 @@
   ],
   "culture": "Kolli Hills has preserved its rich tribal Sangam-era folklore. It is celebrated as the ancestral home of King Valvil Ori, who was immortalized by ancient Tamil poets for his legendary skill of killing an elephant, a tiger, a deer, and a wild boar with a single arrow.",
   "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F7a%2FKolli_Hills_Ghat_Road.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAgaya_Gangai.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FArapaleeswarar_Temple_Kolli_hills_JEG3114.jpg",
     "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FKollimalai_milagu_Thottam.JPG"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4f%2FMasila_Falls.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FSelur_Nadu.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FKolli_Hills_Botanical_Garden.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fec%2FKolli_Hills_Coffee_Plantation.jpg"
   ],
   "suggestedItineraries": [
     {

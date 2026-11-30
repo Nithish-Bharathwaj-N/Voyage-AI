@@ -9,7 +9,7 @@ export function AppearanceCard({ settings }: { settings: AppearanceSettings }) {
     <div className="space-y-6">
       <div>
         <h2 className="text-2xl font-bold text-foreground mb-1">Appearance</h2>
-        <p className="text-muted-foreground text-sm">Customize how VoyageAI looks on your device.</p>
+        <p className="text-muted-foreground text-sm">Customize how ROAMIQ looks on your device.</p>
       </div>
 
       <div className="bg-card border border-white/10 rounded-2xl p-6 space-y-8">

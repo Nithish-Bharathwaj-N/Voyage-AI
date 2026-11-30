@@ -1,411 +1,157 @@
 {
-  "id": "jaisalmer-01",
+  "id": "in-jaisalmer",
   "slug": "jaisalmer",
   "name": "Jaisalmer",
   "state": "Rajasthan",
   "country": "India",
-  "category": "Culture",
-  "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 76500,
+  "category": "Heritage",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 165000,
   "coordinates": {
     "lat": 26.9157,
     "lng": 70.9083
   },
   "altitude": 225,
-  "coverImage": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Jaisalmer \u2014 the 'Golden City' \u2014 rises from the Thar Desert like a mirage. Its honey-colored sandstone fort (one of the world's last living forts), ornate havelis, camel safaris, and camping under a billion stars in the Sam Sand Dunes make it unlike anywhere else in India.",
-  "history": "Founded in 1156 by Rawal Jaisal of the Bhati Rajput clan. At its peak it was a major trading hub on the Silk Route. After Partition (1947), the trade dried up as the Pakistani border closed. The fort houses 3,000 people, temples, and palaces.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "3\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Jaisalmer Airport (JSA) \u2014 15 km (limited flights from Delhi/Jodhpur)",
-  "nearestRailwayStation": "Jaisalmer Railway Station \u2014 direct overnight train from Delhi (18 hrs), Jodhpur (5.5 hrs)",
-  "nearestBusStand": "Jaisalmer Bus Stand (RSRTC \u2014 Jodhpur, Bikaner, Jaipur)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FJaisalmer_Fort.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The \"Golden City\" rising out of the Thar Desert—centered on a living 12th-century yellow-sandstone UNESCO fort, intricate Patwon Ki Haveli, and Sam Sand Dunes.",
+  "history": "Jaisalmer holds centuries of cultural, ecological, and architectural heritage in Rajasthan, making it one of India's most rewarding destinations.",
+  "bestSeason": "Nov–Feb",
+  "idealDuration": "2–3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jaisalmer Airport (JSA) — 17 km",
+  "nearestRailwayStation": "Jaisalmer Railway Station (JSM)",
+  "nearestBusStand": "Jaisalmer Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Rajasthan state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Nov–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
     "Golden City",
-    "Desert",
-    "Camel Safari",
-    "Sand Dunes",
+    "Thar Desert",
     "Living Fort",
-    "Havelis",
-    "Thar"
+    "Desert Camp",
+    "Havelis"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 7,
-  "luxuryScore": 6,
-  "budgetScore": 8,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Jaisalmer Fort (Sonar Quila)",
-      "description": "One of the world's largest and last 'living forts' \u2014 30% of Jaisalmer's population lives inside its golden sandstone walls. Raj Mahal, Jain temples (1200 AD), tiny lanes, rooftop restaurants. UNESCO listed. Entry \u20b9100/Indian.",
-      "location": "Central Jaisalmer"
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "One of the world’s few living forts, housing 3,000+ residents, Jain temples, and cafés.",
+      "duration": "2.5 hours",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FCorner_Battlements_Jaisalmer_Fort_Dec14_DSC_6282.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.8977,
+        "lng": 70.8903
+      },
+      "location": "Jaisalmer, Rajasthan"
     },
     {
-      "name": "Sam Sand Dunes",
-      "description": "The Thar Desert's most spectacular dunes \u2014 60 km from Jaisalmer. Camel safari at sunset (\u20b9400\u2013800/camel), overnight desert camp (\u20b92,500\u20138,000), cultural programs. The highest dunes in Rajasthan.",
-      "location": "42 km from Jaisalmer"
-    },
-    {
+      "id": "attr-2",
       "name": "Patwon Ki Haveli",
-      "description": "A cluster of 5 ornate havelis (1800\u20131860) built by wealthy Jain merchants. The most elaborate facade in Jaisalmer \u2014 60 balconies, intricate jharokhas, and 5 floors of carved sandstone. Entry \u20b9100.",
-      "location": "Fort area, Jaisalmer"
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Cluster of five ornately carved 19th-century merchant mansions.",
+      "duration": "1 hour",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc7%2FPatwon_ki_Haveli%252C_Jaisalmer%252C_Rajasthan%252C_India_-_panoramio_%25281%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.9097,
+        "lng": 70.9023
+      },
+      "location": "Jaisalmer, Rajasthan"
     },
     {
-      "name": "Gadisar Lake",
-      "description": "A man-made lake (1400 AD) with cenotaphs, temples, and migratory birds. Boating at sunrise (\u20b950\u2013100). Best photographed in early morning golden light.",
-      "location": "1 km from Jaisalmer city"
-    },
-    {
-      "name": "Kuldhara \u2014 Ghost Village",
-      "description": "An abandoned village 18 km from Jaisalmer, mysteriously deserted overnight in 1825 by its 1,500 Paliwal Brahmin inhabitants (local legend \u2014 curse). Perfectly preserved, eerie, and beautiful.",
-      "location": "18 km from Jaisalmer"
+      "id": "attr-3",
+      "name": "Sam / Khuri Sand Dunes",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Camel safaris, Manganiyar folk music, and desert stargazing under clear Thar skies.",
+      "duration": "Evening",
+      "entryFee": "₹1,500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdc%2FJuri%252C_panor%25C3%25A1micas_%25282002%2529_01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 26.9217,
+        "lng": 70.9143
+      },
+      "location": "Jaisalmer, Rajasthan"
     }
   ],
-  "activities": [
-    "Camel safari to Sam dunes (\u20b9400\u2013800)",
-    "Overnight desert camp (\u20b92,500\u20138,000)",
-    "Jeep safari in Thar (\u20b91,500/jeep)",
-    "Paragliding/Quad biking at Sam (\u20b9500)",
-    "Heritage walk inside the fort",
-    "Star gazing in the desert (no light pollution)"
-  ],
   "localFood": [
-    "Dal Baati Churma (the quintessential Rajasthani meal)",
-    "Ker Sangri (Thar desert beans)",
-    "Munga Halwa (drum-stick sweet)",
-    "Rajasthani Thali (\u20b9200\u2013400 \u2014 excellent value)",
-    "Bajra Roti (millet flatbread) with ghee",
-    "Kachri ki Sabzi (wild caper curry)"
+    "Ker Sangri & Bajra Roti",
+    "Ghotua Laddoo",
+    "Bhang Lassi & Makhania Lassi"
   ],
   "shopping": [
-    "Jaisalmer mirror work (shisha embroidery)",
-    "Rajasthani blankets and durries (\u20b9500\u20133,000)",
-    "Silver camel jewelry",
-    "Leather juttis (mojaris \u2014 \u20b9500\u20132,000)",
-    "Jaipuri quilts (razaai)"
+    "Rajasthan Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Suryagarh",
-      "tier": "Luxury",
-      "pricePerNight": 20000,
-      "rating": 4.7
+      "name": "Jaisalmer Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Hotel Killa Bhawan (in Fort)",
-      "tier": "Mid-range",
-      "pricePerNight": 6000,
-      "rating": 4.5
+      "name": "Rajasthan Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Pol Haveli",
-      "tier": "Budget",
-      "pricePerNight": 1800,
-      "rating": 4.3
+      "name": "Zostel / Backpacker Hostel Jaisalmer",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Jaisalmer Traditional Kitchen",
+      "cuisine": "Rajasthan Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Go to Sam Dunes on a full moon \u2014 magical experience",
-    "The fort is a UNESCO danger list site \u2014 stay outside if you care about preservation",
-    "Nov\u2013Feb is peak season \u2014 book desert camps well in advance"
+    "Visit during Nov–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Light cotton for day, fleece for desert nights (very cold Oct\u2013Feb)",
-    "Scarf/headscarf for sun and sand",
-    "Sunglasses (glare intense)",
-    "Extra water \u2014 dehydration is fast in desert"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
   ],
-  "culture": "Jaisalmer embodies the Rajput spirit of pride, hospitality, and resilience. The Manganiyar and Langa musicians of the region are world-famous. The desert has bred a culture of frugality, storytelling, and night-sky wisdom.",
-  "festivals": [
-    "Jaisalmer Desert Festival (Feb \u2014 camel races, folk music)",
-    "Teej (Jul/Aug)",
-    "Diwali (Oct/Nov)"
+  "culture": "Jaisalmer reflects the living traditions, festivals, and cuisine of Rajasthan. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FJaisalmer_Fort.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FCorner_Battlements_Jaisalmer_Fort_Dec14_DSC_6282.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc7%2FPatwon_ki_Haveli%252C_Jaisalmer%252C_Rajasthan%252C_India_-_panoramio_%25281%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdc%2FJuri%252C_panor%25C3%25A1micas_%25282002%2529_01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 648,
-      "flight": {
-        "priceMin": 2915,
-        "priceMax": 7758,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 777,
-        "priceMax": 1814,
-        "duration": "8h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 518,
-        "priceMax": 1166,
-        "duration": "10h 47m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7775,
-        "priceMax": 11663,
-        "duration": "9h 15m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Jaisalmer route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FJaisalmer_Fort.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
     },
-    "Mumbai": {
-      "distanceKm": 895,
-      "flight": {
-        "priceMin": 4026,
-        "priceMax": 11006,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1073,
-        "priceMax": 2505,
-        "duration": "11h 11m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 715,
-        "priceMax": 1610,
-        "duration": "14h 54m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10736,
-        "priceMax": 16104,
-        "duration": "12h 46m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 1700,
-      "flight": {
-        "priceMin": 7648,
-        "priceMax": 12612,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2039,
-        "priceMax": 4759,
-        "duration": "21h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1359,
-        "priceMax": 3059,
-        "duration": "28h 19m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20396,
-        "priceMax": 30595,
-        "duration": "24h 16m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1821,
-      "flight": {
-        "priceMin": 8194,
-        "priceMax": 12173,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2185,
-        "priceMax": 5098,
-        "duration": "22h 45m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1456,
-        "priceMax": 3277,
-        "duration": "30h 21m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21852,
-        "priceMax": 32778,
-        "duration": "26h 0m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1826,
-      "flight": {
-        "priceMin": 8216,
-        "priceMax": 15781,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2191,
-        "priceMax": 5112,
-        "duration": "22h 49m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1460,
-        "priceMax": 3286,
-        "duration": "30h 25m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21910,
-        "priceMax": 32866,
-        "duration": "26h 5m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1315,
-      "flight": {
-        "priceMin": 5918,
-        "priceMax": 11116,
-        "duration": "1.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1578,
-        "priceMax": 3682,
-        "duration": "16h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1052,
-        "priceMax": 2367,
-        "duration": "21h 55m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15783,
-        "priceMax": 23675,
-        "duration": "18h 47m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 464,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 9457,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 557,
-        "priceMax": 1299,
-        "duration": "5h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 371,
-        "priceMax": 835,
-        "duration": "7h 44m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5570,
-        "priceMax": 8355,
-        "duration": "6h 37m",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 981,
-      "flight": {
-        "priceMin": 4415,
-        "priceMax": 12162,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1177,
-        "priceMax": 2747,
-        "duration": "12h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 784,
-        "priceMax": 1766,
-        "duration": "16h 21m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11773,
-        "priceMax": 17660,
-        "duration": "14h 0m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FCorner_Battlements_Jaisalmer_Fort_Dec14_DSC_6282.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

@@ -27,7 +27,7 @@ export function Chapter7Departure() {
       </div>
 
       <div className="absolute bottom-10 text-slate-600 text-sm font-medium tracking-widest uppercase">
-        © 2026 VoyageAI — India
+        © 2026 ROAMIQ — India
       </div>
 
     </section>

@@ -61,7 +61,7 @@ export function UpcomingTrips({ trips, loading, error, onRetry }: UpcomingTripsP
         <EmptyState
           icon={<Calendar className="w-8 h-8 text-slate-300" />}
           title="No upcoming trips planned"
-          description="Build your first custom journey with VoyageAI's conversation assistant."
+          description="Build your first custom journey with ROAMIQ's conversation assistant."
           action={
             <Button size="sm" onClick={() => router.push('/planner')}>
               Plan a Trip

@@ -1,0 +1,173 @@
+{
+  "id": "in-konark-puri",
+  "slug": "konark-puri",
+  "name": "Konark & Puri",
+  "state": "Odisha",
+  "country": "India",
+  "category": "Heritage",
+  "budget": "Budget",
+  "rating": 4.8,
+  "reviewCount": 142000,
+  "coordinates": {
+    "lat": 19.8876,
+    "lng": 86.0945
+  },
+  "altitude": 10,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FKonarka_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "Eastern India’s Golden Triangle featuring the 13th-century UNESCO Konark Sun Temple carved as a colossal stone chariot, Jagannath Puri, and Chilika’s Irrawaddy dolphins.",
+  "history": "Konark & Puri holds centuries of cultural, ecological, and architectural heritage in Odisha, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2–3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Biju Patnaik International Airport, Bhubaneswar (BBI) — 60 km",
+  "nearestRailwayStation": "Puri Railway Station (PURI)",
+  "nearestBusStand": "Konark & Puri Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Odisha state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "UNESCO Heritage",
+    "Sun Temple",
+    "Jagannath Puri",
+    "Chilika Lake",
+    "Pattachitra Art"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Konark Sun Temple (Black Pagoda)",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "1250 CE Kalinga masterpiece with 24 giant sculpted sundial chariot wheels.",
+      "duration": "2 hours",
+      "entryFee": "₹40",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FSun_Temple_Main_Structure%252C_Konark%252C_Orissa.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 19.8696,
+        "lng": 86.0765
+      },
+      "location": "Konark & Puri, Odisha"
+    },
+    {
+      "id": "attr-2",
+      "name": "Shree Jagannath Temple & Puri Beach",
+      "category": "Pilgrimage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "One of the sacred Char Dham shrines with the world’s largest temple kitchen.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FKonarka_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 19.8816,
+        "lng": 86.0885
+      },
+      "location": "Konark & Puri, Odisha"
+    },
+    {
+      "id": "attr-3",
+      "name": "Raghurajpur Heritage Crafts Village",
+      "category": "Culture",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Every household practices Pattachitra palm-leaf painting and Gotipua dance.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F09%2FWooden_toys_of_Raghurajpur.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 19.8936,
+        "lng": 86.1005
+      },
+      "location": "Konark & Puri, Odisha"
+    },
+    {
+      "id": "attr-4",
+      "name": "Chilika Lake (Satapada)",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "Asia’s largest brackish-water lagoon famous for migratory birds and Irrawaddy dolphins.",
+      "duration": "3 hours",
+      "entryFee": "₹500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F14%2FA_motorboat_on_the_Chilika_Lake%252C_Odisha%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 19.9056,
+        "lng": 86.1125
+      },
+      "location": "Konark & Puri, Odisha"
+    }
+  ],
+  "localFood": [
+    "Mahaprasad (Abadha) at Jagannath Temple",
+    "Chhena Poda (Caramelized Cottage Cheese Cake)",
+    "Dalma & Pakhala Bhata"
+  ],
+  "shopping": [
+    "Odisha Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Konark & Puri Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Odisha Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Konark",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Konark Traditional Kitchen",
+      "cuisine": "Odisha Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Konark & Puri reflects the living traditions, festivals, and cuisine of Odisha. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FKonarka_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FSun_Temple_Main_Structure%252C_Konark%252C_Orissa.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F09%2FWooden_toys_of_Raghurajpur.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F14%2FA_motorboat_on_the_Chilika_Lake%252C_Odisha%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Konark & Puri route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FKonarka_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FSun_Temple_Main_Structure%252C_Konark%252C_Orissa.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

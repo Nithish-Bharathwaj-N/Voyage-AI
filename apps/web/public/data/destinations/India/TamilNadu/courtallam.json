@@ -1,0 +1,234 @@
+{
+  "id": "tn-courtallam-01",
+  "slug": "courtallam",
+  "name": "Courtallam",
+  "state": "Tamil Nadu",
+  "country": "India",
+  "category": "Waterfalls",
+  "budget": "Budget",
+  "rating": 4.7,
+  "reviewCount": 86000,
+  "coordinates": {
+    "lat": 8.9298,
+    "lng": 77.2694
+  },
+  "altitude": 160,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "The natural Spa of South India in the Western Ghats. Forest waterfalls flow through dense medicinal herbs, providing invigorating natural hydrotherapy and misty cool breezes.",
+  "history": "Celebrated in classical Tamil Kuravanji poetry and Sangam ballads, Courtallam was favored by British officers and Travancore royalty as a restorative wellness retreat.",
+  "bestSeason": "Jun–Sep (Monsoon season)",
+  "idealDuration": "1–2 days",
+  "temperature": "22°C–30°C",
+  "nearestAirport": "Tuticorin Airport (TCR) — 86 km / Trivandrum Airport — 100 km",
+  "nearestRailwayStation": "Tenkasi Junction (TSI) — 5 km away",
+  "nearestBusStand": "Tenkasi & Courtallam Bus Stands",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
+  "tags": [
+    "Spa of South India",
+    "Five Falls",
+    "Medicinal Bathing",
+    "Western Ghats",
+    "Tenkasi Kasi Viswanathar"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 7,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Main Falls (Peraruvi)",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "The iconic 60-meter waterfall that cascades over herbal rocks into a natural basin, creating therapeutic herbal spray.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.9298,
+        "lng": 77.2694
+      },
+      "location": "Courtallam region"
+    },
+    {
+      "id": "attr-2",
+      "name": "Five Falls (Aintharuvi)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Spectacular cascade splitting into five distinct streams resembling the five heads of a cobra.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.934800000000001,
+        "lng": 77.2744
+      },
+      "location": "Courtallam region"
+    },
+    {
+      "id": "attr-3",
+      "name": "Old Courtallam Falls",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Serene secluded falls carved into rocky boulders away from the central town crowds.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.9398,
+        "lng": 77.27940000000001
+      },
+      "location": "Courtallam region"
+    },
+    {
+      "id": "attr-4",
+      "name": "Shenbaga Devi Falls",
+      "category": "Nature",
+      "rating": 4.5,
+      "reviewCount": 900,
+      "description": "Trekker waterfall situated uphill amidst fragrant champak (Shenbaga) trees with an ancient forest temple.",
+      "duration": "2–3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa0%2FMain_Falls_From_Thalavai_House_Hotel.jpg%2F1280px-Main_Falls_From_Thalavai_House_Hotel.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 8.9448,
+        "lng": 77.2844
+      },
+      "location": "Courtallam region"
+    }
+  ],
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa0%2FMain_Falls_From_Thalavai_House_Hotel.jpg%2F1280px-Main_Falls_From_Thalavai_House_Hotel.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+  ],
+  "suggestedItineraries": [
+    {
+      "days": 2,
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Main Falls (Peraruvi)",
+        "Five Falls (Aintharuvi)",
+        "Old Courtallam Falls",
+        "Shenbaga Devi Falls"
+      ]
+    }
+  ],
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
+      "train": {
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
+        "available": true
+      },
+      "bus": {
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
+      },
+      "cab": {
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
+      }
+    },
+    "Bengaluru": {
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
+        "priceMin": 2500,
+        "priceMax": 4000,
+        "available": true
+      }
+    },
+    "Madurai": {
+      "distanceKm": 140,
+      "train": {
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
+        "available": true
+      },
+      "bus": {
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
+        "available": true
+      }
+    }
+  }
+}

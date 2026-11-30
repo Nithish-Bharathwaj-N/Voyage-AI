@@ -1,413 +1,175 @@
 {
-  "id": "coorg-01",
+  "id": "in-coorg",
   "slug": "coorg",
   "name": "Coorg (Kodagu)",
   "state": "Karnataka",
   "country": "India",
-  "category": "Nature",
+  "category": "Hill Station",
   "budget": "Mid-range",
-  "rating": 4.6,
-  "reviewCount": 74000,
+  "rating": 4.7,
+  "reviewCount": 162000,
   "coordinates": {
-    "lat": 12.3375,
-    "lng": 75.8069
+    "lat": 12.4244,
+    "lng": 75.7382
   },
-  "altitude": 1525,
-  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Coorg \u2014 Scotland of India \u2014 is a hill district in the Western Ghats at 1,525m, covered in coffee and cardamom plantations, misty peaks, cascading waterfalls, and elephant corridors. The warrior Kodava culture, plantation homestays, and activities from trekking to rafting make it Karnataka's premier nature retreat.",
-  "history": "Coorg was an independent princely state known for its martial Kodava (Coorg) community. The British captured it in 1834. The Kodavas are famous as India's finest soldiers \u2014 they have the highest ratio of military officers per capita of any community in India.",
-  "bestSeason": "Oct\u2013May",
-  "idealDuration": "3\u20134 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Mangalore Airport (IXE) \u2014 160 km (4 hrs) or Bangalore (268 km, 5 hrs)",
-  "nearestRailwayStation": "Mysore (120 km) or Mangalore (160 km)",
-  "nearestBusStand": "Madikeri Bus Stand (KSRTC \u2014 Bangalore 6 hrs, Mysore 3 hrs, Mangalore 4 hrs)",
+  "altitude": 1150,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F17%2FTadiandamol_Valley%252C_Western_Ghats.jpg%2F3840px-Tadiandamol_Valley%252C_Western_Ghats.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "India’s coffee heartland (\"Scotland of India\"), famed for mist-wrapped Kodava estates, Abbey & Iruppu waterfalls, Namdroling Golden Temple, and martial Kodava hospitality.",
+  "history": "Coorg (Kodagu) holds centuries of cultural, ecological, and architectural heritage in Karnataka, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–May",
+  "idealDuration": "3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Kannur International Airport (CNN) — 90 km / Bengaluru (265 km)",
+  "nearestRailwayStation": "Mysuru Junction (118 km)",
+  "nearestBusStand": "Coorg (Kodagu) Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Karnataka state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–May. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Coffee Plantation",
-    "Western Ghats",
-    "Waterfall",
-    "Tribal",
-    "Wildlife",
-    "Camping",
-    "Rafting"
+    "Coffee Estates",
+    "Waterfalls",
+    "Kodava Culture",
+    "Tadiandamol Trek",
+    "Golden Temple"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 7,
-  "luxuryScore": 7,
-  "budgetScore": 6,
   "topAttractions": [
     {
+      "id": "attr-1",
       "name": "Abbey Falls",
-      "description": "A stunning 70-ft waterfall on the Kaveri tributary, accessible through a coffee plantation walk (1 km). Best after monsoon. Entry \u20b925.",
-      "location": "10 km from Madikeri"
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Dramatic cascade plunging through private coffee and spice plantations.",
+      "duration": "1 hour",
+      "entryFee": "₹15",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F20%2FAbbey_Falls_%252C_Karnataka_%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 12.4064,
+        "lng": 75.7202
+      },
+      "location": "Coorg (Kodagu), Karnataka"
     },
     {
-      "name": "Talakaveri \u2014 Source of Kaveri River",
-      "description": "The sacred birthplace of the Kaveri River at 1,276m. A holy spring (no one knows its exact source \u2014 it appears as a bubbling spring). Brahmagiri Peak trek (5 km) above offers views of Kerala plains. Entry free.",
-      "location": "48 km from Madikeri"
+      "id": "attr-2",
+      "name": "Namdroling Monastery (Golden Temple)",
+      "category": "Culture",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Largest Nyingma Tibetan Buddhist monastery in India at Bylakuppe with 40ft golden Buddhas.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FNamrodoling_Monastery_Bylakuppe2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 12.4184,
+        "lng": 75.7322
+      },
+      "location": "Coorg (Kodagu), Karnataka"
     },
     {
-      "name": "Nagarhole National Park",
-      "description": "One of India's finest tiger and elephant habitats \u2014 part of the Nilgiri Biosphere Reserve. Jeep safari (\u20b93,000/4WD), boat safari at Kabini Lake (\u20b9800/person), Jungle Lodge by Kabini River. Elephant gathering at Kabini in summer is spectacular.",
-      "location": "94 km from Madikeri"
+      "id": "attr-3",
+      "name": "Raja’s Seat",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Cliffside sunset garden overlooking deep Western Ghats valleys.",
+      "duration": "1 hour",
+      "entryFee": "₹20",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F61%2FRaja%2527s_Seat%252C_Madikeri.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 12.4304,
+        "lng": 75.7442
+      },
+      "location": "Coorg (Kodagu), Karnataka"
     },
     {
-      "name": "Dubare Elephant Camp",
-      "description": "An elephant training camp where you can assist bathing, feeding, and walking elephants with the mahouts in the Cauvery River. Entry + elephant interaction \u20b9500\u20131,500.",
-      "location": "34 km from Madikeri, near Kushalnagar"
-    },
-    {
-      "name": "Raja's Seat & Madikeri Fort",
-      "description": "Raja's Seat \u2014 a royal garden with a misty sunset viewpoint. Madikeri Fort (1681, rebuilt by Hyder Ali) has a small museum and churches. Both in Madikeri town centre.",
-      "location": "Madikeri centre"
+      "id": "attr-4",
+      "name": "Tadiandamol Peak Trek",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "Highest peak in Kodagu (1,748m) winding through shola grasslands.",
+      "duration": "4–5 hours",
+      "entryFee": "₹200",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FTadiandamol_landscape_-_vrvkbgmtmk1024_%2528154%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 12.4424,
+        "lng": 75.7562
+      },
+      "location": "Coorg (Kodagu), Karnataka"
     }
   ],
-  "activities": [
-    "River rafting on Barapole (\u20b9700\u20131,500)",
-    "Trekking to Brahmagiri Peak (5 km)",
-    "Elephant interaction at Dubare (\u20b9500)",
-    "Jeep safari Nagarhole (\u20b93,000)",
-    "Coffee plantation walk and tasting",
-    "Zipline adventure (\u20b9500)",
-    "Firefly watching (Jun\u2013Jul monsoon)"
-  ],
   "localFood": [
-    "Pandi Curry (Coorg pork curry with kachampuli vinegar)",
-    "Akki Roti (rice flatbread)",
-    "Kadambuttu (rice dumplings)",
-    "Bamboo shoot curry",
-    "Coorg honey cake",
-    "Coorg coffee (homegrown \u2014 best you'll ever taste)",
-    "Sannas (steamed rice cakes)"
+    "Pandi Curry (Coorg Spiced Pork) with Akki Otti",
+    "Bamboo Shoot Curry (Baimbale)",
+    "Kadambuttu Steamed Rice Balls",
+    "Single-Estate Kodagu Arabica Coffee"
   ],
   "shopping": [
-    "Coorg honey (\u20b9300\u2013600)",
-    "Plantation coffee (100g arabica \u2014 \u20b9150\u2013400)",
-    "Cardamom and pepper mixes",
-    "Coorg wine (fruit wines)",
-    "Handmade Kodava jewelry"
+    "Karnataka Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Taj Madikeri Resort",
-      "tier": "Luxury",
-      "pricePerNight": 18000,
-      "rating": 4.7
+      "name": "Coorg (Kodagu) Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Kabini River Lodge (Jungle Lodge)",
-      "tier": "Luxury",
-      "pricePerNight": 15000,
-      "rating": 4.6
+      "name": "Karnataka Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Misty Woods Plantation Homestay",
-      "tier": "Mid-range",
-      "pricePerNight": 5000,
-      "rating": 4.5
+      "name": "Zostel / Backpacker Hostel Coorg",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Coorg Traditional Kitchen",
+      "cuisine": "Karnataka Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Hire a vehicle \u2014 Coorg has no good public transport",
-    "Best season for waterfalls: Sep\u2013Nov (post-monsoon)",
-    "Book Kabini River Lodge 6+ months in advance"
+    "Visit during Oct–May for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Leech socks for jungle walks",
-    "Light rain jacket",
-    "Walking shoes",
-    "Mosquito repellent"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
   ],
-  "culture": "The Kodava culture is unique \u2014 the Coorg people have their own language (Kodava Takk), dress (peeche-kacche for men, saree with a distinctive style for women), and traditions. They worship nature, ancestors, and the sword.",
-  "festivals": [
-    "Kailpodh (Oct \u2014 Kodava harvest/weapons festival)",
-    "Puttari (Nov \u2014 rice harvest festival)",
-    "Kaveri Sankramana (Oct \u2014 Talakaveri source pilgrimage)"
+  "culture": "Coorg (Kodagu) reflects the living traditions, festivals, and cuisine of Karnataka. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F17%2FTadiandamol_Valley%252C_Western_Ghats.jpg%2F3840px-Tadiandamol_Valley%252C_Western_Ghats.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F20%2FAbbey_Falls_%252C_Karnataka_%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FNamrodoling_Monastery_Bylakuppe2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F61%2FRaja%2527s_Seat%252C_Madikeri.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc3%2FTadiandamol_landscape_-_vrvkbgmtmk1024_%2528154%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1816,
-      "flight": {
-        "priceMin": 8170,
-        "priceMax": 14059,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2178,
-        "priceMax": 5083,
-        "duration": "22h 41m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1452,
-        "priceMax": 3268,
-        "duration": "30h 15m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21788,
-        "priceMax": 32682,
-        "duration": "25h 56m",
-        "available": false
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Coorg (Kodagu) route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F17%2FTadiandamol_Valley%252C_Western_Ghats.jpg%2F3840px-Tadiandamol_Valley%252C_Western_Ghats.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
     },
-    "Mumbai": {
-      "distanceKm": 812,
-      "flight": {
-        "priceMin": 3654,
-        "priceMax": 6347,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 974,
-        "priceMax": 2274,
-        "duration": "10h 9m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 649,
-        "priceMax": 1461,
-        "duration": "13h 32m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9745,
-        "priceMax": 14618,
-        "duration": "11h 36m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 206,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "2h 34m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "3h 26m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 2476,
-        "priceMax": 3714,
-        "duration": "2h 56m",
-        "available": true
-      }
-    },
-    "Chennai": {
-      "distanceKm": 491,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 6821,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 589,
-        "priceMax": 1375,
-        "duration": "6h 8m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 392,
-        "priceMax": 884,
-        "duration": "8h 11m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5894,
-        "priceMax": 8841,
-        "duration": "7h 1m",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1750,
-      "flight": {
-        "priceMin": 7875,
-        "priceMax": 13013,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2100,
-        "priceMax": 4900,
-        "duration": "21h 52m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1400,
-        "priceMax": 3150,
-        "duration": "29h 10m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21000,
-        "priceMax": 31500,
-        "duration": "25h 0m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 631,
-      "flight": {
-        "priceMin": 2838,
-        "priceMax": 7066,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 756,
-        "priceMax": 1766,
-        "duration": "7h 53m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 504,
-        "priceMax": 1135,
-        "duration": "10h 30m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7569,
-        "priceMax": 11354,
-        "duration": "9h 0m",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1236,
-      "flight": {
-        "priceMin": 5563,
-        "priceMax": 9959,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1483,
-        "priceMax": 3461,
-        "duration": "15h 27m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 989,
-        "priceMax": 2225,
-        "duration": "20h 36m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 14836,
-        "priceMax": 22255,
-        "duration": "17h 39m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 719,
-      "flight": {
-        "priceMin": 3233,
-        "priceMax": 10644,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 862,
-        "priceMax": 2011,
-        "duration": "8h 58m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 574,
-        "priceMax": 1293,
-        "duration": "11h 58m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 8622,
-        "priceMax": 12933,
-        "duration": "10h 15m",
-        "available": true
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F20%2FAbbey_Falls_%252C_Karnataka_%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

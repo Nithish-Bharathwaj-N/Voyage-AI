@@ -1,332 +1,157 @@
 {
-  "id": "ajanta-ellora-01",
+  "id": "in-ajanta-ellora",
   "slug": "ajanta-ellora",
   "name": "Ajanta & Ellora Caves",
   "state": "Maharashtra",
   "country": "India",
   "category": "Heritage",
-  "budget": "Budget",
-  "rating": 4.8,
-  "reviewCount": 67000,
+  "budget": "Mid-range",
+  "rating": 4.9,
+  "reviewCount": 132000,
   "coordinates": {
-    "lat": 20.5519,
-    "lng": 75.7033
+    "lat": 20.0258,
+    "lng": 75.178
   },
-  "altitude": 600,
-  "coverImage": "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop"
-  ],
-  "description": "UNESCO World Heritage \u2014 Ajanta (2nd century BC Buddhist cave paintings) and Ellora (Kailasa Temple carved from a single rock \u2014 world's largest monolithic structure). Near Aurangabad.",
-  "history": "Ajanta & Ellora Caves has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 580,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAjanta_Ellora_caves-_Maharashtra%252CIndia.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+  "description": "Twin UNESCO World Heritage rock-cut masterpieces—featuring the monolithic Kailasa Temple carved top-down from a single basalt cliff and 2nd-century BCE Buddhist frescoes.",
+  "history": "Ajanta & Ellora Caves holds centuries of cultural, ecological, and architectural heritage in Maharashtra, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2–3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Chhatrapati Sambhajinagar (Aurangabad) Airport (IXU) — 35 km",
+  "nearestRailwayStation": "Aurangabad (AWB) / Jalgaon (for Ajanta)",
+  "nearestBusStand": "Ajanta & Ellora Caves Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Maharashtra state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "UNESCO",
-    "Buddhist",
-    "Rock-Cut",
-    "Kailasa",
-    "Ancient India"
+    "UNESCO Heritage",
+    "Rock-Cut Temples",
+    "Kailasa Temple",
+    "Buddhist Caves",
+    "Basalt Architecture"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 8,
-  "budgetScore": 3,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Ajanta & Ellora Caves has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 909,
-      "flight": {
-        "priceMin": 4091,
-        "priceMax": 6364,
-        "duration": "1.1 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Ellora Cave 16 (Kailasa Temple)",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "World’s largest monolithic rock excavation, twice the size of the Parthenon.",
+      "duration": "3 hours",
+      "entryFee": "₹40",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FPremises_of_Cave_no_16%252C_Ellora%252C_Maharashtra%252C_India_06.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 20.0078,
+        "lng": 75.16
       },
-      "train": {
-        "priceMin": 1091,
-        "priceMax": 2545,
-        "duration": "11h 21m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 727,
-        "priceMax": 1636,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10911,
-        "priceMax": 16366,
-        "duration": "12h",
-        "available": false
-      }
+      "location": "Ajanta & Ellora Caves, Maharashtra"
     },
-    "Mumbai": {
-      "distanceKm": 338,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
+    {
+      "id": "attr-2",
+      "name": "Ajanta Caves (30 Rock-Cut Chaityas)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Horseshoe basalt gorge housing priceless ancient Buddhist paintings.",
+      "duration": "3–4 hours",
+      "entryFee": "₹40",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5e%2FAjanta_caves_panorama_2010.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 20.0198,
+        "lng": 75.172
       },
-      "train": {
-        "priceMin": 405,
-        "priceMax": 946,
-        "duration": "4h 13m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 270,
-        "priceMax": 608,
-        "duration": "5h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4056,
-        "priceMax": 6085,
-        "duration": "4h",
-        "available": true
-      }
+      "location": "Ajanta & Ellora Caves, Maharashtra"
     },
-    "Bengaluru": {
-      "distanceKm": 867,
-      "flight": {
-        "priceMin": 3899,
-        "priceMax": 6065,
-        "duration": "1.1 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Daulatabad (Devagiri) Fort",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "12th-century impregnable conical hill fortress.",
+      "duration": "2 hours",
+      "entryFee": "₹25",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FDaulatabad_Fort%252C_Aurangabad_-_panoramio_%252872%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 20.0318,
+        "lng": 75.184
       },
-      "train": {
-        "priceMin": 1039,
-        "priceMax": 2426,
-        "duration": "10h 49m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 693,
-        "priceMax": 1559,
-        "duration": "14h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10398,
-        "priceMax": 15598,
-        "duration": "12h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 962,
-      "flight": {
-        "priceMin": 4329,
-        "priceMax": 6734,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1154,
-        "priceMax": 2693,
-        "duration": "12h 1m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 769,
-        "priceMax": 1731,
-        "duration": "16h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11545,
-        "priceMax": 17318,
-        "duration": "13h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1328,
-      "flight": {
-        "priceMin": 5975,
-        "priceMax": 9295,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1593,
-        "priceMax": 3718,
-        "duration": "16h 35m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1062,
-        "priceMax": 2390,
-        "duration": "22h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15935,
-        "priceMax": 23903,
-        "duration": "18h",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 458,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 549,
-        "priceMax": 1282,
-        "duration": "5h 43m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 366,
-        "priceMax": 824,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5494,
-        "priceMax": 8241,
-        "duration": "6h",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 424,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 509,
-        "priceMax": 1187,
-        "duration": "5h 18m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 339,
-        "priceMax": 763,
-        "duration": "7h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5091,
-        "priceMax": 7637,
-        "duration": "6h",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 297,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 356,
-        "priceMax": 832,
-        "duration": "3h 43m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 237,
-        "priceMax": 600,
-        "duration": "4h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3569,
-        "priceMax": 5353,
-        "duration": "4h",
-        "available": true
-      }
+      "location": "Ajanta & Ellora Caves, Maharashtra"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Naan Qalia (Aurangabad Heritage Dish)",
+    "Puran Poli",
+    "Kanda Poha & Misal Pav"
+  ],
+  "shopping": [
+    "Maharashtra Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Ajanta & Ellora Caves Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Maharashtra Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Ajanta",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Ajanta Traditional Kitchen",
+      "cuisine": "Maharashtra Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Ajanta & Ellora Caves reflects the living traditions, festivals, and cuisine of Maharashtra. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAjanta_Ellora_caves-_Maharashtra%252CIndia.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FPremises_of_Cave_no_16%252C_Ellora%252C_Maharashtra%252C_India_06.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F5e%2FAjanta_caves_panorama_2010.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FDaulatabad_Fort%252C_Aurangabad_-_panoramio_%252872%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Ajanta & Ellora Caves route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAjanta_Ellora_caves-_Maharashtra%252CIndia.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FPremises_of_Cave_no_16%252C_Ellora%252C_Maharashtra%252C_India_06.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

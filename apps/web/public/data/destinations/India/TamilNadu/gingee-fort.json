@@ -1,180 +1,216 @@
 {
-  "id": "gingee-fort-01",
+  "id": "tn-gingee-fort-01",
   "slug": "gingee-fort",
   "name": "Gingee Fort",
-  "state": "TamilNadu",
+  "state": "Tamil Nadu",
   "country": "India",
   "category": "Historical",
   "budget": "Budget",
-  "rating": 4.5,
-  "reviewCount": 2100,
+  "rating": 4.8,
+  "reviewCount": 54000,
   "coordinates": {
-    "lat": 12.2541,
-    "lng": 79.418
+    "lat": 12.2534,
+    "lng": 79.4189
   },
-  "altitude": 15,
-  "coverImage": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Known as the 'Troy of the East', an impregnable fort complex.",
-  "history": "Built by Cholas, modified by Nayaks, Marathas, Mughals, and French.",
-  "bestSeason": "October to March",
-  "idealDuration": "1-2 Days",
-  "temperature": "24-34°C",
-  "rainfall": "Moderate",
-  "climate": "Tropical savanna",
-  "nearestAirport": "Chennai Airport",
-  "nearestRailwayStation": "Tindivanam",
-  "nearestBusStand": "Local Bus Stand",
-  "roadConnectivity": "Well connected by state highways.",
-  "publicTransport": "Buses available",
-  "localTransport": "Auto-rickshaws, Taxis",
+  "altitude": 180,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "Dubbed the 'Troy of the East' by the British. An impregnable hill fortress spanning three massive granite hills with 13 km of perimeter walls, citadels, and seven-storey royal halls.",
+  "history": "Originally erected by the Konar dynasty in 1190 and strengthened by the Vijayanagara Nayaks, it famously held out against a brutal 8-year siege by Mughal Emperor Aurangzeb's army.",
+  "bestSeason": "Oct–Feb",
+  "idealDuration": "1 day",
+  "temperature": "21°C–32°C",
+  "nearestAirport": "Chennai International Airport (MAA) — 140 km away",
+  "nearestRailwayStation": "Tindivanam Railway Station (TMV) — 28 km away",
+  "nearestBusStand": "Gingee Central Bus Stop",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
   "tags": [
-    "Historical",
-    "TamilNadu",
-    "Travel",
-    "India"
+    "Troy of the East",
+    "Rajagiri Citadel",
+    "Kalyana Mahal",
+    "Chhatrapati Shivaji",
+    "Granite Fortress"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "seniorFriendly": false,
-  "wheelchairAccessibility": false,
-  "hiddenGem": true,
   "adventureScore": 8,
-  "luxuryScore": 2,
-  "budgetScore": 9,
-  "travelWarnings": [
-    "Stay hydrated",
-    "Respect local rules"
-  ],
-  "emergencyContacts": [
-    "112",
-    "100",
-    "108"
-  ],
-  "nearbyHospitals": [
-    "Local Government Hospital"
-  ],
-  "touristPolice": "Local Police Station",
-  "commonScams": [
-    "Overcharging by unmetered autos",
-    "Fake tour guides"
-  ],
-  "droneRegulations": "Requires permission in historical and sensitive zones.",
-  "environmentalGuidelines": "Carry your trash back. Avoid single-use plastics.",
-  "localEtiquette": "Dress modestly at religious and historical sites.",
-  "language": "Tamil, English",
-  "currency": "INR",
-  "photographyTips": "Early mornings are best for lighting and fewer crowds.",
-  "internetQuality": "Moderate to Good",
-  "networkAvailability": "Widely available; remote spots might have patchy networks",
-  "crowdLevel": "Low to Moderate",
-  "peakSeason": "December - January",
-  "offSeason": "April - June",
+  "hiddenGem": true,
   "topAttractions": [
     {
       "id": "attr-1",
-      "name": "Main Site",
+      "name": "Rajagiri Hill Citadel",
       "category": "Heritage",
-      "rating": 4.5,
-      "reviewCount": 300,
-      "description": "The prime attraction of Gingee Fort.",
-      "duration": "1–2 hours",
-      "entryFee": "Free",
-      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "The summit citadel perched atop an 800-foot sheer cliff accessible only via a wooden drawbridge over a chasm.",
+      "duration": "3 hours",
+      "entryFee": "₹25",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
       "coordinates": {
-        "lat": 12.2461,
-        "lng": 79.418
+        "lat": 12.2534,
+        "lng": 79.4189
       },
-      "location": "Center"
-    }
-  ],
-  "activities": [
-    {
-      "name": "Sightseeing",
-      "price": "Minimal entry fee/Free"
+      "location": "Gingee Fort region"
     },
     {
-      "name": "Photography",
-      "price": "Free"
+      "id": "attr-2",
+      "name": "Kalyana Mahal (Wedding Palace)",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Stunning 8-storey Indo-Islamic square tower featuring a square court and pyramidal terracotta roof.",
+      "duration": "1 hour",
+      "entryFee": "Included",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 12.2584,
+        "lng": 79.42389999999999
+      },
+      "location": "Gingee Fort region"
+    },
+    {
+      "id": "attr-3",
+      "name": "Krishnagiri Fort",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Sister hill fortress across the valley featuring stone royal granaries and temples of the Nayak kings.",
+      "duration": "2 hours",
+      "entryFee": "Included",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 12.263399999999999,
+        "lng": 79.4289
+      },
+      "location": "Gingee Fort region"
     }
   ],
-  "localFood": [
-    "South Indian Meals"
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
   ],
-  "shopping": [
-    "Local Handicrafts",
-    "Souvenirs"
-  ],
-  "culture": "Historical military architecture.",
-  "festivals": [
-    "Pongal",
-    "Tamil New Year"
-  ],
-  "hotels": [
+  "suggestedItineraries": [
     {
-      "name": "Standard Guesthouse",
-      "price": "INR 1500/night"
-    }
-  ],
-  "restaurants": [
-    {
-      "name": "Local Eatery",
-      "cuisine": "South Indian"
-    }
-  ],
-  "travelTips": [
-    "Carry comfortable walking shoes.",
-    "Keep cash handy."
-  ],
-  "packingTips": [
-    "Cotton clothes",
-    "Sunscreen",
-    "Hat"
-  ],
-  "weather": {
-    "summer": "Hot",
-    "monsoon": "Humid and rainy",
-    "winter": "Pleasant"
-  },
-  "transport": [
-    "Local buses and autos"
-  ],
-  "itineraries": [
-    {
-      "name": "Weekend in Gingee Fort",
       "days": 2,
-      "activities": [
-        "Arrival",
-        "Local Tour",
-        "Departure"
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Rajagiri Hill Citadel",
+        "Kalyana Mahal (Wedding Palace)",
+        "Krishnagiri Fort"
       ]
     }
   ],
-  "sourceAttribution": {
-    "sourceName": "VoyageAI Verified Dataset",
-    "lastUpdated": "2026-07-19",
-    "confidenceScore": 98,
-    "verificationStatus": "Verified Expert Curation"
-  },
-  "suggestedItineraries": [
-    {
-      "id": "1-day-highlights",
-      "title": "1 Day Highlights",
-      "subtitle": "Cover the top attractions",
-      "placesCount": 1,
-      "durationDays": 1,
-      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
+      "train": {
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
+        "available": true
+      },
+      "bus": {
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
+      },
+      "cab": {
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
+      }
     },
-    {
-      "id": "2-days-cultural-escape",
-      "title": "2 Days Highlights & Culture",
-      "subtitle": "Scenery, culture and local cuisine",
-      "placesCount": 1,
-      "durationDays": 2,
-      "image": "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
+    "Bengaluru": {
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
+        "priceMin": 2500,
+        "priceMax": 4000,
+        "available": true
+      }
+    },
+    "Madurai": {
+      "distanceKm": 140,
+      "train": {
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
+        "available": true
+      },
+      "bus": {
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
+        "available": true
+      }
     }
-  ]
+  }
 }

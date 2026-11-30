@@ -13,12 +13,10 @@ export function TripHero({ trip }: { trip: WorkspaceTrip }) {
       {/* Cover Image or Gradient Fallback */}
       <div className="absolute inset-0 z-0">
         {trip.coverImageUrl ? (
-          <Image
+          <img
             src={trip.coverImageUrl}
             alt={trip.title}
-            fill
-            className="object-cover opacity-60 transition-transform duration-700 group-hover:scale-105"
-            priority
+            className="w-full h-full object-cover opacity-60 transition-transform duration-700 group-hover:scale-105"
           />
         ) : (
           <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-background to-background opacity-50" />

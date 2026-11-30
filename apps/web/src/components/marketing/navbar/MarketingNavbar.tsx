@@ -12,7 +12,7 @@ export function AnnouncementBanner() {
   return (
     <div className="bg-primary px-4 py-2 text-center flex items-center justify-center relative">
       <p className="text-primary-foreground text-sm font-medium">
-        🚀 AI-powered travel planning is here. <a href="#" className="underline underline-offset-2 ml-1">Learn More</a>
+        🚀 AI-powered travel planning is here. <a href="/ai/planner" className="underline underline-offset-2 ml-1">Learn More</a>
       </p>
       <button 
         onClick={() => setIsVisible(false)}
@@ -37,7 +37,7 @@ export function MarketingNavbar() {
               <div className="flex h-8 w-8 items-center justify-center rounded-md bg-primary">
                 <Icon name="Plane" size={18} className="text-primary-foreground" />
               </div>
-              <span className="font-bold tracking-tight text-xl">VoyageAI</span>
+              <span className="font-bold tracking-tight text-xl">ROAMIQ</span>
             </Link>
 
             {/* Desktop Navigation */}

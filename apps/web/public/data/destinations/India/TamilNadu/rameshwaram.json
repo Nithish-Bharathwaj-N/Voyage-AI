@@ -47,7 +47,7 @@
       "description": "One of the 12 sacred Jyotirlinga shrines, renowned for the world's longest pillared corridor (1,212 intricately carved stone pillars) and 22 sacred wells with distinct water tastes.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F84%2FRamanathaswamy_temple7.JPG",
       "coordinates": {
         "lat": 9.2796,
         "lng": 79.3129
@@ -63,7 +63,7 @@
       "description": "India's legendary 2-km railway bridge over the turquoise ocean, featuring a Scherzer rolling lift span that opens to let ocean ships pass beneath.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb9%2FPamban_Bridge_2009.jpg",
       "coordinates": {
         "lat": 9.2876,
         "lng": 79.3209
@@ -79,7 +79,7 @@
       "description": "Haunting ruins of the railway station, church, post office, and water tank submerged by the catastrophic 1964 cyclone, frozen in sand dunes.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F56%2FDhanushkodi_church_ruin.jpg",
       "coordinates": {
         "lat": 9.295599999999999,
         "lng": 79.3049
@@ -95,7 +95,7 @@
       "description": "The dramatic sand spit point where the turbulent waves of the Indian Ocean meet the calm waters of the Bay of Bengal; Sri Lanka lies just 18 miles across.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F77%2FDhanushkodi_Arichal_Munai_1.jpg",
       "coordinates": {
         "lat": 9.2796,
         "lng": 79.3129
@@ -111,7 +111,7 @@
       "description": "Sacred calm sea bay located opposite the eastern gopuram of Ramanathaswamy Temple, where pilgrims take holy purification dips before entering.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa1%2FAgni_theerth%252C_Rameshwaram%252C_Tamilnadu%252C_India.jpg",
       "coordinates": {
         "lat": 9.2876,
         "lng": 79.3209
@@ -127,7 +127,7 @@
       "description": "Grand architectural mausoleum honoring India's 'Missile Man' and former President, exhibiting his personal possessions, missile replicas, and hand-written letters.",
       "duration": "2–3 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FKalam_Memorial_4.jpg",
       "coordinates": {
         "lat": 9.295599999999999,
         "lng": 79.3049
@@ -143,7 +143,7 @@
       "description": "500-year-old temple surrounded by shallow turquoise lagoons, the sole standing structure to survive the devastating 1964 Dhanushkodi cyclone intact.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FKothandaramaswamy_Temple.jpg",
       "coordinates": {
         "lat": 9.2796,
         "lng": 79.3129
@@ -175,7 +175,7 @@
       "description": "Biodiverse marine reserve supporting endangered sea cows (Dugongs), coral reefs, sea turtles, and pristine shallow sandbanks.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGulf_of_Mannar.jpg",
       "coordinates": {
         "lat": 9.295599999999999,
         "lng": 79.3049
@@ -480,10 +480,15 @@
   ],
   "culture": "Rameswaram is one of the four cardinal Char Dham pilgrimage shrines in Hinduism and the only one located in South India. It is traditionally considered incomplete to visit Kashi (Varanasi) without completing the pilgrimage in Rameswaram.",
   "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F84%2FRamanathaswamy_temple7.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb9%2FPamban_Bridge_2009.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F56%2FDhanushkodi_church_ruin.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F77%2FDhanushkodi_Arichal_Munai_1.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa1%2FAgni_theerth%252C_Rameshwaram%252C_Tamilnadu%252C_India.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FKalam_Memorial_4.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F29%2FKothandaramaswamy_Temple.jpg",
     "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F23%2FRameswaram_Morning.jpg%2F1920px-Rameswaram_Morning.jpg"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGulf_of_Mannar.jpg"
   ],
   "suggestedItineraries": [
     {

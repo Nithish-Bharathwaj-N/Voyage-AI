@@ -1,330 +1,174 @@
 {
-  "id": "hampi-01",
+  "id": "in-hampi",
   "slug": "hampi",
   "name": "Hampi",
   "state": "Karnataka",
   "country": "India",
   "category": "Heritage",
   "budget": "Budget",
-  "rating": 4.8,
-  "reviewCount": 87000,
+  "rating": 4.9,
+  "reviewCount": 175000,
   "coordinates": {
     "lat": 15.335,
     "lng": 76.46
   },
   "altitude": 467,
-  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Hampi — UNESCO World Heritage — the spectacular ruins of the Vijayanagara Empire (14th–16th century). 500+ temples, royal elephant stables, the Vittala Temple with musical pillars, and surreal boulder-strewn landscapes.",
-  "history": "Hampi has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct–Mar",
-  "idealDuration": "Oct–Mar",
-  "temperature": "8°C–35°C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%2F3840px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "UNESCO World Heritage capital of the 14th-century Vijayanagara Empire, set amidst surreal granite boulder hills along the Tungabhadra River.",
+  "history": "Hampi holds centuries of cultural, ecological, and architectural heritage in Karnataka, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Feb",
+  "idealDuration": "3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jindal Vijayanagar Airport (VDY) — 40 km / Hubballi (165 km)",
+  "nearestRailwayStation": "Hosapete Junction (HPT) — 13 km",
+  "nearestBusStand": "Hampi Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Karnataka state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Heritage",
-    "Karnataka",
-    "India"
+    "UNESCO Heritage",
+    "Vijayanagara Empire",
+    "Boulder Landscapes",
+    "Temples",
+    "Coracle Ride"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 5,
-  "luxuryScore": 7,
-  "budgetScore": 9,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Hampi has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1479,
-      "flight": {
-        "priceMin": 6653,
-        "priceMax": 14029,
-        "duration": "1.8 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Vittala Temple & Stone Chariot",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "15th-century architectural marvel with 56 musical pillars and the iconic carved stone chariot.",
+      "duration": "2–3 hours",
+      "entryFee": "₹40",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F87%2FVittala_Temple%252C_Vijayanagara%252C_Karnataka%252C_India_ei1164.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 15.317,
+        "lng": 76.442
       },
-      "train": {
-        "priceMin": 1774,
-        "priceMax": 4139,
-        "duration": "18h 28m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1182,
-        "priceMax": 2661,
-        "duration": "24h 38m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17742,
-        "priceMax": 26613,
-        "duration": "21h 7m",
-        "available": false
-      }
+      "location": "Hampi, Karnataka"
     },
-    "Mumbai": {
-      "distanceKm": 564,
-      "flight": {
-        "priceMin": 2536,
-        "priceMax": 8884,
-        "duration": "1 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Virupaksha Temple",
+      "category": "Pilgrimage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "7th-century living temple with towering 50m gopuram and bustling bazaar street.",
+      "duration": "1.5 hours",
+      "entryFee": "₹5",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fde%2FVirupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 15.329,
+        "lng": 76.454
       },
-      "train": {
-        "priceMin": 676,
-        "priceMax": 1578,
-        "duration": "7h 2m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 450,
-        "priceMax": 1014,
-        "duration": "9h 23m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6764,
-        "priceMax": 10146,
-        "duration": "8h 3m",
-        "available": true
-      }
+      "location": "Hampi, Karnataka"
     },
-    "Bengaluru": {
-      "distanceKm": 290,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
+    {
+      "id": "attr-3",
+      "name": "Matanga Hill Sunrise",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Highest vantage point in Hampi for 360-degree sunrise views over ruined temples and boulders.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdf%2FSunset_View_point_hampi.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 15.341,
+        "lng": 76.466
       },
-      "train": {
-        "priceMin": 347,
-        "priceMax": 811,
-        "duration": "3h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 231,
-        "priceMax": 600,
-        "duration": "4h 49m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3478,
-        "priceMax": 5217,
-        "duration": "4h 8m",
-        "available": true
-      }
+      "location": "Hampi, Karnataka"
     },
-    "Chennai": {
-      "distanceKm": 481,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5765,
-        "duration": "1 hrs",
-        "available": true
+    {
+      "id": "attr-4",
+      "name": "Sanapur Lake & Hippie Island",
+      "category": "Nature",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "Coracle boat rides and boulder-strewn riverside trails across the Tungabhadra.",
+      "duration": "2 hours",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%2F3840px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 15.353,
+        "lng": 76.478
       },
-      "train": {
-        "priceMin": 577,
-        "priceMax": 1346,
-        "duration": "6h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 384,
-        "priceMax": 865,
-        "duration": "8h 1m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5772,
-        "priceMax": 8659,
-        "duration": "6h 52m",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1487,
-      "flight": {
-        "priceMin": 6691,
-        "priceMax": 13173,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1784,
-        "priceMax": 4163,
-        "duration": "18h 35m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1189,
-        "priceMax": 2676,
-        "duration": "24h 47m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17845,
-        "priceMax": 26767,
-        "duration": "21h 14m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 314,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
-      },
-      "train": {
-        "priceMin": 377,
-        "priceMax": 879,
-        "duration": "3h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 251,
-        "priceMax": 600,
-        "duration": "5h 14m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 3770,
-        "priceMax": 5655,
-        "duration": "4h 29m",
-        "available": true
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 947,
-      "flight": {
-        "priceMin": 4262,
-        "priceMax": 6695,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1136,
-        "priceMax": 2652,
-        "duration": "11h 50m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 757,
-        "priceMax": 1704,
-        "duration": "15h 47m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11366,
-        "priceMax": 17049,
-        "duration": "13h 31m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 450,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5214,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 539,
-        "priceMax": 1258,
-        "duration": "5h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 359,
-        "priceMax": 809,
-        "duration": "7h 29m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5394,
-        "priceMax": 8092,
-        "duration": "6h 25m",
-        "available": true
-      }
+      "location": "Hampi, Karnataka"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Jolada Rotti & Ennegayi",
+    "Bisi Bele Bath",
+    "Hampi Banana-Nutella Pancakes at Mango Tree",
+    "Filter Coffee"
+  ],
+  "shopping": [
+    "Karnataka Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Hampi Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Karnataka Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Hampi",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Hampi Traditional Kitchen",
+      "cuisine": "Karnataka Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Hampi reflects the living traditions, festivals, and cuisine of Karnataka. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%2F3840px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F87%2FVittala_Temple%252C_Vijayanagara%252C_Karnataka%252C_India_ei1164.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fde%2FVirupaksha_Temple_-_Gopuram_-_Detail_-_1.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdf%2FSunset_View_point_hampi.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Hampi route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%2F3840px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F87%2FVittala_Temple%252C_Vijayanagara%252C_Karnataka%252C_India_ei1164.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

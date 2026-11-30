@@ -5,7 +5,7 @@ import { Accordion } from '../../ui/Accordion';
 
 const faqItems = [
   {
-    title: "Is VoyageAI really free?",
+    title: "Is ROAMIQ really free?",
     content: "Yes. The core planner workspace is free forever up to 3 active trips. You only pay if you need unlimited trips, advanced AI models, or offline syncing."
   },
   {

@@ -6,7 +6,7 @@ function createMockServerClient(cookieStore: any) {
   const cookieVal = cookieStore.get('sb-mock-session')?.value;
   let user: any = {
     id: 'demo-user-id',
-    email: 'demo@voyageai.com',
+    email: 'demo@roamiq.ai',
     user_metadata: { full_name: 'Demo Explorer' },
   };
   if (cookieVal) {

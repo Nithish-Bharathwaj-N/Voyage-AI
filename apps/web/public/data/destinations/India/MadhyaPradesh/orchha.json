@@ -1,330 +1,157 @@
 {
-  "id": "orchha-01",
+  "id": "in-orchha",
   "slug": "orchha",
   "name": "Orchha",
   "state": "Madhya Pradesh",
   "country": "India",
   "category": "Heritage",
   "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 22000,
+  "rating": 4.8,
+  "reviewCount": 39000,
   "coordinates": {
-    "lat": 25.35,
-    "lng": 78.64
+    "lat": 25.3519,
+    "lng": 78.6419
   },
-  "altitude": 205,
-  "coverImage": "https://images.unsplash.com/photo-1567157577867-05ccb1388e66?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1590050752117-238cb0fb12b1?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Orchha \u2014 the forgotten medieval capital \u2014 has more intact Mughal-era palaces and temples per square kilometer than almost anywhere in India, with barely any tourists. Raja Mahal, Jahangir Mahal, Chaturbhuj Temple.",
-  "history": "Orchha has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "altitude": 222,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FChaturbhuj_Temple%252C_Orchha.jpg%2F3840px-Chaturbhuj_Temple%252C_Orchha.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "A quiet 16th-century Bundela Rajput river town frozen in time along the Betwa River, dotted with soaring palace domes, chhatri cenotaphs, and Ram Raja Temple.",
+  "history": "Orchha holds centuries of cultural, ecological, and architectural heritage in Madhya Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Gwalior (125 km) / Khajuraho (175 km)",
+  "nearestRailwayStation": "Virangana Lakshmibai Jhansi (18 km)",
+  "nearestBusStand": "Orchha Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Madhya Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Heritage",
-    "Madhya Pradesh",
-    "India"
+    "Hidden Gem",
+    "Betwa River",
+    "Royal Cenotaphs",
+    "Jahangir Mahal",
+    "Slow Travel"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 4,
-  "luxuryScore": 6,
-  "budgetScore": 7,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Orchha has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 390,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Orchha Fort & Jahangir Mahal",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Dramatic Indo-Islamic palace complex with turquoise tilework and river views.",
+      "duration": "2.5 hours",
+      "entryFee": "₹10",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe3%2FOrchha_Fort_complex_in_Orchha%252C_Madhya_Pradesh_22.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.3339,
+        "lng": 78.6239
       },
-      "train": {
-        "priceMin": 467,
-        "priceMax": 1090,
-        "duration": "4h 52m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 311,
-        "priceMax": 701,
-        "duration": "6h 29m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4675,
-        "priceMax": 7013,
-        "duration": "5h 33m",
-        "available": true
-      }
+      "location": "Orchha, Madhya Pradesh"
     },
-    "Mumbai": {
-      "distanceKm": 915,
-      "flight": {
-        "priceMin": 4119,
-        "priceMax": 10625,
-        "duration": "1.1 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Betwa River Chhatris Sunset",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "14 soaring royal cenotaphs silhouetted against the Betwa riverbanks.",
+      "duration": "1.5 hours",
+      "entryFee": "₹10",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2FChhatris%252Corcha.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.3459,
+        "lng": 78.6359
       },
-      "train": {
-        "priceMin": 1098,
-        "priceMax": 2563,
-        "duration": "11h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 732,
-        "priceMax": 1647,
-        "duration": "15h 15m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10985,
-        "priceMax": 16477,
-        "duration": "13h 4m",
-        "available": false
-      }
+      "location": "Orchha, Madhya Pradesh"
     },
-    "Bengaluru": {
-      "distanceKm": 1381,
-      "flight": {
-        "priceMin": 6213,
-        "priceMax": 12444,
-        "duration": "1.7 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Ram Raja Temple",
+      "category": "Pilgrimage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "India’s only temple where Lord Ram is worshipped as a reigning king with police guard of honour.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6c%2FRam_Raja_Temple%252C_Orchha.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.3579,
+        "lng": 78.6479
       },
-      "train": {
-        "priceMin": 1656,
-        "priceMax": 3866,
-        "duration": "17h 15m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1104,
-        "priceMax": 2485,
-        "duration": "23h 0m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16569,
-        "priceMax": 24853,
-        "duration": "19h 43m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1375,
-      "flight": {
-        "priceMin": 6186,
-        "priceMax": 12419,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1649,
-        "priceMax": 3849,
-        "duration": "17h 11m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1099,
-        "priceMax": 2474,
-        "duration": "22h 54m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16496,
-        "priceMax": 24744,
-        "duration": "19h 38m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1035,
-      "flight": {
-        "priceMin": 4656,
-        "priceMax": 11090,
-        "duration": "1.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1241,
-        "priceMax": 2897,
-        "duration": "12h 56m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 827,
-        "priceMax": 1862,
-        "duration": "17h 14m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 12418,
-        "priceMax": 18627,
-        "duration": "14h 47m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 886,
-      "flight": {
-        "priceMin": 3986,
-        "priceMax": 6395,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1062,
-        "priceMax": 2480,
-        "duration": "11h 4m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 708,
-        "priceMax": 1594,
-        "duration": "14h 45m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10629,
-        "priceMax": 15944,
-        "duration": "12h 39m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 668,
-      "flight": {
-        "priceMin": 3004,
-        "priceMax": 6890,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 801,
-        "priceMax": 1869,
-        "duration": "8h 20m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 534,
-        "priceMax": 1201,
-        "duration": "11h 7m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 8011,
-        "priceMax": 12017,
-        "duration": "9h 32m",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 905,
-      "flight": {
-        "priceMin": 4074,
-        "priceMax": 6514,
-        "duration": "1.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1086,
-        "priceMax": 2535,
-        "duration": "11h 19m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 724,
-        "priceMax": 1629,
-        "duration": "15h 5m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 10864,
-        "priceMax": 16296,
-        "duration": "12h 56m",
-        "available": false
-      }
+      "location": "Orchha, Madhya Pradesh"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Orchha Besan Laddoo (Prasad)",
+    "Bundeli Kadhi Pakora",
+    "Poha & Kachori"
+  ],
+  "shopping": [
+    "Madhya Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Orchha Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Madhya Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Orchha",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Orchha Traditional Kitchen",
+      "cuisine": "Madhya Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Orchha reflects the living traditions, festivals, and cuisine of Madhya Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FChaturbhuj_Temple%252C_Orchha.jpg%2F3840px-Chaturbhuj_Temple%252C_Orchha.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe3%2FOrchha_Fort_complex_in_Orchha%252C_Madhya_Pradesh_22.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2FChhatris%252Corcha.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6c%2FRam_Raja_Temple%252C_Orchha.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Orchha route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FChaturbhuj_Temple%252C_Orchha.jpg%2F3840px-Chaturbhuj_Temple%252C_Orchha.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe3%2FOrchha_Fort_complex_in_Orchha%252C_Madhya_Pradesh_22.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

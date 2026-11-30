@@ -29,6 +29,13 @@
   --color-input: var(--input);
   --color-ring: var(--ring);
 
+  --color-navy-950: #050b16;
+  --color-navy-900: #0a1428;
+  --color-navy-800: #11213e;
+  --color-cyan-400: #22d3ee;
+  --color-cyan-500: #06b6d4;
+  --color-cyan-600: #0891b2;
+
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
   --radius-sm: calc(var(--radius) - 4px);
@@ -36,44 +43,88 @@
 
 @layer base {
   :root {
-    /* Light Theme Only */
-    --background: #ffffff;
-    --foreground: #09090b;
-    
+    --background: #f8fafc;
+    --foreground: #0a1428;
+
     --card: #ffffff;
-    --card-foreground: #09090b;
-    
+    --card-foreground: #0a1428;
+
     --popover: #ffffff;
-    --popover-foreground: #09090b;
-    
-    --primary: #171717;
-    --primary-foreground: #fafafa;
-    
-    --secondary: #f4f4f5;
-    --secondary-foreground: #18181b;
-    
-    --muted: #f4f4f5;
-    --muted-foreground: #71717a;
-    
-    --accent: #f4f4f5;
-    --accent-foreground: #18181b;
-    
+    --popover-foreground: #0a1428;
+
+    --primary: #0a1428;
+    --primary-foreground: #ffffff;
+
+    --secondary: #f1f5f9;
+    --secondary-foreground: #0f172a;
+
+    --muted: #f1f5f9;
+    --muted-foreground: #64748b;
+
+    --accent: #ecfeff;
+    --accent-foreground: #0e7490;
+
     --destructive: #ef4444;
     --destructive-foreground: #fafafa;
-    
-    --border: #e4e4e7;
-    --input: #e4e4e7;
-    --ring: #18181b;
-    
-    --radius: 0.5rem;
+
+    --border: #e2e8f0;
+    --input: #e2e8f0;
+    --ring: #06b6d4;
+
+    --radius: 0.75rem;
   }
 }
 
 @layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
   * {
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground antialiased selection:bg-primary selection:text-primary-foreground;
+    @apply bg-background text-foreground antialiased selection:bg-cyan-500/20 selection:text-navy-900;
   }
+}
+
+/* Spatial Glassmorphism & Elevation Utilities */
+.glass-surface {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid rgba(226, 232, 240, 0.8);
+}
+
+.glass-navy {
+  background: rgba(10, 20, 40, 0.76);
+  backdrop-filter: blur(20px) saturate(150%);
+  -webkit-backdrop-filter: blur(20px) saturate(150%);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.spatial-card {
+  background: #ffffff;
+  border: 1px solid rgba(226, 232, 240, 0.85);
+  box-shadow:
+    0 1px 2px rgba(10, 20, 40, 0.03),
+    0 8px 24px -6px rgba(10, 20, 40, 0.06);
+}
+
+.spatial-card:hover {
+  box-shadow:
+    0 4px 12px rgba(10, 20, 40, 0.05),
+    0 20px 40px -12px rgba(10, 20, 40, 0.12);
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }

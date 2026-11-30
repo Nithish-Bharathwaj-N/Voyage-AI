@@ -16,7 +16,7 @@ interface ActivityTimelineProps {
 }
 
 const DEFAULT_EVENTS = [
-  { id: '1', time: '10:00 AM', title: 'Route Optimization Complete', desc: 'VoyageAI resolved travel times for Tokyo stops.' },
+  { id: '1', time: '10:00 AM', title: 'Route Optimization Complete', desc: 'ROAMIQ resolved travel times for Tokyo stops.' },
   { id: '2', time: 'Yesterday', title: 'Hotel booking linked', desc: 'Grand Hyatt Tokyo confirmed room checkout dates.' },
   { id: '3', time: '2 days ago', title: 'Packing checklist generated', desc: 'AI parsed local Tokyo forecast to add rain coats.' },
 ];

@@ -418,5 +418,3407 @@
       "lat": 12.1182,
       "lng": 77.7766
     }
+  },
+  {
+    "id": "tn-coimbatore-01",
+    "slug": "coimbatore",
+    "name": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "City & Culture",
+    "description": "The vibrant textile capital and engineering powerhouse of Tamil Nadu, nestled at the foot of the Western Ghats. Known for pleasant year-round breezes, pure Siruvani water, and spiritual landmarks.",
+    "rating": 4.8,
+    "reviewCount": 168000,
+    "idealDuration": "2–3 days",
+    "bestSeason": "Sep–Mar",
+    "budget": "Moderate",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1e%2FAdiyogi_Shiva_steel_burst_2018.jpg%2F1280px-Adiyogi_Shiva_steel_burst_2018.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Adiyogi Shiva",
+      "Siruvani Waterfalls",
+      "Manchester of South India",
+      "Marudhamalai",
+      "Annapoorna Sambar"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "altitude": 411,
+    "coordinates": {
+      "lat": 11.0168,
+      "lng": 76.9558
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-kumbakonam-01",
+    "slug": "kumbakonam",
+    "name": "Kumbakonam",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Heritage",
+    "description": "The famed Temple City on the banks of the Cauvery and Arasalar rivers. Renowned for towering Dravidian gopurams, authentic Kumbakonam Degree Coffee, brass handicrafts, and sacred Mahamaham tank.",
+    "rating": 4.9,
+    "reviewCount": 142000,
+    "idealDuration": "2–3 days",
+    "bestSeason": "Oct–Feb",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F99%2FA_different_view_of_Airavatesvara_Temple.jpg%2F1280px-A_different_view_of_Airavatesvara_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Mahamaham Tank",
+      "Airavatesvara Temple",
+      "Degree Coffee",
+      "Chola Architecture",
+      "Brass Works"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 4,
+    "hiddenGem": false,
+    "altitude": 24,
+    "coordinates": {
+      "lat": 10.9602,
+      "lng": 79.3845
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-tirunelveli-01",
+    "slug": "tirunelveli",
+    "name": "Tirunelveli",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Heritage",
+    "description": "An ancient gem on the perennial Thamirabarani river, celebrated for the twin Nellaiappar-Kanthimathi temple, world-famous wheat halwa, and breathtaking Western Ghats cascades.",
+    "rating": 4.8,
+    "reviewCount": 98000,
+    "idealDuration": "2 days",
+    "bestSeason": "Oct–Mar",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F9a%2FNellaiappar_temple_tower.jpg%2F1280px-Nellaiappar_temple_tower.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Nellaiappar Temple",
+      "Iruttu Kadai Halwa",
+      "Thamirabarani River",
+      "Musical Pillars",
+      "Pandyan Heritage"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 5,
+    "hiddenGem": false,
+    "altitude": 47,
+    "coordinates": {
+      "lat": 8.7139,
+      "lng": 77.7567
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-tiruvannamalai-01",
+    "slug": "tiruvannamalai",
+    "name": "Tiruvannamalai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Pilgrimage",
+    "description": "The spiritual heart of fire (Agni) at the sacred Arunachala hill. Pilgrims from all over the world gather for the 14 km Girivalam circumambulation and Ramana Maharshi meditation ashram.",
+    "rating": 4.9,
+    "reviewCount": 210000,
+    "idealDuration": "2 days",
+    "bestSeason": "Nov–Feb",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fe2%2FKazhugumalai_Jain_beds_%252810%2529.jpg%2F1280px-Kazhugumalai_Jain_beds_%252810%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Arunachala Hill",
+      "Girivalam",
+      "Sri Ramana Ashram",
+      "Annamalaiyar Temple",
+      "Agni Lingam"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "altitude": 171,
+    "coordinates": {
+      "lat": 12.2253,
+      "lng": 79.0747
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-courtallam-01",
+    "slug": "courtallam",
+    "name": "Courtallam",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Waterfalls",
+    "description": "The natural Spa of South India in the Western Ghats. Forest waterfalls flow through dense medicinal herbs, providing invigorating natural hydrotherapy and misty cool breezes.",
+    "rating": 4.7,
+    "reviewCount": 86000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Jun–Sep (Monsoon season)",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff5%2FCourtallam.jpg%2F1280px-Courtallam.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Spa of South India",
+      "Five Falls",
+      "Medicinal Bathing",
+      "Western Ghats",
+      "Tenkasi Kasi Viswanathar"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 7,
+    "hiddenGem": false,
+    "altitude": 160,
+    "coordinates": {
+      "lat": 8.9298,
+      "lng": 77.2694
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-tharangambadi-01",
+    "slug": "tharangambadi",
+    "name": "Tharangambadi",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Heritage & Beach",
+    "description": "The Land of the Singing Waves (Tranquebar). A serene coastal heritage town featuring a 17th-century Danish fort, Scandinavian colonial churches, and idyllic beaches.",
+    "rating": 4.7,
+    "reviewCount": 42000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Oct–Mar",
+    "budget": "Moderate",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fac%2FFort_Dansborg.JPG%2F1280px-Fort_Dansborg.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Fort Dansborg",
+      "Tranquebar",
+      "Singing Waves",
+      "Danish Heritage",
+      "Colonial Architecture"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 5,
+    "hiddenGem": true,
+    "altitude": 5,
+    "coordinates": {
+      "lat": 11.0319,
+      "lng": 79.8514
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-yelagiri-01",
+    "slug": "yelagiri",
+    "name": "Yelagiri",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Hill Station",
+    "description": "A tranquil weekend hill station nestled among green orchards, rose gardens, and misty valleys. Perfect for boating, paragliding, nature walks, and pleasant climate.",
+    "rating": 4.6,
+    "reviewCount": 65000,
+    "idealDuration": "2 days",
+    "bestSeason": "Nov–Feb",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4e%2F01Yelagiri_Hills.jpg%2F1280px-01Yelagiri_Hills.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Punganoor Lake",
+      "Swamimalai Hills",
+      "Trekking",
+      "Paragliding",
+      "Nature Park"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 7,
+    "hiddenGem": false,
+    "altitude": 1110,
+    "coordinates": {
+      "lat": 12.5796,
+      "lng": 78.6385
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-dhanushkodi-01",
+    "slug": "dhanushkodi",
+    "name": "Dhanushkodi",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Nature & Coastal",
+    "description": "The Ghost City at the southern tip of Pamban Island, just 18 miles from Sri Lanka. Where the calm Bay of Bengal meets the roaring Indian Ocean along a thin sand strip.",
+    "rating": 4.9,
+    "reviewCount": 112000,
+    "idealDuration": "1 day",
+    "bestSeason": "Oct–Mar",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FFinal_Dhanush_002.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "tags": [
+      "Ghost Town",
+      "Arichal Munai",
+      "Rama Setu",
+      "Pamban Island",
+      "Ruined Church"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "altitude": 2,
+    "coordinates": {
+      "lat": 9.1762,
+      "lng": 79.4184
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-mudumalai-buffer-01",
+    "slug": "mudumalai-buffer",
+    "name": "Mudumalai Tiger Reserve",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Wildlife",
+    "description": "Premier wildlife sanctuary situated on the northwestern Nilgiri plateau. Home to Bengal tigers, wild Asian elephants, leopards, Indian gaurs, and the famous Theppakadu Elephant Camp.",
+    "rating": 4.8,
+    "reviewCount": 78000,
+    "idealDuration": "2 days",
+    "bestSeason": "Oct–May",
+    "budget": "Moderate",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FTiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg%2F1280px-Tiger_Drinking_Pond_Mudumalai_Mar21_DSC01310.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Tiger Reserve",
+      "Theppakadu Elephant Camp",
+      "Wildlife Safari",
+      "Nilgiri Biosphere",
+      "Moyar River"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 9,
+    "hiddenGem": false,
+    "altitude": 950,
+    "coordinates": {
+      "lat": 11.5623,
+      "lng": 76.5345
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-gingee-fort-01",
+    "slug": "gingee-fort",
+    "name": "Gingee Fort",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Historical",
+    "description": "Dubbed the 'Troy of the East' by the British. An impregnable hill fortress spanning three massive granite hills with 13 km of perimeter walls, citadels, and seven-storey royal halls.",
+    "rating": 4.8,
+    "reviewCount": 54000,
+    "idealDuration": "1 day",
+    "bestSeason": "Oct–Feb",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd9%2FGingee_Fort_Hill_view_from_road.jpg%2F1280px-Gingee_Fort_Hill_view_from_road.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Troy of the East",
+      "Rajagiri Citadel",
+      "Kalyana Mahal",
+      "Chhatrapati Shivaji",
+      "Granite Fortress"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "altitude": 180,
+    "coordinates": {
+      "lat": 12.2534,
+      "lng": 79.4189
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-velankanni-01",
+    "slug": "velankanni",
+    "name": "Velankanni",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Pilgrimage",
+    "description": "The Lourdes of the East on the Coromandel Coast. A worldwide Christian pilgrimage destination housing the miraculous Basilica of Our Lady of Good Health, sandy beaches, and vibrant bazaar streets.",
+    "rating": 4.8,
+    "reviewCount": 165000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Sep–Mar",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F9%2F93%2FVelankanni_Church_2026.jpg%2F1280px-Velankanni_Church_2026.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Lourdes of the East",
+      "Our Lady of Good Health",
+      "Basilica",
+      "Pilgrimage",
+      "Coromandel Coast"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 4,
+    "hiddenGem": false,
+    "altitude": 5,
+    "coordinates": {
+      "lat": 10.6806,
+      "lng": 79.8496
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-chidambaram-01",
+    "slug": "chidambaram",
+    "name": "Chidambaram",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Heritage",
+    "description": "The center of cosmic dance where Lord Shiva is worshipped as Nataraja performing the Anandatandava. Representing the Akasha (Space) element of the five cosmic Pancha Bhoota elements.",
+    "rating": 4.9,
+    "reviewCount": 130000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Oct–Mar",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3d%2FPutlur_Amman_Temple%252C_Main_entrance.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "tags": [
+      "Nataraja Temple",
+      "Cosmic Dance",
+      "Chidambara Rahasyam",
+      "Akasha Lingam",
+      "Chola Heritage"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 5,
+    "hiddenGem": false,
+    "altitude": 12,
+    "coordinates": {
+      "lat": 11.3992,
+      "lng": 79.6936
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-sirumalai-01",
+    "slug": "sirumalai",
+    "name": "Sirumalai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Hidden Gem",
+    "description": "An idyllic hill station secluded in Dindigul district featuring 18 hairpin bends, organic hill banana plantations, dense silver oak estates, and clean mountain air.",
+    "rating": 4.6,
+    "reviewCount": 38000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Oct–Mar",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd5%2FSirumalai.jpg%2F1280px-Sirumalai.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Hill Bananas",
+      "18 Hairpin Bends",
+      "Sanjeevani Hills",
+      "Dindigul",
+      "Eco-Retreat"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 7,
+    "hiddenGem": true,
+    "altitude": 1600,
+    "coordinates": {
+      "lat": 10.1887,
+      "lng": 77.9983
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-kurangani-01",
+    "slug": "kurangani",
+    "name": "Kurangani",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Trekking & Adventure",
+    "description": "A trekker's paradise in the Western Ghats near Bodinayakanur. Famous for the strenuous Kurangani to Top Station mountain trail, gushing Sambalaru river streams, and spice hills.",
+    "rating": 4.7,
+    "reviewCount": 31000,
+    "idealDuration": "2 days",
+    "bestSeason": "Sep–Feb",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb7%2FKurangani_hills.jpg%2F1280px-Kurangani_hills.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Top Station Trek",
+      "Western Ghats",
+      "Theni Spices",
+      "Central Station",
+      "Adventure Trail"
+    ],
+    "familyFriendly": false,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 10,
+    "hiddenGem": true,
+    "altitude": 1200,
+    "coordinates": {
+      "lat": 10.0833,
+      "lng": 77.25
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-topslip-01",
+    "slug": "topslip",
+    "name": "Topslip (Anamalai)",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Wildlife & Nature",
+    "description": "The pristine forest sanctuary of the Anamalai Tiger Reserve. Renowned for virgin teak forests, the Karian Shola bio-reserve, tribal village walks, and wild elephant herds.",
+    "rating": 4.8,
+    "reviewCount": 45000,
+    "idealDuration": "2 days",
+    "bestSeason": "Oct–Mar",
+    "budget": "Moderate",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fd4%2FUday_Kiran_Elephants_quarrel.jpg%2F1280px-Uday_Kiran_Elephants_quarrel.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Anamalai Tiger Reserve",
+      "Karian Shola",
+      "Elephant Safari",
+      "Pollachi",
+      "Teak Plantations"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 9,
+    "hiddenGem": true,
+    "altitude": 800,
+    "coordinates": {
+      "lat": 10.4728,
+      "lng": 76.8406
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "tn-kalrayan-hills-01",
+    "slug": "kalrayan-hills",
+    "name": "Kalrayan Hills",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "category": "Hidden Gem",
+    "description": "An untouched Eastern Ghats mountain range nestled in Kallakurichi district. Famous for cascading forest falls, tribal heritage, Gomukhi reservoir, and cool offbeat trails.",
+    "rating": 4.5,
+    "reviewCount": 22000,
+    "idealDuration": "1–2 days",
+    "bestSeason": "Sep–Jan",
+    "budget": "Budget",
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Fa9%2FView_of_Kalvarayan_Hills_from_Arasampattu.jpg%2F1280px-View_of_Kalvarayan_Hills_from_Arasampattu.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "tags": [
+      "Periyar Falls",
+      "Megam Falls",
+      "Gomukhi Dam",
+      "Tribal Culture",
+      "Eastern Ghats"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 7,
+    "hiddenGem": true,
+    "altitude": 1000,
+    "coordinates": {
+      "lat": 11.9,
+      "lng": 78.75
+    },
+    "travelFromMajorCities": {
+      "Chennai": {
+        "distanceKm": 320,
+        "train": {
+          "duration": "5h 30m",
+          "priceMin": 220,
+          "priceMax": 1200,
+          "available": true
+        },
+        "bus": {
+          "duration": "7h",
+          "priceMin": 350,
+          "priceMax": 850,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2500,
+          "priceMax": 4500,
+          "available": true
+        },
+        "cab": {
+          "duration": "6h",
+          "priceMin": 4500,
+          "priceMax": 7000,
+          "available": true
+        }
+      },
+      "Bengaluru": {
+        "distanceKm": 280,
+        "train": {
+          "duration": "5h",
+          "priceMin": 180,
+          "priceMax": 950,
+          "available": true
+        },
+        "bus": {
+          "duration": "6h",
+          "priceMin": 400,
+          "priceMax": 900,
+          "available": true
+        },
+        "flight": {
+          "duration": "1h",
+          "priceMin": 2200,
+          "priceMax": 4000,
+          "available": true
+        },
+        "cab": {
+          "duration": "5h",
+          "priceMin": 3800,
+          "priceMax": 6000,
+          "available": true
+        }
+      },
+      "Coimbatore": {
+        "distanceKm": 180,
+        "train": {
+          "duration": "3h",
+          "priceMin": 120,
+          "priceMax": 600,
+          "available": true
+        },
+        "bus": {
+          "duration": "4h",
+          "priceMin": 200,
+          "priceMax": 450,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "3h 30m",
+          "priceMin": 2500,
+          "priceMax": 4000,
+          "available": true
+        }
+      },
+      "Madurai": {
+        "distanceKm": 140,
+        "train": {
+          "duration": "2h 30m",
+          "priceMin": 90,
+          "priceMax": 500,
+          "available": true
+        },
+        "bus": {
+          "duration": "3h",
+          "priceMin": 150,
+          "priceMax": 350,
+          "available": true
+        },
+        "flight": {
+          "duration": "N/A",
+          "priceMin": null,
+          "priceMax": null,
+          "available": false
+        },
+        "cab": {
+          "duration": "2h 30m",
+          "priceMin": 2000,
+          "priceMax": 3200,
+          "available": true
+        }
+      }
+    }
+  },
+  {
+    "id": "in-munnar",
+    "slug": "munnar",
+    "name": "Munnar",
+    "state": "Kerala",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 192000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FMunnar_Overview.jpg%2F3840px-Munnar_Overview.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "Rolling emerald tea plantations in the Kannan Devan Hills, misty Eravikulam National Park home to the endangered Nilgiri Tahr, and the rare 12-year Neelakurinji bloom.",
+    "tags": [
+      "Tea Plantations",
+      "Western Ghats",
+      "Nilgiri Tahr",
+      "Eravikulam",
+      "Waterfalls"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 10.0889,
+      "lng": 77.0595
+    }
+  },
+  {
+    "id": "in-alleppey",
+    "slug": "alleppey",
+    "name": "Alleppey (Alappuzha)",
+    "state": "Kerala",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Mid-range",
+    "rating": 4.7,
+    "reviewCount": 145000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe4%2FAlappuzha_Boat_Beauty_W.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The \"Venice of the East\", renowned for serene palm-fringed backwaters, Vembanad Lake kettuvallam houseboats, Kuttanad below-sea-level paddy fields, and the Nehru Trophy Snake Boat Race.",
+    "tags": [
+      "Backwaters",
+      "Houseboats",
+      "Vembanad Lake",
+      "Kuttanad",
+      "Coir Heritage"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 9.4981,
+      "lng": 76.3388
+    }
+  },
+  {
+    "id": "in-gavi",
+    "slug": "gavi",
+    "name": "Gavi Eco-Forest",
+    "state": "Kerala",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 18500,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb9%2FGavi_Eco_tourism_center_kochupamba.jpg%2F3840px-Gavi_Eco_tourism_center_kochupamba.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "An untouched ecotourism sanctuary inside Periyar Tiger Reserve with strict daily visitor limits, pristine evergreen shola forests, cardamom estates, and wild elephant corridors.",
+    "tags": [
+      "Hidden Gem",
+      "Ecotourism",
+      "Periyar Reserve",
+      "Wildlife Safari",
+      "Cardamom Hills"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 9.4358,
+      "lng": 77.1656
+    }
+  },
+  {
+    "id": "in-hampi",
+    "slug": "hampi",
+    "name": "Hampi",
+    "state": "Karnataka",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 175000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdd%2FWide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%2F3840px-Wide_angle_of_Galigopuram_of_Virupaksha_Temple%252C_Hampi_%252804%2529_%2528cropped%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "UNESCO World Heritage capital of the 14th-century Vijayanagara Empire, set amidst surreal granite boulder hills along the Tungabhadra River.",
+    "tags": [
+      "UNESCO Heritage",
+      "Vijayanagara Empire",
+      "Boulder Landscapes",
+      "Temples",
+      "Coracle Ride"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 15.335,
+      "lng": 76.46
+    }
+  },
+  {
+    "id": "in-coorg",
+    "slug": "coorg",
+    "name": "Coorg (Kodagu)",
+    "state": "Karnataka",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.7,
+    "reviewCount": 162000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F17%2FTadiandamol_Valley%252C_Western_Ghats.jpg%2F3840px-Tadiandamol_Valley%252C_Western_Ghats.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "India’s coffee heartland (\"Scotland of India\"), famed for mist-wrapped Kodava estates, Abbey & Iruppu waterfalls, Namdroling Golden Temple, and martial Kodava hospitality.",
+    "tags": [
+      "Coffee Estates",
+      "Waterfalls",
+      "Kodava Culture",
+      "Tadiandamol Trek",
+      "Golden Temple"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 12.4244,
+      "lng": 75.7382
+    }
+  },
+  {
+    "id": "in-gandikota",
+    "slug": "gandikota",
+    "name": "Gandikota",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 42000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa7%2FIndian_Grand_Canyon_Sudhakar_Bichali.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Known as the \"Grand Canyon of India\", where the Pennar River carves a dramatic 300-foot red-sandstone gorge beside a 12th-century Pemmasani Nayaka fort.",
+    "tags": [
+      "Hidden Gem",
+      "Grand Canyon of India",
+      "Pennar Gorge",
+      "Fort",
+      "Stargazing"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 14.8153,
+      "lng": 78.2869
+    }
+  },
+  {
+    "id": "in-araku-valley",
+    "slug": "araku-valley",
+    "name": "Araku Valley",
+    "state": "Andhra Pradesh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Budget",
+    "rating": 4.7,
+    "reviewCount": 58000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb0%2FAraku-valley.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Lush Eastern Ghats valley famous for tribal-grown organic Araku Coffee, million-year-old Borra Caves, and the scenic 58-tunnel Vistadome railway.",
+    "tags": [
+      "Hidden Gem",
+      "Araku Coffee",
+      "Borra Caves",
+      "Vistadome Train",
+      "Eastern Ghats"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 18.3273,
+      "lng": 82.8775
+    }
+  },
+  {
+    "id": "in-pondicherry",
+    "slug": "pondicherry",
+    "name": "Pondicherry (Puducherry)",
+    "state": "Puducherry",
+    "country": "India",
+    "category": "Culture",
+    "budget": "Mid-range",
+    "rating": 4.7,
+    "reviewCount": 155000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8c%2FPondicherry-Rock_beach_aerial_view.jpg%2F3840px-Pondicherry-Rock_beach_aerial_view.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "A charming Franco-Tamil coastal town of mustard-yellow colonial villas, bougainvillea-draped White Town lanes, Aurobindo Ashram, and the experimental township of Auroville.",
+    "tags": [
+      "French Quarter",
+      "Auroville",
+      "Promenade Beach",
+      "Cafes",
+      "Cycling"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 11.9416,
+      "lng": 79.8083
+    }
+  },
+  {
+    "id": "in-spiti-valley",
+    "slug": "spiti-valley",
+    "name": "Spiti Valley",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 74000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "The \"Middle Land\" cold desert mountain valley at 3,800m+ bordering Tibet, home to 1,000-year-old Key & Tabo monasteries, fossil villages, and the world’s highest post office at Hikkim.",
+    "tags": [
+      "Hidden Gem",
+      "Cold Desert",
+      "Key Monastery",
+      "Chandratal Lake",
+      "High Altitude"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 32.2461,
+      "lng": 78.0349
+    }
+  },
+  {
+    "id": "in-manali",
+    "slug": "manali",
+    "name": "Manali & Solang Valley",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.7,
+    "reviewCount": 240000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FManali_City.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "High-altitude Kullu Valley adventure hub framed by cedar forests, the Beas River, Hadimba Devi Temple, Old Manali cafés, and Atal Tunnel gateway to Lahaul.",
+    "tags": [
+      "Snow & Skiing",
+      "Solang Valley",
+      "Old Manali",
+      "Atal Tunnel",
+      "Hadimba Temple"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 32.2396,
+      "lng": 77.1887
+    }
+  },
+  {
+    "id": "in-jibhi",
+    "slug": "jibhi",
+    "name": "Jibhi & Tirthan Valley",
+    "state": "Himachal Pradesh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 31000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FJibhi_Waterfall_Gate.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "description": "Serene pine-and-deodar hamlet beside the Great Himalayan National Park (UNESCO), known for timber-framed treehouses, Jalori Pass, and crystal-clear trout streams.",
+    "tags": [
+      "Hidden Gem",
+      "Great Himalayan National Park",
+      "Jalori Pass",
+      "Treehouses",
+      "Trout Streams"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 31.6335,
+      "lng": 77.349
+    }
+  },
+  {
+    "id": "in-rishikesh",
+    "slug": "rishikesh",
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "country": "India",
+    "category": "Pilgrimage",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 215000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FTrayambakeshwar_Temple_VK.jpg%2F3840px-Trayambakeshwar_Temple_VK.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "The \"Yoga Capital of the World\" where the emerald Ganga emerges from the Himalayan foothills, blending evening Ganga Aarti, suspension bridges, Beatles Ashram, and white-water rafting.",
+    "tags": [
+      "Yoga Capital",
+      "Ganga Aarti",
+      "White Water Rafting",
+      "Beatles Ashram",
+      "Himalayan Foothills"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 30.0869,
+      "lng": 78.2676
+    }
+  },
+  {
+    "id": "in-chopta",
+    "slug": "chopta",
+    "name": "Chopta & Tungnath",
+    "state": "Uttarakhand",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 41000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3f%2FChopta%252C_starting_point_for_treks_to_Tungnath_and_Chandrashila.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Called the \"Mini Switzerland of India\", an alpine meadow base for trekking to Tungnath—the world’s highest Shiva temple (3,680m)—and Chandrashila Summit.",
+    "tags": [
+      "Hidden Gem",
+      "Highest Shiva Temple",
+      "Chandrashila Trek",
+      "Alpine Meadows",
+      "Himalayas"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 30.4876,
+      "lng": 79.2165
+    }
+  },
+  {
+    "id": "in-valley-of-flowers",
+    "slug": "valley-of-flowers",
+    "name": "Valley of Flowers",
+    "state": "Uttarakhand",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 52000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F5%2F50%2FValley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%2F3840px-Valley_of_flowers_national_park%252C_Uttarakhand%252C_India_03_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "UNESCO World Heritage alpine valley in Chamoli that erupts into over 600 species of rare Himalayan wildflowers every monsoon beneath towering snow glaciers.",
+    "tags": [
+      "Hidden Gem",
+      "UNESCO Natural",
+      "Alpine Wildflowers",
+      "Hemkund Sahib",
+      "Trekking"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 30.728,
+      "lng": 79.6053
+    }
+  },
+  {
+    "id": "in-leh-ladakh",
+    "slug": "leh-ladakh",
+    "name": "Leh & Pangong Tso",
+    "state": "Ladakh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 210000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG%2F3840px-Leh_City_seen_from_Shanti_Stupa.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "High-altitude Trans-Himalayan kingdom of sapphire Pangong Lake, double-humped Bactrian camels in Nubra Valley, whitewashed Thiksey Monastery, and Khardung La.",
+    "tags": [
+      "Pangong Lake",
+      "Nubra Valley",
+      "Monasteries",
+      "Khardung La",
+      "Himalayas"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 34.1526,
+      "lng": 77.5771
+    }
+  },
+  {
+    "id": "in-srinagar",
+    "slug": "srinagar",
+    "name": "Srinagar & Gulmarg",
+    "state": "Jammu and Kashmir",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 188000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FRed_and_Yellow_Tulips.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The \"Venice of Kashmir\" anchored by cedar houseboats on Dal Lake, terraced Mughal Gardens, floating vegetable markets, and the Gulmarg Gondola ski slopes.",
+    "tags": [
+      "Dal Lake Shikara",
+      "Mughal Gardens",
+      "Gulmarg Gondola",
+      "Houseboats",
+      "Saffron"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 34.0837,
+      "lng": 74.7973
+    }
+  },
+  {
+    "id": "in-gurez-valley",
+    "slug": "gurez-valley",
+    "name": "Gurez Valley",
+    "state": "Jammu and Kashmir",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 14000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2FHabba_Khatoon.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Remote offbeat Dard-Shin valley along the Kishanganga River, crowned by the pyramid-shaped Habba Khatoon peak and traditional log cabins untouched by mass tourism.",
+    "tags": [
+      "Hidden Gem",
+      "Habba Khatoon Peak",
+      "Kishanganga River",
+      "Offbeat Kashmir",
+      "Dard Culture"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 34.6331,
+      "lng": 74.8322
+    }
+  },
+  {
+    "id": "in-jaipur",
+    "slug": "jaipur",
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 295000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F41%2FEast_facade_Hawa_Mahal_Jaipur_from_ground_level_%2528July_2022%2529_-_img_01.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The UNESCO-listed \"Pink City\" capital of Rajasthan, celebrated for hilltop Amer Fort, the honeycomb Hawa Mahal, astronomical Jantar Mantar, and vibrant Johari Bazaar.",
+    "tags": [
+      "Pink City",
+      "Amer Fort",
+      "Hawa Mahal",
+      "UNESCO Heritage",
+      "Palaces"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 26.9124,
+      "lng": 75.7873
+    }
+  },
+  {
+    "id": "in-udaipur",
+    "slug": "udaipur",
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 225000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The \"City of Lakes\", shimmering around Lake Pichola’s marble Lake Palace, the sprawling Mewar City Palace, and Aravalli-ringed Monsoon Palace.",
+    "tags": [
+      "City of Lakes",
+      "Lake Pichola",
+      "City Palace",
+      "Mewar Heritage",
+      "Romantic"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 24.5854,
+      "lng": 73.7125
+    }
+  },
+  {
+    "id": "in-jaisalmer",
+    "slug": "jaisalmer",
+    "name": "Jaisalmer",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 165000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F46%2FJaisalmer_Fort.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The \"Golden City\" rising out of the Thar Desert—centered on a living 12th-century yellow-sandstone UNESCO fort, intricate Patwon Ki Haveli, and Sam Sand Dunes.",
+    "tags": [
+      "Golden City",
+      "Thar Desert",
+      "Living Fort",
+      "Desert Camp",
+      "Havelis"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 26.9157,
+      "lng": 70.9083
+    }
+  },
+  {
+    "id": "in-bundi",
+    "slug": "bundi",
+    "name": "Bundi",
+    "state": "Rajasthan",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 28000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FLady_in_Bundi%252C_Rajasthan.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "description": "An uncrowded blue-washed fairytale town tucked in the Hadoti hills, famed for 50+ ornate medieval stepwells (baoris), Taragarh Fort, and Rajput miniature frescoes.",
+    "tags": [
+      "Hidden Gem",
+      "Stepwells (Baoris)",
+      "Blue Town",
+      "Chitrashala Frescoes",
+      "Taragarh Fort"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 25.4305,
+      "lng": 75.6499
+    }
+  },
+  {
+    "id": "in-rann-of-kutch",
+    "slug": "rann-of-kutch",
+    "name": "Rann of Kutch",
+    "state": "Gujarat",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 118000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F65%2FGujarat_Gulfs.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "World’s largest salt desert transforming into a surreal moonlit white-salt horizon during Rann Utsav, paired with Kutchi Rogan art, Bhunga mud huts, and Kala Dungar.",
+    "tags": [
+      "White Salt Desert",
+      "Rann Utsav",
+      "Full Moon",
+      "Kutchi Handicrafts",
+      "Dholavira"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 23.7337,
+      "lng": 69.8597
+    }
+  },
+  {
+    "id": "in-gir-national-park",
+    "slug": "gir-national-park",
+    "name": "Gir National Park",
+    "state": "Gujarat",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Mid-range",
+    "rating": 4.7,
+    "reviewCount": 84000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F90%2FGir_lion-Gir_forest%252Cjunagadh%252Cgujarat%252Cindia.jpeg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The last remaining wild habitat of the majestic Asiatic Lion in dry teak and acacia forests of Saurashtra.",
+    "tags": [
+      "Asiatic Lions",
+      "Wildlife Safari",
+      "Saurashtra",
+      "Leopards",
+      "Birding"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 21.1243,
+      "lng": 70.8242
+    }
+  },
+  {
+    "id": "in-goa",
+    "slug": "goa",
+    "name": "Goa (Palolem & Old Goa)",
+    "state": "Goa",
+    "country": "India",
+    "category": "Beach",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 310000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ffc%2FBeachFun.jpg%2F3840px-BeachFun.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "Sun-drenched Konkan beaches, UNESCO baroque churches of Old Goa, spice plantations, Portuguese Fontainhas Latin Quarter, and Dudhsagar’s four-tiered waterfall.",
+    "tags": [
+      "Beaches",
+      "UNESCO Churches",
+      "Latin Quarter",
+      "Dudhsagar Falls",
+      "Seafood"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 15.2993,
+      "lng": 74.124
+    }
+  },
+  {
+    "id": "in-ajanta-ellora",
+    "slug": "ajanta-ellora",
+    "name": "Ajanta & Ellora Caves",
+    "state": "Maharashtra",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 132000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ff3%2FAjanta_Ellora_caves-_Maharashtra%252CIndia.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "description": "Twin UNESCO World Heritage rock-cut masterpieces—featuring the monolithic Kailasa Temple carved top-down from a single basalt cliff and 2nd-century BCE Buddhist frescoes.",
+    "tags": [
+      "UNESCO Heritage",
+      "Rock-Cut Temples",
+      "Kailasa Temple",
+      "Buddhist Caves",
+      "Basalt Architecture"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 20.0258,
+      "lng": 75.178
+    }
+  },
+  {
+    "id": "in-lonar-crater",
+    "slug": "lonar-crater",
+    "name": "Lonar Crater Lake",
+    "state": "Maharashtra",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 22000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F82%2FLonar_Crater%252C_Panorama.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "A 50,000-year-old hyper-velocity meteor impact crater in basaltic Deccan rock—creating a unique saline-alkaline emerald lake ringed by 10th-century Chalukya temples.",
+    "tags": [
+      "Hidden Gem",
+      "Meteor Crater",
+      "Geological Wonder",
+      "Daitya Sudan Temple",
+      "Stargazing"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 19.9759,
+      "lng": 76.5069
+    }
+  },
+  {
+    "id": "in-khajuraho",
+    "slug": "khajuraho",
+    "name": "Khajuraho",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 112000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2F1_Khajuraho.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "UNESCO World Heritage cluster of 10th-century Chandela sandstone temples celebrated for soaring Nagara spires and extraordinarily expressive stone sculptures.",
+    "tags": [
+      "UNESCO Heritage",
+      "Chandela Temples",
+      "Panna Tiger Reserve",
+      "Stone Carvings"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 24.8318,
+      "lng": 79.9199
+    }
+  },
+  {
+    "id": "in-orchha",
+    "slug": "orchha",
+    "name": "Orchha",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 39000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F48%2FChaturbhuj_Temple%252C_Orchha.jpg%2F3840px-Chaturbhuj_Temple%252C_Orchha.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "A quiet 16th-century Bundela Rajput river town frozen in time along the Betwa River, dotted with soaring palace domes, chhatri cenotaphs, and Ram Raja Temple.",
+    "tags": [
+      "Hidden Gem",
+      "Betwa River",
+      "Royal Cenotaphs",
+      "Jahangir Mahal",
+      "Slow Travel"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 25.3519,
+      "lng": 78.6419
+    }
+  },
+  {
+    "id": "in-varanasi",
+    "slug": "varanasi",
+    "name": "Varanasi (Kashi)",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "category": "Pilgrimage",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 340000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FVaranasi%252C_India%252C_Ghats%252C_Cremation_ceremony_in_progress.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "One of the world’s oldest continuously inhabited cities on the crescent curve of the Ganga—famed for dawn boat rides, Dashashwamedh Ganga Aarti, Sarnath, and Banarasi silk.",
+    "tags": [
+      "Ganga Aarti",
+      "Ancient Ghats",
+      "Sarnath",
+      "Banarasi Silk",
+      "Spiritual"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 25.3176,
+      "lng": 82.9739
+    }
+  },
+  {
+    "id": "in-agra",
+    "slug": "agra",
+    "name": "Agra & Fatehpur Sikri",
+    "state": "Uttar Pradesh",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 410000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FTaj_Mahal%252C_Agra%252C_India.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Home to the ivory-white marble Taj Mahal, the imposing red-sandstone Agra Fort, Mehtab Bagh river gardens, and Akbar’s abandoned Mughal capital Fatehpur Sikri.",
+    "tags": [
+      "Taj Mahal",
+      "UNESCO Heritage",
+      "Agra Fort",
+      "Fatehpur Sikri",
+      "Mughal Architecture"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 27.1767,
+      "lng": 78.0081
+    }
+  },
+  {
+    "id": "in-shillong-cherrapunji",
+    "slug": "shillong-cherrapunji",
+    "name": "Shillong & Cherrapunji",
+    "state": "Meghalaya",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 95000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FNohKaLikai_Falls_V2_Wiki.jpg%2F3840px-NohKaLikai_Falls_V2_Wiki.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "The \"Abode of Clouds\" showcasing Nohkalikai’s 340m plunge waterfall, crystal-clear Umngot River at Dawki, Asia’s cleanest village Mawlynnong, and living Khasi root bridges.",
+    "tags": [
+      "Abode of Clouds",
+      "Living Root Bridges",
+      "Dawki Crystal River",
+      "Waterfalls",
+      "Khasi Hills"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 25.2702,
+      "lng": 91.7323
+    }
+  },
+  {
+    "id": "in-tawang",
+    "slug": "tawang",
+    "name": "Tawang",
+    "state": "Arunachal Pradesh",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 44000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fd9%2FThe_buddist_monastry.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "High-altitude Monpa Buddhist sanctuary reached over the snow-draped 4,170m Sela Pass, home to India’s largest monastery, Madhuri Lake, and Bum La border.",
+    "tags": [
+      "Hidden Gem",
+      "Tawang Monastery",
+      "Sela Pass",
+      "High Altitude Lakes",
+      "Monpa Culture"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 27.5861,
+      "lng": 91.8594
+    }
+  },
+  {
+    "id": "in-ziro-valley",
+    "slug": "ziro-valley",
+    "name": "Ziro Valley",
+    "state": "Arunachal Pradesh",
+    "country": "India",
+    "category": "Culture",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 24000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1e%2FA_cross_section_of_luch_green_valley_of_Ziro.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "UNESCO-tentative terraced rice-and-fish valley of the indigenous Apatani tribe, famous for pine-ringed hills, zero-machinery eco-farming, and the Ziro Music Festival.",
+    "tags": [
+      "Hidden Gem",
+      "Apatani Tribe",
+      "Ziro Music Festival",
+      "Bamboo Villages",
+      "Slow Travel"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 27.5449,
+      "lng": 93.8197
+    }
+  },
+  {
+    "id": "in-gangtok-yumthang",
+    "slug": "gangtok-yumthang",
+    "name": "Gangtok & Yumthang Valley",
+    "state": "Sikkim",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 115000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FKangch-Goechala.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Clean Himalayan capital gazing at Mount Kanchenjunga, leading north to the alpine rhododendron meadows of Yumthang (\"Valley of Flowers\") and sacred Gurudongmar Lake.",
+    "tags": [
+      "Kanchenjunga Views",
+      "Yumthang Valley",
+      "Tsomgo Lake",
+      "Organic State",
+      "Monasteries"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 27.3389,
+      "lng": 88.6065
+    }
+  },
+  {
+    "id": "in-kaziranga",
+    "slug": "kaziranga",
+    "name": "Kaziranga & Majuli Island",
+    "state": "Assam",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 82000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "UNESCO tall-elephant-grassland home to two-thirds of the world’s Great One-Horned Rhinoceroses, paired with Majuli—the world’s largest inhabited river island.",
+    "tags": [
+      "One-Horned Rhino",
+      "UNESCO Natural",
+      "Majuli River Island",
+      "Brahmaputra",
+      "Satras"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 26.5775,
+      "lng": 93.1711
+    }
+  },
+  {
+    "id": "in-dzukou-valley",
+    "slug": "dzukou-valley",
+    "name": "Dzukou Valley",
+    "state": "Nagaland",
+    "country": "India",
+    "category": "Nature",
+    "budget": "Budget",
+    "rating": 4.9,
+    "reviewCount": 19000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "Emerald bamboo-grass rolling hills on the Nagaland–Manipur border that bloom with the rare endemic Dzukou Lily every monsoon.",
+    "tags": [
+      "Hidden Gem",
+      "Trekking",
+      "Dzukou Lily",
+      "Bamboo Valleys",
+      "North East"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 8,
+    "hiddenGem": true,
+    "coordinates": {
+      "lat": 25.5614,
+      "lng": 94.083
+    }
+  },
+  {
+    "id": "in-darjeeling",
+    "slug": "darjeeling",
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "country": "India",
+    "category": "Hill Station",
+    "budget": "Mid-range",
+    "rating": 4.8,
+    "reviewCount": 178000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F96%2FDarjeelingTrainFruitshop_%25282%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "The \"Queen of the Himalayas\", renowned for First-Flush Darjeeling Tea estates, the UNESCO Darjeeling Himalayan Railway, and Kanchenjunga sunrises from Tiger Hill.",
+    "tags": [
+      "Darjeeling Tea",
+      "UNESCO Toy Train",
+      "Tiger Hill",
+      "Kanchenjunga",
+      "Colonial Cafes"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 27.041,
+      "lng": 88.2663
+    }
+  },
+  {
+    "id": "in-konark-puri",
+    "slug": "konark-puri",
+    "name": "Konark & Puri",
+    "state": "Odisha",
+    "country": "India",
+    "category": "Heritage",
+    "budget": "Budget",
+    "rating": 4.8,
+    "reviewCount": 142000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F47%2FKonarka_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "description": "Eastern India’s Golden Triangle featuring the 13th-century UNESCO Konark Sun Temple carved as a colossal stone chariot, Jagannath Puri, and Chilika’s Irrawaddy dolphins.",
+    "tags": [
+      "UNESCO Heritage",
+      "Sun Temple",
+      "Jagannath Puri",
+      "Chilika Lake",
+      "Pattachitra Art"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 19.8876,
+      "lng": 86.0945
+    }
+  },
+  {
+    "id": "in-havelock-andaman",
+    "slug": "havelock-andaman",
+    "name": "Havelock Island (Swaraj Dweep)",
+    "state": "Andaman and Nicobar Islands",
+    "country": "India",
+    "category": "Beach",
+    "budget": "Mid-range",
+    "rating": 4.9,
+    "reviewCount": 138000,
+    "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "description": "Tropical Bay of Bengal paradise famed for Radhanagar Beach (repeatedly voted Asia’s finest), vibrant coral reef scuba diving, bioluminescent night kayaking, and Elephant Beach.",
+    "tags": [
+      "Tropical Island",
+      "Scuba Diving",
+      "Radhanagar Beach",
+      "Bioluminescence",
+      "Coral Reefs"
+    ],
+    "familyFriendly": true,
+    "coupleFriendly": true,
+    "soloFriendly": true,
+    "adventureScore": 6,
+    "hiddenGem": false,
+    "coordinates": {
+      "lat": 11.9761,
+      "lng": 92.9876
+    }
   }
 ]

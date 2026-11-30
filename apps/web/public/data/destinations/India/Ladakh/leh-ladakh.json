@@ -1,421 +1,157 @@
 {
-  "id": "leh-01",
+  "id": "in-leh-ladakh",
   "slug": "leh-ladakh",
-  "name": "Leh — Ladakh",
+  "name": "Leh & Pangong Tso",
   "state": "Ladakh",
   "country": "India",
-  "category": "Adventure",
+  "category": "Hill Station",
   "budget": "Mid-range",
   "rating": 4.9,
-  "reviewCount": 89000,
+  "reviewCount": 210000,
   "coordinates": {
     "lat": 34.1526,
     "lng": 77.5771
   },
   "altitude": 3500,
-  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Leh — the capital of Ladakh at 3,500m — is India's last frontier. A lunar landscape of colossal mountains, turquoise river confluences, ancient Buddhist gompas perched on clifftops, and high-altitude passes (Khardung La, Chang La) make Ladakh the dream destination for motorcyclists, trekkers, and adventurers worldwide.",
-  "history": "Ladakh was an independent Buddhist kingdom until being absorbed into Dogra-ruled Jammu in 1834, then into British India, then into independent India. Its culture is almost identical to Tibet — Buddhist monasteries, Tibetan script, and Tibetan Buddhism dominate life here.",
-  "bestSeason": "Jun–Sep",
-  "idealDuration": "7–10 days",
-  "temperature": "8°C–35°C (varies by season)",
-  "nearestAirport": "Kushok Bakula Rimpochee Airport (IXL), Leh — direct flights from Delhi, Mumbai, Srinagar",
-  "nearestRailwayStation": "No railway in Ladakh. Nearest: Jammu Tawi (700 km via Srinagar) or Chandigarh (via Manali)",
-  "nearestBusStand": "Leh Bus Stand (J&K SRTC — Srinagar via NH1, Manali via NH3 — both 2-day routes)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG%2F3840px-Leh_City_seen_from_Shanti_Stupa.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "High-altitude Trans-Himalayan kingdom of sapphire Pangong Lake, double-humped Bactrian camels in Nubra Valley, whitewashed Thiksey Monastery, and Khardung La.",
+  "history": "Leh & Pangong Tso holds centuries of cultural, ecological, and architectural heritage in Ladakh, making it one of India's most rewarding destinations.",
+  "bestSeason": "May–Sep",
+  "idealDuration": "6–7 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Kushok Bakula Rimpochee Airport, Leh (IXL)",
+  "nearestRailwayStation": "Jammu Tawi / Chandigarh (Road via Manali/Srinagar)",
+  "nearestBusStand": "Leh & Pangong Tso Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Ladakh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during May–Sep. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "High Altitude",
-    "Buddhist",
-    "Motorcycling",
-    "Trekking",
+    "Pangong Lake",
+    "Nubra Valley",
     "Monasteries",
-    "Pangong",
-    "Nubra",
-    "Snow Leopard"
+    "Khardung La",
+    "Himalayas"
   ],
-  "familyFriendly": false,
+  "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 10,
-  "luxuryScore": 5,
-  "budgetScore": 7,
   "topAttractions": [
     {
-      "name": "Pangong Tso Lake",
-      "description": "The iconic 134 km long glacier lake at 4,350m — the highest saltwater lake in the world. Famously featured in 3 Idiots. Colors shift from azure to emerald to violet through the day. Camping on the banks (₹1,500–3,000). Permits required.",
-      "location": "150 km from Leh"
+      "id": "attr-1",
+      "name": "Pangong Tso (4,225m)",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "134 km colour-changing glacial lake stretching from Ladakh into Tibet.",
+      "duration": "Half Day",
+      "entryFee": "Permit",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FPangong_Tso_2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 34.1346,
+        "lng": 77.5591
+      },
+      "location": "Leh & Pangong Tso, Ladakh"
     },
     {
-      "name": "Nubra Valley via Khardung La",
-      "description": "Khardung La (5,359m) — once claimed world's highest motorable road — leads to the Nubra Valley: white sand dunes, double-humped Bactrian camels, and orchid gardens. Diskit Monastery has a 32m Maitreya Buddha statue.",
-      "location": "120 km from Leh"
+      "id": "attr-2",
+      "name": "Nubra Valley & Hunder Dunes",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Cold-desert silver sand dunes crossed via Khardung La (5,359m) with Bactrian camels.",
+      "duration": "1–2 days",
+      "entryFee": "Permit",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbb%2FHunder-Ladakh_Region%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 34.1466,
+        "lng": 77.5711
+      },
+      "location": "Leh & Pangong Tso, Ladakh"
     },
     {
-      "name": "Hemis Monastery & Hemis National Park",
-      "description": "Ladakh's largest and richest monastery (17th century). Houses rare thangkas and 2-storey Thangka of the Dalai Lama. Adjacent Hemis National Park is the world's best snow leopard habitat (250+ individuals).",
-      "location": "45 km from Leh"
-    },
-    {
-      "name": "Thiksey Monastery",
-      "description": "A stunning 12-story monastery resembling Potala Palace in Lhasa. 500-year-old Maitreya Buddha statue (15m). The dawn puja (4 AM) is one of the most atmospheric experiences in India.",
-      "location": "19 km from Leh"
-    },
-    {
-      "name": "Magnetic Hill & Sangam Confluence",
-      "description": "Magnetic Hill (3,198m) — an optical illusion where vehicles appear to roll uphill. 3 km away: Sangam, the dramatic confluence of the turquoise Zanskar and brown Indus rivers. Rafting on the Zanskar available (₹800).",
-      "location": "30 km from Leh"
+      "id": "attr-3",
+      "name": "Thiksey & Hemis Monasteries",
+      "category": "Pilgrimage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Iconic multi-tiered Tibetan monasteries housing giant Maitreya Buddha statues.",
+      "duration": "2 hours",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0c%2FGreat_Chorten_at_Tikse.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 34.1586,
+        "lng": 77.5831
+      },
+      "location": "Leh & Pangong Tso, Ladakh"
     }
   ],
-  "activities": [
-    "Motorcycle road trip on Manali–Leh or Srinagar–Leh",
-    "Pangong Lake camping (₹1,500)",
-    "Snow leopard trekking (Jan–Mar, ₹15,000+ with guide)",
-    "Rafting on Zanskar (₹800)",
-    "Chadar Frozen River Trek (Jan–Feb)",
-    "Markha Valley Trek (5–10 days)",
-    "Stargazing in Diskit"
-  ],
   "localFood": [
-    "Thukpa (barley noodle soup)",
-    "Skyu (pasta with root vegetables)",
-    "Butter tea (po cha)",
-    "Chang (local barley beer)",
-    "Chhurpi (dried yak cheese)",
-    "Tsampa (roasted barley flour)",
-    "Ladakhi bread (khambir) with butter"
+    "Skyu & Mokthuk (Ladakhi Soup Dumplings)",
+    "Chhang & Butter Tea",
+    "Fresh Apricot Jam & Juice"
   ],
   "shopping": [
-    "Pashmina shawls (genuine — ₹5,000–25,000)",
-    "Thangka paintings",
-    "Buddhist prayer flags and wheels",
-    "Lapis lazuli and turquoise jewelry",
-    "Tibetan carpets",
-    "Apricot oil and dried apricots (Leh is famous for these — ₹300–600)"
+    "Ladakh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "The Grand Dragon Ladakh",
-      "tier": "Luxury",
-      "pricePerNight": 15000,
-      "rating": 4.6
+      "name": "Leh & Pangong Tso Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Nimmu House",
-      "tier": "Mid-range",
-      "pricePerNight": 6000,
-      "rating": 4.5
+      "name": "Ladakh Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Pangong Retreat Camp",
-      "tier": "Budget",
-      "pricePerNight": 2000,
-      "rating": 4.4
+      "name": "Zostel / Backpacker Hostel Leh",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Leh Traditional Kitchen",
+      "cuisine": "Ladakh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "ACCLIMATIZE: spend 2 full days in Leh doing nothing strenuous before any activity",
-    "Inner Line Permit required for Nubra, Pangong, Tso Moriri (₹400 — get in Leh DC office)",
-    "Altitude sickness is real — carry Diamox",
-    "June has best road conditions and clearest skies"
+    "Visit during May–Sep for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Extreme cold gear (down jacket, thermals)",
-    "High-SPF sunscreen (UV at 3,500m is severe)",
-    "Sunglasses (glacier glasses for trekking)",
-    "Altitude sickness medicine",
-    "Portable charger (power cuts frequent)"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
   ],
-  "culture": "Ladakh is culturally Tibetan — the language, script, food, music, and religion (Vajrayana Buddhism) are all Tibetan. The Ladakhi people are warm, honest, and deeply spiritual. The monastery festivals (Hemis Tsechu, Losar) are spectacular cultural events.",
-  "festivals": [
-    "Hemis Tsechu (Jun — largest Ladakhi festival with masked dances)",
-    "Losar (Dec/Jan — Tibetan New Year)",
-    "Ladakh Festival (Sep — Leh — cultural shows, polo)",
-    "Dosmoche Festival (Mar — Leh Palace)"
+  "culture": "Leh & Pangong Tso reflects the living traditions, festivals, and cuisine of Ladakh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG%2F3840px-Leh_City_seen_from_Shanti_Stupa.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FPangong_Tso_2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbb%2FHunder-Ladakh_Region%252C_India.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0c%2FGreat_Chorten_at_Tikse.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 617,
-      "flight": {
-        "priceMin": 2775,
-        "priceMax": 10191,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 740,
-        "priceMax": 1727,
-        "duration": "7h 42m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 493,
-        "priceMax": 1110,
-        "duration": "10h 16m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7402,
-        "priceMax": 11103,
-        "duration": "8h 48m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Leh & Pangong Tso route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4d%2FLeh_City_seen_from_Shanti_Stupa.JPG%2F3840px-Leh_City_seen_from_Shanti_Stupa.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
     },
-    "Mumbai": {
-      "distanceKm": 1740,
-      "flight": {
-        "priceMin": 7828,
-        "priceMax": 13773,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2087,
-        "priceMax": 4871,
-        "duration": "21h 44m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1391,
-        "priceMax": 3131,
-        "duration": "28h 59m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20876,
-        "priceMax": 31314,
-        "duration": "24h 51m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 2355,
-      "flight": {
-        "priceMin": 10598,
-        "priceMax": 13917,
-        "duration": "2.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2826,
-        "priceMax": 6594,
-        "duration": "29h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1884,
-        "priceMax": 4239,
-        "duration": "39h 15m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 28262,
-        "priceMax": 42393,
-        "duration": "33h 38m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 2359,
-      "flight": {
-        "priceMin": 10613,
-        "priceMax": 17318,
-        "duration": "2.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2830,
-        "priceMax": 6604,
-        "duration": "29h 28m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1886,
-        "priceMax": 4245,
-        "duration": "39h 18m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 28303,
-        "priceMax": 42454,
-        "duration": "33h 41m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1663,
-      "flight": {
-        "priceMin": 7481,
-        "priceMax": 12815,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1995,
-        "priceMax": 4655,
-        "duration": "20h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1330,
-        "priceMax": 2992,
-        "duration": "27h 42m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 19950,
-        "priceMax": 29926,
-        "duration": "23h 45m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1867,
-      "flight": {
-        "priceMin": 8400,
-        "priceMax": 11454,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2240,
-        "priceMax": 5226,
-        "duration": "23h 20m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1493,
-        "priceMax": 3360,
-        "duration": "31h 6m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 22400,
-        "priceMax": 33600,
-        "duration": "26h 40m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1330,
-      "flight": {
-        "priceMin": 5985,
-        "priceMax": 13429,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1596,
-        "priceMax": 3724,
-        "duration": "16h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1064,
-        "priceMax": 2394,
-        "duration": "22h 10m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15960,
-        "priceMax": 23941,
-        "duration": "19h 0m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1777,
-      "flight": {
-        "priceMin": 7996,
-        "priceMax": 11891,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2132,
-        "priceMax": 4975,
-        "duration": "22h 12m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1421,
-        "priceMax": 3198,
-        "duration": "29h 36m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21322,
-        "priceMax": 31984,
-        "duration": "25h 23m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F8b%2FPangong_Tso_2.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

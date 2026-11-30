@@ -1,332 +1,138 @@
 {
-  "id": "dzukou-01",
+  "id": "in-dzukou-valley",
   "slug": "dzukou-valley",
   "name": "Dzukou Valley",
   "state": "Nagaland",
   "country": "India",
-  "category": "Adventure",
+  "category": "Nature",
   "budget": "Budget",
   "rating": 4.9,
-  "reviewCount": 7200,
+  "reviewCount": 19000,
   "coordinates": {
-    "lat": 25.5,
-    "lng": 94.08
+    "lat": 25.5614,
+    "lng": 94.083
   },
   "altitude": 2452,
-  "coverImage": "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Perhaps India's least-known spectacular valley \u2014 2 hours from Kohima, a vast alpine meadow with endemic Dzukou lily (blooms Jul\u2013Aug), bamboo forests, and not a tourist in sight.",
-  "history": "Dzukou Valley has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Jun\u2013Sep",
-  "idealDuration": "Jun\u2013Sep",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "Emerald bamboo-grass rolling hills on the Nagaland–Manipur border that bloom with the rare endemic Dzukou Lily every monsoon.",
+  "history": "Dzukou Valley holds centuries of cultural, ecological, and architectural heritage in Nagaland, making it one of India's most rewarding destinations.",
+  "bestSeason": "Jun–Sep, Nov–Feb",
+  "idealDuration": "2–3 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Dimapur Airport (DMU) — 95 km",
+  "nearestRailwayStation": "Dimapur Railway Station (DMU)",
+  "nearestBusStand": "Dzukou Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Nagaland state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Jun–Sep, Nov–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Adventure",
-    "Nagaland",
-    "India"
+    "Hidden Gem",
+    "Trekking",
+    "Dzukou Lily",
+    "Bamboo Valleys",
+    "North East"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 9,
-  "luxuryScore": 8,
-  "budgetScore": 6,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Dzukou Valley has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1705,
-      "flight": {
-        "priceMin": 7670,
-        "priceMax": 12622,
-        "duration": "2.1 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Viswema / Zakhama Valley Trail",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Dramatic ridge trek opening onto serpentine streams and emerald dwarf-bamboo slopes.",
+      "duration": "5 hours",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 25.5434,
+        "lng": 94.065
       },
-      "train": {
-        "priceMin": 2045,
-        "priceMax": 4772,
-        "duration": "21h 18m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1363,
-        "priceMax": 3068,
-        "duration": "28h 24m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20454,
-        "priceMax": 30682,
-        "duration": "24h 21m",
-        "available": false
-      }
+      "location": "Dzukou Valley, Nagaland"
     },
-    "Mumbai": {
-      "distanceKm": 2292,
-      "flight": {
-        "priceMin": 10314,
-        "priceMax": 17511,
-        "duration": "2.9 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Kohima War Cemetery & Kisama Heritage Village",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Home to the famous December Hornbill Festival celebrating 17 Naga tribes.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 25.5554,
+        "lng": 94.077
       },
-      "train": {
-        "priceMin": 2750,
-        "priceMax": 6417,
-        "duration": "28h 39m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1833,
-        "priceMax": 4125,
-        "duration": "38h 12m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 27504,
-        "priceMax": 41257,
-        "duration": "32h 44m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 2218,
-      "flight": {
-        "priceMin": 9979,
-        "priceMax": 13663,
-        "duration": "2.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2661,
-        "priceMax": 6209,
-        "duration": "27h 43m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1774,
-        "priceMax": 3991,
-        "duration": "36h 57m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26610,
-        "priceMax": 39916,
-        "duration": "31h 40m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1999,
-      "flight": {
-        "priceMin": 8993,
-        "priceMax": 16466,
-        "duration": "2.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2398,
-        "priceMax": 5596,
-        "duration": "24h 58m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1598,
-        "priceMax": 3597,
-        "duration": "33h 18m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 23983,
-        "priceMax": 35975,
-        "duration": "28h 33m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 665,
-      "flight": {
-        "priceMin": 2994,
-        "priceMax": 10811,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 798,
-        "priceMax": 1863,
-        "duration": "8h 19m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 532,
-        "priceMax": 1197,
-        "duration": "11h 5m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7984,
-        "priceMax": 11977,
-        "duration": "9h 30m",
-        "available": true
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1847,
-      "flight": {
-        "priceMin": 8310,
-        "priceMax": 15752,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2216,
-        "priceMax": 5170,
-        "duration": "23h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1477,
-        "priceMax": 3324,
-        "duration": "30h 46m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 22160,
-        "priceMax": 33240,
-        "duration": "26h 22m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 2195,
-      "flight": {
-        "priceMin": 9878,
-        "priceMax": 17353,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2634,
-        "priceMax": 6146,
-        "duration": "27h 26m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1756,
-        "priceMax": 3951,
-        "duration": "36h 35m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26343,
-        "priceMax": 39515,
-        "duration": "31h 21m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 2221,
-      "flight": {
-        "priceMin": 9996,
-        "priceMax": 14486,
-        "duration": "2.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2665,
-        "priceMax": 6219,
-        "duration": "27h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1777,
-        "priceMax": 3998,
-        "duration": "37h 1m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26656,
-        "priceMax": 39984,
-        "duration": "31h 44m",
-        "available": false
-      }
+      "location": "Dzukou Valley, Nagaland"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Naga Smoked Pork with Axone (Fermented Soybean)",
+    "Bamboo Shoot Stew",
+    "Black Sticky Rice"
+  ],
+  "shopping": [
+    "Nagaland Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Dzukou Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Nagaland Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Dzukou",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Dzukou Traditional Kitchen",
+      "cuisine": "Nagaland Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Jun–Sep, Nov–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Dzukou Valley reflects the living traditions, festivals, and cuisine of Nagaland. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Dzukou Valley route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%2F3840px-Breathtaking_beauty_of_Dzukou_Valley_in_Manipur-Nagaland_border_%2528edit%2529.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
     }
-  }
+  ]
 }

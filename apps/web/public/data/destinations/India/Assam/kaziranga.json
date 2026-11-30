@@ -1,334 +1,138 @@
 {
-  "id": "kaziranga-01",
+  "id": "in-kaziranga",
   "slug": "kaziranga",
-  "name": "Kaziranga National Park",
+  "name": "Kaziranga & Majuli Island",
   "state": "Assam",
   "country": "India",
-  "category": "Wildlife",
+  "category": "Nature",
   "budget": "Mid-range",
-  "rating": 4.9,
-  "reviewCount": 56000,
+  "rating": 4.8,
+  "reviewCount": 82000,
   "coordinates": {
     "lat": 26.5775,
-    "lng": 93.1697
+    "lng": 93.1711
   },
-  "altitude": 40,
-  "coverImage": "https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1575550959106-5a7defe28b56?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1534188753412-3e26d0d618d6?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1535591273668-578e31182c4f?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1534567153574-2b12153a87f0?w=1200&auto=format&fit=crop"
-  ],
-  "description": "UNESCO World Heritage \u2014 home to 2/3 of the world's one-horned rhinoceros population (2,600+). Also India's densest tiger population. Elephant safaris for rhino at dawn are extraordinary.",
-  "history": "Kaziranga National Park has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Nov\u2013Apr",
-  "idealDuration": "Nov\u2013Apr",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 65,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "UNESCO tall-elephant-grassland home to two-thirds of the world’s Great One-Horned Rhinoceroses, paired with Majuli—the world’s largest inhabited river island.",
+  "history": "Kaziranga & Majuli Island holds centuries of cultural, ecological, and architectural heritage in Assam, making it one of India's most rewarding destinations.",
+  "bestSeason": "Nov–Apr",
+  "idealDuration": "3–4 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jorhat (97 km) / Guwahati (217 km)",
+  "nearestRailwayStation": "Furkating / Jorhat",
+  "nearestBusStand": "Kaziranga & Majuli Island Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Assam state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Nov–Apr. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Rhino",
-    "UNESCO",
-    "Tiger",
-    "Elephant Safari",
-    "Assam"
+    "One-Horned Rhino",
+    "UNESCO Natural",
+    "Majuli River Island",
+    "Brahmaputra",
+    "Satras"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 8,
-  "luxuryScore": 4,
-  "budgetScore": 9,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Kaziranga National Park has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 1588,
-      "flight": {
-        "priceMin": 7145,
-        "priceMax": 11114,
-        "duration": "2.0 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Kaziranga Central & Western Range Safari",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Jeep & elephant safaris spotting one-horned rhinos, wild water buffalo, and Bengal tigers.",
+      "duration": "3 hours",
+      "entryFee": "₹1,500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 26.5595,
+        "lng": 93.1531
       },
-      "train": {
-        "priceMin": 1905,
-        "priceMax": 4445,
-        "duration": "19h 50m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1270,
-        "priceMax": 2858,
-        "duration": "26h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 19053,
-        "priceMax": 28580,
-        "duration": "22h",
-        "available": false
-      }
+      "location": "Kaziranga & Majuli Island, Assam"
     },
-    "Mumbai": {
-      "distanceKm": 2237,
-      "flight": {
-        "priceMin": 10066,
-        "priceMax": 15659,
-        "duration": "2.8 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Majuli Island Neo-Vaishnavite Satras",
+      "category": "Culture",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Ferry across the Brahmaputra to Samaguri Satra’s traditional bamboo mask makers.",
+      "duration": "Full Day",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 26.5715,
+        "lng": 93.1651
       },
-      "train": {
-        "priceMin": 2684,
-        "priceMax": 6263,
-        "duration": "27h 57m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1789,
-        "priceMax": 4026,
-        "duration": "37h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26844,
-        "priceMax": 40266,
-        "duration": "31h",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 2219,
-      "flight": {
-        "priceMin": 9987,
-        "priceMax": 15535,
-        "duration": "2.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2663,
-        "priceMax": 6214,
-        "duration": "27h 44m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1775,
-        "priceMax": 3994,
-        "duration": "36h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26632,
-        "priceMax": 39949,
-        "duration": "31h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 2015,
-      "flight": {
-        "priceMin": 9066,
-        "priceMax": 14103,
-        "duration": "2.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2417,
-        "priceMax": 5641,
-        "duration": "25h 11m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1611,
-        "priceMax": 3626,
-        "duration": "33h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 24177,
-        "priceMax": 36266,
-        "duration": "28h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 659,
-      "flight": {
-        "priceMin": 2965,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 790,
-        "priceMax": 1845,
-        "duration": "8h 14m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 527,
-        "priceMax": 1186,
-        "duration": "10h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7908,
-        "priceMax": 11862,
-        "duration": "9h",
-        "available": true
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1824,
-      "flight": {
-        "priceMin": 8209,
-        "priceMax": 12769,
-        "duration": "2.3 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2189,
-        "priceMax": 5107,
-        "duration": "22h 48m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1459,
-        "priceMax": 3283,
-        "duration": "30h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 21890,
-        "priceMax": 32836,
-        "duration": "26h",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 2114,
-      "flight": {
-        "priceMin": 9512,
-        "priceMax": 14797,
-        "duration": "2.6 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2536,
-        "priceMax": 5919,
-        "duration": "26h 25m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1691,
-        "priceMax": 3805,
-        "duration": "35h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25367,
-        "priceMax": 38051,
-        "duration": "30h",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 2173,
-      "flight": {
-        "priceMin": 9777,
-        "priceMax": 15209,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2607,
-        "priceMax": 6083,
-        "duration": "27h 9m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1738,
-        "priceMax": 3910,
-        "duration": "36h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26073,
-        "priceMax": 39109,
-        "duration": "31h",
-        "available": false
-      }
+      "location": "Kaziranga & Majuli Island, Assam"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Assamese Khar & Masor Tenga (Sour Fish Curry)",
+    "Jolpan (Bora Rice & Curd)",
+    "Assam Orthodox Tea"
+  ],
+  "shopping": [
+    "Assam Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Kaziranga & Majuli Island Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Assam Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Kaziranga",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Kaziranga Traditional Kitchen",
+      "cuisine": "Assam Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Nov–Apr for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Kaziranga & Majuli Island reflects the living traditions, festivals, and cuisine of Assam. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Kaziranga & Majuli Island route",
+      "placesCount": 2,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 2,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffe%2FBeauty_of_Kaziranga_National_Park.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
     }
-  }
+  ]
 }

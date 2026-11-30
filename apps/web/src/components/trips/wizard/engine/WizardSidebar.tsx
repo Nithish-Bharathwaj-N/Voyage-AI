@@ -18,7 +18,7 @@ export function WizardSidebar({ steps }: { steps: SidebarStep[] }) {
   return (
     <div className="p-8 h-full flex flex-col">
       <div className="mb-10">
-        <h1 className="text-xl font-bold text-foreground">VoyageAI</h1>
+        <h1 className="text-xl font-bold text-foreground">ROAMIQ</h1>
         <p className="text-xs text-muted-foreground mt-1 tracking-wide uppercase font-semibold">Trip Planner</p>
       </div>
 

@@ -34,7 +34,7 @@ export function HeroInvitation() {
           <div className="w-8 h-8 bg-white/10 backdrop-blur-md rounded-xl flex items-center justify-center text-white border border-white/20">
             <Sparkles className="w-4 h-4" />
           </div>
-          <span className="font-black text-white text-xl tracking-widest uppercase">VoyageAI</span>
+          <span className="font-black text-white text-xl tracking-widest uppercase">ROAMIQ</span>
         </div>
 
         {/* Powerful Headline */}

@@ -1,0 +1,155 @@
+{
+  "id": "in-havelock-andaman",
+  "slug": "havelock-andaman",
+  "name": "Havelock Island (Swaraj Dweep)",
+  "state": "Andaman and Nicobar Islands",
+  "country": "India",
+  "category": "Beach",
+  "budget": "Mid-range",
+  "rating": 4.9,
+  "reviewCount": 138000,
+  "coordinates": {
+    "lat": 11.9761,
+    "lng": 92.9876
+  },
+  "altitude": 5,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "Tropical Bay of Bengal paradise famed for Radhanagar Beach (repeatedly voted Asia’s finest), vibrant coral reef scuba diving, bioluminescent night kayaking, and Elephant Beach.",
+  "history": "Havelock Island (Swaraj Dweep) holds centuries of cultural, ecological, and architectural heritage in Andaman and Nicobar Islands, making it one of India's most rewarding destinations.",
+  "bestSeason": "Nov–May",
+  "idealDuration": "4–5 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Veer Savarkar International Airport, Port Blair (IXZ) + Ferry",
+  "nearestRailwayStation": "Ferry / Flight from Chennai or Kolkata",
+  "nearestBusStand": "Havelock Island (Swaraj Dweep) Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Andaman and Nicobar Islands state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Nov–May. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Tropical Island",
+    "Scuba Diving",
+    "Radhanagar Beach",
+    "Bioluminescence",
+    "Coral Reefs"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Radhanagar Beach (Beach No. 7)",
+      "category": "Beach",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Powder-white sand curve backed by rainforest giant padauk trees and vivid sunsets.",
+      "duration": "3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FRadhanagar_Beach_in_the_Andaman_and_Nicobar_Islands.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 11.9581,
+        "lng": 92.9696
+      },
+      "location": "Havelock Island (Swaraj Dweep), Andaman and Nicobar Islands"
+    },
+    {
+      "id": "attr-2",
+      "name": "Elephant Beach Snorkeling & Reef Walk",
+      "category": "Beach",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Shallow staghorn coral gardens teeming with parrotfish and clownfish.",
+      "duration": "3 hours",
+      "entryFee": "₹1,000",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 11.9701,
+        "lng": 92.9816
+      },
+      "location": "Havelock Island (Swaraj Dweep), Andaman and Nicobar Islands"
+    },
+    {
+      "id": "attr-3",
+      "name": "Nemo Reef Scuba Diving",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Beginner-friendly PADI shore dives amidst pristine Andaman marine life.",
+      "duration": "2 hours",
+      "entryFee": "₹3,500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 11.9821,
+        "lng": 92.9936
+      },
+      "location": "Havelock Island (Swaraj Dweep), Andaman and Nicobar Islands"
+    }
+  ],
+  "localFood": [
+    "Grilled Andaman Red Snapper & Lobster",
+    "Coconut Prawn Curry",
+    "Fresh Tender Coconut Water"
+  ],
+  "shopping": [
+    "Andaman and Nicobar Islands Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Havelock Island (Swaraj Dweep) Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Andaman and Nicobar Islands Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Havelock",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Havelock Traditional Kitchen",
+      "cuisine": "Andaman and Nicobar Islands Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Nov–May for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Havelock Island (Swaraj Dweep) reflects the living traditions, festivals, and cuisine of Andaman and Nicobar Islands. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FRadhanagar_Beach_in_the_Andaman_and_Nicobar_Islands.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Havelock Island (Swaraj Dweep) route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FHavelock%252C_Andaman_%2526_Nicobar_Islands.JPG%2F3840px-Havelock%252C_Andaman_%2526_Nicobar_Islands.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F72%2FRadhanagar_Beach_in_the_Andaman_and_Nicobar_Islands.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

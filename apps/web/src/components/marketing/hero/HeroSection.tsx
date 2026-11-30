@@ -23,7 +23,7 @@ export function HeroSection() {
           >
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary text-secondary-foreground text-sm font-medium w-fit">
               <span className="flex h-2 w-2 rounded-full bg-primary animate-pulse"></span>
-              VoyageAI V2 is now in beta
+              ROAMIQ V2 is now in beta
             </div>
             
             <Heading level={1} className="leading-[1.1]">
@@ -70,7 +70,7 @@ export function HeroSection() {
                 </div>
                 <div className="mx-auto flex h-6 items-center rounded-md bg-background px-3 text-xs text-muted-foreground shadow-sm border border-border/50">
                   <Icon name="Lock" size={10} className="mr-1.5" />
-                  voyageai.com/planner
+                  roamiq.ai/planner
                 </div>
               </div>
               
@@ -86,7 +86,7 @@ export function HeroSection() {
                 <div className="flex-1 p-6 flex flex-col gap-4 relative overflow-hidden">
                   <div className="flex items-center justify-between">
                     <div>
-                      <h4 className="font-semibold text-lg">Paris Getaway</h4>
+                      <h4 className="font-semibold text-lg">Udaipur Lake Escape</h4>
                       <p className="text-xs text-muted-foreground">Oct 12 - Oct 15 • 3 Travelers</p>
                     </div>
                     <Badge>Planned</Badge>

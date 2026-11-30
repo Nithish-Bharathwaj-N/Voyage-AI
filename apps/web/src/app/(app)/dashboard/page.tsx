@@ -2,26 +2,24 @@
 
 import React, { useEffect, useState } from 'react';
 import { DashboardHero } from '@/components/dashboard/DashboardHero';
+import { CommandHub } from '@/components/dashboard/CommandHub';
 import { ContinueJourney } from '@/components/dashboard/ContinueJourney';
+import { InteractiveGlobeSection } from '@/components/dashboard/globe/InteractiveGlobeSection';
 import { TrendingDestinations } from '@/components/dashboard/TrendingDestinations';
-import { SeasonalRecommendations } from '@/components/dashboard/SeasonalRecommendations';
-import { TravelInspiration } from '@/components/dashboard/TravelInspiration';
 import { UpcomingFestivals } from '@/components/dashboard/UpcomingFestivals';
 import { SmartInsights } from '@/components/dashboard/SmartInsights';
-import { TravelStatistics } from '@/components/dashboard/TravelStatistics';
 import { DashboardCollections } from '@/components/dashboard/DashboardCollections';
 import { LiveWeather } from '@/components/dashboard/LiveWeather';
-import { TravelNews } from '@/components/dashboard/TravelNews';
 import { FloatingAssistant } from '@/components/dashboard/FloatingAssistant';
+import { PageTransition, SpatialReveal } from '@/components/motion/MotionPrimitives';
 import { useDashboardData } from '@/hooks/useDashboardData';
 
 export default function DashboardPage() {
   const [destinations, setDestinations] = useState<any[]>([]);
-  const { data: dashboardData, isLoading: dashboardLoading } = useDashboardData();
+  const { data: dashboardData } = useDashboardData();
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    // Fetch destinations JSON (we still need this for Explore/Trending)
     fetch(`/data/destinations/destinations-index.json?v=` + Date.now())
       .then(res => res.json())
       .then(data => {
@@ -35,51 +33,60 @@ export default function DashboardPage() {
   }, []);
 
   return (
-    <div className="w-full flex-1 overflow-y-auto bg-slate-50 font-sans selection:bg-indigo-100 selection:text-indigo-900 pb-32">
-      <main className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 space-y-24 py-8">
-        {/* HERO */}
+    <PageTransition className="w-full flex-1 overflow-y-auto bg-[#F8FAFC] font-sans selection:bg-cyan-500/20 selection:text-[#0A1428] pb-24">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+        {/* 1. CINEMATIC HERO SEARCH & CATEGORY STRIP */}
         <DashboardHero />
 
-        {/* SECTION 1: Continue Your Journey */}
-        <ContinueJourney trips={dashboardData?.upcomingTrips || []} />
+        {/* 2. UNIFIED COMMAND HUB (4 INSTANT MODULES) */}
+        <SpatialReveal>
+          <CommandHub />
+        </SpatialReveal>
 
-        {/* SECTION 2: Trending Across India */}
-        {!loading && <TrendingDestinations destinations={destinations} />}
+        {/* 3. INTERACTIVE 3D SPATIAL GLOBE */}
+        {!loading && destinations.length > 0 && (
+          <SpatialReveal delay={0.05}>
+            <InteractiveGlobeSection destinations={destinations} />
+          </SpatialReveal>
+        )}
 
-        {/* SECTION 3: Seasonal Recommendations */}
-        <SeasonalRecommendations />
+        {/* 4. ACTIVE & UPCOMING JOURNEYS */}
+        <SpatialReveal>
+          <ContinueJourney trips={dashboardData?.upcomingTrips || []} />
+        </SpatialReveal>
 
-        {/* SECTION 4: Travel Inspiration */}
-        {!loading && <TravelInspiration destinations={destinations} />}
+        {/* 5. TRENDING ACROSS INDIA (3D TILT SPATIAL CARDS) */}
+        {!loading && (
+          <SpatialReveal>
+            <TrendingDestinations destinations={destinations} />
+          </SpatialReveal>
+        )}
 
-        {/* SECTION 5: Upcoming Festivals */}
-        <UpcomingFestivals />
+        {/* 6. LIVE TELEMETRY & SMART INSIGHTS */}
+        <SpatialReveal>
+          <section className="grid grid-cols-1 lg:grid-cols-12 gap-6 mb-12 items-start">
+            <div className="lg:col-span-5">
+              <LiveWeather />
+            </div>
+            <div className="lg:col-span-7">
+              <SmartInsights />
+            </div>
+          </section>
+        </SpatialReveal>
 
-        {/* Two-Column Layout for Data-Heavy Sections */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          <div className="lg:col-span-2 space-y-24">
-            {/* SECTION 6: Smart Travel Insights */}
-            <SmartInsights />
+        {/* 7. UPCOMING CULTURAL FESTIVALS (2026–2027) */}
+        <SpatialReveal>
+          <UpcomingFestivals />
+        </SpatialReveal>
 
-            {/* SECTION 7: Travel Statistics */}
-            <TravelStatistics statistics={dashboardData?.statistics} />
-          </div>
-
-          <div className="space-y-12">
-            {/* SECTION 11: Live Weather */}
-            <LiveWeather />
-
-            {/* SECTION 12: Travel News */}
-            <TravelNews />
-          </div>
-        </div>
-
-        {/* SECTION 8: Collections */}
-        <DashboardCollections collections={dashboardData?.collections} />
+        {/* 8. CURATED THEMATIC COLLECTIONS */}
+        <SpatialReveal>
+          <DashboardCollections collections={dashboardData?.collections} />
+        </SpatialReveal>
       </main>
 
-      {/* SECTION 9 & 10: Persistent AI Assistant & Quick Actions */}
+      {/* PERSISTENT AI COPILOT */}
       <FloatingAssistant />
-    </div>
+    </PageTransition>
   );
 }

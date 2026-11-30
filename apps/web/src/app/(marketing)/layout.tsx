@@ -4,19 +4,19 @@ import { MarketingNavbar } from '../../components/marketing/navbar/MarketingNavb
 import { MarketingFooter } from '../../components/marketing/footer/MarketingFooter';
 
 export const metadata: Metadata = {
-  title: 'VoyageAI | Travel Intelligence Platform',
+  title: 'ROAMIQ | Travel Intelligence Platform',
   description: 'Plan smarter. Travel confidently. Powered by intelligent planning.',
   openGraph: {
-    title: 'VoyageAI | Travel Intelligence Platform',
+    title: 'ROAMIQ | Travel Intelligence Platform',
     description: 'Plan smarter. Travel confidently. Powered by intelligent planning.',
-    url: 'https://voyageai.com',
-    siteName: 'VoyageAI',
+    url: 'https://roamiq.ai',
+    siteName: 'ROAMIQ',
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'VoyageAI | Travel Intelligence Platform',
+    title: 'ROAMIQ | Travel Intelligence Platform',
     description: 'Plan smarter. Travel confidently. Powered by intelligent planning.',
   },
 };

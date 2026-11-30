@@ -10,7 +10,7 @@ export class ToolRegistry {
   private registerTools() {
     this.tools.set('SearchTool', {
       name: 'SearchTool',
-      description: 'Search the VoyageAI database for destinations, trips, or collections.',
+      description: 'Search the ROAMIQ database for destinations, trips, or collections.',
       parameters: {
         query: { type: 'string', description: 'The search query', required: true }
       },

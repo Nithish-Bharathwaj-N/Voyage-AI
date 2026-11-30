@@ -1,0 +1,157 @@
+{
+  "id": "in-shillong-cherrapunji",
+  "slug": "shillong-cherrapunji",
+  "name": "Shillong & Cherrapunji",
+  "state": "Meghalaya",
+  "country": "India",
+  "category": "Hill Station",
+  "budget": "Mid-range",
+  "rating": 4.9,
+  "reviewCount": 95000,
+  "coordinates": {
+    "lat": 25.2702,
+    "lng": 91.7323
+  },
+  "altitude": 1496,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FNohKaLikai_Falls_V2_Wiki.jpg%2F3840px-NohKaLikai_Falls_V2_Wiki.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "The \"Abode of Clouds\" showcasing Nohkalikai’s 340m plunge waterfall, crystal-clear Umngot River at Dawki, Asia’s cleanest village Mawlynnong, and living Khasi root bridges.",
+  "history": "Shillong & Cherrapunji holds centuries of cultural, ecological, and architectural heritage in Meghalaya, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–May",
+  "idealDuration": "4–5 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Shillong Airport (SHL) / Guwahati (GAU) — 115 km",
+  "nearestRailwayStation": "Guwahati Railway Station (GHY)",
+  "nearestBusStand": "Shillong & Cherrapunji Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Meghalaya state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–May. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Abode of Clouds",
+    "Living Root Bridges",
+    "Dawki Crystal River",
+    "Waterfalls",
+    "Khasi Hills"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Nongriat Double Decker Living Root Bridge",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "3,500-step rainforest descent to 200-year-old living Ficus elastica root bridges.",
+      "duration": "4–5 hours",
+      "entryFee": "₹50",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FLiving_root_bridges_of_Nongriat_village_in_East_Khasi_Hills_district%252C_Meghalaya_JEG7387.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.2522,
+        "lng": 91.7143
+      },
+      "location": "Shillong & Cherrapunji, Meghalaya"
+    },
+    {
+      "id": "attr-2",
+      "name": "Nohkalikai Falls",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "India’s tallest plunge waterfall dropping 340m into an emerald canyon.",
+      "duration": "1 hour",
+      "entryFee": "₹20",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb4%2FNohkalikai_fall.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.2642,
+        "lng": 91.7263
+      },
+      "location": "Shillong & Cherrapunji, Meghalaya"
+    },
+    {
+      "id": "attr-3",
+      "name": "Umngot River (Dawki) & Mawlynnong",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Glass-clear river boating on the Bangladesh border and cleanest village.",
+      "duration": "Half Day",
+      "entryFee": "₹500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FUmngot_River_View_%25282%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.2762,
+        "lng": 91.7383
+      },
+      "location": "Shillong & Cherrapunji, Meghalaya"
+    }
+  ],
+  "localFood": [
+    "Jadoh (Khasi Spiced Red Rice)",
+    "Dohneiiong (Pork in Black Sesame)",
+    "Tungrymbai & Shillong Pineapples"
+  ],
+  "shopping": [
+    "Meghalaya Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Shillong & Cherrapunji Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Meghalaya Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Shillong",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Shillong Traditional Kitchen",
+      "cuisine": "Meghalaya Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–May for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Shillong & Cherrapunji reflects the living traditions, festivals, and cuisine of Meghalaya. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F78%2FNohKaLikai_Falls_V2_Wiki.jpg%2F3840px-NohKaLikai_Falls_V2_Wiki.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FLiving_root_bridges_of_Nongriat_village_in_East_Khasi_Hills_district%252C_Meghalaya_JEG7387.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fb4%2FNohkalikai_fall.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F03%2FUmngot_River_View_%25282%2529.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Shillong & Cherrapunji route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FCherrapunji.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F99%2FLiving_root_bridges_of_Nongriat_village_in_East_Khasi_Hills_district%252C_Meghalaya_JEG7387.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

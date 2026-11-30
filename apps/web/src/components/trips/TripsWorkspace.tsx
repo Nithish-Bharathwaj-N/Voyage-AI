@@ -8,6 +8,8 @@ import { useTripsSelection } from '@/lib/trips/hooks/useTripsSelection';
 import { searchTrips, getTabCounts } from '@/lib/trips/selectors/tripSelectors';
 import { useSearch } from '@/components/search/SearchProvider';
 import { TripToolbar } from './toolbar/TripToolbar';
+import { PageBanner } from '@/components/layout/PageBanner';
+import { Bookmark } from 'lucide-react';
 import { BulkActionBar } from './toolbar/BulkActionBar';
 import { StatisticsBar } from './statistics/StatisticsBar';
 import { StatisticsSkeleton } from './skeleton/TripGridSkeleton';
@@ -138,6 +140,14 @@ export function TripsWorkspace() {
 
   return (
     <div className="flex flex-col gap-6 pb-24">
+      <PageBanner
+        eyebrow="Journey Command"
+        eyebrowIcon={<Bookmark className="w-3.5 h-3.5 text-cyan-400" />}
+        title="My Trips & Itineraries"
+        subtitle="Manage active expeditions, AI-generated drafts, shared group routes, and curated India templates."
+        theme="trips"
+      />
+
       {/* Toolbar */}
       <TripToolbar onOpenGlobalSearch={handleOpenGlobalSearch} />
 

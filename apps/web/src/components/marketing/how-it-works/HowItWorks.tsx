@@ -8,7 +8,7 @@ const steps = [
   {
     num: '01',
     title: 'Describe your trip',
-    desc: 'Give the Copilot a vague idea or strict constraints. "3 days in Paris with kids, moderate budget."'
+    desc: 'Give the Copilot a vague idea or strict constraints. "3 days in Ooty & Coonoor with family, moderate budget."'
   },
   {
     num: '02',
@@ -32,7 +32,7 @@ export function HowItWorks() {
     <section id="how-it-works" className="py-24 bg-muted/30 border-y border-border/50">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="text-center max-w-3xl mx-auto mb-16">
-          <Heading level={2} className="mb-4">How VoyageAI works.</Heading>
+          <Heading level={2} className="mb-4">How ROAMIQ works.</Heading>
           <Text size="lg" variant="muted">From a vague idea to a perfect itinerary in minutes.</Text>
         </div>
 

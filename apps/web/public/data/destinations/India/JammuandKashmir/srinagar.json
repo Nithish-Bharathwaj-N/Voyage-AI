@@ -1,0 +1,156 @@
+{
+  "id": "in-srinagar",
+  "slug": "srinagar",
+  "name": "Srinagar & Gulmarg",
+  "state": "Jammu and Kashmir",
+  "country": "India",
+  "category": "Hill Station",
+  "budget": "Mid-range",
+  "rating": 4.8,
+  "reviewCount": 188000,
+  "coordinates": {
+    "lat": 34.0837,
+    "lng": 74.7973
+  },
+  "altitude": 1585,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FRed_and_Yellow_Tulips.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The \"Venice of Kashmir\" anchored by cedar houseboats on Dal Lake, terraced Mughal Gardens, floating vegetable markets, and the Gulmarg Gondola ski slopes.",
+  "history": "Srinagar & Gulmarg holds centuries of cultural, ecological, and architectural heritage in Jammu and Kashmir, making it one of India's most rewarding destinations.",
+  "bestSeason": "Mar–Oct, Dec–Feb",
+  "idealDuration": "4–5 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Sheikh ul-Alam International Airport, Srinagar (SXR)",
+  "nearestRailwayStation": "Srinagar / Banihal",
+  "nearestBusStand": "Srinagar & Gulmarg Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Jammu and Kashmir state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Mar–Oct, Dec–Feb. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Dal Lake Shikara",
+    "Mughal Gardens",
+    "Gulmarg Gondola",
+    "Houseboats",
+    "Saffron"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 6,
+  "hiddenGem": false,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Dal Lake Shikara & Floating Market",
+      "category": "Culture",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Dawn canoe glide past lotus gardens and traditional wooden houseboats.",
+      "duration": "2 hours",
+      "entryFee": "₹600",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FRed_and_Yellow_Tulips.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 34.0657,
+        "lng": 74.7793
+      },
+      "location": "Srinagar & Gulmarg, Jammu and Kashmir"
+    },
+    {
+      "id": "attr-2",
+      "name": "Shalimar Bagh & Nishat Bagh",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "17th-century Mughal terraced gardens framing the Zabarwan mountains.",
+      "duration": "2 hours",
+      "entryFee": "₹24",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1d%2FShalimar_Bagh%252C_Srinagar.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 34.0777,
+        "lng": 74.7913
+      },
+      "location": "Srinagar & Gulmarg, Jammu and Kashmir"
+    },
+    {
+      "id": "attr-3",
+      "name": "Gulmarg Gondola (Phase 2 — 3,980m)",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "One of the world’s highest cable cars ascending Apharwat Peak.",
+      "duration": "3 hours",
+      "entryFee": "₹1,700",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fcd%2FBoarding_passes_for_Gulmarg_Gondola_in_Jammu_and_Kashmir.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 34.0897,
+        "lng": 74.8033
+      },
+      "location": "Srinagar & Gulmarg, Jammu and Kashmir"
+    }
+  ],
+  "localFood": [
+    "Kashmiri Wazwan (Rogan Josh & Gushtaba)",
+    "Saffron Kahwa with Almonds",
+    "Sheermal & Noon Chai"
+  ],
+  "shopping": [
+    "Jammu and Kashmir Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Srinagar & Gulmarg Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Jammu and Kashmir Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Srinagar",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Srinagar Traditional Kitchen",
+      "cuisine": "Jammu and Kashmir Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Mar–Oct, Dec–Feb for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Srinagar & Gulmarg reflects the living traditions, festivals, and cuisine of Jammu and Kashmir. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FRed_and_Yellow_Tulips.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1d%2FShalimar_Bagh%252C_Srinagar.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fcd%2FBoarding_passes_for_Gulmarg_Gondola_in_Jammu_and_Kashmir.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Srinagar & Gulmarg route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fad%2FRed_and_Yellow_Tulips.JPG%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F1%2F1d%2FShalimar_Bagh%252C_Srinagar.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

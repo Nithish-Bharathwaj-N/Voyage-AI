@@ -9,19 +9,19 @@ export function TravelInspiration({ destinations }: { destinations: any[] }) {
 
   if (!destinations.length) return null;
 
-  // Create curations
+  // Create Tamil Nadu curations
   const curations = [
     {
-      title: 'Hidden Gems',
-      items: destinations.filter(d => d.hiddenGem).slice(0, 8)
+      title: 'Misty Western Ghats & Hill Stations',
+      items: destinations.filter(d => (d.altitude && d.altitude > 400) || d.category === 'Nature').slice(0, 8)
     },
     {
-      title: 'Luxury Escapes',
-      items: destinations.filter(d => d.budget === 'Luxury').slice(0, 8)
+      title: 'UNESCO World Heritage & Living Chola Temples',
+      items: destinations.filter(d => d.category === 'Heritage' || d.category === 'Pilgrimage').slice(0, 8)
     },
     {
-      title: 'Adventure Trips',
-      items: destinations.filter(d => d.category === 'Adventure').slice(0, 8)
+      title: 'Hidden Cultural Sanctuaries & Cascades',
+      items: destinations.filter(d => d.hiddenGem || d.category === 'Adventure' || d.category === 'Culture').slice(0, 8)
     }
   ];
 
@@ -29,8 +29,8 @@ export function TravelInspiration({ destinations }: { destinations: any[] }) {
     <section className="space-y-12">
       <div className="flex items-center justify-between">
         <div>
-          <h3 className="text-3xl font-black text-slate-900 tracking-tight mb-2">Travel Inspiration</h3>
-          <p className="text-slate-500">Curated collections just for you</p>
+          <h3 className="text-3xl font-black text-slate-900 tracking-tight mb-2">India Travel Inspiration</h3>
+          <p className="text-slate-500">Curated themed collections across India's coastlines, Himalayan valleys, and heritage heartlands</p>
         </div>
       </div>
 
@@ -51,18 +51,24 @@ export function TravelInspiration({ destinations }: { destinations: any[] }) {
               <div className="flex overflow-x-auto gap-4 pb-4 snap-x snap-mandatory scrollbar-hide -mx-4 px-4 sm:mx-0 sm:px-0">
                 {curation.items.map((dest, i) => (
                   <motion.div
-                    key={`${dest.id}-${i}`}
+                    key={`${dest.id || dest.slug}-${i}`}
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
                     viewport={{ once: true }}
                     transition={{ duration: 0.4, delay: i * 0.05 }}
                     className="shrink-0 w-[240px] snap-center group cursor-pointer"
-                    onClick={() => router.push(`/explore/${dest.slug}`)}
+                    onClick={() => router.push(`/explore?dest=${dest.slug}`)}
                   >
                     <div className="relative h-[160px] rounded-2xl overflow-hidden mb-3 bg-slate-100">
                       <img 
                         src={dest.heroImageUrl || dest.imageUrl || dest.coverImage}
                         alt={dest.name}
+                        onError={(e) => {
+                          const target = e.currentTarget;
+                          if (!target.src.includes('Ooty_lake.jpg')) {
+                            target.src = '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg';
+                          }
+                        }}
                         className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />

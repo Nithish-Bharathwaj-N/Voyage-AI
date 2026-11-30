@@ -1,417 +1,173 @@
 {
-  "id": "spiti-01",
+  "id": "in-spiti-valley",
   "slug": "spiti-valley",
   "name": "Spiti Valley",
   "state": "Himachal Pradesh",
   "country": "India",
-  "category": "Adventure",
-  "budget": "Budget",
+  "category": "Hill Station",
+  "budget": "Mid-range",
   "rating": 4.9,
-  "reviewCount": 28900,
+  "reviewCount": 74000,
   "coordinates": {
-    "lat": 32.2458,
-    "lng": 78.0337
+    "lat": 32.2461,
+    "lng": 78.0349
   },
   "altitude": 3800,
-  "coverImage": "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1526772662000-3f88f10405ff?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1486870591958-9b9d0d1dda99?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1530541930197-ff16ac917b0e?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1504280390367-361c6d9f38f4?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Spiti Valley \u2014 the 'Middle Land' between India and Tibet \u2014 is a cold desert mountain valley at an average altitude of 3,800m. Barren, dramatic moonscapes, ancient Buddhist monasteries (Key, Tabo, Dhankar), turquoise rivers, and impossibly blue skies make it one of Earth's most remote and beautiful destinations.",
-  "history": "Spiti was a semi-independent kingdom that came under Ladakhi and then Tibetan influence. Its monasteries \u2014 some over 1,000 years old \u2014 preserve rare Buddhist texts, frescoes, and traditions. Tabo Monastery (996 AD) is one of the oldest continuously active monasteries in the Himalayas.",
-  "bestSeason": "Jun\u2013Sep",
-  "idealDuration": "7\u201310 days",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Bhuntar Airport (50 km from Manali) or Shimla Airport",
-  "nearestRailwayStation": "Joginder Nagar (via Manali route) or Shimla (via Kinnaur route)",
-  "nearestBusStand": "Kaza Bus Stand (HRTC limited service; most travel by private vehicles)",
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+  "description": "The \"Middle Land\" cold desert mountain valley at 3,800m+ bordering Tibet, home to 1,000-year-old Key & Tabo monasteries, fossil villages, and the world’s highest post office at Hikkim.",
+  "history": "Spiti Valley holds centuries of cultural, ecological, and architectural heritage in Himachal Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "May–Oct",
+  "idealDuration": "6–8 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Kullu–Manali Airport (KUU) — 245 km",
+  "nearestRailwayStation": "Shimla / Chandigarh (420 km)",
+  "nearestBusStand": "Spiti Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Himachal Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during May–Oct. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
+    "Hidden Gem",
     "Cold Desert",
-    "Buddhist",
-    "Monasteries",
-    "Remote",
-    "Motorcycle",
-    "4WD",
-    "Fossil"
+    "Key Monastery",
+    "Chandratal Lake",
+    "High Altitude"
   ],
-  "familyFriendly": false,
+  "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
-  "hiddenGem": false,
-  "adventureScore": 10,
-  "luxuryScore": 3,
-  "budgetScore": 9,
+  "adventureScore": 8,
+  "hiddenGem": true,
   "topAttractions": [
     {
-      "name": "Key Monastery (Ki Gompa)",
-      "description": "A 1,000-year-old Tibetan Buddhist monastery perched dramatically on a hilltop at 4,166m. Home to 300+ monks, ancient thangkas, and stunning views of the Spiti River valley. One of the most photographed sites in the Himalayas.",
-      "location": "12 km from Kaza"
+      "id": "attr-1",
+      "name": "Key Monastery (Kye Gompa)",
+      "category": "Pilgrimage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "11th-century hilltop Tibetan Buddhist monastery overlooking the braided Spiti River.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4c%2FKey_Monastery.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 32.2281,
+        "lng": 78.0169
+      },
+      "location": "Spiti Valley, Himachal Pradesh"
     },
     {
-      "name": "Chandratal Lake",
-      "description": "The 'Moon Lake' \u2014 a crescent-shaped glacial lake at 4,300m surrounded by snow-capped peaks. Camping beside it is an otherworldly experience. Trekking only (no vehicles in final 7 km).",
-      "location": "115 km from Kaza (via Losar)"
+      "id": "attr-2",
+      "name": "Chandratal Lake (4,250m)",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Crescent-shaped alpine glacial lake reflecting snow-dusted Lahaul peaks.",
+      "duration": "3 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F88%2FChandra_Taal_%2528Lake%2529%252C_HP%252C_India%252C_D35_7333_nx01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 32.2401,
+        "lng": 78.0289
+      },
+      "location": "Spiti Valley, Himachal Pradesh"
     },
     {
-      "name": "Tabo Monastery",
-      "description": "Founded in 996 AD, this UNESCO tentative Heritage Site has 9 temples with the finest collection of Himalayan Buddhist art \u2014 frescoes, stuccos, and manuscripts up to 1,000 years old. The Dalai Lama has chosen Tabo as his retirement home.",
-      "location": "47 km from Kaza"
+      "id": "attr-3",
+      "name": "Hikkim, Komic & Langza",
+      "category": "Culture",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Send postcards from the world’s highest post office (4,440m) and hunt marine fossils.",
+      "duration": "4 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 32.2521,
+        "lng": 78.0409
+      },
+      "location": "Spiti Valley, Himachal Pradesh"
     },
     {
-      "name": "Dhankar Fort & Monastery",
-      "description": "Precariously perched on a 1,000m cliff above the confluence of the Spiti and Pin rivers, Dhankar was the ancient capital of Spiti. The fort views are breathtaking. Walk to Dhankar Lake above (4,100m) for solitude.",
-      "location": "33 km from Kaza"
-    },
-    {
-      "name": "Hikkim & Komic Villages",
-      "description": "Hikkim has the world's highest post office (4,440m). Komic (4,513m) is one of the highest inhabited villages accessible by motorable road. Langza has a famous Buddha statue and fossils from an ancient Tethys Sea.",
-      "location": "20\u201330 km from Kaza"
+      "id": "attr-4",
+      "name": "Dhankar Monastery & Lake",
+      "category": "Heritage",
+      "rating": 4.9,
+      "reviewCount": 1080,
+      "description": "Precarious cliff-hanging 12th-century fort monastery.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 32.2641,
+        "lng": 78.0529
+      },
+      "location": "Spiti Valley, Himachal Pradesh"
     }
   ],
-  "activities": [
-    "Motorcycle road trip on Manali\u2013Leh or Shimla\u2013Spiti circuit",
-    "Camping at Chandratal Lake (\u20b9500\u20131,200/tent)",
-    "Snow leopard trekking (Jan\u2013Mar with guide, \u20b95,000\u201315,000)",
-    "Fossil hunting in Langza",
-    "Meditation at monasteries",
-    "White water rafting on Spiti River (Jul\u2013Aug, \u20b9800)"
-  ],
   "localFood": [
-    "Thukpa (noodle soup \u2014 Tibetan style)",
-    "Tsampa (roasted barley flour)",
-    "Butter tea (po cha)",
-    "Momos (steamed dumplings)",
-    "Chhurpi (dried yak cheese)",
-    "Skyu (pasta and root vegetable stew)",
-    "Phing (glass noodle soup)"
+    "Thukpa & Tingmo",
+    "Sea Buckthorn Tea",
+    "Yak Butter Tea",
+    "Spitian Rajma Chawal"
   ],
   "shopping": [
-    "Handmade Spitian pashm (pashmina \u2014 \u20b93,000\u20138,000)",
-    "Tibetan Thangka paintings",
-    "Brass Buddhist prayer wheels",
-    "Handloomed wool jackets",
-    "Himalayan rock salt"
+    "Himachal Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
   ],
   "hotels": [
     {
-      "name": "Spiti Sarai (Kaza)",
-      "tier": "Mid-range",
-      "pricePerNight": 4500,
-      "rating": 4.4
+      "name": "Spiti Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
     },
     {
-      "name": "Dewachen Retreat",
-      "tier": "Mid-range",
-      "pricePerNight": 3800,
-      "rating": 4.3
+      "name": "Himachal Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
     },
     {
-      "name": "Village homestay (Langza/Hikkim)",
-      "tier": "Budget",
-      "pricePerNight": 800,
-      "rating": 4.5
+      "name": "Zostel / Backpacker Hostel Spiti",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Spiti Traditional Kitchen",
+      "cuisine": "Himachal Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
     }
   ],
   "travelTips": [
-    "Carry altitude sickness medicine (Diamox)",
-    "INNER LINE PERMIT required for Kaza (free, get at Shimla/Manali/Rekong Peo DC office)",
-    "Roads close Oct\u2013May due to snow",
-    "Carry cash \u2014 no ATMs beyond Kaza"
+    "Visit during May–Oct for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
   ],
   "packingTips": [
-    "Extreme cold weather gear (-15\u00b0C at night)",
-    "High-SPF sunscreen",
-    "Satellite communicator (no network in many areas)",
-    "First aid kit",
-    "High energy food (dry fruits, energy bars)"
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
   ],
-  "culture": "Spiti's culture is deeply Tibetan Buddhist. Villages have gompa (monasteries) as the center of life. The Spitians are a warm, resilient people with ancient traditions of communal farming and Buddhist festivals.",
-  "festivals": [
-    "Losar (Tibetan New Year \u2014 Feb/Mar)",
-    "Gustor Festival at Key Monastery (Oct/Nov)",
-    "Pin Valley Festival (Jun)"
+  "culture": "Spiti Valley reflects the living traditions, festivals, and cuisine of Himachal Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4c%2FKey_Monastery.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F88%2FChandra_Taal_%2528Lake%2529%252C_HP%252C_India%252C_D35_7333_nx01.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
   ],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 412,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 8348,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 493,
-        "priceMax": 1152,
-        "duration": "5h 8m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 329,
-        "priceMax": 740,
-        "duration": "6h 51m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4938,
-        "priceMax": 7407,
-        "duration": "5h 52m",
-        "available": true
-      }
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Spiti Valley route",
+      "placesCount": 4,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3f%2FSpiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%2F3840px-Spiti_River_Kaza_Himachal_Jun18_D72_7232.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
     },
-    "Mumbai": {
-      "distanceKm": 1552,
-      "flight": {
-        "priceMin": 6985,
-        "priceMax": 13133,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1862,
-        "priceMax": 4346,
-        "duration": "19h 24m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1241,
-        "priceMax": 2794,
-        "duration": "25h 52m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18627,
-        "priceMax": 27940,
-        "duration": "22h 10m",
-        "available": false
-      }
-    },
-    "Bengaluru": {
-      "distanceKm": 2144,
-      "flight": {
-        "priceMin": 9646,
-        "priceMax": 14960,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2572,
-        "priceMax": 6002,
-        "duration": "26h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1714,
-        "priceMax": 3858,
-        "duration": "35h 43m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25723,
-        "priceMax": 38585,
-        "duration": "30h 37m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 2143,
-      "flight": {
-        "priceMin": 9643,
-        "priceMax": 12461,
-        "duration": "2.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2571,
-        "priceMax": 6000,
-        "duration": "26h 47m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1714,
-        "priceMax": 3857,
-        "duration": "35h 42m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 25715,
-        "priceMax": 38573,
-        "duration": "30h 36m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1480,
-      "flight": {
-        "priceMin": 6661,
-        "priceMax": 8730,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1776,
-        "priceMax": 4145,
-        "duration": "18h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1184,
-        "priceMax": 2664,
-        "duration": "24h 40m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17765,
-        "priceMax": 26647,
-        "duration": "21h 8m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 1653,
-      "flight": {
-        "priceMin": 7438,
-        "priceMax": 15405,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1983,
-        "priceMax": 4628,
-        "duration": "20h 39m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1322,
-        "priceMax": 2975,
-        "duration": "27h 33m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 19836,
-        "priceMax": 29755,
-        "duration": "23h 36m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1158,
-      "flight": {
-        "priceMin": 5209,
-        "priceMax": 7541,
-        "duration": "1.4 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1389,
-        "priceMax": 3241,
-        "duration": "14h 28m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 926,
-        "priceMax": 2083,
-        "duration": "19h 17m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 13891,
-        "priceMax": 20837,
-        "duration": "16h 32m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1582,
-      "flight": {
-        "priceMin": 7120,
-        "priceMax": 13813,
-        "duration": "2.0 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1898,
-        "priceMax": 4430,
-        "duration": "19h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1265,
-        "priceMax": 2848,
-        "duration": "26h 22m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18988,
-        "priceMax": 28482,
-        "duration": "22h 36m",
-        "available": false
-      }
-    }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 4,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4c%2FKey_Monastery.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

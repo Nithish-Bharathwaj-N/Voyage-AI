@@ -25,11 +25,10 @@ export function CollectionCard({ collection }: { collection: Collection }) {
     >
       <div className="relative aspect-[4/3] rounded-2xl overflow-hidden bg-white/5 border border-white/10 group-hover:border-white/20 transition-colors">
         {collection.coverImageUrl ? (
-          <Image
+          <img
             src={collection.coverImageUrl}
             alt={collection.title}
-            fill
-            className="object-cover transition-transform duration-700 group-hover:scale-105"
+            className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
           />
         ) : (
           <div className="absolute inset-0 flex items-center justify-center">

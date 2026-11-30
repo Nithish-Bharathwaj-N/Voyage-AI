@@ -47,7 +47,7 @@
       "description": "UNESCO World Heritage marvel completed in 1010 CE by Raja Raja Chola I, featuring a 216-foot vimana tower crowned by an 80-ton single granite dome and a monolithic 20-ton Nandi bull.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4a%2FAn_elephant_relief_on_the_Brihadisvara_Temple%252C_Thanjavur.jpg",
       "coordinates": {
         "lat": 10.779000000000002,
         "lng": 79.1378
@@ -63,7 +63,7 @@
       "description": "Vast 16th-century palace complex developed by Nayak and Maratha rulers, housing royal courtyards, the 7-story bell tower, and the ornate Durbar Hall.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F36%2FStatue_of_a_farmer_in_Fort_complex%252C_Thanjavur.jpg",
       "coordinates": {
         "lat": 10.787,
         "lng": 79.1458
@@ -79,7 +79,7 @@
       "description": "One of the oldest libraries in Asia, preserving over 60,000 rare palm-leaf and paper manuscripts written in Sanskrit, Tamil, Marathi, and Telugu.",
       "duration": "2–3 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FThanjavur_Architecture.jpg",
       "coordinates": {
         "lat": 10.795,
         "lng": 79.1298
@@ -95,7 +95,7 @@
       "description": "Houses the world's most valuable collection of 9th-13th century Chola bronze sculptures, including the timeless Nataraja, Ardhanarishvara, and Raja Raja Chola portraits.",
       "duration": "1–2 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc9%2FGanesha_at_Thanjavur_Palace_Museum.jpg",
       "coordinates": {
         "lat": 10.779000000000002,
         "lng": 79.1378
@@ -111,7 +111,7 @@
       "description": "Built by Sevappa Nayak in the 16th century, containing a scenic pleasure garden and a sacred stone water reservoir supplying fresh water to the temple.",
       "duration": "45 min – 1 hour",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FSivaganaga_park-_lake_view.jpg",
       "coordinates": {
         "lat": 10.787,
         "lng": 79.1458
@@ -127,7 +127,7 @@
       "description": "Famous 17th-century temple established by Maratha king Venkoji, dedicated to Goddess Mariamman whose idol is crafted from anthill mud and sacred herbs.",
       "duration": "2–3 hours",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FPunnainallur_Mariamman_Entrance.jpg",
       "coordinates": {
         "lat": 10.795,
         "lng": 79.1298
@@ -143,7 +143,7 @@
       "description": "17th-century acoustic auditorium constructed by Nayak kings with curved vaulted roofs designed to amplify and balance musical frequencies without echo.",
       "duration": "1–2 hours",
       "entryFee": "Free",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2F2013-Sarasvati-Mahal-Library-101.JPG",
       "coordinates": {
         "lat": 10.779000000000002,
         "lng": 79.1378
@@ -159,7 +159,7 @@
       "description": "Historic Danish-missionary church constructed by Maratha Raja Serfoji II in tribute to Rev. Christian Friedrich Schwarz, displaying fine marble carvings by John Flaxman.",
       "duration": "45 min – 1 hour",
       "entryFee": "₹20 – ₹50",
-      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2FSchwartz_Church_DSCN1954.jpg",
       "coordinates": {
         "lat": 10.787,
         "lng": 79.1458
@@ -464,10 +464,14 @@
   ],
   "culture": "Thanjavur is the cradle of classical South Indian culture: it perfected Bharatanatyam dance under the Tanjore Quartet, nurtured the Trinity of Carnatic Music (Tyagaraja, Muthuswami Dikshitar, Syama Sastri), and gave birth to the distinctive Thanjavur painting style.",
   "galleryImages": [
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg",
-    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg"
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4a%2FAn_elephant_relief_on_the_Brihadisvara_Temple%252C_Thanjavur.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F36%2FStatue_of_a_farmer_in_Fort_complex%252C_Thanjavur.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0a%2FThanjavur_Architecture.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc9%2FGanesha_at_Thanjavur_Palace_Museum.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fb%2Fbf%2FSivaganaga_park-_lake_view.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F4d%2FPunnainallur_Mariamman_Entrance.jpg",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F76%2F2013-Sarasvati-Mahal-Library-101.JPG",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe7%2FSchwartz_Church_DSCN1954.jpg"
   ],
   "suggestedItineraries": [
     {

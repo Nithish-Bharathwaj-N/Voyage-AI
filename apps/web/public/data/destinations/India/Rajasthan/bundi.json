@@ -1,330 +1,157 @@
 {
-  "id": "bundi-01",
+  "id": "in-bundi",
   "slug": "bundi",
   "name": "Bundi",
   "state": "Rajasthan",
   "country": "India",
   "category": "Heritage",
   "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 19000,
+  "rating": 4.8,
+  "reviewCount": 28000,
   "coordinates": {
-    "lat": 25.4383,
-    "lng": 75.6489
+    "lat": 25.4305,
+    "lng": 75.6499
   },
-  "altitude": 269,
-  "coverImage": "https://images.unsplash.com/photo-1599661046289-e31897846e41?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&auto=format&fit=crop",
-    "https://images.unsplash.com/photo-1544735716-392fe2489ffa?w=1200&auto=format&fit=crop"
-  ],
-  "description": "Rajasthan's most undervisited gem \u2014 a blue-painted old city with a spectacular step-well (Raniji ki Baori), Taragarh Fort, and palaces covered in extraordinary Bundi School miniature paintings. Called 'the town the tourist traffic forgot.'",
-  "history": "Bundi has a rich cultural and natural history spanning centuries.",
-  "bestSeason": "Oct\u2013Mar",
-  "idealDuration": "Oct\u2013Mar",
-  "temperature": "8\u00b0C\u201335\u00b0C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "altitude": 268,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FLady_in_Bundi%252C_Rajasthan.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+  "description": "An uncrowded blue-washed fairytale town tucked in the Hadoti hills, famed for 50+ ornate medieval stepwells (baoris), Taragarh Fort, and Rajput miniature frescoes.",
+  "history": "Bundi holds centuries of cultural, ecological, and architectural heritage in Rajasthan, making it one of India's most rewarding destinations.",
+  "bestSeason": "Oct–Mar",
+  "idealDuration": "2 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Jaipur (JAI) — 210 km",
+  "nearestRailwayStation": "Kota Junction (38 km) / Bundi",
+  "nearestBusStand": "Bundi Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Rajasthan state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Oct–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
-    "Heritage",
-    "Rajasthan",
-    "India"
+    "Hidden Gem",
+    "Stepwells (Baoris)",
+    "Blue Town",
+    "Chitrashala Frescoes",
+    "Taragarh Fort"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 4,
-  "luxuryScore": 4,
-  "budgetScore": 7,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Bundi has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 385,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "N/A (too close)",
-        "available": false
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Raniji Ki Baori (Queen’s Stepwell)",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "46-meter-deep 1699 carved stepwell with high arched gateways.",
+      "duration": "1 hour",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc4%2FRani_ji_ki_Baori_Bundi.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.4125,
+        "lng": 75.6319
       },
-      "train": {
-        "priceMin": 462,
-        "priceMax": 1079,
-        "duration": "4h 49m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 308,
-        "priceMax": 693,
-        "duration": "6h 25m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4625,
-        "priceMax": 6937,
-        "duration": "5h 30m",
-        "available": true
-      }
+      "location": "Bundi, Rajasthan"
     },
-    "Mumbai": {
-      "distanceKm": 763,
-      "flight": {
-        "priceMin": 3432,
-        "priceMax": 10793,
-        "duration": "1 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Garh Palace & Chitrashala",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Hillside palace renowned for vivid turquoise-and-gold Bundi school wall paintings.",
+      "duration": "2 hours",
+      "entryFee": "₹150",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3c%2FGarh_Palace%252C_Bundi_-_Chitrashala_-_Rajasthan_4.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.4245,
+        "lng": 75.6439
       },
-      "train": {
-        "priceMin": 915,
-        "priceMax": 2135,
-        "duration": "9h 32m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 610,
-        "priceMax": 1372,
-        "duration": "12h 42m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9152,
-        "priceMax": 13728,
-        "duration": "10h 53m",
-        "available": true
-      }
+      "location": "Bundi, Rajasthan"
     },
-    "Bengaluru": {
-      "distanceKm": 1401,
-      "flight": {
-        "priceMin": 6305,
-        "priceMax": 13815,
-        "duration": "1.8 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Taragarh Fort",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "1354 mountain fortress with massive reservoirs and panoramic views over blue houses.",
+      "duration": "1.5 hours",
+      "entryFee": "₹100",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FNight_view_of_Taragarh_fort.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 25.4365,
+        "lng": 75.6559
       },
-      "train": {
-        "priceMin": 1681,
-        "priceMax": 3923,
-        "duration": "17h 30m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1120,
-        "priceMax": 2522,
-        "duration": "23h 21m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16813,
-        "priceMax": 25220,
-        "duration": "20h 0m",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1457,
-      "flight": {
-        "priceMin": 6554,
-        "priceMax": 12107,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1747,
-        "priceMax": 4078,
-        "duration": "18h 12m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1165,
-        "priceMax": 2621,
-        "duration": "24h 16m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17479,
-        "priceMax": 26218,
-        "duration": "20h 48m",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1330,
-      "flight": {
-        "priceMin": 5983,
-        "priceMax": 11675,
-        "duration": "1.7 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1595,
-        "priceMax": 3723,
-        "duration": "16h 37m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1063,
-        "priceMax": 2393,
-        "duration": "22h 9m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 15955,
-        "priceMax": 23933,
-        "duration": "18h 59m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 942,
-      "flight": {
-        "priceMin": 4240,
-        "priceMax": 7955,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1130,
-        "priceMax": 2638,
-        "duration": "11h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 753,
-        "priceMax": 1696,
-        "duration": "15h 42m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11307,
-        "priceMax": 16961,
-        "duration": "13h 27m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 412,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 7790,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 494,
-        "priceMax": 1152,
-        "duration": "5h 8m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 329,
-        "priceMax": 741,
-        "duration": "6h 51m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 4940,
-        "priceMax": 7410,
-        "duration": "5h 52m",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 791,
-      "flight": {
-        "priceMin": 3559,
-        "priceMax": 8220,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 949,
-        "priceMax": 2215,
-        "duration": "9h 53m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 632,
-        "priceMax": 1423,
-        "duration": "13h 11m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 9492,
-        "priceMax": 14239,
-        "duration": "11h 18m",
-        "available": true
-      }
+      "location": "Bundi, Rajasthan"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Hadoti Dal Bafla",
+    "Kachori & Chaat at Sadar Bazaar",
+    "Ginger Lemon Tea by Nawal Sagar"
+  ],
+  "shopping": [
+    "Rajasthan Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Bundi Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Rajasthan Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Bundi",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Bundi Traditional Kitchen",
+      "cuisine": "Rajasthan Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Oct–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Bundi reflects the living traditions, festivals, and cuisine of Rajasthan. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FLady_in_Bundi%252C_Rajasthan.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc4%2FRani_ji_ki_Baori_Bundi.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F3c%2FGarh_Palace%252C_Bundi_-_Chitrashala_-_Rajasthan_4.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FNight_view_of_Taragarh_fort.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Bundi route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffb%2FLady_in_Bundi%252C_Rajasthan.JPG%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc4%2FRani_ji_ki_Baori_Bundi.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

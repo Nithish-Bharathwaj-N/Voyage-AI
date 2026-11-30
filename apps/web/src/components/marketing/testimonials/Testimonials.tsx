@@ -7,7 +7,7 @@ import { Icon } from '@/components/icons/Icon';
 
 const testimonials = [
   {
-    quote: "VoyageAI completely replaced my 20-tab Google Sheets setup. The spatial awareness when organizing days is mind-blowing.",
+    quote: "ROAMIQ completely replaced my 20-tab Google Sheets setup. The spatial awareness when organizing days is mind-blowing.",
     author: "Sarah Jenkins",
     role: "Travel Blogger",
     initials: "SJ"
@@ -19,7 +19,7 @@ const testimonials = [
     initials: "DC"
   },
   {
-    quote: "Finally, a travel planner that looks and feels like a professional workspace. The UI is stunning and the offline sync saved me in Tokyo.",
+    quote: "Finally, a travel planner that looks and feels like a professional workspace. The UI is stunning and the offline sync saved me across Ladakh and Spiti.",
     author: "Elena Rodriguez",
     role: "Frequent Flyer",
     initials: "ER"

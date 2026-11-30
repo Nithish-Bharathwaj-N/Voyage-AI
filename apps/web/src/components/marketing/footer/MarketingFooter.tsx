@@ -20,7 +20,7 @@ export function MarketingFooter() {
               <div className="flex h-8 w-8 items-center justify-center rounded-md bg-primary">
                 <Icon name="Plane" size={18} className="text-primary-foreground" />
               </div>
-              <span className="font-bold tracking-tight text-xl">VoyageAI</span>
+              <span className="font-bold tracking-tight text-xl">ROAMIQ</span>
             </Link>
             <Text variant="muted" size="sm">
               Travel Intelligence Platform. <br />
@@ -51,7 +51,7 @@ export function MarketingFooter() {
         
         <div className="border-t border-border/50 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <Text variant="muted" size="sm">
-            © {new Date().getFullYear()} VoyageAI Inc. All rights reserved.
+            © {new Date().getFullYear()} ROAMIQ Inc. All rights reserved.
           </Text>
           <div className="flex items-center gap-2">
             <span className="flex h-2 w-2 rounded-full bg-green-500"></span>

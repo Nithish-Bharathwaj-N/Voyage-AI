@@ -14,12 +14,10 @@ export function ProfileHero({ profile }: { profile: UserProfile }) {
       {/* Cover Banner */}
       <div className="h-48 md:h-64 lg:h-80 w-full relative bg-zinc-900 overflow-hidden">
         {profile.coverBannerUrl && (
-          <Image
+          <img
             src={profile.coverBannerUrl}
             alt="Cover Banner"
-            fill
-            priority
-            className="object-cover opacity-60"
+            className="w-full h-full object-cover opacity-60"
           />
         )}
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent" />
@@ -48,11 +46,10 @@ export function ProfileHero({ profile }: { profile: UserProfile }) {
           <div className="relative">
             <div className="w-32 h-32 md:w-40 md:h-40 rounded-3xl bg-zinc-800 border-4 border-background overflow-hidden relative shadow-2xl">
               {profile.avatarUrl ? (
-                <Image
+                <img
                   src={profile.avatarUrl}
                   alt={profile.displayName}
-                  fill
-                  className="object-cover"
+                  className="w-full h-full object-cover"
                 />
               ) : (
                 <div className="absolute inset-0 flex items-center justify-center bg-primary/20">

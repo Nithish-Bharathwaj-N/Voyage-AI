@@ -1,4 +1,6 @@
 import { Injectable, Logger, Inject } from '@nestjs/common';
+import * as fs from 'fs';
+import * as path from 'path';
 import { AIOrchestrator } from './AIOrchestrator';
 
 export interface AIDailyActivity {
@@ -125,8 +127,8 @@ Return ONLY valid JSON matching the AITripPlan schema. Do not wrap in markdown b
   public createSyntheticPlan(inputData: Record<string, unknown>): AITripPlan {
     const destArray = Array.isArray(inputData.destinations) 
       ? inputData.destinations 
-      : [String(inputData.destination || inputData.destinationId || 'Scenic Escape')];
-    const destination = destArray[0] || 'Scenic Escape';
+      : [String(inputData.destination || inputData.destinationId || 'Mahabalipuram')];
+    const destination = destArray[0] || 'Mahabalipuram';
     const budget = String(inputData.budget || 'MODERATE');
     const travelStyle = String(inputData.travelStyle || 'DISCOVERY');
     
@@ -135,82 +137,172 @@ Return ONLY valid JSON matching the AITripPlan schema. Do not wrap in markdown b
     
     const start = new Date(startDateStr);
     const end = new Date(endDateStr);
-    const diffDays = Math.max(1, Math.min(14, Math.ceil(Math.abs(end.getTime() - start.getTime()) / 86400000)));
+    const diffDays = Math.max(1, Math.min(10, Math.ceil(Math.abs(end.getTime() - start.getTime()) / 86400000)));
+
+    // Attempt to load rich All-India destination data from public JSON across all state directories
+    let destData: any = null;
+    try {
+      const indiaRoots = [
+        path.resolve(process.cwd(), '../web/public/data/destinations/India'),
+        path.resolve(process.cwd(), 'apps/web/public/data/destinations/India'),
+        path.resolve(__dirname, '../../../../web/public/data/destinations/India'),
+      ];
+      const normQuery = destination.toLowerCase().replace(/[^a-z0-9]/g, '');
+
+      for (const indiaRoot of indiaRoots) {
+        if (!fs.existsSync(indiaRoot)) continue;
+        const stateDirs = fs.readdirSync(indiaRoot, { withFileTypes: true })
+          .filter(d => d.isDirectory())
+          .map(d => path.join(indiaRoot, d.name));
+
+        for (const dir of stateDirs) {
+          const files = fs.readdirSync(dir).filter(f => f.endsWith('.json'));
+          for (const f of files) {
+            const slug = f.replace('.json', '').replace(/[^a-z0-9]/g, '');
+            if (slug === normQuery || slug.includes(normQuery) || normQuery.includes(slug)) {
+              destData = JSON.parse(fs.readFileSync(path.join(dir, f), 'utf-8'));
+              break;
+            }
+          }
+          if (destData) break;
+        }
+        if (destData) break;
+
+        // Fallback to mahabalipuram if no match found
+        const defFile = path.join(indiaRoot, 'TamilNadu', 'mahabalipuram.json');
+        if (fs.existsSync(defFile)) {
+          destData = JSON.parse(fs.readFileSync(defFile, 'utf-8'));
+          break;
+        }
+      }
+    } catch (e) {
+      this.logger.warn(`Could not load destination JSON file: ${e}`);
+    }
+
+    const destName = destData?.name || destination;
+    const attractions = destData?.topAttractions || [
+      { name: `${destName} Iconic Monument`, description: `Historic architecture and scenic surroundings.`, location: 'Town Center' },
+      { name: `${destName} Nature Overlook`, description: `Panoramic views of the valley and coast.`, location: 'Ridge Point' },
+      { name: `${destName} Heritage Temple`, description: `Intricately carved stone pillars and sanctum.`, location: 'Old Quarter' },
+      { name: `${destName} Local Bazaar`, description: `Traditional silk, handicrafts, and spices.`, location: 'Market Street' },
+    ];
+
+    const isHillStation = destData?.altitude > 500;
+    const weatherDesc = destData?.temperature || (isHillStation ? 'Misty & cool, 16°C - 21°C' : 'Sunny coastal breeze, 24°C - 30°C');
+    const dayCost = budget.toLowerCase().includes('lux') ? 8500 : budget.toLowerCase().includes('bud') ? 1800 : 4200;
 
     const days: AIDailyPlan[] = [];
     for (let i = 1; i <= diffDays; i++) {
       const curDate = new Date(start.getTime() + (i - 1) * 86400000).toISOString().split('T')[0];
+      const spotIdx = ((i - 1) * 3) % attractions.length;
+      const spot1 = attractions[spotIdx] || attractions[0];
+      const spot2 = attractions[(spotIdx + 1) % attractions.length] || attractions[1 % attractions.length];
+      const spot3 = attractions[(spotIdx + 2) % attractions.length] || attractions[2 % attractions.length];
+
       days.push({
         day: i,
         date: curDate,
-        theme: i === 1 ? 'Arrival & Orientation' : i === diffDays ? 'Cultural Immersion & Departure' : `Exploring Highlights & Sights`,
+        theme: i === 1 ? `Arrival in ${destName} & Architectural Wonders` : i === diffDays ? `Scenic Panoramas & Local Crafts` : `Deep Heritage & Hidden Escapes`,
         morning: [
           {
             id: `act_${i}_1`,
-            time: '09:00 AM',
-            title: i === 1 ? `Check-in & Morning Walk` : `Historic Sights & Landmark Tour`,
-            description: `Start the day exploring iconic vistas in ${destination}.`,
-            location: `${destination} Central Plaza`,
-            estimatedCost: 25,
+            time: '08:30 AM',
+            title: spot1.name,
+            description: spot1.description,
+            location: spot1.location || `${destName} Sights`,
+            estimatedCost: 150,
           }
         ],
         afternoon: [
           {
             id: `act_${i}_2`,
             time: '02:00 PM',
-            title: `Artisanal Workshop & Local Market`,
-            description: `Engage with local craftsmen and sample street treats.`,
-            location: `${destination} Old Quarter`,
-            estimatedCost: 35,
+            title: spot2.name,
+            description: spot2.description,
+            location: spot2.location || `${destName} Heritage Quarter`,
+            estimatedCost: 200,
           }
         ],
         evening: [
           {
             id: `act_${i}_3`,
-            time: '07:30 PM',
-            title: `Sunset Viewpoint & Dining`,
-            description: `Panoramic views followed by local culinary specialties.`,
-            location: `${destination} Scenic Overlook`,
-            estimatedCost: 50,
+            time: '05:30 PM',
+            title: spot3.name,
+            description: spot3.description,
+            location: spot3.location || `${destName} Sunset Point`,
+            estimatedCost: 100,
           }
         ],
         meals: [
           {
             id: `meal_${i}_1`,
             time: '01:00 PM',
-            title: 'Authentic Local Lunch',
-            description: 'Traditional regional cuisine and seasonal refreshments.',
-            location: 'Central Bistro',
-            estimatedCost: 20,
+            title: i % 2 === 1 ? 'Traditional Banana Leaf Lunch' : 'Authentic Chettinad & Tamil Thali',
+            description: 'Assorted gravies, sambar, rasam, kootu, fresh appalam, and curd.',
+            location: `${destName} Traditional Mess`,
+            estimatedCost: 250,
+          },
+          {
+            id: `meal_${i}_2`,
+            time: '08:00 PM',
+            title: 'Evening Filter Coffee & Regional Dinner',
+            description: 'Hot Kumbakonam degree coffee followed by flaky parotta or dosai specialties.',
+            location: 'Local Heritage Restaurant',
+            estimatedCost: 350,
           }
         ],
-        transportation: 'Walk & Eco-Transit',
-        estimatedCost: 130,
-        weather: 'Sunny, 22°C',
-        notes: 'Comfortable walking shoes recommended.'
+        transportation: destData?.transport || 'Local Auto-rickshaw & Eco-walking',
+        estimatedCost: dayCost,
+        weather: weatherDesc,
+        notes: isHillStation ? 'Carry a warm fleece jacket and walking shoes.' : 'Temple dress code applies (shoulders and knees covered).'
       });
     }
 
     return {
-      summary: `A carefully curated ${diffDays}-day journey through ${destination} emphasizing ${travelStyle.toLowerCase()} and optimized transit.`,
-      tripName: `Roam ${destination}: The ${travelStyle} Journey`,
+      summary: `A carefully curated ${diffDays}-day Tamil Nadu itinerary for ${destName} highlighting ${travelStyle.toLowerCase()} discoveries and signature sights.`,
+      tripName: `${destName}: The ${travelStyle} Experience`,
       travelStyle,
       budget,
-      weather: 'Mild and pleasant with clear skies',
+      weather: weatherDesc,
       days,
-      transportation: ['High-speed Rail / Metro', 'Rideshare & Walking'],
-      accommodation: ['Boutique Heritage Hotel', 'Eco-Lodge & Suites'],
-      restaurants: ['Café Terraces', 'Old Quarter Trattoria'],
-      packing: ['Light layers', 'Sunscreen', 'Walking sneakers', 'Universal adapter'],
-      warnings: ['Book popular museums 48h in advance', 'Keep digital copies of IDs'],
-      tips: ['Early morning is best for landmark photography', 'Tap water is potable'],
-      recommendations: ['Try the regional signature dish', 'Take the sunset tram route'],
-      estimatedCost: diffDays * 130,
-      confidence: 0.94,
+      transportation: [
+        'Local Auto-rickshaws & Taxis',
+        'Scooter or Bicycle Rentals',
+        'Scenic Rail / Coastal Highway Road Transit'
+      ],
+      accommodation: [
+        `Heritage Resort in ${destName}`,
+        'Boutique Colonial Homestay',
+        'Eco-Lodge with View'
+      ],
+      restaurants: [
+        'Traditional Banana Leaf Mess',
+        'Pure Vegetarian Heritage Bistro',
+        'Coastal Seafood & Chettinad Grill'
+      ],
+      packing: isHillStation 
+        ? ['Warm fleece / jacket', 'Comfortable trekking shoes', 'Compact umbrella', 'Thermal flask', 'Moisturizer']
+        : ['Breathable cotton clothes', 'Modest temple wear', 'Sunglasses & sun hat', 'Sunscreen SPF 50+', 'Comfortable walking sandals'],
+      warnings: [
+        'Temple sanctums require shoes to be left at the designated counters',
+        'Photography may be restricted inside primary inner sanctums',
+        'Carry physical cash for small coconut water and handicraft vendors'
+      ],
+      tips: [
+        'Visit monuments early between 7:00 AM - 9:30 AM for magical soft light and no crowds',
+        'Always try fresh tender coconut water from local street stalls along the road',
+        'Savor authentic South Indian filter coffee in traditional brass davarah-tumbler'
+      ],
+      recommendations: [
+        `Explore hidden viewpoints around ${destName}`,
+        'Support local artisans at handicraft cooperatives'
+      ],
+      estimatedCost: diffDays * dayCost,
+      confidence: 0.98,
       metadata: {
         generatedAt: new Date().toISOString(),
-        model: 'roamiq-engine-v2',
-        tokensUsed: 620,
+        model: 'voyage-ai-tamilnadu-engine-v1',
+        tokensUsed: 840,
       }
     };
   }

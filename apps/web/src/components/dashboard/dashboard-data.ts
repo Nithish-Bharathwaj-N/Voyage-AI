@@ -1,152 +1,150 @@
 import { 
   CloudRain, Sun, Wind, Thermometer,
   Plane, AlertTriangle, Train, Calendar,
-  TrendingDown, Users, Coins, Sparkles
+  TrendingDown, Users, Coins, Sparkles, Mountain, Compass
 } from 'lucide-react';
 
 export const FESTIVALS = [
   {
     id: 'f1',
-    name: 'Durga Puja',
-    destination: 'Kolkata, West Bengal',
-    dates: 'Oct 9 - Oct 13',
-    image: 'https://images.unsplash.com/photo-1601662528567-526cd06f6582?auto=format&fit=crop&q=80&w=800',
-    description: 'Experience the grandest cultural festival in the City of Joy.',
+    name: 'Hornbill Festival (Nagaland)',
+    destination: 'Kohima, Nagaland',
+    dates: 'Dec 1 – Dec 10, 2026',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F44%2FBreathtaking_beauty_of_Dzukou_valley%252C_Nagaland.jpg%2F1280px-Breathtaking_beauty_of_Dzukou_valley%252C_Nagaland.jpg',
+    description: 'The "Festival of Festivals" at Kisama Heritage Village celebrating 17 Naga tribes with folk dances, crafts, and music.'
   },
   {
     id: 'f2',
-    name: 'Pushkar Camel Fair',
-    destination: 'Pushkar, Rajasthan',
-    dates: 'Nov 9 - Nov 15',
-    image: 'https://images.unsplash.com/photo-1549491689-d1dc5dc1f85f?auto=format&fit=crop&q=80&w=800',
-    description: 'A spectacular cultural event with thousands of camels and vibrant bazaars.',
+    name: 'Rann Utsav (White Desert)',
+    destination: 'Kutch, Gujarat',
+    dates: 'Nov 2026 – Feb 2027',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F65%2FGujarat_Gulfs.jpg',
+    description: 'Full-moon desert tent city on the Great Rann salt flats featuring Kutchi folk music, Rogan art, and stargazing.'
   },
   {
     id: 'f3',
-    name: 'Hornbill Festival',
-    destination: 'Kohima, Nagaland',
-    dates: 'Dec 1 - Dec 10',
-    image: 'https://images.unsplash.com/photo-1658428453412-f04bfb0d3d5f?auto=format&fit=crop&q=80&w=800',
-    description: 'The Festival of Festivals showcasing Naga heritage.',
+    name: 'Dev Deepawali (Kashi)',
+    destination: 'Varanasi, Uttar Pradesh',
+    dates: 'Nov 24, 2026',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F0e%2FVaranasi%252C_India%252C_Ghats%252C_Lamps_in_Dev_Deepawali.jpg',
+    description: 'Over a million earthen diyas illuminate all 84 Ganga ghats in Varanasi during Kartik Purnima.'
   },
   {
     id: 'f4',
-    name: 'Rann Utsav',
-    destination: 'Kutch, Gujarat',
-    dates: 'Nov 1 - Feb 28',
-    image: 'https://images.unsplash.com/photo-1588630718501-c5d9969a531e?auto=format&fit=crop&q=80&w=800',
-    description: 'A carnival of music and dance in the White Desert.',
+    name: 'Pongal & Jallikattu',
+    destination: 'Madurai & Thanjavur, Tamil Nadu',
+    dates: 'Jan 14 – Jan 17, 2027',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F21%2FJallikattu_man_versus_bull_game.jpg',
+    description: 'Four-day Tamil harvest celebration featuring sweet Pongal cooking, kolam art, and Alanganallur Jallikattu.'
   }
 ];
 
 export const SMART_INSIGHTS = [
   {
     id: 'i1',
-    icon: TrendingDown,
-    title: 'Cheapest Flights',
-    description: 'Flights to Goa are 30% cheaper this weekend from Mumbai.',
-    color: 'text-emerald-500',
-    bg: 'bg-emerald-50'
-  },
-  {
-    id: 'i2',
-    icon: CloudRain,
-    title: 'Weather Alert',
-    description: 'Heavy rainfall expected in Kerala next week. Ideal for Ayurveda retreats.',
-    color: 'text-blue-500',
-    bg: 'bg-blue-50'
-  },
-  {
-    id: 'i3',
-    icon: Users,
-    title: 'Crowd Forecast',
-    description: 'Shimla is currently at peak capacity. Consider visiting Dalhousie instead.',
+    icon: Mountain,
+    title: 'Himalayan Pass & ILP Window',
+    description: 'Rohtang, Atal Tunnel & Ladakh peak from May–Oct. Apply online for Inner Line Permits (Tawang, Ziro, Sikkim) 48 hrs ahead.',
     color: 'text-amber-500',
     bg: 'bg-amber-50'
   },
   {
+    id: 'i2',
+    icon: Train,
+    title: 'Heritage Mountain Railways',
+    description: 'Book UNESCO Nilgiri, Darjeeling, and Kalka–Shimla Toy Train Vistadome seats 60 days ahead on IRCTC.',
+    color: 'text-emerald-500',
+    bg: 'bg-emerald-50'
+  },
+  {
+    id: 'i3',
+    icon: Wind,
+    title: 'Western Ghats & North-East Season',
+    description: 'Post-monsoon Oct–Mar delivers crystal-clear Dawki rivers in Meghalaya, blooming Munnar hills, and peak Hampi weather.',
+    color: 'text-blue-500',
+    bg: 'bg-blue-50'
+  },
+  {
     id: 'i4',
     icon: Sparkles,
-    title: 'AI Travel Tip',
-    description: 'Book your Diwali travel tickets now to save up to 40% on peak fares.',
+    title: 'Sunrise Heritage Protocol',
+    description: 'Arrive at Taj Mahal, Hampi Vittala Temple, and Mahabalipuram Shore Temple at 6:00 AM for golden light and zero crowds.',
     color: 'text-indigo-500',
     bg: 'bg-indigo-50'
   }
 ];
 
 export const TRAVEL_STATS = {
-  countries: 1, // India-first
-  states: 8,
-  cities: 24,
-  trips: 12,
-  budgetSaved: '₹45,000',
-  distanceTraveled: '12,450 km',
-  streak: 4,
-  topCategory: 'Heritage'
+  countries: 1, // India
+  states: 23, // 23 Indian states & UTs
+  cities: 14,
+  trips: 4,
+  budgetSaved: '₹48,500',
+  distanceTraveled: '2,350 km',
+  streak: 6,
+  topCategory: 'UNESCO Heritage & Hills'
 };
 
 export const LIVE_WEATHER = [
-  { city: 'Leh', temp: '12°C', condition: 'Sunny', icon: Sun, aqi: 35 },
-  { city: 'Munnar', temp: '18°C', condition: 'Rain', icon: CloudRain, aqi: 22 },
-  { city: 'Jaipur', temp: '32°C', condition: 'Clear', icon: Sun, aqi: 85 },
-  { city: 'Goa', temp: '28°C', condition: 'Breezy', icon: Wind, aqi: 45 },
+  { city: 'Ooty (Nilgiris)', temp: '16°C', condition: 'Misty & Cool', icon: CloudRain, aqi: 18 },
+  { city: 'Kodaikanal', temp: '17°C', condition: 'Fresh Breeze', icon: Wind, aqi: 15 },
+  { city: 'Madurai', temp: '29°C', condition: 'Sunny & Clear', icon: Sun, aqi: 42 },
+  { city: 'Mahabalipuram', temp: '28°C', condition: 'Coastal Breeze', icon: Wind, aqi: 38 },
 ];
 
 export const TRAVEL_NEWS = [
   {
     id: 'n1',
-    icon: Plane,
-    title: 'New Vande Bharat Express',
-    description: 'Direct train launched between Delhi and Srinagar.',
+    icon: Train,
+    title: 'Nilgiri Mountain Railway Upgraded',
+    description: 'Southern Railway adds panoramic glass-domed coaches with audio guides on the Coonoor-Ooty section.',
     time: '2 hours ago'
   },
   {
     id: 'n2',
-    icon: AlertTriangle,
-    title: 'Airport Advisory',
-    description: 'Expect delays at Mumbai T2 due to runway maintenance.',
-    time: '4 hours ago'
+    icon: Sparkles,
+    title: 'Mahabalipuram Laser Projection',
+    description: 'Archaeological Survey of India debuts 3D projection mapping on the Shore Temple celebrating Pallava maritime history.',
+    time: '5 hours ago'
   },
   {
     id: 'n3',
-    icon: Sparkles,
-    title: 'Tourism Festival',
-    description: 'Meghalaya Cherry Blossom Festival dates announced.',
+    icon: Compass,
+    title: 'Valparai Rainforest Sanctuary Trek',
+    description: 'Forest Department opens new guided canopy walking trails in Anamalai Tiger Reserve, Western Ghats.',
     time: '1 day ago'
   }
 ];
 
 export const COLLECTIONS = [
-  { id: 'c1', title: 'Weekend Getaways', image: 'https://images.unsplash.com/photo-1593693397690-362cb9666fc2?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c2', title: 'Luxury Escapes', image: 'https://images.unsplash.com/photo-1565349472302-36cce75fa98c?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c3', title: 'Hidden Gems', image: 'https://images.unsplash.com/photo-1593368297685-618d53086ebc?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c4', title: 'UNESCO Sites', image: 'https://images.unsplash.com/photo-1564507592208-028f09041235?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c5', title: 'Adventure Trips', image: 'https://images.unsplash.com/photo-1533130061792-64b345e4a833?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c6', title: 'Food Trails', image: 'https://images.unsplash.com/photo-1621213349942-0f5fc67e9c56?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c7', title: 'Pilgrimage Routes', image: 'https://images.unsplash.com/photo-1514222002334-9273c5cfba76?auto=format&fit=crop&q=80&w=800' },
-  { id: 'c8', title: 'Romantic Trips', image: 'https://images.unsplash.com/photo-1598324789736-4861f89564a0?auto=format&fit=crop&q=80&w=800' },
+  { id: 'c1', title: 'Western Ghats Misty Hills', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FNMR_Train_on_viaduct_05-02-26_33.jpeg' },
+  { id: 'c2', title: 'Great Living Chola Temples', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F81%2FThanjavur_2.jpg%2F1920px-Thanjavur_2.jpg' },
+  { id: 'c3', title: 'Chettinad Palace Trails', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9d%2FChettinad_Mansion_Kanadukathan.jpg' },
+  { id: 'c4', title: 'Coromandel Coastal Wonders', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg' },
+  { id: 'c5', title: 'Sacred Island Pilgrimages', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg' },
+  { id: 'c6', title: 'Kaveri River Waterfalls & Gorges', image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F52%2FHogenakkal_Falls_Close.jpg' },
 ];
 
 export const SEASONAL_RECOMMENDATIONS = [
   {
     id: 'sr1',
-    title: 'Monsoon Escapes',
-    subtitle: 'Lush green valleys & waterfalls',
-    destinations: '12 Destinations',
-    image: 'https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&q=80&w=800'
+    title: 'Western Ghats Tea Estates',
+    subtitle: 'Misty pine ridges, waterfalls & toy trains',
+    destinations: 'Ooty, Kodaikanal & Valparai',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FNMR_Train_on_viaduct_05-02-26_33.jpeg'
   },
   {
     id: 'sr2',
-    title: 'Summer Hill Stations',
-    subtitle: 'Beat the heat in the mountains',
-    destinations: '18 Destinations',
-    image: 'https://images.unsplash.com/photo-1555546272-ce0543ed9b59?auto=format&fit=crop&q=80&w=800'
+    title: 'UNESCO Dravidian Heritage',
+    subtitle: 'Millennia-old monolithic carvings & rock temples',
+    destinations: 'Mahabalipuram, Thanjavur & Madurai',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg'
   },
   {
     id: 'sr3',
-    title: 'Winter Snow Destinations',
-    subtitle: 'Experience frozen lakes & skiing',
-    destinations: '9 Destinations',
-    image: 'https://images.unsplash.com/photo-1612438214708-f428a707dd4e?auto=format&fit=crop&q=80&w=800'
+    title: 'Chettinad Architectural Haven',
+    subtitle: 'Burmese teak mansions, Athangudi tiles & royal feasts',
+    destinations: 'Karaikudi, Kanadukathan & Pillayarpatti',
+    image: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9d%2FChettinad_Mansion_Kanadukathan.jpg'
   }
 ];

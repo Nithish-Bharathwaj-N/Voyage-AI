@@ -1,331 +1,155 @@
 {
-  "id": "udaipur-01",
+  "id": "in-udaipur",
   "slug": "udaipur",
   "name": "Udaipur",
   "state": "Rajasthan",
   "country": "India",
-  "category": "Culture",
+  "category": "Heritage",
   "budget": "Mid-range",
-  "rating": 4.7,
-  "reviewCount": 112000,
+  "rating": 4.9,
+  "reviewCount": 225000,
   "coordinates": {
     "lat": 24.5854,
     "lng": 73.7125
   },
-  "altitude": 577,
-  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200&auto=format&fit=crop"
-  ],
-  "description": "The 'City of Lakes' — the most romantic city in India. City Palace on Lake Pichola, Lake Palace Hotel (floating on water), Jagdish Temple, Saheliyon ki Bari, and havelis.",
-  "history": "Udaipur has a rich history spanning centuries, shaped by its geography, culture, and people.",
-  "bestSeason": "Oct–Mar",
-  "idealDuration": "Oct–Mar",
-  "temperature": "varies by season",
-  "nearestAirport": "Contact local tourism board for transport details",
-  "nearestRailwayStation": "Check local transport options",
-  "nearestBusStand": "Check local transport options",
+  "altitude": 598,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The \"City of Lakes\", shimmering around Lake Pichola’s marble Lake Palace, the sprawling Mewar City Palace, and Aravalli-ringed Monsoon Palace.",
+  "history": "Udaipur holds centuries of cultural, ecological, and architectural heritage in Rajasthan, making it one of India's most rewarding destinations.",
+  "bestSeason": "Sep–Mar",
+  "idealDuration": "3 days",
+  "temperature": "18°C–32°C (Pleasant seasonal weather)",
+  "nearestAirport": "Maharana Pratap Airport, Udaipur (UDR) — 22 km",
+  "nearestRailwayStation": "Udaipur City (UDZ)",
+  "nearestBusStand": "Udaipur Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Rajasthan state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Sep–Mar. Check live Open-Meteo telemetry before mountain or coastal transit.",
   "tags": [
     "City of Lakes",
-    "Lake Palace",
-    "Romantic",
-    "Pichola",
-    "Rajput Palaces"
+    "Lake Pichola",
+    "City Palace",
+    "Mewar Heritage",
+    "Romantic"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 6,
   "hiddenGem": false,
-  "adventureScore": 4,
-  "luxuryScore": 5,
-  "budgetScore": 5,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Udaipur has a unique and vibrant cultural heritage worth exploring.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 567,
-      "flight": {
-        "priceMin": 2551,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "City Palace & Crystal Gallery",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "Rajasthan’s largest royal palace complex rising above the eastern shore of Lake Pichola.",
+      "duration": "2.5 hours",
+      "entryFee": "₹300",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 24.5674,
+        "lng": 73.6945
       },
-      "train": {
-        "priceMin": 680,
-        "priceMax": 1587,
-        "duration": "7h 5m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 453,
-        "priceMax": 1020,
-        "duration": "9h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 6803,
-        "priceMax": 10204,
-        "duration": "8h",
-        "available": true
-      }
+      "location": "Udaipur, Rajasthan"
     },
-    "Mumbai": {
-      "distanceKm": 619,
-      "flight": {
-        "priceMin": 2783,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Lake Pichola Sunset Boat & Jag Mandir",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Cruising past the iconic Lake Palace with Aravalli sunset reflections.",
+      "duration": "1.5 hours",
+      "entryFee": "₹500",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 24.5794,
+        "lng": 73.7065
       },
-      "train": {
-        "priceMin": 742,
-        "priceMax": 1732,
-        "duration": "7h 43m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 494,
-        "priceMax": 1113,
-        "duration": "10h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 7423,
-        "priceMax": 11135,
-        "duration": "8h",
-        "available": true
-      }
+      "location": "Udaipur, Rajasthan"
     },
-    "Bengaluru": {
-      "distanceKm": 1354,
-      "flight": {
-        "priceMin": 6094,
-        "priceMax": 9479,
-        "duration": "1.7 hrs",
-        "available": true
+    {
+      "id": "attr-3",
+      "name": "Sajjangarh (Monsoon Palace)",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "Hilltop hunting lodge overlooking Fateh Sagar Lake and wildlife sanctuary.",
+      "duration": "1.5 hours",
+      "entryFee": "₹110",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2d%2FSajjangarh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 24.5914,
+        "lng": 73.7185
       },
-      "train": {
-        "priceMin": 1625,
-        "priceMax": 3791,
-        "duration": "16h 55m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1083,
-        "priceMax": 2437,
-        "duration": "22h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 16250,
-        "priceMax": 24376,
-        "duration": "19h",
-        "available": false
-      }
-    },
-    "Chennai": {
-      "distanceKm": 1453,
-      "flight": {
-        "priceMin": 6536,
-        "priceMax": 10168,
-        "duration": "1.8 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1743,
-        "priceMax": 4067,
-        "duration": "18h 9m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1162,
-        "priceMax": 2614,
-        "duration": "24h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 17431,
-        "priceMax": 26147,
-        "duration": "20h",
-        "available": false
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1509,
-      "flight": {
-        "priceMin": 6790,
-        "priceMax": 10563,
-        "duration": "1.9 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1810,
-        "priceMax": 4225,
-        "duration": "18h 51m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1207,
-        "priceMax": 2716,
-        "duration": "25h",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 18108,
-        "priceMax": 27163,
-        "duration": "21h",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 941,
-      "flight": {
-        "priceMin": 4236,
-        "priceMax": 6589,
-        "duration": "1.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1129,
-        "priceMax": 2635,
-        "duration": "11h 46m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 753,
-        "priceMax": 1694,
-        "duration": "15h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11296,
-        "priceMax": 16945,
-        "duration": "13h",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 209,
-      "flight": {
-        "priceMin": null,
-        "priceMax": null,
-        "duration": "1 hrs",
-        "available": false
-      },
-      "train": {
-        "priceMin": 300,
-        "priceMax": 800,
-        "duration": "2h 36m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 200,
-        "priceMax": 600,
-        "duration": "3h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 2507,
-        "priceMax": 3761,
-        "duration": "2h",
-        "available": true
-      }
-    },
-    "Pune": {
-      "distanceKm": 675,
-      "flight": {
-        "priceMin": 3035,
-        "priceMax": 5000,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 809,
-        "priceMax": 1888,
-        "duration": "8h 25m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 539,
-        "priceMax": 1214,
-        "duration": "11h",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 8094,
-        "priceMax": 12142,
-        "duration": "9h",
-        "available": true
-      }
+      "location": "Udaipur, Rajasthan"
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
+  ],
+  "localFood": [
+    "Dal Baati & Gatte Ki Sabzi",
+    "Mawa Kachori",
+    "Rooftop Thali overlooking Lake Pichola"
+  ],
+  "shopping": [
+    "Rajasthan Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Udaipur Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Rajasthan Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Udaipur",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Udaipur Traditional Kitchen",
+      "cuisine": "Rajasthan Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Sep–Mar for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Sunscreen & light cottons"
+  ],
+  "culture": "Udaipur reflects the living traditions, festivals, and cuisine of Rajasthan. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2d%2FSajjangarh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Udaipur route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F6f%2FEvening_view%252C_City_Palace%252C_Udaipur.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
       "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2500,
-        "max": 6000
-      },
-      "food": {
-        "min": 4800,
-        "max": 10000
-      },
-      "activities": {
-        "min": 2000,
-        "max": 5000
-      },
-      "totalPerPerson": {
-        "min": 4650,
-        "max": 10500
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 7500,
-        "max": 18000
-      },
-      "food": {
-        "min": 9600,
-        "max": 20000
-      },
-      "activities": {
-        "min": 4000,
-        "max": 10000
-      },
-      "totalPerPerson": {
-        "min": 10550,
-        "max": 24000
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 15000,
-        "max": 36000
-      },
-      "food": {
-        "min": 16800,
-        "max": 35000
-      },
-      "activities": {
-        "min": 7000,
-        "max": 17500
-      },
-      "totalPerPerson": {
-        "min": 19400,
-        "max": 44250
-      }
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F2%2F2d%2FSajjangarh.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
     }
-  }
+  ]
 }

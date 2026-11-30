@@ -19,7 +19,7 @@ export function SearchHistory() {
     setQuery(q);
   };
 
-  const mockPopular = ['Tokyo Flight', 'Create Trip', 'Amalfi Coast', 'Kyoto Ritz'];
+  const mockPopular = ['Leh Flight', 'Spiti Valley', 'Hampi Ruins', 'Ooty Toy Train'];
 
   if (recentSearches.length === 0 && pinnedSearches.length === 0) {
     return (

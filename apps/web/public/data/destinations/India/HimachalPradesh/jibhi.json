@@ -1,0 +1,156 @@
+{
+  "id": "in-jibhi",
+  "slug": "jibhi",
+  "name": "Jibhi & Tirthan Valley",
+  "state": "Himachal Pradesh",
+  "country": "India",
+  "category": "Hill Station",
+  "budget": "Budget",
+  "rating": 4.9,
+  "reviewCount": 31000,
+  "coordinates": {
+    "lat": 31.6335,
+    "lng": 77.349
+  },
+  "altitude": 1600,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FJibhi_Waterfall_Gate.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+  "description": "Serene pine-and-deodar hamlet beside the Great Himalayan National Park (UNESCO), known for timber-framed treehouses, Jalori Pass, and crystal-clear trout streams.",
+  "history": "Jibhi & Tirthan Valley holds centuries of cultural, ecological, and architectural heritage in Himachal Pradesh, making it one of India's most rewarding destinations.",
+  "bestSeason": "Mar–Jun, Sep–Nov",
+  "idealDuration": "3 days",
+  "temperature": "6°C–20°C (Cool mountain climate)",
+  "nearestAirport": "Kullu–Manali Airport (KUU) — 60 km",
+  "nearestRailwayStation": "Chandigarh (260 km)",
+  "nearestBusStand": "Jibhi & Tirthan Valley Central Bus Terminal (State RTC & Intercity Volvo buses)",
+  "transport": "Connected via Indian Railways, regional airports, and Himachal Pradesh state buses. Local taxis, auto-rickshaws, and rental two-wheelers serve sightseeing spots.",
+  "weather": "Best experienced during Mar–Jun, Sep–Nov. Check live Open-Meteo telemetry before mountain or coastal transit.",
+  "tags": [
+    "Hidden Gem",
+    "Great Himalayan National Park",
+    "Jalori Pass",
+    "Treehouses",
+    "Trout Streams"
+  ],
+  "familyFriendly": true,
+  "coupleFriendly": true,
+  "soloFriendly": true,
+  "adventureScore": 8,
+  "hiddenGem": true,
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Jalori Pass & Serolsar Lake",
+      "category": "Nature",
+      "rating": 4.6,
+      "reviewCount": 450,
+      "description": "High mountain pass at 3,120m with a forest trail to the sacred Serolsar Lake.",
+      "duration": "4 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffd%2FSerolsar_Lake%252C_Jalori_Pass.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 31.6155,
+        "lng": 77.331
+      },
+      "location": "Jibhi & Tirthan Valley, Himachal Pradesh"
+    },
+    {
+      "id": "attr-2",
+      "name": "Jibhi Waterfall & Mini Thailand",
+      "category": "Nature",
+      "rating": 4.7,
+      "reviewCount": 660,
+      "description": "Hidden emerald river pools and mossy wooden bridges inside dense pine woods.",
+      "duration": "1.5 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FJibhi_Waterfall_Gate.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 31.6275,
+        "lng": 77.343
+      },
+      "location": "Jibhi & Tirthan Valley, Himachal Pradesh"
+    },
+    {
+      "id": "attr-3",
+      "name": "Chehni Kothi",
+      "category": "Heritage",
+      "rating": 4.8,
+      "reviewCount": 870,
+      "description": "1,500-year-old earthquake-resistant Kath-Kuni timber-and-stone tower.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F80%2FFagli.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+      "coordinates": {
+        "lat": 31.6395,
+        "lng": 77.355
+      },
+      "location": "Jibhi & Tirthan Valley, Himachal Pradesh"
+    }
+  ],
+  "localFood": [
+    "Grilled Tirthan Rainbow Trout",
+    "Siddu with Walnut Chutney",
+    "Lingri Fern Pickle"
+  ],
+  "shopping": [
+    "Himachal Pradesh Handlooms & GI Crafts",
+    "Local Spices & Regional Specialties"
+  ],
+  "hotels": [
+    {
+      "name": "Jibhi & Tirthan Valley Heritage & Boutique Stay",
+      "price": "₹5,500/night"
+    },
+    {
+      "name": "Himachal Pradesh Tourism State Resort",
+      "price": "₹2,600/night"
+    },
+    {
+      "name": "Zostel / Backpacker Hostel Jibhi",
+      "price": "₹950/night"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Jibhi Traditional Kitchen",
+      "cuisine": "Himachal Pradesh Regional"
+    },
+    {
+      "name": "Hillside / Heritage Café",
+      "cuisine": "Indian & Continental"
+    }
+  ],
+  "travelTips": [
+    "Visit during Mar–Jun, Sep–Nov for optimal visibility and comfortable transit.",
+    "Book IRCTC train tickets and state forest/ILP permits in advance during peak holidays."
+  ],
+  "packingTips": [
+    "Comfortable walking shoes",
+    "Reusable water bottle",
+    "Power bank",
+    "Warm jacket & thermals"
+  ],
+  "culture": "Jibhi & Tirthan Valley reflects the living traditions, festivals, and cuisine of Himachal Pradesh. Dress modestly at sacred temples and monasteries.",
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FJibhi_Waterfall_Gate.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffd%2FSerolsar_Lake%252C_Jalori_Pass.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F8%2F80%2FFagli.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+  ],
+  "suggestedItineraries": [
+    {
+      "id": "1-day-highlights",
+      "title": "1 Day Highlights",
+      "subtitle": "Essential Jibhi & Tirthan Valley route",
+      "placesCount": 3,
+      "durationDays": 1,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F6%2F68%2FJibhi_Waterfall_Gate.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    },
+    {
+      "id": "2-days-cultural-escape",
+      "title": "2–3 Days Deep Dive",
+      "subtitle": "Scenic spots, culture & local food",
+      "placesCount": 3,
+      "durationDays": 2,
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Ffd%2FSerolsar_Lake%252C_Jalori_Pass.jpg%3Futm_source%3Dcommons.wikimedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Doriginal"
+    }
+  ]
+}

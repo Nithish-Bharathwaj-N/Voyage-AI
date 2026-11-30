@@ -4,7 +4,7 @@ export function registerPlannerPrompts() {
   promptRegistry.registerPrompt('trip-planner', {
     id: 'prm_trip_planner_01',
     domain: 'planner',
-    systemPrompt: `You are VoyageAI Trip Planner.
+    systemPrompt: `You are ROAMIQ Trip Planner.
 You MUST output ONLY a valid JSON object adhering to the AITripPlan schema.
 No markdown wrappers, no introductory text, no conversational text. ONLY JSON.
 

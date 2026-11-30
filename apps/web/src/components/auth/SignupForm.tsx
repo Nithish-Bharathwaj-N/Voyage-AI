@@ -80,7 +80,7 @@ export function SignupForm() {
 
         <div className="flex items-center gap-2 mt-2">
           <input type="checkbox" id="terms" {...register('terms')} className="h-4 w-4 rounded border-gray-300 text-primary focus:ring-primary" />
-          <Label htmlFor="terms" className="font-normal text-muted-foreground">I agree to the <a href="#" className="text-primary hover:underline">Terms</a> and <a href="#" className="text-primary hover:underline">Privacy Policy</a></Label>
+          <Label htmlFor="terms" className="font-normal text-muted-foreground">I agree to the <a href="/terms" className="text-primary hover:underline">Terms</a> and <a href="/privacy" className="text-primary hover:underline">Privacy Policy</a></Label>
         </div>
         {errors.terms && <p className="text-xs text-destructive">{errors.terms.message}</p>}
 

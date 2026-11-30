@@ -4,7 +4,7 @@ import { Text } from '@/components/typography/Text';
 import { Icon } from '@/components/icons/Icon';
 import { Badge } from '@/components/ui/Badge';
 
-export function WhyVoyageAI() {
+export function WhyROAMIQ() {
   return (
     <section className="py-24 bg-background">
       <div className="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8">
@@ -17,7 +17,7 @@ export function WhyVoyageAI() {
           <div className="grid grid-cols-2 bg-muted/50 p-4 border-b border-border/50">
             <div className="font-semibold text-muted-foreground">Traditional Planning</div>
             <div className="font-bold flex items-center gap-2">
-              VoyageAI <Badge variant="secondary">Pro</Badge>
+              ROAMIQ <Badge variant="secondary">Pro</Badge>
             </div>
           </div>
           

@@ -30,7 +30,7 @@ export async function updateSession(request: NextRequest) {
     if (!user) {
       user = {
         id: 'demo-user-id',
-        email: 'demo@voyageai.com',
+        email: 'demo@roamiq.ai',
         user_metadata: { full_name: 'Demo Explorer' },
       };
     }

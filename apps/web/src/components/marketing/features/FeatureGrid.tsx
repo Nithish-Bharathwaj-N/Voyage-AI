@@ -47,7 +47,7 @@ export function FeatureGrid() {
         <div className="text-center max-w-3xl mx-auto mb-16">
           <Heading level={2} className="mb-4">Everything you need to travel well.</Heading>
           <Text size="lg" variant="muted">
-            VoyageAI replaces your chaotic spreadsheets, dozen open tabs, and scattered notes with one unified, intelligent platform.
+            ROAMIQ replaces your chaotic spreadsheets, dozen open tabs, and scattered notes with one unified, intelligent platform.
           </Text>
         </div>
 

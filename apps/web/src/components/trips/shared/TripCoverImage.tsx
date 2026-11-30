@@ -1,7 +1,6 @@
 'use client';
 
 import React from 'react';
-import Image from 'next/image';
 import { cn } from '@/utils/cn';
 
 interface TripCoverImageProps {
@@ -25,15 +24,25 @@ function hashString(s: string): number {
   return Math.abs(h);
 }
 
+const DEFAULT_FALLBACK = '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2FOoty_lake.jpg';
+
 export const TripCoverImage = React.memo(function TripCoverImage({
   src,
   alt,
   className,
   priority = false,
 }: TripCoverImageProps) {
+  const [imgSrc, setImgSrc] = React.useState(src);
+  const [hasError, setHasError] = React.useState(false);
+
+  React.useEffect(() => {
+    setImgSrc(src);
+    setHasError(false);
+  }, [src]);
+
   const gradient = GRADIENT_FALLBACKS[hashString(alt) % GRADIENT_FALLBACKS.length];
 
-  if (!src) {
+  if (!imgSrc || hasError) {
     return (
       <div
         className={cn('absolute inset-0 bg-gradient-to-br', gradient, className)}
@@ -43,13 +52,18 @@ export const TripCoverImage = React.memo(function TripCoverImage({
   }
 
   return (
-    <Image
-      src={src}
+    <img
+      src={imgSrc}
       alt={alt}
-      fill
-      className={cn('object-cover', className)}
-      sizes="(max-width: 768px) 100vw, (max-width: 1200px) 50vw, 33vw"
-      priority={priority}
+      loading={priority ? 'eager' : 'lazy'}
+      className={cn('absolute inset-0 w-full h-full object-cover', className)}
+      onError={() => {
+        if (imgSrc && !imgSrc.includes('Ooty_lake.jpg')) {
+          setImgSrc(DEFAULT_FALLBACK);
+        } else {
+          setHasError(true);
+        }
+      }}
     />
   );
 });

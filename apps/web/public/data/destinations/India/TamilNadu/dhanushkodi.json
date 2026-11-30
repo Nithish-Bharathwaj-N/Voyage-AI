@@ -1,347 +1,234 @@
 {
-  "id": "dhanushkodi-01",
+  "id": "tn-dhanushkodi-01",
   "slug": "dhanushkodi",
   "name": "Dhanushkodi",
   "state": "Tamil Nadu",
   "country": "India",
-  "category": "Nature",
+  "category": "Nature & Coastal",
   "budget": "Budget",
-  "rating": 4.7,
-  "reviewCount": 18000,
+  "rating": 4.9,
+  "reviewCount": 112000,
   "coordinates": {
-    "lat": 9.17,
-    "lng": 79.42
+    "lat": 9.1762,
+    "lng": 79.4184
   },
-  "altitude": 0,
-  "coverImage": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop",
-  "galleryImages": [
-    "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200&auto=format&fit=crop"
-  ],
-  "description": "The ghost town at India's tip — a destroyed town (1964 cyclone killed 1,800 people) that was never rebuilt. Ruins, the Indo-Sri Lanka sea channel, Ram Setu (Adam's Bridge) visible, and an apocalyptic, hauntingly beautiful landscape.",
-  "history": "Dhanushkodi has a rich cultural and natural history spanning centuries.",
+  "altitude": 2,
+  "coverImage": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FFinal_Dhanush_002.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+  "description": "The Ghost City at the southern tip of Pamban Island, just 18 miles from Sri Lanka. Where the calm Bay of Bengal meets the roaring Indian Ocean along a thin sand strip.",
+  "history": "Flourishing as a major pilgrimage town with direct train-ferry connectivity to Colombo, Dhanushkodi was submerged in the catastrophic 1964 cyclone and remains an open-air historical monument.",
   "bestSeason": "Oct–Mar",
-  "idealDuration": "Oct–Mar",
-  "temperature": "8°C–35°C (varies by season)",
-  "nearestAirport": "Contact local tourism office for transport",
-  "nearestRailwayStation": "Check local transport",
-  "nearestBusStand": "Check local transport",
+  "idealDuration": "1 day",
+  "temperature": "23°C–31°C",
+  "nearestAirport": "Madurai International Airport (IXM) — 190 km",
+  "nearestRailwayStation": "Rameswaram Railway Station (RMM) — 18 km away",
+  "nearestBusStand": "Rameswaram Bus Depot",
+  "transport": "Well connected by Tamil Nadu State Transport Corporation (TNSTC) buses, express trains, taxis, and local autos.",
+  "weather": "Pleasant mornings and breezy evenings; best enjoyed during the winter and post-monsoon months.",
   "tags": [
-    "Nature",
-    "Tamil Nadu",
-    "India"
+    "Ghost Town",
+    "Arichal Munai",
+    "Rama Setu",
+    "Pamban Island",
+    "Ruined Church"
   ],
   "familyFriendly": true,
   "coupleFriendly": true,
   "soloFriendly": true,
+  "adventureScore": 8,
   "hiddenGem": true,
-  "adventureScore": 5,
-  "luxuryScore": 4,
-  "budgetScore": 9,
-  "topAttractions": [],
-  "activities": [],
-  "localFood": [],
-  "shopping": [],
-  "hotels": [],
-  "travelTips": [],
-  "packingTips": [],
-  "culture": "Dhanushkodi has a fascinating cultural heritage.",
-  "festivals": [],
-  "travelFromMajorCities": {
-    "Delhi": {
-      "distanceKm": 2174,
-      "flight": {
-        "priceMin": 9784,
-        "priceMax": 16274,
-        "duration": "2.7 hrs",
-        "available": true
+  "topAttractions": [
+    {
+      "id": "attr-1",
+      "name": "Arichal Munai (Land's End)",
+      "category": "Nature",
+      "rating": 4.8,
+      "reviewCount": 1500,
+      "description": "The southernmost motorable point of India where the waters of the Mahodadhi (Bay of Bengal) and Ratnakara (Indian Ocean) merge.",
+      "duration": "2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FFinal_Dhanush_002.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 9.1762,
+        "lng": 79.4184
       },
-      "train": {
-        "priceMin": 2609,
-        "priceMax": 6088,
-        "duration": "27h 10m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1739,
-        "priceMax": 3913,
-        "duration": "36h 14m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 26092,
-        "priceMax": 39138,
-        "duration": "31h 3m",
-        "available": false
-      }
+      "location": "Dhanushkodi region"
     },
-    "Mumbai": {
-      "distanceKm": 1307,
-      "flight": {
-        "priceMin": 5883,
-        "priceMax": 12717,
-        "duration": "1.6 hrs",
-        "available": true
+    {
+      "id": "attr-2",
+      "name": "Dhanushkodi Ruined Church & Station",
+      "category": "Heritage",
+      "rating": 4.7,
+      "reviewCount": 1300,
+      "description": "Haunting coral stone ruins of the 1964 cyclone including the railway water tank, church arches, and customs office.",
+      "duration": "1–2 hours",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2F%25D0%2593%25D0%25B0%25D0%25BC%25D1%2581%25D1%2583%25D1%2582%25D0%25BB%25D1%258C.jpg%2F1280px-%25D0%2593%25D0%25B0%25D0%25BC%25D1%2581%25D1%2583%25D1%2582%25D0%25BB%25D1%258C.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 9.1812,
+        "lng": 79.4234
       },
+      "location": "Dhanushkodi region"
+    },
+    {
+      "id": "attr-3",
+      "name": "Rama Setu Viewpoint",
+      "category": "Heritage",
+      "rating": 4.6,
+      "reviewCount": 1100,
+      "description": "Chain of natural limestone shoals between Pamban Island and Mannar Island, deeply revered in the epic Ramayana.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fea%2FAdams_Bridge_aerial.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+      "coordinates": {
+        "lat": 9.1862,
+        "lng": 79.42840000000001
+      },
+      "location": "Dhanushkodi region"
+    },
+    {
+      "id": "attr-4",
+      "name": "Kothandaramaswamy Temple",
+      "category": "Heritage",
+      "rating": 4.5,
+      "reviewCount": 900,
+      "description": "Historic 500-year-old temple surrounded by sea waters that miraculously survived the 1964 cyclone intact.",
+      "duration": "1 hour",
+      "entryFee": "Free",
+      "image": "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F29%2FKothandaramaswamy_Temple.jpg%2F1280px-Kothandaramaswamy_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+      "coordinates": {
+        "lat": 9.1912,
+        "lng": 79.4334
+      },
+      "location": "Dhanushkodi region"
+    }
+  ],
+  "galleryImages": [
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Ff%2Fff%2FFinal_Dhanush_002.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F69%2F%25D0%2593%25D0%25B0%25D0%25BC%25D1%2581%25D1%2583%25D1%2582%25D0%25BB%25D1%258C.jpg%2F1280px-%25D0%2593%25D0%25B0%25D0%25BC%25D1%2581%25D1%2583%25D1%2582%25D0%25BB%25D1%258C.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fea%2FAdams_Bridge_aerial.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail_unscaled",
+    "/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F29%2FKothandaramaswamy_Temple.jpg%2F1280px-Kothandaramaswamy_Temple.jpg%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dapi%26utm_content%3Dthumbnail"
+  ],
+  "suggestedItineraries": [
+    {
+      "days": 2,
+      "title": "2-Day Classic Highlights",
+      "summary": "Explore iconic highlights, heritage landmarks, and taste local specialties.",
+      "stops": [
+        "Arichal Munai (Land's End)",
+        "Dhanushkodi Ruined Church & Station",
+        "Rama Setu Viewpoint",
+        "Kothandaramaswamy Temple"
+      ]
+    }
+  ],
+  "travelFromMajorCities": {
+    "Chennai": {
+      "distanceKm": 320,
       "train": {
-        "priceMin": 1568,
-        "priceMax": 3660,
-        "duration": "16h 20m",
+        "duration": "5h 30m",
+        "priceMin": 220,
+        "priceMax": 1200,
         "available": true
       },
       "bus": {
-        "priceMin": 1045,
-        "priceMax": 2353,
-        "duration": "21h 47m",
-        "available": false
+        "duration": "7h",
+        "priceMin": 350,
+        "priceMax": 850,
+        "available": true
+      },
+      "flight": {
+        "duration": "1h",
+        "priceMin": 2500,
+        "priceMax": 4500,
+        "available": true
       },
       "cab": {
-        "priceMin": 15689,
-        "priceMax": 23534,
-        "duration": "18h 40m",
-        "available": false
+        "duration": "6h",
+        "priceMin": 4500,
+        "priceMax": 7000,
+        "available": true
       }
     },
     "Bengaluru": {
-      "distanceKm": 467,
+      "distanceKm": 280,
+      "train": {
+        "duration": "5h",
+        "priceMin": 180,
+        "priceMax": 950,
+        "available": true
+      },
+      "bus": {
+        "duration": "6h",
+        "priceMin": 400,
+        "priceMax": 900,
+        "available": true
+      },
       "flight": {
+        "duration": "1h",
+        "priceMin": 2200,
+        "priceMax": 4000,
+        "available": true
+      },
+      "cab": {
+        "duration": "5h",
+        "priceMin": 3800,
+        "priceMax": 6000,
+        "available": true
+      }
+    },
+    "Coimbatore": {
+      "distanceKm": 180,
+      "train": {
+        "duration": "3h",
+        "priceMin": 120,
+        "priceMax": 600,
+        "available": true
+      },
+      "bus": {
+        "duration": "4h",
+        "priceMin": 200,
+        "priceMax": 450,
+        "available": true
+      },
+      "flight": {
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
+        "available": false
+      },
+      "cab": {
+        "duration": "3h 30m",
         "priceMin": 2500,
-        "priceMax": 8387,
-        "duration": "1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 560,
-        "priceMax": 1308,
-        "duration": "5h 50m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 373,
-        "priceMax": 841,
-        "duration": "7h 47m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 5607,
-        "priceMax": 8411,
-        "duration": "6h 40m",
+        "priceMax": 4000,
         "available": true
       }
     },
-    "Chennai": {
-      "distanceKm": 445,
-      "flight": {
-        "priceMin": 2500,
-        "priceMax": 5312,
-        "duration": "1 hrs",
-        "available": true
-      },
+    "Madurai": {
+      "distanceKm": 140,
       "train": {
-        "priceMin": 533,
-        "priceMax": 1245,
-        "duration": "5h 33m",
+        "duration": "2h 30m",
+        "priceMin": 90,
+        "priceMax": 500,
         "available": true
       },
       "bus": {
-        "priceMin": 355,
-        "priceMax": 800,
-        "duration": "7h 24m",
+        "duration": "3h",
+        "priceMin": 150,
+        "priceMax": 350,
         "available": true
       },
-      "cab": {
-        "priceMin": 5338,
-        "priceMax": 8007,
-        "duration": "6h 21m",
-        "available": true
-      }
-    },
-    "Kolkata": {
-      "distanceKm": 1769,
       "flight": {
-        "priceMin": 7962,
-        "priceMax": 11222,
-        "duration": "2.2 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2123,
-        "priceMax": 4954,
-        "duration": "22h 7m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1415,
-        "priceMax": 3184,
-        "duration": "29h 29m",
+        "duration": "N/A",
+        "priceMin": null,
+        "priceMax": null,
         "available": false
       },
       "cab": {
-        "priceMin": 21232,
-        "priceMax": 31849,
-        "duration": "25h 16m",
-        "available": false
-      }
-    },
-    "Hyderabad": {
-      "distanceKm": 919,
-      "flight": {
-        "priceMin": 4135,
-        "priceMax": 11364,
-        "duration": "1.1 hrs",
+        "duration": "2h 30m",
+        "priceMin": 2000,
+        "priceMax": 3200,
         "available": true
-      },
-      "train": {
-        "priceMin": 1102,
-        "priceMax": 2573,
-        "duration": "11h 29m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 735,
-        "priceMax": 1654,
-        "duration": "15h 19m",
-        "available": true
-      },
-      "cab": {
-        "priceMin": 11028,
-        "priceMax": 16542,
-        "duration": "13h 7m",
-        "available": false
-      }
-    },
-    "Ahmedabad": {
-      "distanceKm": 1704,
-      "flight": {
-        "priceMin": 7669,
-        "priceMax": 14965,
-        "duration": "2.1 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 2045,
-        "priceMax": 4772,
-        "duration": "21h 18m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 1363,
-        "priceMax": 3067,
-        "duration": "28h 24m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 20451,
-        "priceMax": 30677,
-        "duration": "24h 20m",
-        "available": false
-      }
-    },
-    "Pune": {
-      "distanceKm": 1200,
-      "flight": {
-        "priceMin": 5401,
-        "priceMax": 9925,
-        "duration": "1.5 hrs",
-        "available": true
-      },
-      "train": {
-        "priceMin": 1440,
-        "priceMax": 3360,
-        "duration": "15h 0m",
-        "available": true
-      },
-      "bus": {
-        "priceMin": 960,
-        "priceMax": 2160,
-        "duration": "20h 0m",
-        "available": false
-      },
-      "cab": {
-        "priceMin": 14404,
-        "priceMax": 21606,
-        "duration": "17h 8m",
-        "available": false
       }
     }
-  },
-  "tripBudgetEstimates": {
-    "2day": {
-      "durationDays": 2,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 800,
-        "max": 1500
-      },
-      "food": {
-        "min": 1600,
-        "max": 3200
-      },
-      "activities": {
-        "min": 600,
-        "max": 1600
-      },
-      "totalPerPerson": {
-        "min": 1500,
-        "max": 3150
-      }
-    },
-    "4day": {
-      "durationDays": 4,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 2400,
-        "max": 4500
-      },
-      "food": {
-        "min": 3200,
-        "max": 6400
-      },
-      "activities": {
-        "min": 1200,
-        "max": 3200
-      },
-      "totalPerPerson": {
-        "min": 3400,
-        "max": 7050
-      }
-    },
-    "7day": {
-      "durationDays": 7,
-      "groupSize": 2,
-      "accommodation": {
-        "min": 4800,
-        "max": 9000
-      },
-      "food": {
-        "min": 5600,
-        "max": 11200
-      },
-      "activities": {
-        "min": 2100,
-        "max": 5600
-      },
-      "totalPerPerson": {
-        "min": 6250,
-        "max": 12900
-      }
-    }
-  },
-  "suggestedItineraries": [
-    {
-      "id": "1-day-highlights",
-      "title": "1 Day Highlights",
-      "subtitle": "Cover the top attractions",
-      "placesCount": 5,
-      "durationDays": 1,
-      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
-    },
-    {
-      "id": "2-days-cultural-escape",
-      "title": "2 Days Highlights & Culture",
-      "subtitle": "Scenery, culture and local cuisine",
-      "placesCount": 8,
-      "durationDays": 2,
-      "image": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&auto=format&fit=crop"
-    }
-  ]
+  }
 }

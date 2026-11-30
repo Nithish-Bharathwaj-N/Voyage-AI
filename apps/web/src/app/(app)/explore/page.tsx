@@ -3,21 +3,21 @@
 import * as React from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
-  Search, MapPin, Star, Clock, Calendar, X, ChevronRight, ChevronDown,
+  Search, MapPin, Star, Clock, Calendar, X, ChevronRight, ChevronLeft,
   Mountain, Waves, Utensils, Camera, Trees, Globe, Compass,
-  Users, Heart, Zap, Filter, SlidersHorizontal, ArrowLeft,
-  Navigation, Wallet, Plane, Train, Bus, Map as MapIcon, Hotel,
-  UtensilsCrossed, CheckCircle2, Info, Sparkles, Share2,
-  Check, ArrowRight, Maximize2, Plus, Eye, Home, Layers,
-  ExternalLink, ThumbsUp, MessageSquare, ShieldCheck, Grid
+  Users, Heart, Zap, TrendingUp, Filter, SlidersHorizontal,
+  ArrowLeft, Navigation, Wallet, Plane, Train, Bus, Map, Hotel,
+  UtensilsCrossed, Backpack, CheckCircle2, Info, Gift, Sparkles,
+  Share2, Bookmark, Check, ArrowRight, List, Maximize2, IndianRupee,
+  Volume2, VolumeX, Sun, CloudRain, Wind, Droplets, Route, Printer
 } from 'lucide-react';
 import Link from 'next/link';
-import { useRouter, useSearchParams } from 'next/navigation';
 import { useUserStore } from '@/store';
+import { useTripStore } from '@/store/useTripStore';
 import { toast } from 'sonner';
-
-import defaultMahabalipuram from '../../../../public/data/destinations/India/TamilNadu/mahabalipuram.json';
-import defaultDestinationsIndex from '../../../../public/data/destinations/destinations-index.json';
+import { useSearchParams } from 'next/navigation';
+import { SpatialDestinationCard } from '@/components/explore/SpatialDestinationCard';
+import { Spatial3DWidget } from '@/components/3d/Spatial3DWidget';
 
 // ─── Types ───────────────────────────────────────────────────────────────────
 
@@ -34,29 +34,6 @@ interface CityTravelCost {
   train: TravelMode;
   bus: TravelMode;
   cab: TravelMode;
-}
-
-interface AttractionItem {
-  id?: string;
-  name: string;
-  category?: string;
-  rating?: number;
-  reviewCount?: number;
-  description: string;
-  duration?: string;
-  entryFee?: string;
-  image?: string;
-  coordinates?: { lat: number; lng: number };
-  location?: string;
-}
-
-interface SuggestedItinerary {
-  id: string;
-  title: string;
-  subtitle: string;
-  placesCount: number;
-  durationDays: number;
-  image: string;
 }
 
 interface DestinationIndex {
@@ -84,6 +61,22 @@ interface DestinationIndex {
   travelFromMajorCities?: Record<string, CityTravelCost>;
 }
 
+export interface AttractionSpot {
+  id?: string;
+  name: string;
+  description: string;
+  location?: string;
+  image?: string;
+  rating?: number;
+  reviewCount?: number;
+  entryFee?: string;
+  duration?: string;
+  category?: string;
+  timings?: string;
+  tips?: string;
+  coordinates?: { lat: number; lng: number };
+}
+
 interface FullDestination extends DestinationIndex {
   history: string;
   altitude: number;
@@ -92,8 +85,7 @@ interface FullDestination extends DestinationIndex {
   nearestRailwayStation: string;
   nearestBusStand: string;
   galleryImages: string[];
-  topAttractions: AttractionItem[];
-  suggestedItineraries?: SuggestedItinerary[];
+  topAttractions: AttractionSpot[];
   activities: any[];
   localFood: string[];
   shopping: string[];
@@ -128,8 +120,8 @@ interface FullDestination extends DestinationIndex {
 
 const CATEGORIES = [
   { id: 'All', label: 'All', icon: Globe },
-  { id: 'Heritage', label: 'Heritage & Temples', icon: Info },
   { id: 'Hill Station', label: 'Hill Stations', icon: Mountain },
+  { id: 'Heritage', label: 'Heritage & Temples', icon: Info },
   { id: 'Culture', label: 'Culture & Palaces', icon: Camera },
   { id: 'Nature', label: 'Nature & Waterfalls', icon: Trees },
   { id: 'Coastal', label: 'Coastal & Beaches', icon: Waves },
@@ -137,17 +129,30 @@ const CATEGORIES = [
   { id: 'City', label: 'Metropolitan', icon: Navigation },
 ];
 
-// ─── Client Cache for All Destinations ────────────────────────────────────────
+const BUDGET_COLORS: Record<string, string> = {
+  Budget: 'text-emerald-700 bg-emerald-50 border-emerald-200',
+  'Mid-range': 'text-blue-700 bg-blue-50 border-blue-200',
+  Luxury: 'text-amber-700 bg-amber-50 border-amber-200',
+};
 
-const DEST_CACHE: Record<string, FullDestination> = {
-  mahabalipuram: defaultMahabalipuram as any,
+const CAT_GRADIENTS: Record<string, string> = {
+  Adventure: 'from-emerald-500 to-teal-700',
+  Coastal: 'from-cyan-400 to-blue-600',
+  Beach: 'from-cyan-400 to-blue-600',
+  Nature: 'from-green-500 to-emerald-700',
+  Culture: 'from-violet-500 to-purple-700',
+  Heritage: 'from-rose-500 to-pink-700',
+  'Hill Station': 'from-teal-500 to-emerald-700',
+  Pilgrimage: 'from-amber-500 to-orange-700',
+  City: 'from-blue-500 to-indigo-700',
+  default: 'from-slate-600 to-slate-800',
 };
 
 // ─── Hooks ────────────────────────────────────────────────────────────────────
 
 function useDestinationIndex() {
-  const [destinations, setDestinations] = React.useState<DestinationIndex[]>(defaultDestinationsIndex as any);
-  const [loading, setLoading] = React.useState(false);
+  const [destinations, setDestinations] = React.useState<DestinationIndex[]>([]);
+  const [loading, setLoading] = React.useState(true);
   const [error, setError] = React.useState<string | null>(null);
 
   React.useEffect(() => {
@@ -161,303 +166,500 @@ function useDestinationIndex() {
 }
 
 function useFullDestination(slug: string | null) {
-  const [destination, setDestination] = React.useState<FullDestination | null>(
-    slug ? (DEST_CACHE[slug] || (slug === 'mahabalipuram' ? (defaultMahabalipuram as any) : null)) : null
-  );
+  const [destination, setDestination] = React.useState<FullDestination | null>(null);
   const [loading, setLoading] = React.useState(false);
 
   React.useEffect(() => {
     if (!slug) { setDestination(null); return; }
-
-    // Instant return if in cache
-    if (DEST_CACHE[slug]) {
-      setDestination(DEST_CACHE[slug]);
-      return;
-    }
-
     setLoading(true);
-    fetch(`/data/destinations/India/TamilNadu/${slug}.json?v=` + Date.now())
+    fetch('/data/destinations/destinations-index.json')
       .then(r => r.json())
-      .then(data => {
-        DEST_CACHE[slug] = data;
-        setDestination(data);
-        setLoading(false);
+      .then((index: DestinationIndex[]) => {
+        const entry = index.find(d => d.slug === slug);
+        if (!entry) { setLoading(false); return; }
+        const countryDir = entry.country.replace(/[^a-zA-Z]/g, '');
+        const stateDir = entry.state.replace(/[^a-zA-Z]/g, '');
+        return fetch(`/data/destinations/${countryDir}/${stateDir}/${slug}.json?v=` + Date.now());
       })
-      .catch(() => {
-        setLoading(false);
-      });
+      .then(r => r?.json())
+      .then(data => { setDestination(data); setLoading(false); })
+      .catch(() => setLoading(false));
   }, [slug]);
 
   return { destination, loading };
 }
 
-// ─── Interactive Map Component ────────────────────────────────────────────────
+// ─── Destination Card ─────────────────────────────────────────────────────────
 
-interface MapWidgetProps {
-  destination: FullDestination;
-  spots: AttractionItem[];
-  onSelectSpot: (spot: AttractionItem) => void;
-  onExpandMap: () => void;
-}
-
-function InteractiveMapWidget({ destination, spots, onSelectSpot, onExpandMap }: MapWidgetProps) {
-  const [viewMode, setViewMode] = React.useState<'map' | 'list'>('map');
-  const [zoomLevel, setZoomLevel] = React.useState(14);
-  const [hoveredSpot, setHoveredSpot] = React.useState<AttractionItem | null>(null);
-
-  const PIN_COLORS = [
-    { bg: 'bg-purple-600', text: 'text-purple-600' },
-    { bg: 'bg-blue-600', text: 'text-blue-600' },
-    { bg: 'bg-emerald-600', text: 'text-emerald-600' },
-    { bg: 'bg-amber-600', text: 'text-amber-600' },
-    { bg: 'bg-rose-600', text: 'text-rose-600' },
-  ];
-
-  const mapSpots = spots.slice(0, 5);
-
-  const isCoastal = destination.category === 'Coastal' ||
-    (destination.tags || []).some(t => t.toLowerCase().includes('beach') || t.toLowerCase().includes('coast')) ||
-    ['mahabalipuram', 'chennai', 'kanyakumari', 'rameshwaram'].includes(destination.slug);
-
-  const isHillStation = destination.category === 'Hill Station' ||
-    destination.category === 'Adventure' ||
-    (destination.altitude && destination.altitude > 800) ||
-    ['ooty', 'kodaikanal', 'yercaud', 'valparai', 'kolli-hills'].includes(destination.slug);
-
-  // Custom pin relative coordinates inside widget
-  const pinPositions = [
-    { top: '30%', left: '60%' },
-    { top: '45%', left: '38%' },
-    { top: '65%', left: '55%' },
-    { top: '75%', left: '30%' },
-    { top: '48%', left: '76%' },
-  ];
+function DestinationCard({ dest, onClick }: { dest: DestinationIndex; onClick: () => void }) {
+  const [imgError, setImgError] = React.useState(false);
+  const { favorites, toggleFavoriteDestination } = useUserStore();
+  const isFavorite = favorites.destinations.includes(dest.slug);
+  const grad = CAT_GRADIENTS[dest.category] || CAT_GRADIENTS.default;
 
   return (
-    <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col">
-      {/* Top Toggle Bar */}
-      <div className="p-3 border-b border-slate-100 flex items-center justify-between bg-slate-50/70">
-        <div className="flex items-center gap-1 bg-slate-200/80 p-1 rounded-xl">
-          <button
-            onClick={() => setViewMode('map')}
-            className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${
-              viewMode === 'map'
-                ? 'bg-blue-600 text-white shadow-xs'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            <MapIcon className="w-3.5 h-3.5" />
-            <span>Map View</span>
-          </button>
-          <button
-            onClick={() => setViewMode('list')}
-            className={`flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${
-              viewMode === 'list'
-                ? 'bg-blue-600 text-white shadow-xs'
-                : 'text-slate-600 hover:text-slate-900'
-            }`}
-          >
-            <Layers className="w-3.5 h-3.5" />
-            <span>List View</span>
-          </button>
+    <motion.div
+      layout
+      initial={{ opacity: 0, y: 20 }}
+      animate={{ opacity: 1, y: 0 }}
+      exit={{ opacity: 0, scale: 0.95 }}
+      whileHover={{ y: -6 }}
+      transition={{ duration: 0.25 }}
+      onClick={onClick}
+      className="group relative bg-white rounded-3xl overflow-hidden shadow-sm hover:shadow-xl cursor-pointer border border-slate-100 transition-all duration-300 flex flex-col h-full"
+    >
+      {/* Image Container */}
+      <div className="relative h-56 w-full overflow-hidden bg-slate-100">
+        {!imgError ? (
+          <img
+            src={dest.coverImage}
+            alt={dest.name}
+            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+            onError={() => setImgError(true)}
+          />
+        ) : (
+          <div className={`w-full h-full bg-gradient-to-br ${grad} flex items-center justify-center`}>
+            <Globe className="w-12 h-12 text-white/50" />
+          </div>
+        )}
+        <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+
+        {/* Favorite Button */}
+        <button
+          onClick={(e) => {
+            e.stopPropagation();
+            toggleFavoriteDestination(dest.slug);
+          }}
+          className={`absolute top-3.5 right-3.5 p-2 rounded-full backdrop-blur-md transition-transform active:scale-90 ${
+            isFavorite
+              ? 'bg-rose-500 text-white shadow-md'
+              : 'bg-black/30 text-white hover:bg-black/50'
+          }`}
+          aria-label="Save to favorites"
+        >
+          <Heart className={`w-4 h-4 ${isFavorite ? 'fill-white' : ''}`} />
+        </button>
+
+        {/* Category & Hidden Gem Badges */}
+        <div className="absolute top-3.5 left-3.5 flex flex-wrap gap-1.5 items-center">
+          <span className={`px-3 py-1 rounded-full bg-gradient-to-r ${grad} text-white text-[11px] font-black uppercase tracking-wider shadow-sm`}>
+            {dest.category}
+          </span>
+          {dest.hiddenGem && (
+            <span className="px-2.5 py-0.5 rounded-full bg-amber-400 text-amber-950 text-[10px] font-extrabold shadow-sm flex items-center gap-1">
+              <span>💎</span> Hidden Gem
+            </span>
+          )}
         </div>
 
-        <button
-          onClick={onExpandMap}
-          className="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 rounded-lg transition-colors"
-          title="Fullscreen Map"
-        >
-          <Maximize2 className="w-4 h-4" />
-        </button>
+        {/* Floating Meta: Location & Rating */}
+        <div className="absolute bottom-3 left-4 right-4 flex items-center justify-between text-white">
+          <div className="flex items-center gap-1.5 text-xs font-semibold text-white/90">
+            <MapPin className="w-3.5 h-3.5 text-indigo-400 shrink-0" />
+            <span>{dest.state}</span>
+          </div>
+          <div className="flex items-center gap-1 bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full text-xs font-black">
+            <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
+            <span>{typeof dest.rating === 'number' ? dest.rating.toFixed(1) : '4.8'}</span>
+            <span className="text-white/60 text-[10px] font-normal">
+              ({typeof dest.reviewCount === 'number' ? `${(dest.reviewCount / 1000).toFixed(0)}k` : '120k'})
+            </span>
+          </div>
+        </div>
       </div>
 
-      {/* Map or List View Area */}
-      {viewMode === 'map' ? (
-        <div className="relative h-64 sm:h-72 w-full bg-[#e8ecef] overflow-hidden select-none">
-          {/* Cartographic Background based on geography */}
-          <div className={`absolute inset-0 ${isHillStation ? 'bg-[#d8ebd8]' : 'bg-[#e5ece5]'}`}>
-            {/* Coastal Waters for coastal destinations */}
-            {isCoastal && (
-              <div className="absolute inset-y-0 right-0 w-[42%] bg-[#cbe3fb] border-l-2 border-[#a7d0fa] flex items-center justify-center pointer-events-none">
-                <span className="text-[#3a7bbb] font-extrabold text-[12px] tracking-widest uppercase opacity-75 rotate-90 select-none">
-                  {destination.slug === 'kanyakumari' ? 'Indian Ocean' : 'Bay of Bengal'}
-                </span>
-              </div>
-            )}
+      {/* Card Content */}
+      <div className="p-5 flex-1 flex flex-col justify-between">
+        <div>
+          <h3 className="font-black text-slate-900 text-xl leading-tight group-hover:text-indigo-600 transition-colors">
+            {dest.name}
+          </h3>
+          <p className="text-slate-600 text-xs sm:text-sm leading-relaxed mt-2 line-clamp-2">
+            {dest.description}
+          </p>
 
-            {/* Hill Station Mountain Contours */}
-            {isHillStation && (
-              <div className="absolute inset-0 opacity-25 pointer-events-none">
-                <svg className="w-full h-full stroke-emerald-800 fill-none" strokeWidth="1.5">
-                  <path d="M 0 50 Q 80 20 160 60 T 320 40 T 480 70" />
-                  <path d="M 0 120 Q 90 90 180 130 T 360 110 T 500 140" />
-                  <path d="M 0 200 Q 100 170 200 210 T 400 190 T 520 220" />
-                </svg>
-              </div>
-            )}
-
-            {/* Stylized Road Network */}
-            <svg className="absolute inset-0 w-full h-full pointer-events-none stroke-white" strokeWidth="3" fill="none">
-              <path d="M 120 0 L 125 100 L 135 180 L 140 300" stroke="#fefefe" strokeWidth="4" />
-              <path d="M 50 80 L 125 100 L 220 115" stroke="#fff" strokeWidth="3" />
-              <path d="M 30 160 L 135 180 L 230 195" stroke="#fff" strokeWidth="3" />
-            </svg>
-          </div>
-
-          {/* Interactive Spot Markers */}
-          {mapSpots.map((spot, i) => {
-            const pin = PIN_COLORS[i % PIN_COLORS.length];
-            const coords = pinPositions[i] || { top: `${30 + i * 14}%`, left: `${40 + (i % 2) * 20}%` };
-            const isHovered = hoveredSpot?.name === spot.name;
-
-            return (
-              <div
-                key={spot.name || i}
-                style={{ top: coords.top, left: coords.left }}
-                className="absolute -translate-x-1/2 -translate-y-1/2 z-10 cursor-pointer group"
-                onMouseEnter={() => setHoveredSpot(spot)}
-                onMouseLeave={() => setHoveredSpot(null)}
-                onClick={() => onSelectSpot(spot)}
-              >
-                {/* Pin Head */}
-                <div className="relative flex items-center">
-                  <div
-                    className={`w-6 h-6 rounded-full ${pin.bg} text-white flex items-center justify-center shadow-md border-2 border-white transition-transform group-hover:scale-125`}
-                  >
-                    <Camera className="w-3 h-3" />
-                  </div>
-
-                  {/* Pin Pill Label */}
-                  <div
-                    className="ml-1.5 px-2 py-0.5 rounded-md bg-white/95 backdrop-blur-sm border border-slate-200/80 shadow-xs text-[11px] font-bold text-slate-800 whitespace-nowrap transition-all group-hover:border-blue-500 group-hover:text-blue-600 max-w-[130px] truncate"
-                  >
-                    {spot.name.split('(')[0].trim()}
-                  </div>
-                </div>
-
-                {/* Hover Tooltip Card */}
-                {isHovered && (
-                  <div className="absolute bottom-8 left-1/2 -translate-x-1/2 w-48 p-2.5 rounded-xl bg-slate-900 text-white shadow-xl z-30 text-xs pointer-events-none animate-in fade-in zoom-in-95 duration-150">
-                    <div className="font-bold">{spot.name}</div>
-                    <div className="text-[10px] text-amber-300 mt-0.5 flex items-center gap-1">
-                      <Star className="w-2.5 h-2.5 fill-amber-300" />
-                      <span>{spot.rating || 4.8} ({spot.reviewCount || 862} reviews)</span>
-                    </div>
-                    <div className="text-[10px] text-slate-300 mt-1 line-clamp-2">{spot.description}</div>
-                  </div>
-                )}
-              </div>
-            );
-          })}
-
-          {/* Map Zoom Controls */}
-          <div className="absolute right-3 top-3 flex flex-col gap-1.5 z-20">
-            <button
-              onClick={() => setZoomLevel(z => Math.min(18, z + 1))}
-              className="w-7 h-7 bg-white rounded-lg shadow-sm border border-slate-200/80 font-bold text-slate-700 flex items-center justify-center hover:bg-slate-50 active:scale-95 text-sm"
-              title="Zoom In"
-            >
-              +
-            </button>
-            <button
-              onClick={() => setZoomLevel(z => Math.max(10, z - 1))}
-              className="w-7 h-7 bg-white rounded-lg shadow-sm border border-slate-200/80 font-bold text-slate-700 flex items-center justify-center hover:bg-slate-50 active:scale-95 text-sm"
-              title="Zoom Out"
-            >
-              −
-            </button>
-          </div>
-
-          {/* Floating Action Button at Bottom Right */}
-          <div className="absolute bottom-3 right-3 z-20">
-            <button
-              onClick={onExpandMap}
-              className="flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-blue-600 hover:bg-blue-700 text-white font-bold text-xs shadow-md transition-all active:scale-95"
-            >
-              <MapIcon className="w-3.5 h-3.5" />
-              <span>View Full Map</span>
-            </button>
+          {/* Highlights */}
+          <div className="flex flex-wrap gap-1.5 mt-3">
+            {Array.from(new Set(dest.tags || [])).slice(0, 3).map((tag, idx) => (
+              <span key={`${tag}-${idx}`} className="px-2.5 py-1 rounded-lg bg-slate-100 text-slate-600 text-[11px] font-medium">
+                {tag}
+              </span>
+            ))}
           </div>
         </div>
-      ) : (
-        /* List View of Sights */
-        <div className="p-3 space-y-2 max-h-72 overflow-y-auto">
-          {spots.map((spot, i) => (
-            <div
-              key={spot.name || i}
-              onClick={() => onSelectSpot(spot)}
-              className="p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/40 transition-colors cursor-pointer flex items-center justify-between"
-            >
-              <div className="flex items-center gap-2.5 min-w-0">
-                <div className="w-6 h-6 rounded-lg bg-blue-100 text-blue-700 font-bold text-xs flex items-center justify-center shrink-0">
-                  {i + 1}
-                </div>
-                <div className="truncate">
-                  <div className="font-bold text-slate-800 text-xs truncate">{spot.name}</div>
-                  <div className="text-[11px] text-slate-400 truncate">{spot.category || 'Historic Monument'}</div>
-                </div>
-              </div>
-              <span className="text-[11px] font-bold text-blue-600 shrink-0">Details →</span>
+
+        {/* Card Footer */}
+        <div className="flex items-center justify-between pt-4 mt-4 border-t border-slate-100">
+          <div className="flex items-center gap-3 text-xs text-slate-500 font-medium">
+            <div className="flex items-center gap-1">
+              <Clock className="w-3.5 h-3.5 text-indigo-500" />
+              <span>{dest.idealDuration}</span>
             </div>
-          ))}
+            <div className="flex items-center gap-1">
+              <Calendar className="w-3.5 h-3.5 text-indigo-500" />
+              <span className="truncate max-w-[90px]">{dest.bestSeason}</span>
+            </div>
+          </div>
+          <span className="text-xs font-bold text-indigo-600 group-hover:translate-x-0.5 transition-transform flex items-center gap-1">
+            Explore Guide <ArrowRight className="w-3.5 h-3.5" />
+          </span>
         </div>
-      )}
-    </div>
+      </div>
+    </motion.div>
   );
 }
 
 // ─── Destination Detail View (Full Page Hub) ──────────────────────────────────
 
-function DestinationDetailView({
-  slug,
-  allDestinations,
-  onSelectDestination,
-  onBackToDirectory
-}: {
-  slug: string;
-  allDestinations: DestinationIndex[];
-  onSelectDestination: (s: string) => void;
-  onBackToDirectory: () => void;
-}) {
-  const router = useRouter();
+function DestinationDetailView({ slug, onBack }: { slug: string; onBack: () => void }) {
   const { destination: dest, loading } = useFullDestination(slug);
-
-  // Active section tab
   const [activeTab, setActiveTab] = React.useState('overview');
-
-  // Interactive controls
-  const [activeCategoryFilter, setActiveCategoryFilter] = React.useState('All');
-  const [attractionSort, setAttractionSort] = React.useState('popularity');
-  const [aboutExpanded, setAboutExpanded] = React.useState(false);
-  const [selectedSpotModal, setSelectedSpotModal] = React.useState<AttractionItem | null>(null);
-  const [lightboxIndex, setLightboxIndex] = React.useState<number | null>(null);
-  const [showFullMapModal, setShowFullMapModal] = React.useState(false);
-
-  // AI Planner Widget Form State
-  const [plannerDuration, setPlannerDuration] = React.useState('2 Days');
-  const [plannerStyle, setPlannerStyle] = React.useState('Balanced');
-  const [plannerInterests, setPlannerInterests] = React.useState<string[]>(['Temples', 'Beaches', 'History']);
-  const [customInterestInput, setCustomInterestInput] = React.useState('');
-  const [showAddInterest, setShowAddInterest] = React.useState(false);
-
-  // Active Itinerary Selection for Itineraries Tab
-  const [activeItineraryTab, setActiveItineraryTab] = React.useState(0);
-
-  // Favorites
+  const [activeItinerary, setActiveItinerary] = React.useState(0);
+  const [imgError, setImgError] = React.useState(false);
+  const [realSpots, setRealSpots] = React.useState<any[]>([]);
+  const [spotsLoading, setSpotsLoading] = React.useState(false);
   const { favorites, toggleFavoriteDestination } = useUserStore();
   const isFavorite = slug ? favorites.destinations.includes(slug) : false;
 
-  // Scroll to top on slug change
+  const [isAboutExpanded, setIsAboutExpanded] = React.useState(false);
+  const [selectedAttractionCategory, setSelectedAttractionCategory] = React.useState('All');
+  const [attractionSort, setAttractionSort] = React.useState('popularity');
+  const [sidebarMapView, setSidebarMapView] = React.useState(true);
+  const [plannerDuration, setPlannerDuration] = React.useState(2);
+  const [plannerStyle, setPlannerStyle] = React.useState('Balanced');
+  const [selectedSpotForModal, setSelectedSpotForModal] = React.useState<any | null>(null);
+  const [favoriteSpots, setFavoriteSpots] = React.useState<string[]>([]);
+  const [lightboxIndex, setLightboxIndex] = React.useState<number | null>(null);
+
+  // ─── Free Open-Source Feature 1: Web Speech API Audio Guide ───
+  const [playingAudioSpotId, setPlayingAudioSpotId] = React.useState<string | null>(null);
+
+  const toggleAudioGuide = (spot: any) => {
+    if (!dest) return;
+    if (typeof window === 'undefined' || !('speechSynthesis' in window)) {
+      toast.info('Audio guides require browser speech synthesis.');
+      return;
+    }
+
+    const spotId = spot.id || spot.name;
+    if (playingAudioSpotId === spotId) {
+      window.speechSynthesis.cancel();
+      setPlayingAudioSpotId(null);
+      toast.info('Audio guide paused');
+      return;
+    }
+
+    window.speechSynthesis.cancel();
+    const narration = `${spot.name} in ${dest.name}, ${dest.state || 'India'}. ${spot.description}. Recommended visit duration is ${spot.duration || '1 to 2 hours'}. Entry fee is ${spot.entryFee || 'Free'}. ${spot.tips ? 'Insider travel tip: ' + spot.tips : ''}`;
+    const utterance = new SpeechSynthesisUtterance(narration);
+    utterance.rate = 0.95;
+    utterance.pitch = 1.0;
+
+    const voices = window.speechSynthesis.getVoices();
+    const englishVoice = voices.find(v => v.lang.includes('en-IN') || v.lang.includes('en-GB') || v.lang.includes('en-US'));
+    if (englishVoice) utterance.voice = englishVoice;
+
+    utterance.onend = () => setPlayingAudioSpotId(null);
+    utterance.onerror = () => setPlayingAudioSpotId(null);
+
+    setPlayingAudioSpotId(spotId);
+    window.speechSynthesis.speak(utterance);
+    toast.success(`Playing audio guide for ${spot.name}`, {
+      description: 'Listening to historical highlights and visitor advice.'
+    });
+  };
+
+  React.useEffect(() => {
+    return () => {
+      if (typeof window !== 'undefined' && 'speechSynthesis' in window) {
+        window.speechSynthesis.cancel();
+      }
+    };
+  }, [slug]);
+
+  // ─── Free Open-Source Feature 2: Open-Meteo Real-Time Weather ───
+  interface LiveWeatherState {
+    temp: number;
+    condition: string;
+    icon: string;
+    humidity: number;
+    windSpeed: number;
+    daily: { day: string; max: number; min: number; icon: string }[];
+  }
+
+  const [liveWeather, setLiveWeather] = React.useState<LiveWeatherState | null>(null);
+  const [weatherLoading, setWeatherLoading] = React.useState(false);
+
+  React.useEffect(() => {
+    if (!dest?.coordinates?.lat || !dest?.coordinates?.lng) return;
+    setWeatherLoading(true);
+    const { lat, lng } = dest.coordinates;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}&current=temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=Asia%2FKolkata`;
+
+    fetch(url)
+      .then(r => r.json())
+      .then(data => {
+        if (data.current && data.daily) {
+          const getCondition = (code: number) => {
+            if (code === 0) return { label: 'Clear Sky', icon: '☀️' };
+            if (code <= 3) return { label: 'Partly Cloudy', icon: '⛅' };
+            if (code <= 48) return { label: 'Misty / Foggy', icon: '🌫️' };
+            if (code <= 65) return { label: 'Rainy Showers', icon: '🌧️' };
+            if (code <= 82) return { label: 'Heavy Rain', icon: '⛈️' };
+            return { label: 'Pleasant', icon: '🌤️' };
+          };
+
+          const currentCond = getCondition(data.current.weather_code);
+          const daysNames = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
+          const dailyItems = (data.daily.time || []).slice(0, 5).map((t: string, idx: number) => {
+            const date = new Date(t);
+            const cond = getCondition(data.daily.weather_code[idx] || 0);
+            return {
+              day: idx === 0 ? 'Today' : daysNames[date.getDay()],
+              max: Math.round(data.daily.temperature_2m_max[idx]),
+              min: Math.round(data.daily.temperature_2m_min[idx]),
+              icon: cond.icon
+            };
+          });
+
+          setLiveWeather({
+            temp: Math.round(data.current.temperature_2m),
+            condition: currentCond.label,
+            icon: currentCond.icon,
+            humidity: Math.round(data.current.relative_humidity_2m),
+            windSpeed: Math.round(data.current.wind_speed_10m),
+            daily: dailyItems
+          });
+        }
+      })
+      .catch(() => {})
+      .finally(() => setWeatherLoading(false));
+  }, [dest?.coordinates?.lat, dest?.coordinates?.lng]);
+
+  // ─── Free Open-Source Feature 3: OSRM Highway Live Route & Distance Engine ───
+  const MAJOR_ORIGINS = [
+    { city: 'Delhi', lat: 28.6139, lng: 77.2090 },
+    { city: 'Mumbai', lat: 19.0760, lng: 72.8777 },
+    { city: 'Bengaluru', lat: 12.9716, lng: 77.5946 },
+    { city: 'Chennai', lat: 13.0827, lng: 80.2707 },
+    { city: 'Hyderabad', lat: 17.3850, lng: 78.4867 },
+    { city: 'Kolkata', lat: 22.5726, lng: 88.3639 },
+    { city: 'Jaipur', lat: 26.9124, lng: 75.7873 },
+    { city: 'Kochi', lat: 9.9312, lng: 76.2673 },
+    { city: 'Guwahati', lat: 26.1445, lng: 91.7362 },
+  ];
+  const [selectedOriginCity, setSelectedOriginCity] = React.useState('Bengaluru');
+  const [osrmRoute, setOsrmRoute] = React.useState<{ distanceKm: number; durationHours: number; durationMins: number } | null>(null);
+  const [osrmLoading, setOsrmLoading] = React.useState(false);
+
+  React.useEffect(() => {
+    if (!dest?.coordinates?.lat || !dest?.coordinates?.lng) return;
+    const origin = MAJOR_ORIGINS.find(o => o.city === selectedOriginCity) || MAJOR_ORIGINS[0];
+    setOsrmLoading(true);
+    const url = `https://router.project-osrm.org/route/v1/driving/${origin.lng},${origin.lat};${dest.coordinates.lng},${dest.coordinates.lat}?overview=false`;
+
+    fetch(url)
+      .then(r => r.json())
+      .then(data => {
+        if (data.routes && data.routes[0]) {
+          const r = data.routes[0];
+          setOsrmRoute({
+            distanceKm: parseFloat((r.distance / 1000).toFixed(1)),
+            durationHours: Math.floor(r.duration / 3600),
+            durationMins: Math.round((r.duration % 3600) / 60)
+          });
+        }
+      })
+      .catch(() => {})
+      .finally(() => setOsrmLoading(false));
+  }, [selectedOriginCity, dest?.coordinates?.lat, dest?.coordinates?.lng]);
+
+  // Keyboard navigation for Fullscreen Photo Lightbox
+  React.useEffect(() => {
+    if (lightboxIndex === null) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') setLightboxIndex(null);
+      if (e.key === 'ArrowRight') setLightboxIndex(prev => (prev === null ? 0 : (prev + 1) % allGalleryPhotos.length));
+      if (e.key === 'ArrowLeft') setLightboxIndex(prev => (prev === null ? 0 : (prev - 1 + allGalleryPhotos.length) % allGalleryPhotos.length));
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [lightboxIndex]);
+
+  // Full collection of all unique photos for the interactive Lightbox
+  const allGalleryPhotos = React.useMemo(() => {
+    if (!dest) return [];
+    const list: { name: string; image: string; category?: string }[] = [];
+    if (dest.coverImage) {
+      list.push({ name: `${dest.name} (Overview)`, image: dest.coverImage, category: 'Landscape' });
+    }
+    if (Array.isArray(dest.topAttractions)) {
+      for (const a of dest.topAttractions) {
+        if (a.image && !list.some(p => p.image === a.image)) {
+          list.push({ name: a.name, image: a.image, category: a.category || 'Attraction' });
+        }
+      }
+    }
+    if (Array.isArray(dest.galleryImages)) {
+      for (const g of dest.galleryImages) {
+        if (g && !list.some(p => p.image === g)) {
+          list.push({ name: `${dest.name} Scene`, image: g, category: 'Gallery' });
+        }
+      }
+    }
+    return list;
+  }, [dest]);
+
+  // 4 strictly unique attraction photos for the 2x2 hero grid (never duplicate the cover banner)
+  const galleryPhotos = React.useMemo(() => {
+    if (!dest) return [];
+    const photos: { name: string; image: string; category?: string }[] = [];
+    
+    // Pick unique attraction spot images that differ from coverImage
+    if (Array.isArray(dest.topAttractions)) {
+      for (const a of dest.topAttractions) {
+        if (a.image && a.image !== dest.coverImage && !photos.some(p => p.image === a.image)) {
+          photos.push({ name: a.name, image: a.image, category: a.category });
+        }
+      }
+    }
+    // Also include galleryImages if needed
+    if (Array.isArray(dest.galleryImages)) {
+      for (const g of dest.galleryImages) {
+        if (g && g !== dest.coverImage && !photos.some(p => p.image === g)) {
+          photos.push({ name: `${dest.name} Landmark`, image: g, category: 'Heritage' });
+        }
+      }
+    }
+    // Fallback only if less than 4
+    if (photos.length < 4 && dest.coverImage && !photos.some(p => p.image === dest.coverImage)) {
+      photos.push({ name: dest.name, image: dest.coverImage });
+    }
+    return photos;
+  }, [dest]);
+
+  // Dynamic filter chips with spot counts
+  const categoryFiltersWithCounts = React.useMemo(() => {
+    const list = dest?.topAttractions || [];
+    const counts: Record<string, number> = { All: list.length };
+    list.forEach(item => {
+      const cat = item.category || 'Sight';
+      counts[cat] = (counts[cat] || 0) + 1;
+    });
+    const result = [{ id: 'All', label: 'All', count: list.length }];
+    Object.keys(counts).forEach(cat => {
+      if (cat !== 'All') {
+        result.push({ id: cat, label: cat, count: counts[cat] });
+      }
+    });
+    return result;
+  }, [dest]);
+
+  // Filtered and sorted spots
+  const filteredTopAttractions = React.useMemo(() => {
+    let list = dest?.topAttractions || [];
+    if (selectedAttractionCategory !== 'All') {
+      list = list.filter(item => (item.category || '').toLowerCase() === selectedAttractionCategory.toLowerCase());
+    }
+    if (attractionSort === 'rating') {
+      return [...list].sort((a, b) => (b.rating || 0) - (a.rating || 0));
+    } else if (attractionSort === 'name') {
+      return [...list].sort((a, b) => (a.name || '').localeCompare(b.name || ''));
+    }
+    return list;
+  }, [dest, selectedAttractionCategory, attractionSort]);
+
+  const toggleFavoriteSpot = (spotId: string) => {
+    setFavoriteSpots(prev => 
+      prev.includes(spotId) ? prev.filter(s => s !== spotId) : [...prev, spotId]
+    );
+    toast.success('Updated favorites');
+  };
+
+  const handleShare = () => {
+    if (typeof window !== 'undefined' && navigator.clipboard) {
+      navigator.clipboard.writeText(window.location.href);
+      toast.success('Link copied to clipboard!', {
+        description: `Share ${dest?.name || 'this destination'} guide with fellow travelers.`
+      });
+    }
+  };
+
+  const handleAddSpotToTrip = (spot: any) => {
+    if (!dest) return;
+    const currentTrips = useTripStore.getState().trips;
+    let activeTrip = currentTrips.find(t => t.status === 'upcoming' || t.status === 'draft');
+    if (!activeTrip) {
+      const newId = `trip_${Date.now()}`;
+      activeTrip = {
+        id: newId,
+        title: `${dest.name} Discovery`,
+        destinationSlug: dest.slug,
+        coverImage: dest.coverImage,
+        status: 'upcoming',
+        startDate: new Date().toISOString(),
+        endDate: new Date(Date.now() + 3 * 86400000).toISOString(),
+        budget: 15000,
+        travelers: 2,
+        lastEdited: new Date().toISOString(),
+        notes: `Trip featuring ${spot.name}`,
+        tags: [dest.category, dest.state || 'India']
+      };
+      useTripStore.getState().addTrip(activeTrip);
+    } else {
+      useTripStore.getState().updateTrip(activeTrip.id, {
+        notes: (activeTrip.notes ? activeTrip.notes + '\n' : '') + `• Must visit: ${spot.name} (${spot.duration || '1-2h'})`
+      });
+    }
+
+    useUserStore.getState().logHistory({
+      id: `hist_${Date.now()}`,
+      action: 'created',
+      entityType: 'trip',
+      entityId: activeTrip.id,
+      entityName: `Added ${spot.name} to ${activeTrip.title}`,
+      timestamp: new Date().toISOString()
+    });
+
+    toast.success(`Added ${spot.name} to Trip!`, {
+      description: `Added to "${activeTrip.title}". View in My Trips anytime.`,
+      action: {
+        label: 'View in Trips',
+        onClick: () => window.location.href = `/trips`
+      }
+    });
+  };
+
+  // Fetch live OpenTripMap real spots
+  React.useEffect(() => {
+    if (!dest?.name) return;
+    setSpotsLoading(true);
+    fetch(`/api/v1/explore/places?destination=${encodeURIComponent(dest.name)}`)
+      .then(res => res.json())
+      .then(data => {
+        if (Array.isArray(data) && data.length > 0) {
+          setRealSpots(data);
+        } else {
+          setRealSpots([]);
+        }
+        setSpotsLoading(false);
+      })
+      .catch(() => {
+        setRealSpots([]);
+        setSpotsLoading(false);
+      });
+  }, [dest?.name]);
+
+  // Scroll to top when view opens
   React.useEffect(() => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
-    setActiveTab('overview');
   }, [slug]);
 
   if (loading) {
     return (
       <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-6">
-        <div className="w-12 h-12 border-4 border-blue-200 border-t-blue-600 rounded-full animate-spin mb-4" />
-        <p className="text-slate-600 font-bold text-base">Loading {slug} travel guide...</p>
+        <div className="w-12 h-12 border-4 border-indigo-200 border-t-indigo-600 rounded-full animate-spin mb-4" />
+        <p className="text-slate-600 font-bold text-base">Loading destination guide...</p>
       </div>
     );
   }
@@ -467,1617 +669,2373 @@ function DestinationDetailView({
       <div className="min-h-screen bg-slate-50 flex flex-col items-center justify-center p-6 text-center">
         <div className="text-5xl mb-4">🗺️</div>
         <h2 className="text-2xl font-black text-slate-900 mb-2">Destination not found</h2>
-        <p className="text-slate-500 text-sm mb-6">Could not load details for &quot;{slug}&quot;.</p>
+        <p className="text-slate-500 text-sm mb-6">We could not load details for &quot;{slug}&quot;.</p>
         <button
-          onClick={onBackToDirectory}
-          className="px-6 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-sm shadow-md hover:bg-blue-700 transition-colors"
+          onClick={onBack}
+          className="px-6 py-2.5 rounded-2xl bg-indigo-600 text-white font-bold text-sm shadow-md hover:bg-indigo-700 transition-colors"
         >
-          ← Browse All Destinations
+          ← Back to All Destinations
         </button>
       </div>
     );
   }
 
-  // Top attractions
-  const allAttractions: AttractionItem[] = dest.topAttractions || [];
+  const grad = CAT_GRADIENTS[dest.category] || CAT_GRADIENTS.default;
 
-  // Compose 4-photo collage from verified spot images or gallery images
-  const collageImages = [
-    dest.topAttractions?.[0]?.image || dest.galleryImages?.[0] || dest.coverImage,
-    dest.topAttractions?.[1]?.image || dest.galleryImages?.[1] || dest.coverImage,
-    dest.topAttractions?.[2]?.image || dest.galleryImages?.[2] || dest.coverImage,
-    dest.topAttractions?.[3]?.image || dest.galleryImages?.[3] || dest.coverImage,
+  const TABS = [
+    { id: 'overview', label: 'Overview', icon: Compass },
+    { id: 'attractions', label: `Attractions (${dest.topAttractions?.length || 0})`, icon: MapPin },
+    { id: 'itineraries', label: 'Curated Itineraries', icon: Calendar },
+    { id: 'costs', label: 'Travel Costs & Transit', icon: Wallet },
+    { id: 'food', label: 'Food & Culture', icon: UtensilsCrossed },
+    { id: 'practical', label: 'Travel Guide & Tips', icon: Info },
   ];
-
-  // All gallery preview images
-  const fullGallery = [
-    dest.coverImage,
-    ...collageImages,
-    ...(dest.galleryImages || [])
-  ];
-
-  // Filtered attractions based on category pill
-  const filteredAttractions = allAttractions.filter(attr => {
-    if (activeCategoryFilter === 'All') return true;
-    const cat = (attr.category || '').toLowerCase();
-    const filter = activeCategoryFilter.toLowerCase();
-    return cat.includes(filter) || filter.includes(cat);
-  });
-
-  // Suggested Itineraries
-  const suggestedItineraries: SuggestedItinerary[] = dest.suggestedItineraries && dest.suggestedItineraries.length > 0
-    ? dest.suggestedItineraries
-    : [
-        {
-          id: '1-day-highlights',
-          title: '1 Day Highlights',
-          subtitle: 'Cover the top attractions',
-          placesCount: Math.min(8, allAttractions.length || 5),
-          durationDays: 1,
-          image: dest.coverImage
-        },
-        {
-          id: '2-days-cultural-escape',
-          title: '2 Days Signature Trail',
-          subtitle: 'Heritage, scenery and local cuisine',
-          placesCount: allAttractions.length || 10,
-          durationDays: 2,
-          image: collageImages[1] || dest.coverImage
-        }
-      ];
-
-  // Extract unique category pills from actual attractions
-  const distinctCats = Array.from(new Set(allAttractions.map(a => a.category).filter(Boolean))) as string[];
-  const categoryPills = [
-    { id: 'All', label: `All (${allAttractions.length})` },
-    ...distinctCats.map(cat => ({
-      id: cat,
-      label: `${cat} (${allAttractions.filter(a => a.category === cat).length})`
-    }))
-  ];
-
-  // Section tabs
-  const SECTION_TABS = [
-    { id: 'overview', label: 'Overview', icon: Home },
-    { id: 'attractions', label: `Attractions (${allAttractions.length})`, icon: MapPin },
-    { id: 'itineraries', label: 'Itineraries', icon: Calendar },
-    { id: 'food', label: 'Food & Culture', icon: Utensils },
-    { id: 'costs', label: 'Travel Costs', icon: Wallet },
-    { id: 'info', label: 'Travel Info', icon: Info },
-    { id: 'reviews', label: 'Reviews', icon: Star },
-  ];
-
-  const handleShare = () => {
-    if (typeof window !== 'undefined') {
-      navigator.clipboard.writeText(window.location.href);
-      toast.success('Destination link copied to clipboard!');
-    }
-  };
-
-  const handleToggleInterest = (interest: string) => {
-    setPlannerInterests(prev =>
-      prev.includes(interest) ? prev.filter(i => i !== interest) : [...prev, interest]
-    );
-  };
-
-  const handleAddCustomInterest = () => {
-    if (customInterestInput.trim()) {
-      if (!plannerInterests.includes(customInterestInput.trim())) {
-        setPlannerInterests(prev => [...prev, customInterestInput.trim()]);
-      }
-      setCustomInterestInput('');
-      setShowAddInterest(false);
-    }
-  };
 
   return (
-    <div className="min-h-screen bg-[#f8fafc] text-slate-800 pb-20">
-
-      {/* ─── 0. PROMINENT TOP DESTINATION SELECTOR BAR (ALL 14 PLACES) ─── */}
-      <section className="pt-2 mb-4">
-        <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-3 sm:p-4">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2.5 mb-3">
-            <div className="flex items-center gap-2">
-              <div className="p-1.5 rounded-xl bg-blue-50 text-blue-600 font-bold">
-                <Compass className="w-4 h-4" />
-              </div>
-              <div className="flex items-center gap-2 flex-wrap">
-                <span className="text-xs sm:text-sm font-black text-slate-900">Tamil Nadu Destinations:</span>
-                <span className="text-[11px] font-bold text-blue-700 bg-blue-50 px-2.5 py-0.5 rounded-full border border-blue-100">
-                  {allDestinations.length} Places Available
-                </span>
-              </div>
+    <div className="min-h-screen bg-slate-50 pb-24">
+      {/* ─── STICKY TOP BREADCRUMB BAR ─── */}
+      <header className="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-200 px-4 sm:px-8 py-3.5">
+        <div className="max-w-6xl mx-auto flex items-center justify-between gap-4">
+          <button
+            onClick={onBack}
+            className="group flex items-center gap-2 text-slate-600 hover:text-indigo-600 font-bold text-sm transition-colors"
+          >
+            <div className="p-1.5 rounded-xl bg-slate-100 group-hover:bg-indigo-50 text-slate-600 group-hover:text-indigo-600 transition-colors">
+              <ArrowLeft className="w-4 h-4" />
             </div>
+            <span>Back to Explore</span>
+          </button>
 
-            <button
-              onClick={onBackToDirectory}
-              className="self-start sm:self-auto flex items-center gap-1.5 px-3 py-1 rounded-xl border border-slate-200 text-slate-700 hover:bg-slate-50 text-xs font-bold transition-all"
-            >
-              <Grid className="w-3.5 h-3.5 text-blue-600" />
-              <span>Browse All in Grid View</span>
-            </button>
+          <div className="hidden md:flex items-center gap-2 text-xs text-slate-400 font-medium">
+            <span>Explore</span>
+            <ChevronRight className="w-3.5 h-3.5" />
+            <span>{dest.state || 'India'}</span>
+            <ChevronRight className="w-3.5 h-3.5" />
+            <span className="font-bold text-slate-900">{dest.name}</span>
           </div>
 
-          {/* Horizontal Scrollable Destination Strip */}
-          <div className="flex items-center gap-2.5 overflow-x-auto pb-1 scrollbar-hide">
-            {allDestinations.map(d => {
-              const isSelected = d.slug === slug;
-              return (
-                <button
-                  key={d.slug}
-                  onClick={() => onSelectDestination(d.slug)}
-                  className={`flex items-center gap-2.5 p-1.5 pr-3 rounded-xl border text-left shrink-0 transition-all ${
-                    isSelected
-                      ? 'border-blue-600 bg-blue-50/80 shadow-xs ring-2 ring-blue-500/20'
-                      : 'border-slate-200/90 bg-white hover:border-blue-300 hover:bg-slate-50'
-                  }`}
-                >
-                  <img
-                    src={d.coverImage}
-                    alt={d.name}
-                    className="w-9 h-9 rounded-lg object-cover shrink-0"
-                  />
-                  <div className="min-w-0">
-                    <div className={`text-xs font-bold leading-tight truncate max-w-[120px] ${isSelected ? 'text-blue-900 font-black' : 'text-slate-800'}`}>
-                      {d.name.split('(')[0].trim()}
-                    </div>
-                    <div className="flex items-center gap-1 text-[10px] text-slate-400 mt-0.5">
-                      <span className="truncate max-w-[70px]">{d.category}</span>
-                      <span>•</span>
-                      <span className="text-amber-500 font-bold">★ {d.rating}</span>
-                    </div>
-                  </div>
-                </button>
-              );
-            })}
+          <div className="flex items-center gap-2.5">
+            <button
+              onClick={() => toggleFavoriteDestination(dest.slug)}
+              className={`p-2.5 rounded-xl border transition-all ${
+                isFavorite
+                  ? 'bg-rose-50 border-rose-200 text-rose-600'
+                  : 'bg-white border-slate-200 text-slate-600 hover:bg-slate-50'
+              }`}
+              title="Save to favorites"
+            >
+              <Heart className={`w-4 h-4 ${isFavorite ? 'fill-rose-500' : ''}`} />
+            </button>
+
+            <Link
+              href={`/itinerary?destination=${encodeURIComponent(dest.name)}`}
+              className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-indigo-600/20 transition-all hover:scale-[1.02]"
+            >
+              <Sparkles className="w-4 h-4" />
+              <span>Plan Trip with AI</span>
+            </Link>
           </div>
         </div>
-      </section>
+      </header>
 
-      {/* ─── 1. CINEMATIC HERO GALLERY SECTION ─── */}
-      <section>
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-3.5 items-stretch">
+      {/* ─── CINEMATIC SPLIT HERO BANNER (Matches User Reference Image) ─── */}
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 pt-4">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-3 bg-slate-950 p-3 sm:p-4 rounded-3xl overflow-hidden shadow-2xl border border-slate-800">
+          {/* Left 8 Cols: Wide Hero Banner */}
+          <div className="lg:col-span-8 relative h-[360px] sm:h-[460px] rounded-2xl overflow-hidden group bg-slate-900">
+            {!imgError ? (
+              <img
+                src={dest.coverImage}
+                alt={dest.name}
+                className="w-full h-full object-cover group-hover:scale-102 transition-transform duration-700"
+                onError={() => setImgError(true)}
+              />
+            ) : (
+              <div className={`w-full h-full bg-gradient-to-br ${grad}`} />
+            )}
+            <div className="absolute inset-0 bg-gradient-to-t from-black/95 via-black/40 to-black/20" />
 
-          {/* Left Wide Panoramic Hero Banner (~68% width) */}
-          <div className="lg:col-span-8 relative rounded-3xl overflow-hidden min-h-[440px] sm:min-h-[500px] flex flex-col justify-between p-6 sm:p-9 shadow-sm bg-slate-900">
-            {/* Background Image with Dark Sunset Vignette */}
-            <img
-              src={dest.coverImage}
-              alt={dest.name}
-              className="absolute inset-0 w-full h-full object-cover object-center"
-            />
-            <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/25" />
-
-            {/* Top Row: Breadcrumb */}
-            <div className="relative z-10 flex flex-wrap items-center justify-between gap-3">
-              <nav aria-label="Breadcrumb" className="flex items-center gap-1.5 text-xs text-white/80 font-medium">
-                <button
-                  onClick={onBackToDirectory}
-                  className="hover:text-white flex items-center gap-1 transition-colors"
-                >
-                  <Home className="w-3.5 h-3.5" />
-                  <span>Explore</span>
-                </button>
-                <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-                <span>India</span>
-                <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-                <button onClick={onBackToDirectory} className="hover:text-white transition-colors">
-                  Tamil Nadu
-                </button>
-                <ChevronRight className="w-3.5 h-3.5 text-white/50" />
-                <span className="font-bold text-white">{dest.name.split('(')[0].trim()}</span>
-              </nav>
-            </div>
-
-            {/* Bottom Content Area */}
-            <div className="relative z-10 space-y-3.5 mt-auto">
-              {/* Category Pill */}
-              <div>
-                <span className="inline-flex items-center px-3 py-1 rounded-full bg-black/40 backdrop-blur-md border border-white/20 text-white text-[11px] font-black tracking-widest uppercase">
-                  {dest.category.toUpperCase()} SITE
-                </span>
-              </div>
-
-              {/* Destination Title */}
-              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
-                {dest.name}
-              </h1>
-
-              {/* Meta Row & Action Buttons */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
-                {/* Meta details */}
-                <div className="flex flex-wrap items-center gap-3 sm:gap-4 text-xs sm:text-sm text-white/90">
-                  <div className="flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-white" />
-                    <span>Tamil Nadu, India</span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <Star className="w-4 h-4 text-amber-400 fill-amber-400" />
-                    <span className="font-bold">{typeof dest.rating === 'number' ? dest.rating.toFixed(1) : '4.8'}</span>
-                    <span className="text-white/70">
-                      ({typeof dest.reviewCount === 'number' ? dest.reviewCount.toLocaleString() : '1,245'} reviews)
-                    </span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <ShieldCheck className="w-4 h-4 text-blue-300" />
-                    <span>Curated Tourist Destination</span>
-                  </div>
-                  <div className="flex items-center gap-1.5">
-                    <Clock className="w-4 h-4 text-white/80" />
-                    <span>{dest.idealDuration || '2–3 days'}</span>
-                  </div>
+            <div className="absolute inset-0 p-5 sm:p-8 flex flex-col justify-between">
+              {/* Top Breadcrumb Bar */}
+              <div className="flex items-center justify-between gap-2 text-xs font-semibold text-white/80">
+                <div className="flex items-center gap-1.5 sm:gap-2">
+                  <span className="hover:text-white cursor-pointer" onClick={onBack}>Explore</span>
+                  <ChevronRight className="w-3.5 h-3.5 text-white/50" />
+                  <span>India</span>
+                  <ChevronRight className="w-3.5 h-3.5 text-white/50" />
+                  <span>{dest.state || 'India'}</span>
+                  <ChevronRight className="w-3.5 h-3.5 text-white/50" />
+                  <span className="text-white font-bold truncate max-w-[150px]">{dest.name}</span>
                 </div>
 
-                {/* Hero Action Buttons */}
-                <div className="flex items-center gap-2">
-                  {/* Save Button */}
+                <button
+                  onClick={() => setLightboxIndex(0)}
+                  className="px-2.5 py-1 rounded-lg bg-black/40 hover:bg-black/60 text-white text-[11px] font-bold border border-white/20 backdrop-blur-md flex items-center gap-1.5 transition-all shadow-sm"
+                  title="View cover photo in full screen"
+                >
+                  <Maximize2 className="w-3 h-3 text-amber-300" />
+                  <span>Full View</span>
+                </button>
+              </div>
+
+              {/* Bottom Content & Actions */}
+              <div>
+                <div className="flex flex-wrap items-center gap-2 mb-2">
+                  <span className="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-[10px] sm:text-xs font-black uppercase tracking-wider border border-white/20">
+                    {dest.category.toUpperCase()} SITE
+                  </span>
+                  {dest.hiddenGem && (
+                    <span className="px-2.5 py-0.5 rounded-full bg-amber-400 text-amber-950 text-[10px] font-extrabold shadow-sm flex items-center gap-1">
+                      <span>💎</span> Hidden Gem
+                    </span>
+                  )}
+                </div>
+
+                <h1 className="text-2xl sm:text-4xl lg:text-5xl font-black text-white tracking-tight leading-tight">
+                  {dest.name}
+                </h1>
+
+                <div className="flex flex-wrap items-center gap-3 sm:gap-5 mt-2.5 text-xs sm:text-sm text-white/90">
+                  <span className="flex items-center gap-1 font-semibold">
+                    <MapPin className="w-3.5 h-3.5 text-rose-400 shrink-0" />
+                    {dest.state}, India
+                  </span>
+                  <span className="flex items-center gap-1 font-bold">
+                    <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400 shrink-0" />
+                    {typeof dest.rating === 'number' ? dest.rating.toFixed(1) : '4.8'}
+                    <span className="text-white/60 font-normal">
+                      ({typeof dest.reviewCount === 'number' ? dest.reviewCount.toLocaleString() : '1,245'} reviews)
+                    </span>
+                  </span>
+                  <span className="hidden sm:flex items-center gap-1">
+                    <Compass className="w-3.5 h-3.5 text-indigo-300 shrink-0" />
+                    UNESCO World Heritage Site
+                  </span>
+                  <span className="flex items-center gap-1">
+                    <Clock className="w-3.5 h-3.5 text-emerald-300 shrink-0" />
+                    {dest.idealDuration}
+                  </span>
+                </div>
+
+                {/* Buttons row */}
+                <div className="flex flex-wrap items-center gap-2.5 mt-4 pt-4 border-t border-white/20">
                   <button
-                    onClick={() => {
-                      toggleFavoriteDestination(dest.slug);
-                      toast.success(isFavorite ? 'Removed from saved places' : 'Saved to your places!');
-                    }}
-                    className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold transition-all shadow-sm ${
+                    onClick={() => toggleFavoriteDestination(dest.slug)}
+                    className={`flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold backdrop-blur-md transition-all ${
                       isFavorite
-                        ? 'bg-rose-500 text-white hover:bg-rose-600'
-                        : 'bg-white text-slate-800 hover:bg-slate-100'
+                        ? 'bg-rose-500 text-white'
+                        : 'bg-white/20 hover:bg-white/30 text-white border border-white/30'
                     }`}
                   >
-                    <Heart className={`w-3.5 h-3.5 ${isFavorite ? 'fill-white' : 'text-slate-700'}`} />
+                    <Heart className={`w-4 h-4 ${isFavorite ? 'fill-white' : ''}`} />
                     <span>{isFavorite ? 'Saved' : 'Save'}</span>
                   </button>
 
-                  {/* Share Button */}
                   <button
                     onClick={handleShare}
-                    className="flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white text-slate-800 hover:bg-slate-100 text-xs font-bold transition-all shadow-sm"
+                    className="flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/20 hover:bg-white/30 text-white border border-white/30 backdrop-blur-md transition-all"
                   >
-                    <Share2 className="w-3.5 h-3.5 text-slate-700" />
+                    <Share2 className="w-4 h-4" />
                     <span>Share</span>
                   </button>
 
-                  {/* Plan a Trip Button */}
-                  <Link
-                    href={`/itinerary?destination=${encodeURIComponent(dest.name)}`}
-                    className="flex items-center gap-1.5 px-5 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition-all shadow-md hover:shadow-blue-500/25 active:scale-95"
+                  <button
+                    onClick={() => {
+                      window.location.href = `/ai/planner?destination=${encodeURIComponent(dest.name)}`;
+                    }}
+                    className="flex items-center gap-2 px-5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-indigo-600 hover:bg-indigo-700 text-white shadow-lg shadow-indigo-600/30 transition-all hover:scale-[1.02] active:scale-95"
                   >
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Sparkles className="w-4 h-4" />
                     <span>Plan a Trip</span>
-                  </Link>
+                  </button>
                 </div>
               </div>
             </div>
           </div>
 
-          {/* Right 2x2 Photo Gallery Collage (~32% width) */}
-          <div className="lg:col-span-4 grid grid-cols-2 gap-3 min-h-[440px] sm:min-h-[500px]">
-            {/* Photo 1: Top-Left */}
-            <div
-              onClick={() => setLightboxIndex(0)}
-              className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
-            >
-              <img
-                src={collageImages[0]}
-                alt={dest.topAttractions?.[0]?.name || dest.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
-            </div>
+          {/* Right 4 Cols: 2x2 Photo Grid */}
+          <div className="lg:col-span-4 grid grid-cols-2 gap-2.5 h-[360px] sm:h-[460px]">
+            {galleryPhotos.slice(0, 4).map((photo, i) => (
+              <div
+                key={i}
+                className="relative rounded-2xl overflow-hidden bg-slate-900 group cursor-pointer shadow-md"
+                onClick={() => {
+                  const idx = allGalleryPhotos.findIndex(p => p.image === photo.image);
+                  setLightboxIndex(idx >= 0 ? idx : i + 1);
+                }}
+              >
+                <img
+                  src={photo.image}
+                  alt={photo.name}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  onError={(e) => {
+                    const target = e.currentTarget;
+                    if (!target.dataset.fallback) {
+                      target.dataset.fallback = 'true';
+                      target.src = '/images/destinations/madurai.jpg';
+                    }
+                  }}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent group-hover:from-black/80 transition-colors" />
+                
+                {/* Real Spot Name Chip */}
+                <div className="absolute bottom-2 left-2 right-2 flex items-center justify-between text-white">
+                  <span className="text-[11px] sm:text-xs font-bold truncate drop-shadow-sm">{photo.name}</span>
+                </div>
 
-            {/* Photo 2: Top-Right */}
-            <div
-              onClick={() => setLightboxIndex(1)}
-              className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
-            >
-              <img
-                src={collageImages[1]}
-                alt={dest.topAttractions?.[1]?.name || dest.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
-            </div>
-
-            {/* Photo 3: Bottom-Left */}
-            <div
-              onClick={() => setLightboxIndex(2)}
-              className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-200"
-            >
-              <img
-                src={collageImages[2]}
-                alt={dest.topAttractions?.[2]?.name || dest.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-black/10 group-hover:bg-black/0 transition-colors" />
-            </div>
-
-            {/* Photo 4: Bottom-Right with +25 Photos Overlay */}
-            <div
-              onClick={() => setLightboxIndex(3)}
-              className="relative rounded-2xl overflow-hidden cursor-pointer group bg-slate-800"
-            >
-              <img
-                src={collageImages[3]}
-                alt={dest.topAttractions?.[3]?.name || dest.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-75"
-              />
-              <div className="absolute inset-0 bg-black/50 backdrop-blur-[1px] flex flex-col items-center justify-center text-white transition-all group-hover:bg-black/60">
-                <Camera className="w-5 h-5 mb-1 text-white" />
-                <span className="font-extrabold text-lg leading-tight">+{allAttractions.length + 15}</span>
-                <span className="text-[11px] font-bold text-white/90">Photos</span>
+                {/* View Gallery Badge on tile 3 */}
+                {i === 3 && (
+                  <div className="absolute top-2 right-2 px-2 py-1 rounded-lg bg-black/75 backdrop-blur-md border border-white/20 text-white font-black text-[10px] flex items-center gap-1 shadow-md">
+                    <Camera className="w-3.5 h-3.5 text-amber-300" />
+                    <span>{allGalleryPhotos.length} Photos</span>
+                  </div>
+                )}
               </div>
-            </div>
+            ))}
           </div>
-
         </div>
       </section>
 
-      {/* ─── 2. HORIZONTAL SECTION NAVIGATION TAB BAR ─── */}
-      <section className="my-6">
-        <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs px-2 py-1 flex items-center gap-1 sm:gap-2 overflow-x-auto scrollbar-hide">
-          {SECTION_TABS.map(tab => {
+      {/* ─── STICKY TAB NAVIGATION BAR ─── */}
+      <div className="sticky top-[57px] z-30 bg-white border-b border-slate-200 shadow-xs mt-6">
+        <div className="max-w-7xl mx-auto px-4 sm:px-8 flex overflow-x-auto scrollbar-hide">
+          {TABS.map((tab) => {
             const Icon = tab.icon;
             const isActive = activeTab === tab.id;
             return (
               <button
                 key={tab.id}
                 onClick={() => setActiveTab(tab.id)}
-                className={`relative flex items-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-bold transition-all shrink-0 ${
+                className={`shrink-0 flex items-center gap-2 px-5 py-4 text-sm font-bold transition-all border-b-2 ${
                   isActive
-                    ? 'text-blue-600 font-black'
-                    : 'text-slate-600 hover:text-slate-900 hover:bg-slate-50'
+                    ? 'border-indigo-600 text-indigo-600 bg-indigo-50/50'
+                    : 'border-transparent text-slate-600 hover:text-slate-900 hover:bg-slate-50'
                 }`}
               >
-                <Icon className={`w-4 h-4 ${isActive ? 'text-blue-600' : 'text-slate-400'}`} />
+                <Icon className={`w-4 h-4 ${isActive ? 'text-indigo-600' : 'text-slate-400'}`} />
                 <span>{tab.label}</span>
-                {isActive && (
-                  <motion.div
-                    layoutId="activeTabUnderline"
-                    className="absolute bottom-0 left-4 right-4 h-0.5 bg-blue-600 rounded-full"
-                  />
-                )}
               </button>
             );
           })}
         </div>
-      </section>
+      </div>
 
-      {/* ─── 3. TAB CONTENT: OVERVIEW (2-COLUMN GRID) ─── */}
-      {activeTab === 'overview' && (
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+      {/* ─── MAIN CONTENT CONTAINER (2-COLUMN REFERENCE LAYOUT) ─── */}
+      <main className="max-w-7xl mx-auto px-4 sm:px-8 py-8">
 
-          {/* ─── LEFT COLUMN (~68% width) ─── */}
-          <div className="lg:col-span-8 space-y-8">
-
-            {/* A. "About Destination" Card */}
-            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6">
-              <div className="grid grid-cols-1 md:grid-cols-12 gap-6">
-
-                {/* Left Inner: Thumbnail + Narrative + Tags */}
-                <div className="md:col-span-7 space-y-4">
-                  <div className="flex items-start gap-4">
+        {/* 1. OVERVIEW TAB */}
+        {activeTab === 'overview' && (
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8">
+            {/* Left Column (8 Cols) */}
+            <div className="lg:col-span-8 space-y-8">
+              {/* About Card with Thumbnail on the Left */}
+              <div className="bg-white rounded-3xl p-6 sm:p-7 border border-slate-200/80 shadow-xs">
+                <div className="flex flex-col sm:flex-row gap-6 items-start">
+                  <div
+                    className="w-full sm:w-48 h-44 rounded-2xl overflow-hidden shrink-0 bg-slate-900 shadow-sm relative group cursor-pointer"
+                    onClick={() => {
+                      const spotlightImg = galleryPhotos[1]?.image || galleryPhotos[0]?.image || dest.coverImage;
+                      const idx = allGalleryPhotos.findIndex(p => p.image === spotlightImg);
+                      setLightboxIndex(idx >= 0 ? idx : 0);
+                    }}
+                  >
                     <img
-                      src={dest.coverImage}
-                      alt={dest.name}
-                      className="w-24 h-24 sm:w-28 sm:h-28 rounded-xl object-cover shrink-0 shadow-xs"
+                      src={galleryPhotos[1]?.image || galleryPhotos[0]?.image || dest.coverImage}
+                      alt={galleryPhotos[1]?.name || dest.name}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      onError={(e) => {
+                        const target = e.currentTarget;
+                        if (!target.dataset.fallback) {
+                          target.dataset.fallback = 'true';
+                          target.src = '/images/destinations/madurai.jpg';
+                        }
+                      }}
                     />
-                    <div>
-                      <h2 className="text-xl font-bold text-slate-900">
-                        About {dest.name.split('(')[0].trim()}
-                      </h2>
-                      <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mt-1.5">
-                        {dest.description}
-                      </p>
+                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent group-hover:from-black/70 transition-colors" />
+                    <div className="absolute bottom-2 left-2 right-2 px-2 py-0.5 rounded-md bg-black/60 backdrop-blur-xs text-[10px] text-white font-bold truncate">
+                      {galleryPhotos[1]?.name || `${dest.name} Spotlight`}
                     </div>
                   </div>
-
-                  {/* Expanded Narrative */}
-                  {aboutExpanded && dest.history && (
-                    <motion.div
-                      initial={{ opacity: 0, height: 0 }}
-                      animate={{ opacity: 1, height: 'auto' }}
-                      className="text-xs sm:text-sm text-slate-600 pt-2 border-t border-slate-100 leading-relaxed"
-                    >
-                      <p className="font-semibold text-slate-800 mb-1">Historical Heritage & Culture:</p>
-                      {dest.history}
-                    </motion.div>
-                  )}
-
-                  {/* Tag Pills */}
-                  <div className="flex flex-wrap gap-1.5 pt-1">
-                    {Array.from(new Set(dest.tags || [])).slice(0, 7).map((tag, idx) => (
-                      <span
-                        key={idx}
-                        className="px-2.5 py-1 rounded-md bg-slate-100 text-slate-600 text-xs font-medium"
-                      >
-                        {tag}
-                      </span>
-                    ))}
-                  </div>
-
-                  {/* Read More Toggle */}
-                  <button
-                    onClick={() => setAboutExpanded(!aboutExpanded)}
-                    className="text-xs font-bold text-blue-600 hover:text-blue-700 flex items-center gap-1 transition-colors"
-                  >
-                    <span>{aboutExpanded ? 'Read less ∧' : 'Read more ⌵'}</span>
-                  </button>
-                </div>
-
-                {/* Right Inner: 5 Key Metrics Mini-Grid */}
-                <div className="md:col-span-5 md:border-l md:border-slate-100 md:pl-6 space-y-3.5">
-                  {/* Metric 1: Best Time to Visit */}
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-amber-50 text-amber-600 flex items-center justify-center shrink-0">
-                      <span className="text-sm">☀️</span>
+                  <div className="flex-1 space-y-3">
+                    <h2 className="text-xl sm:text-2xl font-black text-slate-900">About {dest.name}</h2>
+                    <p className="text-slate-600 text-sm sm:text-base leading-relaxed">
+                      {isAboutExpanded ? `${dest.description} ${dest.history || ''}` : dest.description}
+                    </p>
+                    <div className="flex flex-wrap gap-1.5 pt-1">
+                      {(dest.tags || []).slice(0, 7).map((tag, i) => (
+                        <span key={i} className="px-3 py-1 rounded-full bg-slate-100 text-slate-700 text-xs font-bold">
+                          {tag}
+                        </span>
+                      ))}
                     </div>
-                    <div>
-                      <div className="text-[11px] text-slate-400 font-medium">Best Time to Visit</div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-800">{dest.bestSeason || 'Oct – Mar'}</div>
-                    </div>
-                  </div>
-
-                  {/* Metric 2: Ideal Duration */}
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-blue-50 text-blue-600 flex items-center justify-center shrink-0">
-                      <Clock className="w-4 h-4" />
-                    </div>
-                    <div>
-                      <div className="text-[11px] text-slate-400 font-medium">Ideal Duration</div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-800">{dest.idealDuration || '2 – 3 Days'}</div>
-                    </div>
-                  </div>
-
-                  {/* Metric 3: Budget Range */}
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0">
-                      <span className="font-bold text-xs">₹</span>
-                    </div>
-                    <div>
-                      <div className="text-[11px] text-slate-400 font-medium">Budget Range</div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-800">
-                        {dest.budget === 'Luxury' ? '₹8,000 – ₹18,000' : dest.budget === 'Budget' ? '₹2,000 – ₹5,000' : '₹3,500 – ₹8,000'} <span className="text-[10px] text-slate-400 font-normal">(per person)</span>
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Metric 4: Nearest Airport */}
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-sky-50 text-sky-600 flex items-center justify-center shrink-0">
-                      <Plane className="w-4 h-4" />
-                    </div>
-                    <div className="min-w-0">
-                      <div className="text-[11px] text-slate-400 font-medium">Nearest Airport</div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-800 truncate">
-                        {dest.nearestAirport ? dest.nearestAirport.split('—')[0].trim() : 'Regional Airport'}
-                      </div>
-                    </div>
-                  </div>
-
-                  {/* Metric 5: Nearest Railway Station */}
-                  <div className="flex items-center gap-3">
-                    <div className="w-8 h-8 rounded-full bg-indigo-50 text-indigo-600 flex items-center justify-center shrink-0">
-                      <Train className="w-4 h-4" />
-                    </div>
-                    <div className="min-w-0">
-                      <div className="text-[11px] text-slate-400 font-medium">Nearest Railway Station</div>
-                      <div className="text-xs sm:text-sm font-bold text-slate-800 truncate">
-                        {dest.nearestRailwayStation ? dest.nearestRailwayStation.split('/')[0].trim() : 'Connected via Southern Railway'}
-                      </div>
-                    </div>
-                  </div>
-                </div>
-
-              </div>
-            </div>
-
-            {/* B. "Top Attractions" Section */}
-            <div className="space-y-4">
-              {/* Header Row */}
-              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
-                <div>
-                  <h3 className="text-xl font-bold text-slate-900">Top Attractions</h3>
-                  <p className="text-xs sm:text-sm text-slate-500">
-                    Explore the most popular places in {dest.name.split('(')[0].trim()}
-                  </p>
-                </div>
-
-                {/* Sort By Dropdown */}
-                <div className="flex items-center gap-2 self-start sm:self-auto">
-                  <span className="text-xs text-slate-400 font-medium">Sort by:</span>
-                  <select
-                    value={attractionSort}
-                    onChange={e => setAttractionSort(e.target.value)}
-                    className="bg-white border border-slate-200 text-slate-700 text-xs font-bold px-3 py-1.5 rounded-lg focus:outline-none cursor-pointer"
-                  >
-                    <option value="popularity">Popularity</option>
-                    <option value="rating">Top Rated</option>
-                    <option value="name">Alphabetical</option>
-                  </select>
-                </div>
-              </div>
-
-              {/* Category Filter Pills Bar */}
-              <div className="flex items-center gap-2 overflow-x-auto scrollbar-hide pb-2">
-                {categoryPills.map(pill => {
-                  const active = activeCategoryFilter === pill.id;
-                  return (
                     <button
-                      key={pill.id}
-                      onClick={() => setActiveCategoryFilter(pill.id)}
-                      className={`px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap transition-all ${
-                        active
-                          ? 'bg-blue-600 text-white shadow-xs font-bold'
-                          : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
+                      onClick={() => setIsAboutExpanded(!isAboutExpanded)}
+                      className="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1 pt-1"
+                    >
+                      <span>{isAboutExpanded ? 'Read less ▴' : 'Read more ▾'}</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              {/* Quick Trip Snapshot Strip */}
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
+                <div className="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs text-center sm:text-left">
+                  <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-slate-400 font-bold mb-1">
+                    <Calendar className="w-3.5 h-3.5 text-amber-500" />
+                    <span>Best Time</span>
+                  </div>
+                  <div className="text-sm font-black text-slate-900 truncate">{dest.bestSeason}</div>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs text-center sm:text-left">
+                  <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-slate-400 font-bold mb-1">
+                    <Clock className="w-3.5 h-3.5 text-indigo-500" />
+                    <span>Duration</span>
+                  </div>
+                  <div className="text-sm font-black text-slate-900 truncate">{dest.idealDuration}</div>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs text-center sm:text-left">
+                  <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-slate-400 font-bold mb-1">
+                    <Wallet className="w-3.5 h-3.5 text-emerald-500" />
+                    <span>Budget Range</span>
+                  </div>
+                  <div className="text-sm font-black text-slate-900 truncate">₹3,000 – ₹8,000</div>
+                  <div className="text-[10px] text-slate-400">per person</div>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs text-center sm:text-left">
+                  <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-slate-400 font-bold mb-1">
+                    <Plane className="w-3.5 h-3.5 text-blue-500" />
+                    <span>Nearest Air</span>
+                  </div>
+                  <div className="text-xs font-bold text-slate-900 truncate">{dest.nearestAirport?.split('—')[0] || 'Chennai (MAA)'}</div>
+                </div>
+
+                <div className="bg-white rounded-2xl p-4 border border-slate-200/80 shadow-xs text-center sm:text-left col-span-2 sm:col-span-1">
+                  <div className="flex items-center justify-center sm:justify-start gap-1.5 text-xs text-slate-400 font-bold mb-1">
+                    <Train className="w-3.5 h-3.5 text-orange-500" />
+                    <span>Nearest Rail</span>
+                  </div>
+                  <div className="text-xs font-bold text-slate-900 truncate">{dest.nearestRailwayStation?.split('—')[0] || 'Chengalpattu (CGL)'}</div>
+                </div>
+              </div>
+
+              {/* Top Attractions Header with Filter Chips & Sort */}
+              <div className="space-y-4">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                  <div>
+                    <h3 className="text-2xl font-black text-slate-900 tracking-tight">Top Attractions</h3>
+                    <p className="text-slate-500 text-xs sm:text-sm">Explore the most popular places in {dest.name}</p>
+                  </div>
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs text-slate-400 font-semibold">Sort by:</span>
+                    <select
+                      value={attractionSort}
+                      onChange={(e) => setAttractionSort(e.target.value)}
+                      className="bg-white border border-slate-200 text-xs font-bold text-slate-700 px-3 py-1.5 rounded-xl outline-none cursor-pointer"
+                    >
+                      <option value="popularity">Popularity</option>
+                      <option value="rating">Rating</option>
+                      <option value="name">Name (A-Z)</option>
+                    </select>
+                  </div>
+                </div>
+
+                {/* Filter Chips */}
+                <div className="flex flex-wrap items-center gap-2">
+                  {categoryFiltersWithCounts.map((cat) => (
+                    <button
+                      key={cat.id}
+                      onClick={() => setSelectedAttractionCategory(cat.id)}
+                      className={`px-3 py-1.5 rounded-full text-xs font-bold transition-all ${
+                        selectedAttractionCategory === cat.id
+                          ? 'bg-indigo-600 text-white shadow-xs'
+                          : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-50'
                       }`}
                     >
-                      {pill.label}
+                      {cat.label} ({cat.count})
                     </button>
-                  );
-                })}
-              </div>
+                  ))}
+                </div>
 
-              {/* 4-Card Attractions Grid (2x2 on desktop) */}
-              <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {(filteredAttractions.length > 0 ? filteredAttractions.slice(0, 4) : allAttractions.slice(0, 4)).map((spot, idx) => (
-                  <div
-                    key={spot.name || idx}
-                    className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col justify-between hover:shadow-md transition-all group"
-                  >
-                    {/* Spot Photo */}
-                    <div className="relative h-44 w-full bg-slate-100 overflow-hidden">
-                      <img
-                        src={spot.image || dest.coverImage}
-                        alt={spot.name}
-                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      />
-                      {/* Heart Save Icon Button */}
-                      <button
-                        onClick={(e) => {
-                          e.stopPropagation();
-                          toast.success(`Saved "${spot.name}" to favorites!`);
-                        }}
-                        className="absolute top-2.5 right-2.5 w-7 h-7 rounded-full bg-black/40 backdrop-blur-md text-white hover:bg-black/60 flex items-center justify-center transition-all"
-                      >
-                        <Heart className="w-3.5 h-3.5" />
-                      </button>
-                    </div>
-
-                    {/* Spot Details Content */}
-                    <div className="p-4 flex-1 flex flex-col justify-between">
+                {/* 4-Column IMAGE-FIRST Attraction Cards Grid */}
+                <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4">
+                  {filteredTopAttractions.map((spot, i) => (
+                    <div
+                      key={spot.id || i}
+                      className="bg-white rounded-2xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-lg transition-all flex flex-col justify-between group"
+                    >
+                      {/* Image at Top */}
                       <div>
-                        {/* Title */}
-                        <h4 className="font-bold text-slate-900 text-base leading-tight">
-                          {spot.name}
-                        </h4>
-
-                        {/* Rating & Category Row */}
-                        <div className="flex items-center gap-2 mt-1.5 text-xs">
-                          <div className="flex items-center gap-1 text-amber-500 font-bold">
-                            <Star className="w-3 h-3 fill-amber-400" />
-                            <span>{spot.rating || 4.8}</span>
-                            <span className="text-slate-400 font-normal">({spot.reviewCount || 862} reviews)</span>
-                          </div>
-                          <span className="text-slate-300">•</span>
-                          <span className="text-slate-500 font-medium flex items-center gap-1">
-                            🏛 {spot.category || 'Sight'}
-                          </span>
+                        <div className="relative h-44 w-full bg-slate-200 overflow-hidden">
+                          <img
+                            src={spot.image || dest.coverImage}
+                            alt={spot.name}
+                            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                          />
+                          <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-black/10" />
+                          
+                          {/* Heart button */}
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              toggleFavoriteSpot(spot.id || spot.name);
+                            }}
+                            className="absolute top-2.5 right-2.5 p-2 rounded-full bg-black/40 backdrop-blur-md text-white hover:text-rose-400 transition-colors"
+                          >
+                            <Heart className={`w-3.5 h-3.5 ${favoriteSpots.includes(spot.id || spot.name) ? 'fill-rose-500 text-rose-500' : ''}`} />
+                          </button>
                         </div>
 
-                        {/* Description */}
-                        <p className="text-slate-600 text-xs mt-2 line-clamp-2 leading-relaxed">
-                          {spot.description}
-                        </p>
+                        {/* Content below image */}
+                        <div className="p-4 space-y-2">
+                          <div className="flex items-center justify-between gap-1 text-xs">
+                            <span className="font-bold text-slate-900 flex items-center gap-1">
+                              <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
+                              {spot.rating || 4.7} <span className="text-slate-400 font-normal">({spot.reviewCount || 450})</span>
+                            </span>
+                            <span className="text-[10px] font-bold text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-full border border-indigo-100 truncate">
+                              {spot.category || 'Sight'}
+                            </span>
+                          </div>
 
-                        {/* Duration & Fee Chips */}
-                        <div className="flex items-center gap-2 mt-3 text-[11px] text-slate-600">
-                          <span className="px-2 py-0.5 rounded-md bg-slate-100 flex items-center gap-1">
-                            <Clock className="w-3 h-3 text-slate-400" />
-                            {spot.duration || '1–2 hours'}
-                          </span>
-                          <span className="px-2 py-0.5 rounded-md bg-slate-100">
-                            {spot.entryFee || 'Free'}
-                          </span>
+                          <h4 className="font-black text-slate-900 text-base group-hover:text-indigo-600 transition-colors line-clamp-1">
+                            {spot.name}
+                          </h4>
+
+                          <p className="text-slate-500 text-xs line-clamp-2 leading-relaxed">
+                            {spot.description}
+                          </p>
+
+                          {/* Duration & Fee Row */}
+                          <div className="flex items-center justify-between text-xs text-slate-500 pt-2 border-t border-slate-100">
+                            <span className="flex items-center gap-1">
+                              <Clock className="w-3 h-3 text-slate-400" />
+                              {spot.duration || '1–2 hours'}
+                            </span>
+                            <span className="flex items-center gap-1 font-semibold text-slate-700">
+                              <IndianRupee className="w-3 h-3 text-slate-400" />
+                              {spot.entryFee || 'Free'}
+                            </span>
+                          </div>
                         </div>
                       </div>
 
-                      {/* Action Buttons Row */}
-                      <div className="grid grid-cols-2 gap-2 mt-4 pt-3 border-t border-slate-100">
+                      {/* Action Buttons */}
+                      <div className="p-4 pt-0 space-y-2">
                         <button
-                          onClick={() => setSelectedSpotModal(spot)}
-                          className="py-1.5 px-3 rounded-lg border border-blue-600 text-blue-600 font-bold text-xs hover:bg-blue-50 text-center transition-colors"
+                          onClick={() => toggleAudioGuide(spot)}
+                          className={`w-full py-1.5 px-3 rounded-xl border text-xs font-bold transition-all flex items-center justify-center gap-1.5 ${
+                            playingAudioSpotId === (spot.id || spot.name)
+                              ? 'bg-amber-500 border-amber-600 text-white animate-pulse shadow-md'
+                              : 'bg-indigo-50/70 border-indigo-200/80 text-indigo-700 hover:bg-indigo-100/80'
+                          }`}
+                          title="Listen to interactive audio guide"
                         >
-                          View Details
+                          {playingAudioSpotId === (spot.id || spot.name) ? (
+                            <>
+                              <VolumeX className="w-3.5 h-3.5" />
+                              <span>Stop Audio Guide</span>
+                            </>
+                          ) : (
+                            <>
+                              <Volume2 className="w-3.5 h-3.5 text-indigo-600" />
+                              <span>Audio Guide 🎧</span>
+                            </>
+                          )}
                         </button>
-                        <button
-                          onClick={() => {
-                            toast.success(`Added "${spot.name}" to trip itinerary!`);
-                          }}
-                          className="py-1.5 px-3 rounded-lg bg-blue-600 text-white font-bold text-xs hover:bg-blue-700 text-center transition-colors shadow-xs"
-                        >
-                          Add to Trip
-                        </button>
+
+                        <div className="grid grid-cols-2 gap-2">
+                          <button
+                            onClick={() => setSelectedSpotForModal(spot)}
+                            className="py-2 px-2 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 transition-colors text-center truncate"
+                          >
+                            Details
+                          </button>
+                          <button
+                            onClick={() => handleAddSpotToTrip(spot)}
+                            className="py-2 px-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition-all text-center truncate active:scale-95"
+                          >
+                            + Trip
+                          </button>
+                        </div>
                       </div>
                     </div>
-                  </div>
-                ))}
-              </div>
-
-              {/* View All Attractions Link */}
-              <div className="pt-2 text-center">
-                <button
-                  onClick={() => setActiveTab('attractions')}
-                  className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 hover:text-blue-800 transition-colors"
-                >
-                  <span>View all {allAttractions.length} attractions in {dest.name.split('(')[0].trim()}</span>
-                  <ArrowRight className="w-3.5 h-3.5" />
-                </button>
+                  ))}
+                </div>
               </div>
             </div>
 
-          </div>
-
-          {/* ─── RIGHT COLUMN SIDEBAR (~32% width) ─── */}
-          <div className="lg:col-span-4 space-y-6">
-
-            {/* 1. Interactive Map Widget */}
-            <InteractiveMapWidget
-              destination={dest}
-              spots={allAttractions}
-              onSelectSpot={(s) => setSelectedSpotModal(s)}
-              onExpandMap={() => setShowFullMapModal(true)}
-            />
-
-            {/* 2. AI Travel Planner Card */}
-            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-5 space-y-4">
-              <div className="flex items-center gap-2">
-                <Sparkles className="w-4 h-4 text-purple-600" />
-                <h3 className="font-bold text-slate-900 text-base">AI Travel Planner</h3>
-              </div>
-              <p className="text-xs text-slate-500 -mt-2">
-                Create a personalized itinerary for {dest.name.split('(')[0].trim()}
-              </p>
-
-              {/* Form Controls */}
-              <div className="space-y-3 pt-1">
-                {/* 2-Column Selects: Duration & Style */}
-                <div className="grid grid-cols-2 gap-3">
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-600 mb-1">Trip Duration</label>
-                    <select
-                      value={plannerDuration}
-                      onChange={e => setPlannerDuration(e.target.value)}
-                      className="w-full bg-slate-50 border border-slate-200 text-slate-800 text-xs font-semibold px-2.5 py-2 rounded-xl focus:outline-none focus:ring-1 focus:ring-blue-500 cursor-pointer"
+            {/* Right Column (Sidebar, 4 Cols) */}
+            <div className="lg:col-span-4 space-y-6">
+              {/* 1. Map View / List View Card */}
+              <div className="bg-white rounded-3xl p-5 border border-slate-200/80 shadow-xs space-y-4">
+                <div className="flex items-center justify-between">
+                  <div className="inline-flex rounded-xl bg-slate-100 p-1">
+                    <button
+                      onClick={() => setSidebarMapView(true)}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all ${
+                        sidebarMapView ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                      }`}
                     >
-                      <option value="1 Day">1 Day</option>
-                      <option value="2 Days">2 Days</option>
-                      <option value="3 Days">3 Days</option>
-                      <option value="4 Days">4 Days</option>
-                      <option value="5 Days">5 Days</option>
-                    </select>
-                  </div>
-
-                  <div>
-                    <label className="block text-[11px] font-bold text-slate-600 mb-1">Travel Style</label>
-                    <select
-                      value={plannerStyle}
-                      onChange={e => setPlannerStyle(e.target.value)}
-                      className="w-full bg-slate-50 border border-slate-200 text-slate-800 text-xs font-semibold px-2.5 py-2 rounded-xl focus:outline-none focus:ring-1 focus:ring-blue-500 cursor-pointer"
+                      <MapPin className="w-3.5 h-3.5" />
+                      Map View
+                    </button>
+                    <button
+                      onClick={() => setSidebarMapView(false)}
+                      className={`px-3 py-1.5 rounded-lg text-xs font-bold flex items-center gap-1.5 transition-all ${
+                        !sidebarMapView ? 'bg-indigo-600 text-white shadow-xs' : 'text-slate-600 hover:text-slate-900'
+                      }`}
                     >
-                      <option value="Balanced">Balanced</option>
-                      <option value="Relaxed">Relaxed</option>
-                      <option value="Fast-Paced">Fast-Paced</option>
-                      <option value="Cultural">Cultural</option>
-                      <option value="Adventure">Adventure</option>
-                    </select>
+                      <List className="w-3.5 h-3.5" />
+                      List View
+                    </button>
                   </div>
+                  <button
+                    onClick={() => setActiveTab('attractions')}
+                    className="text-xs font-bold text-indigo-600 hover:underline flex items-center gap-1"
+                  >
+                    <Maximize2 className="w-3.5 h-3.5" /> Full Map
+                  </button>
                 </div>
 
-                {/* Interests Chips */}
-                <div>
-                  <label className="block text-[11px] font-bold text-slate-600 mb-1.5">Interests (optional)</label>
-                  <div className="flex flex-wrap gap-1.5">
-                    {['Temples', 'Beaches', 'History', 'Food'].map(item => {
-                      const selected = plannerInterests.includes(item);
+                {/* Live OpenStreetMap / List View */}
+                {sidebarMapView ? (
+                  <div className="relative h-64 rounded-2xl overflow-hidden bg-slate-100 border border-slate-200">
+                    {(() => {
+                      const lat = dest.coordinates?.lat || 11.4102;
+                      const lng = dest.coordinates?.lng || 76.6950;
+                      const bbox = `${lng - 0.06},${lat - 0.04},${lng + 0.06},${lat + 0.04}`;
                       return (
-                        <button
-                          key={item}
-                          onClick={() => handleToggleInterest(item)}
-                          className={`px-3 py-1 rounded-full text-xs font-medium transition-all ${
-                            selected
-                              ? 'bg-blue-600 text-white font-bold shadow-xs'
-                              : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
-                          }`}
-                        >
-                          {item}
-                        </button>
+                        <iframe
+                          title={`${dest.name} OpenStreetMap`}
+                          src={`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lng}`}
+                          className="w-full h-full border-0"
+                          loading="lazy"
+                        />
                       );
-                    })}
+                    })()}
 
-                    {/* Extra selected interests */}
-                    {plannerInterests.filter(i => !['Temples', 'Beaches', 'History', 'Food'].includes(i)).map(item => (
-                      <button
-                        key={item}
-                        onClick={() => handleToggleInterest(item)}
-                        className="px-3 py-1 rounded-full text-xs font-bold bg-blue-600 text-white shadow-xs"
+                    <div className="absolute bottom-3 right-3">
+                      <a
+                        href={`https://www.openstreetmap.org/?mlat=${dest.coordinates?.lat || 11.4102}&mlon=${dest.coordinates?.lng || 76.6950}#map=13/${dest.coordinates?.lat || 11.4102}/${dest.coordinates?.lng || 76.6950}`}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="px-3 py-1.5 rounded-xl bg-slate-900/90 text-white font-bold text-xs flex items-center gap-1 shadow-md hover:bg-slate-900"
                       >
-                        {item}
+                        <MapPin className="w-3.5 h-3.5 text-blue-400" />
+                        <span>Open Full Map</span>
+                      </a>
+                    </div>
+                  </div>
+                ) : (
+                  <div className="space-y-2 max-h-64 overflow-y-auto pr-1">
+                    {(dest.topAttractions || []).slice(0, 6).map((spot, idx) => (
+                      <button
+                        key={idx}
+                        onClick={() => setSelectedSpotForModal(spot)}
+                        className="w-full flex items-center justify-between p-2.5 rounded-xl bg-slate-50 hover:bg-blue-50 border border-slate-100 text-left transition-colors group"
+                      >
+                        <div className="min-w-0">
+                          <div className="text-xs font-bold text-slate-900 group-hover:text-blue-600 truncate">
+                            {idx + 1}. {spot.name}
+                          </div>
+                          <div className="text-[11px] text-slate-500 truncate">{spot.category || 'Attraction'}</div>
+                        </div>
+                        <span className="text-[11px] font-bold text-blue-600 shrink-0 ml-2">View →</span>
                       </button>
                     ))}
+                  </div>
+                )}
+              </div>
 
-                    {/* Add Button */}
-                    {!showAddInterest ? (
-                      <button
-                        onClick={() => setShowAddInterest(true)}
-                        className="px-2.5 py-1 rounded-full text-xs font-medium border border-dashed border-slate-300 text-slate-500 hover:border-slate-400 hover:text-slate-800 transition-colors"
-                      >
-                        + Add
-                      </button>
-                    ) : (
-                      <div className="flex items-center gap-1 w-full mt-1">
-                        <input
-                          type="text"
-                          placeholder="e.g. Surfing, Photography"
-                          value={customInterestInput}
-                          onChange={e => setCustomInterestInput(e.target.value)}
-                          onKeyDown={e => e.key === 'Enter' && handleAddCustomInterest()}
-                          className="flex-1 bg-slate-50 border border-slate-200 text-xs px-2.5 py-1 rounded-lg focus:outline-none"
-                          autoFocus
-                        />
-                        <button
-                          onClick={handleAddCustomInterest}
-                          className="px-2.5 py-1 rounded-lg bg-blue-600 text-white text-xs font-bold"
-                        >
-                          Add
-                        </button>
-                        <button
-                          onClick={() => setShowAddInterest(false)}
-                          className="p-1 text-slate-400 hover:text-slate-600"
-                        >
-                          <X className="w-3.5 h-3.5" />
-                        </button>
-                      </div>
-                    )}
+              {/* 2. AI Travel Planner Sidebar Card */}
+              <div className="bg-gradient-to-br from-indigo-900 via-indigo-950 to-slate-900 rounded-3xl p-6 text-white shadow-xl border border-indigo-500/20 space-y-4">
+                <div className="flex items-center gap-2">
+                  <div className="p-2 rounded-xl bg-indigo-500/20 text-indigo-300">
+                    <Sparkles className="w-5 h-5" />
+                  </div>
+                  <div>
+                    <h3 className="font-black text-lg">AI Travel Planner</h3>
+                    <p className="text-xs text-indigo-200">Create a personalized itinerary for {dest.name}</p>
                   </div>
                 </div>
 
-                {/* Generate Button */}
-                <div className="pt-2">
+                <div className="space-y-3 pt-2">
+                  <div>
+                    <label className="text-[11px] font-bold uppercase tracking-wider text-indigo-300 mb-1.5 block">
+                      Trip Duration
+                    </label>
+                    <select
+                      value={plannerDuration}
+                      onChange={(e) => setPlannerDuration(Number(e.target.value))}
+                      className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-bold text-white outline-none cursor-pointer"
+                    >
+                      <option value={1} className="text-slate-900">1 Day Highlights</option>
+                      <option value={2} className="text-slate-900">2 Days Weekend Escape</option>
+                      <option value={3} className="text-slate-900">3 Days Complete Discovery</option>
+                      <option value={5} className="text-slate-900">5 Days Leisure Tour</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="text-[11px] font-bold uppercase tracking-wider text-indigo-300 mb-1.5 block">
+                      Travel Style
+                    </label>
+                    <select
+                      value={plannerStyle}
+                      onChange={(e) => setPlannerStyle(e.target.value)}
+                      className="w-full bg-white/10 border border-white/20 rounded-xl px-3 py-2 text-xs font-bold text-white outline-none cursor-pointer"
+                    >
+                      <option value="Balanced" className="text-slate-900">Balanced</option>
+                      <option value="Heritage" className="text-slate-900">Heritage & Temples</option>
+                      <option value="Nature" className="text-slate-900">Nature & Hills</option>
+                      <option value="Relaxed" className="text-slate-900">Relaxed Pace</option>
+                    </select>
+                  </div>
+
+                  <div>
+                    <label className="text-[11px] font-bold uppercase tracking-wider text-indigo-300 mb-1.5 block">
+                      Interests (optional)
+                    </label>
+                    <div className="flex flex-wrap gap-1.5">
+                      {['Temples', 'Beaches', 'History', 'Food'].map((tag) => (
+                        <span key={tag} className="px-2.5 py-1 rounded-lg bg-white/10 text-xs font-bold text-indigo-200 border border-white/10">
+                          {tag}
+                        </span>
+                      ))}
+                      <span className="px-2 py-1 rounded-lg bg-indigo-500/20 text-xs font-bold text-indigo-300 cursor-pointer hover:bg-indigo-500/30">
+                        + Add
+                      </span>
+                    </div>
+                  </div>
+
                   <button
                     onClick={() => {
-                      const params = new URLSearchParams({
-                        destination: dest.name,
-                        duration: plannerDuration,
-                        style: plannerStyle,
-                        interests: plannerInterests.join(','),
-                      });
-                      router.push(`/itinerary?${params.toString()}`);
+                      window.location.href = `/ai/planner?destination=${encodeURIComponent(dest.name)}`;
                     }}
-                    className="w-full py-2.5 px-4 rounded-xl bg-blue-600 hover:bg-blue-700 active:scale-[0.98] text-white text-xs sm:text-sm font-bold shadow-md shadow-blue-600/20 flex items-center justify-center gap-2 transition-all"
+                    className="w-full py-3 rounded-xl bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-400 hover:to-purple-500 text-white font-black text-sm shadow-md transition-all active:scale-[0.98] flex items-center justify-center gap-2 mt-4"
                   >
                     <span>Generate My Itinerary</span>
-                    <Sparkles className="w-3.5 h-3.5" />
+                    <Sparkles className="w-4 h-4" />
                   </button>
                 </div>
               </div>
-            </div>
 
-            {/* 3. Suggested Itineraries Card */}
-            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-5 space-y-3">
-              <div className="flex items-center justify-between">
-                <h3 className="font-bold text-slate-900 text-base">Suggested Itineraries</h3>
-                <button
-                  onClick={() => setActiveTab('itineraries')}
-                  className="text-xs font-bold text-blue-600 hover:underline flex items-center gap-0.5"
-                >
-                  <span>View All</span>
-                  <ArrowRight className="w-3 h-3" />
-                </button>
-              </div>
-
-              {/* Itinerary List Items */}
-              <div className="space-y-2.5">
-                {suggestedItineraries.map((itin) => (
-                  <div
-                    key={itin.id}
+              {/* 3. Suggested Itineraries Card */}
+              <div className="bg-white rounded-3xl p-6 border border-slate-200/80 shadow-xs space-y-4">
+                <div className="flex items-center justify-between">
+                  <h3 className="font-black text-slate-900 text-base">Suggested Itineraries</h3>
+                  <button
                     onClick={() => setActiveTab('itineraries')}
-                    className="p-2.5 rounded-xl border border-slate-100 hover:border-blue-200 hover:bg-blue-50/30 transition-all cursor-pointer flex items-center gap-3 group"
+                    className="text-xs font-bold text-indigo-600 hover:underline flex items-center gap-1"
                   >
-                    <img
-                      src={itin.image}
-                      alt={itin.title}
-                      className="w-14 h-14 rounded-lg object-cover shrink-0"
-                    />
-                    <div className="min-w-0 flex-1">
-                      <h4 className="font-bold text-slate-900 text-xs sm:text-sm group-hover:text-blue-600 transition-colors truncate">
-                        {itin.title}
+                    <span>View All</span>
+                    <ArrowRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
+
+                <div className="space-y-3">
+                  <div
+                    onClick={() => setActiveTab('itineraries')}
+                    className="p-3 rounded-2xl bg-slate-50 hover:bg-indigo-50/50 border border-slate-100 hover:border-indigo-200 transition-all cursor-pointer flex items-center gap-3 group"
+                  >
+                    <div className="w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-slate-200">
+                      <img 
+                        src={galleryPhotos[1]?.image || dest.coverImage} 
+                        alt="1 Day" 
+                        onError={(e) => {
+                          const target = e.currentTarget;
+                          if (target.src !== dest.coverImage) target.src = dest.coverImage;
+                        }}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform" 
+                      />
+                    </div>
+                    <div className="flex-1 min-w-0">
+                      <h4 className="font-bold text-slate-900 text-sm truncate group-hover:text-indigo-600 transition-colors">
+                        1 Day Highlights
                       </h4>
-                      <p className="text-[11px] text-slate-500 truncate mt-0.5">
-                        {itin.subtitle}
-                      </p>
-                      <div className="flex items-center gap-3 mt-1 text-[10px] text-slate-400 font-medium">
-                        <span className="flex items-center gap-1">
-                          <MapPin className="w-2.5 h-2.5 text-blue-500" />
-                          {itin.placesCount} places
-                        </span>
-                        <span className="flex items-center gap-1">
-                          <Clock className="w-2.5 h-2.5 text-blue-500" />
-                          {itin.durationDays} day{itin.durationDays > 1 ? 's' : ''}
-                        </span>
+                      <p className="text-slate-500 text-xs truncate">Cover the top attractions</p>
+                      <div className="flex items-center gap-2 text-[10px] text-slate-400 mt-1">
+                        <span>📍 9 places</span>
+                        <span>•</span>
+                        <span>🕒 1 day</span>
                       </div>
                     </div>
                   </div>
-                ))}
-              </div>
-            </div>
 
-          </div>
-
-        </div>
-      )}
-
-      {/* ─── 4. TAB CONTENT: ATTRACTIONS ─── */}
-      {activeTab === 'attractions' && (
-        <div className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
-            <div>
-              <h2 className="text-2xl font-bold text-slate-900">
-                All Attractions in {dest.name.split('(')[0].trim()}
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Showing {allAttractions.length} verified historic sites, viewpoints, and natural spots.
-              </p>
-            </div>
-            <div className="flex items-center gap-2">
-              <span className="text-xs font-bold text-blue-700 bg-blue-50 px-3 py-1.5 rounded-full border border-blue-100">
-                {allAttractions.length} Curated Sights
-              </span>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {allAttractions.map((spot, idx) => (
-              <div
-                key={spot.name || idx}
-                className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden flex flex-col justify-between hover:shadow-md transition-all group"
-              >
-                <div className="relative h-48 w-full bg-slate-100 overflow-hidden">
-                  <img
-                    src={spot.image || dest.coverImage}
-                    alt={spot.name}
-                    className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                  />
-                  <div className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full bg-black/50 backdrop-blur-md text-white text-[11px] font-bold">
-                    #{idx + 1}
-                  </div>
-                </div>
-
-                <div className="p-5 flex-1 flex flex-col justify-between">
-                  <div>
-                    <h3 className="font-bold text-slate-900 text-base group-hover:text-blue-600 transition-colors">
-                      {spot.name}
-                    </h3>
-                    <div className="flex items-center gap-2 mt-1.5 text-xs text-slate-500">
-                      <div className="flex items-center gap-1 text-amber-500 font-bold">
-                        <Star className="w-3.5 h-3.5 fill-amber-400" />
-                        <span>{spot.rating || 4.8}</span>
-                      </div>
-                      <span>•</span>
-                      <span>{spot.category || 'Sight'}</span>
+                  <div
+                    onClick={() => setActiveTab('itineraries')}
+                    className="p-3 rounded-2xl bg-slate-50 hover:bg-indigo-50/50 border border-slate-100 hover:border-indigo-200 transition-all cursor-pointer flex items-center gap-3 group"
+                  >
+                    <div className="w-14 h-14 rounded-xl overflow-hidden shrink-0 bg-slate-200">
+                      <img 
+                        src={galleryPhotos[2]?.image || dest.coverImage} 
+                        alt="2 Days" 
+                        onError={(e) => {
+                          const target = e.currentTarget;
+                          if (target.src !== dest.coverImage) target.src = dest.coverImage;
+                        }}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform" 
+                      />
                     </div>
-                    <p className="text-slate-600 text-xs sm:text-sm mt-2.5 leading-relaxed">
-                      {spot.description}
-                    </p>
-                  </div>
-
-                  <div className="mt-5 pt-4 border-t border-slate-100 flex items-center justify-between">
-                    <span className="text-xs text-slate-400 font-medium">
-                      {spot.duration || '1–2 hours'} • {spot.entryFee || 'Free'}
-                    </span>
-                    <button
-                      onClick={() => setSelectedSpotModal(spot)}
-                      className="text-xs font-bold text-blue-600 hover:text-blue-800"
-                    >
-                      View Details →
-                    </button>
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      )}
-
-      {/* ─── 5. TAB CONTENT: ITINERARIES ─── */}
-      {activeTab === 'itineraries' && (
-        <div className="space-y-6">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
-            <div>
-              <h2 className="text-2xl font-bold text-slate-900">
-                Curated Travel Routes & Day Schedules
-              </h2>
-              <p className="text-xs sm:text-sm text-slate-500 mt-1">
-                Optimized sequences designed to visit top viewpoints during ideal hours and avoid rush.
-              </p>
-            </div>
-          </div>
-
-          {/* Itinerary Selectors */}
-          <div className="flex flex-wrap gap-2">
-            {(dest.itineraries || []).map((itin, idx) => (
-              <button
-                key={idx}
-                onClick={() => setActiveItineraryTab(idx)}
-                className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all ${
-                  activeItineraryTab === idx
-                    ? 'bg-blue-600 text-white shadow-sm'
-                    : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-                }`}
-              >
-                {itin.type} ({itin.durationDays}D)
-              </button>
-            ))}
-          </div>
-
-          {/* Active Itinerary Days Timeline */}
-          {dest.itineraries?.[activeItineraryTab] && (
-            <div className="space-y-6">
-              <div className="p-6 bg-gradient-to-r from-blue-900 to-indigo-950 rounded-2xl text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
-                <div>
-                  <span className="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold uppercase tracking-wider mb-2">
-                    {dest.itineraries[activeItineraryTab].durationDays} Days Recommended Sequence
-                  </span>
-                  <h3 className="text-2xl font-black">{dest.itineraries[activeItineraryTab].type}</h3>
-                  <p className="text-white/80 text-xs sm:text-sm mt-1 max-w-xl">
-                    Covers top highlights, scenic trails, cultural viewpoints, and local culinary stops.
-                  </p>
-                </div>
-                <div className="sm:text-right bg-white/10 backdrop-blur-md px-5 py-3 rounded-xl border border-white/10 shrink-0">
-                  <div className="text-[11px] uppercase font-bold text-white/70">Estimated Cost</div>
-                  <div className="text-2xl font-black text-white">
-                    ₹{dest.itineraries[activeItineraryTab].estimatedCost?.toLocaleString() || '5,500'}
-                  </div>
-                  <div className="text-[10px] text-white/60">per person (activities & food)</div>
-                </div>
-              </div>
-
-              {/* Days List */}
-              <div className="space-y-4">
-                {(dest.itineraries[activeItineraryTab].days || []).map(day => (
-                  <div key={day.day} className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden">
-                    <div className="bg-slate-900 px-6 py-3.5 text-white flex items-center justify-between">
-                      <h4 className="font-bold text-sm flex items-center gap-2">
-                        <span className="w-2 h-2 rounded-full bg-blue-400" />
-                        Day {day.day} Schedule
+                    <div className="flex-1 min-w-0">
+                      <h4 className="font-bold text-slate-900 text-sm truncate group-hover:text-indigo-600 transition-colors">
+                        2 Days Cultural Escape
                       </h4>
-                      <span className="text-xs text-slate-400">{day.activities?.length || 0} stops</span>
+                      <p className="text-slate-500 text-xs truncate">Heritage, scenic spots and local food</p>
+                      <div className="flex items-center gap-2 text-[10px] text-slate-400 mt-1">
+                        <span>📍 14 places</span>
+                        <span>•</span>
+                        <span>🕒 2 days</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              {/* 4. Live Weather Widget (Powered by Open-Meteo) */}
+              <div className="bg-gradient-to-br from-slate-900 via-indigo-950 to-slate-950 rounded-3xl p-6 text-white shadow-xl border border-sky-500/20 space-y-4">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-2.5">
+                    <div className="p-2.5 rounded-2xl bg-sky-500/20 text-amber-300">
+                      <Sun className="w-5 h-5" />
+                    </div>
+                    <div>
+                      <h3 className="font-black text-base sm:text-lg">Live Weather</h3>
+                      <p className="text-[11px] text-sky-200">Open-Meteo Satellite Feed • {dest.name}</p>
+                    </div>
+                  </div>
+                  <span className="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse" title="Live telemetry active" />
+                </div>
+
+                {liveWeather ? (
+                  <div className="space-y-4">
+                    <div className="flex items-center justify-between pt-1">
+                      <div>
+                        <div className="text-3xl sm:text-4xl font-black flex items-center gap-2">
+                          <span>{liveWeather.temp}°C</span>
+                          <span className="text-2xl">{liveWeather.icon}</span>
+                        </div>
+                        <span className="text-xs font-semibold text-sky-200">{liveWeather.condition}</span>
+                      </div>
+
+                      <div className="text-right space-y-1 text-xs text-white/80">
+                        <div className="flex items-center justify-end gap-1.5">
+                          <Droplets className="w-3.5 h-3.5 text-cyan-400" />
+                          <span>Humidity {liveWeather.humidity}%</span>
+                        </div>
+                        <div className="flex items-center justify-end gap-1.5">
+                          <Wind className="w-3.5 h-3.5 text-sky-300" />
+                          <span>Wind {liveWeather.windSpeed} km/h</span>
+                        </div>
+                      </div>
                     </div>
 
-                    <div className="divide-y divide-slate-100">
-                      {(day.activities || []).map((act, j) => (
-                        <div key={j} className="p-5 flex flex-col sm:flex-row sm:items-start gap-4 hover:bg-slate-50/60 transition-colors">
-                          <div className="shrink-0 w-24">
-                            <span className="inline-block px-2.5 py-1 rounded-lg bg-blue-50 text-blue-700 text-xs font-bold">
-                              {act.time}
-                            </span>
-                          </div>
-                          <div className="flex-1">
-                            <h5 className="font-bold text-slate-900 text-sm">{act.activity}</h5>
-                            <p className="text-slate-600 text-xs sm:text-sm mt-1 leading-relaxed">
-                              {act.description}
-                            </p>
-                          </div>
-                          {typeof act.costEstimate === 'number' && act.costEstimate > 0 && (
-                            <span className="shrink-0 text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-1 rounded-lg border border-emerald-100">
-                              ₹{act.costEstimate}
-                            </span>
-                          )}
+                    {/* 5-Day Forecast Strip */}
+                    <div className="pt-3 border-t border-white/10 grid grid-cols-5 gap-1.5 text-center">
+                      {liveWeather.daily.map((d, idx) => (
+                        <div key={idx} className="bg-white/5 rounded-xl p-2 border border-white/5">
+                          <div className="text-[10px] text-white/60 font-semibold">{d.day}</div>
+                          <div className="text-base my-0.5">{d.icon}</div>
+                          <div className="text-[11px] font-black text-white">{d.max}°</div>
+                          <div className="text-[9px] text-white/50">{d.min}°</div>
                         </div>
                       ))}
                     </div>
                   </div>
-                ))}
+                ) : weatherLoading ? (
+                  <div className="py-6 text-center text-xs text-sky-200 animate-pulse">
+                    Connecting to atmospheric sensors...
+                  </div>
+                ) : (
+                  <div className="text-xs text-white/70">
+                    Typical temperatures: {dest.temperature || '22°C–32°C'}
+                  </div>
+                )}
               </div>
             </div>
-          )}
-        </div>
-      )}
-
-      {/* ─── 6. TAB CONTENT: FOOD & CULTURE ─── */}
-      {activeTab === 'food' && (
-        <div className="space-y-8">
-          <div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Regional Flavors & Local Cuisine</h2>
-            <p className="text-xs sm:text-sm text-slate-500">
-              Famous regional specialties, street food highlights, and authentic dining experiences.
-            </p>
           </div>
+        )}
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            {(dest.localFood || [
-              'Authentic Tamil Nadu Filter Coffee',
-              'Crispy Ghee Roast Dosa with Chutneys',
-              'Traditional South Indian Thali on Banana Leaf',
-              'Chettinad Spiced Curry & Flaky Parotta',
-              'Fresh Coconut Water & Local Sweets'
-            ]).map((dish, i) => (
-              <div key={i} className="p-4 bg-white rounded-2xl border border-slate-200/90 shadow-xs flex items-center gap-3">
-                <div className="w-10 h-10 rounded-xl bg-orange-50 text-orange-600 flex items-center justify-center shrink-0">
-                  <UtensilsCrossed className="w-5 h-5" />
-                </div>
-                <div>
-                  <h4 className="font-bold text-slate-900 text-sm">{dish}</h4>
-                  <span className="text-[11px] text-slate-400 font-medium">Regional Specialty</span>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          {dest.culture && (
-            <div className="p-6 bg-gradient-to-br from-indigo-50/70 to-blue-50/70 rounded-2xl border border-indigo-100 space-y-2">
-              <h3 className="font-bold text-indigo-950 text-base">Cultural Traditions & Heritage</h3>
-              <p className="text-xs sm:text-sm text-slate-700 leading-relaxed">
-                {dest.culture}
-              </p>
-            </div>
-          )}
-        </div>
-      )}
-
-      {/* ─── 7. TAB CONTENT: TRAVEL COSTS ─── */}
-      {activeTab === 'costs' && (
-        <div className="space-y-8">
-          <div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Trip Costs & Travel Budget Estimates</h2>
-            <p className="text-xs sm:text-sm text-slate-500">
-              Transparent cost breakdowns for solo travelers, couples, and families across different stay tiers.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {[
-              { tier: 'Budget Explorer', cost: '₹1,500 – ₹2,500', desc: 'Homestays/hostels, public transport, local eateries', icon: Wallet, color: 'border-emerald-200 bg-emerald-50/30' },
-              { tier: 'Mid-range Comfort', cost: '₹3,500 – ₹6,500', desc: '3-star boutique hotels, private cab, popular restaurants', icon: Star, color: 'border-blue-200 bg-blue-50/30' },
-              { tier: 'Premium Luxury', cost: '₹9,000 – ₹20,000+', desc: '4/5-star heritage resorts, dedicated chauffeur, fine dining', icon: Sparkles, color: 'border-purple-200 bg-purple-50/30' }
-            ].map(b => (
-              <div key={b.tier} className={`p-6 rounded-2xl border ${b.color} bg-white shadow-xs space-y-3`}>
-                <div className="flex items-center gap-2">
-                  <b.icon className="w-5 h-5 text-slate-700" />
-                  <h3 className="font-bold text-slate-900 text-base">{b.tier}</h3>
-                </div>
-                <div className="text-2xl font-black text-slate-900">{b.cost}</div>
-                <div className="text-xs text-slate-400">per person / per day</div>
-                <p className="text-xs text-slate-600 leading-relaxed pt-2 border-t border-slate-100">
-                  {b.desc}
+        {/* 2. ATTRACTIONS & HIDDEN GEMS TAB (IMAGE-FIRST FORMAT) */}
+        {activeTab === 'attractions' && (
+          <div className="space-y-8">
+            {/* Header */}
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-4 border-b border-slate-200">
+              <div>
+                <h2 className="text-2xl sm:text-3xl font-black text-slate-900 flex items-center gap-3">
+                  <span>Must-Visit Sights & Hidden Spots</span>
+                  <span className="text-sm font-black px-3 py-1 rounded-full bg-indigo-100 text-indigo-700">
+                    {dest.topAttractions?.length || 0} spots
+                  </span>
+                </h2>
+                <p className="text-slate-600 text-sm mt-1">
+                  Comprehensive visual guide to scenic viewpoints, cascading waterfalls, architectural marvels, and serene nature reserves in {dest.name}.
                 </p>
               </div>
-            ))}
-          </div>
+              {realSpots.length > 0 && (
+                <span className="self-start sm:self-auto inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-200">
+                  <CheckCircle2 className="w-4 h-4 text-emerald-600" />
+                  Live Spot Photography Verified
+                </span>
+              )}
+            </div>
 
-          {/* Major Cities Transit */}
-          {dest.travelFromMajorCities && (
-            <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 space-y-4">
-              <h3 className="font-bold text-slate-900 text-base">Travel Transit from Major Hubs</h3>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-                {Object.entries(dest.travelFromMajorCities).map(([city, transit]) => (
-                  <div key={city} className="p-4 rounded-xl bg-slate-50 border border-slate-100 space-y-2">
-                    <div className="font-bold text-slate-900 text-sm flex items-center justify-between">
-                      <span>From {city}</span>
-                      <span className="text-xs text-blue-600 font-bold">{transit.distanceKm} km</span>
+            {/* Curated Spots Grid — Image First Format */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {(dest.topAttractions || []).map((spot, i) => (
+                <div
+                  key={i}
+                  className="group bg-white rounded-3xl border border-slate-200/80 overflow-hidden hover:border-indigo-300 hover:shadow-xl transition-all duration-300 flex flex-col justify-between"
+                >
+                  {/* Top Image First */}
+                  <div>
+                    <div className="relative h-52 w-full bg-slate-200 overflow-hidden">
+                      <img
+                        src={spot.image || dest.coverImage}
+                        alt={spot.name}
+                        onError={(e) => {
+                          const target = e.currentTarget;
+                          if (target.src !== dest.coverImage) target.src = dest.coverImage;
+                        }}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/20" />
+                      
+                      {/* Top Badges on Image */}
+                      <div className="absolute top-3 left-3 flex items-center gap-2">
+                        <span className="w-7 h-7 rounded-lg bg-indigo-600 text-white font-black text-xs flex items-center justify-center shadow-md">
+                          #{i + 1}
+                        </span>
+                        <span className="text-[11px] font-black text-white bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/20">
+                          {spot.category || 'Must-Visit'}
+                        </span>
+                      </div>
+
+                      <button
+                        onClick={() => toggleFavoriteSpot(spot.id || spot.name)}
+                        className="absolute top-3 right-3 p-2 rounded-full bg-black/40 backdrop-blur-md text-white hover:text-rose-400 transition-colors"
+                      >
+                        <Heart className={`w-4 h-4 ${favoriteSpots.includes(spot.id || spot.name) ? 'fill-rose-500 text-rose-500' : ''}`} />
+                      </button>
+
+                      {/* Bottom Rating on Image */}
+                      <div className="absolute bottom-3 left-3 right-3 flex items-center justify-between text-white text-xs">
+                        <span className="flex items-center gap-1 font-bold bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full">
+                          <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
+                          {spot.rating || 4.7} ({spot.reviewCount || 350})
+                        </span>
+                        <span className="bg-black/50 backdrop-blur-md px-2.5 py-1 rounded-full font-semibold">
+                          {spot.entryFee || 'Free'}
+                        </span>
+                      </div>
                     </div>
-                    <div className="text-xs text-slate-600 space-y-1">
-                      <div>🚗 Cab: {transit.cab.duration} (₹{transit.cab.priceMin}–{transit.cab.priceMax})</div>
-                      <div>🚌 Bus: {transit.bus.duration} (₹{transit.bus.priceMin}–{transit.bus.priceMax})</div>
-                      {transit.train.available && (
-                        <div>🚆 Train: {transit.train.duration} (₹{transit.train.priceMin}–{transit.train.priceMax})</div>
+
+                    {/* Content below Image */}
+                    <div className="p-5 space-y-3">
+                      <h3 className="font-black text-slate-900 text-lg group-hover:text-indigo-600 transition-colors">
+                        {spot.name}
+                      </h3>
+
+                      {spot.location && (
+                        <div className="flex items-center gap-1.5 text-xs font-semibold text-slate-500">
+                          <MapPin className="w-3.5 h-3.5 text-indigo-500 shrink-0" />
+                          <span className="truncate">{spot.location}</span>
+                        </div>
                       )}
+
+                      <p className="text-slate-600 text-sm leading-relaxed line-clamp-3">
+                        {spot.description}
+                      </p>
+
+                      <div className="flex items-center gap-2 text-xs text-slate-400 pt-2 border-t border-slate-100">
+                        <Clock className="w-3.5 h-3.5 text-indigo-400" />
+                        <span>Recommended: {spot.duration || '1–2 hours'}</span>
+                      </div>
                     </div>
                   </div>
-                ))}
-              </div>
-            </div>
-          )}
-        </div>
-      )}
 
-      {/* ─── 8. TAB CONTENT: TRAVEL INFO ─── */}
-      {activeTab === 'info' && (
-        <div className="space-y-8">
-          <div>
-            <h2 className="text-2xl font-bold text-slate-900 mb-2">Essential Travel Information</h2>
-            <p className="text-xs sm:text-sm text-slate-500">
-              Connections, transit tips, weather advice, and etiquette.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-            <div className="p-5 bg-white rounded-2xl border border-slate-200/90 shadow-xs">
-              <Plane className="w-6 h-6 text-blue-600 mb-2" />
-              <div className="text-xs uppercase font-bold text-slate-400">Nearest Airport</div>
-              <div className="text-sm font-bold text-slate-900 mt-1">{dest.nearestAirport}</div>
-            </div>
-            <div className="p-5 bg-white rounded-2xl border border-slate-200/90 shadow-xs">
-              <Train className="w-6 h-6 text-emerald-600 mb-2" />
-              <div className="text-xs uppercase font-bold text-slate-400">Railway Station</div>
-              <div className="text-sm font-bold text-slate-900 mt-1">{dest.nearestRailwayStation}</div>
-            </div>
-            <div className="p-5 bg-white rounded-2xl border border-slate-200/90 shadow-xs">
-              <Bus className="w-6 h-6 text-orange-600 mb-2" />
-              <div className="text-xs uppercase font-bold text-slate-400">Bus Stand</div>
-              <div className="text-sm font-bold text-slate-900 mt-1">{dest.nearestBusStand}</div>
-            </div>
-          </div>
-
-          {/* Travel Tips */}
-          <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 space-y-3">
-            <h3 className="font-bold text-slate-900 text-base">Key Traveler Tips</h3>
-            <ul className="space-y-2.5 text-xs sm:text-sm text-slate-600">
-              {(dest.travelTips && dest.travelTips.length > 0 ? dest.travelTips : [
-                'Book mountain train and temple permits early during peak festive weekends.',
-                'Carry cash as digital UPI connectivity can fluctuate in hill view points and forest trails.',
-                'Dress respectfully covering shoulders and knees when entering active temple sanctums.'
-              ]).map((tip, i) => (
-                <li key={i} className="flex items-start gap-2">
-                  <Check className="w-4 h-4 text-emerald-600 shrink-0 mt-0.5" />
-                  <span>{tip}</span>
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      )}
-
-      {/* ─── 9. TAB CONTENT: REVIEWS ─── */}
-      {activeTab === 'reviews' && (
-        <div className="space-y-6">
-          {/* Reviews Score Banner */}
-          <div className="bg-white rounded-2xl border border-slate-200/90 shadow-xs p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
-            <div className="flex items-center gap-6">
-              <div className="text-center">
-                <div className="text-4xl sm:text-5xl font-black text-slate-900">{dest.rating || '4.8'}</div>
-                <div className="flex items-center justify-center gap-1 text-amber-400 mt-1">
-                  {Array.from({ length: 5 }).map((_, i) => (
-                    <Star key={i} className="w-4 h-4 fill-amber-400" />
-                  ))}
+                  {/* Actions */}
+                  <div className="p-5 pt-0 grid grid-cols-2 gap-2">
+                    <button
+                      onClick={() => setSelectedSpotForModal(spot)}
+                      className="py-2.5 px-3 rounded-xl border border-slate-200 text-xs font-bold text-slate-700 hover:bg-slate-50 transition-colors text-center truncate"
+                    >
+                      View Details
+                    </button>
+                    <button
+                      onClick={() => handleAddSpotToTrip(spot)}
+                      className="py-2.5 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-bold shadow-xs transition-all text-center truncate active:scale-95"
+                    >
+                      + Add to Trip
+                    </button>
+                  </div>
                 </div>
-                <div className="text-xs text-slate-400 mt-1">Based on {dest.reviewCount?.toLocaleString() || '1,245'} reviews</div>
-              </div>
-
-              {/* Progress Bars */}
-              <div className="space-y-1.5 w-44 sm:w-60 text-xs">
-                {[
-                  { stars: 5, pct: '82%' },
-                  { stars: 4, pct: '14%' },
-                  { stars: 3, pct: '3%' },
-                  { stars: 2, pct: '1%' },
-                  { stars: 1, pct: '0%' },
-                ].map(r => (
-                  <div key={r.stars} className="flex items-center gap-2">
-                    <span className="w-4 text-slate-500 font-bold">{r.stars}★</span>
-                    <div className="flex-1 h-2 rounded-full bg-slate-100 overflow-hidden">
-                      <div className="h-full bg-amber-400 rounded-full" style={{ width: r.pct }} />
-                    </div>
-                    <span className="w-8 text-slate-400 text-right font-medium">{r.pct}</span>
-                  </div>
-                ))}
-              </div>
+              ))}
             </div>
 
-            <button
-              onClick={() => toast.info('Review submission is open to logged-in travelers.')}
-              className="px-6 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-xs sm:text-sm hover:bg-blue-700 transition-colors shadow-sm self-start sm:self-auto"
-            >
-              Write a Review
-            </button>
-          </div>
-
-          {/* User Reviews List */}
-          <div className="space-y-4">
-            {[
-              {
-                id: '1',
-                author: 'Anand S.',
-                rating: 5,
-                date: 'October 2026',
-                travelerType: 'Couples',
-                title: `Unforgettable experience in ${dest.name.split('(')[0].trim()}`,
-                comment: `Visited early in the morning before crowds arrived. The scenery, local food, and cultural landmarks are world-class. Highly recommended for a relaxed weekend or family vacation.`,
-                helpful: 42
-              },
-              {
-                id: '2',
-                author: 'Elena Rostova',
-                rating: 5,
-                date: 'September 2026',
-                travelerType: 'Solo Traveler',
-                title: 'Stunning photography and friendly locals',
-                comment: `The viewpoints and heritage architecture exceeded expectations. Excellent local transportation and delicious authentic South Indian delicacies everywhere.`,
-                helpful: 29
-              }
-            ].map(rev => (
-              <div key={rev.id} className="p-6 bg-white rounded-2xl border border-slate-200/90 shadow-xs space-y-3">
+            {/* Live OpenTripMap Sights & Photography Gallery */}
+            {(spotsLoading || realSpots.length > 0) && (
+              <div className="pt-10 border-t border-slate-200 space-y-6">
                 <div className="flex items-center justify-between">
-                  <div className="flex items-center gap-3">
-                    <div className="w-10 h-10 rounded-full bg-blue-100 text-blue-700 font-bold flex items-center justify-center text-sm">
-                      {rev.author[0]}
-                    </div>
-                    <div>
-                      <div className="font-bold text-slate-900 text-sm">{rev.author}</div>
-                      <div className="text-[11px] text-slate-400">{rev.travelerType} • {rev.date}</div>
-                    </div>
+                  <div>
+                    <h3 className="text-xl font-black text-slate-900 flex items-center gap-2">
+                      <span>📸 Live Spot Photography & Additional Sights</span>
+                      <span className="text-xs font-bold text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full border border-emerald-200">
+                        OpenTripMap Live
+                      </span>
+                    </h3>
+                    <p className="text-slate-500 text-xs sm:text-sm mt-0.5">
+                      Real-time traveler photos, geographic coordinates, and encyclopedia records
+                    </p>
                   </div>
-                  <div className="flex items-center gap-1 text-amber-400">
-                    {Array.from({ length: rev.rating }).map((_, i) => (
-                      <Star key={i} className="w-3.5 h-3.5 fill-amber-400" />
+                  <span className="text-xs font-bold text-slate-400">{realSpots.length} verified sights</span>
+                </div>
+
+                {spotsLoading ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                    {[1, 2, 3].map((n) => (
+                      <div key={n} className="h-48 rounded-2xl bg-slate-200 animate-pulse" />
                     ))}
                   </div>
-                </div>
+                ) : (
+                  <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+                    {realSpots.map((spot, i) => (
+                      <div
+                        key={spot.xid || `${spot.name}-${i}`}
+                        className="bg-white rounded-2xl border border-slate-200/80 overflow-hidden hover:shadow-md transition-all flex flex-col"
+                      >
+                        {spot.image ? (
+                          <div className="relative h-44 w-full bg-slate-200 overflow-hidden">
+                            <img
+                              src={spot.image}
+                              alt={spot.name}
+                              className="w-full h-full object-cover hover:scale-105 transition-transform duration-500"
+                              onError={(e) => {
+                                const target = e.currentTarget as HTMLImageElement;
+                                target.onerror = null;
+                                target.src = 'https://images.unsplash.com/photo-1599661046289-e31897846e41?auto=format&fit=crop&q=80&w=600';
+                              }}
+                            />
+                            {spot.rate && (
+                              <div className="absolute top-2.5 right-2.5 px-2 py-0.5 rounded-full bg-black/60 backdrop-blur-sm text-white text-xs font-bold flex items-center gap-1">
+                                <Star className="w-3 h-3 text-amber-400 fill-amber-400" />
+                                {spot.rate}
+                              </div>
+                            )}
+                          </div>
+                        ) : (
+                          <div className="h-44 w-full bg-gradient-to-br from-indigo-50 to-purple-50 flex items-center justify-center text-indigo-400 font-black text-lg">
+                            {spot.name}
+                          </div>
+                        )}
 
-                <h4 className="font-bold text-slate-900 text-sm">{rev.title}</h4>
-                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">{rev.comment}</p>
+                        <div className="p-4 flex-1 flex flex-col justify-between">
+                          <div>
+                            <h4 className="font-bold text-slate-900 text-sm truncate">{spot.name}</h4>
+                            <p className="text-slate-500 text-xs mt-1.5 line-clamp-2 leading-relaxed">
+                              {spot.description}
+                            </p>
+                          </div>
 
-                <div className="pt-2 flex items-center justify-between text-xs text-slate-400">
-                  <button
-                    onClick={() => toast.success('Marked as helpful!')}
-                    className="flex items-center gap-1.5 hover:text-slate-600 transition-colors"
-                  >
-                    <ThumbsUp className="w-3.5 h-3.5" />
-                    <span>Helpful ({rev.helpful})</span>
-                  </button>
-                  <span className="text-[11px]">Verified Traveler Review</span>
-                </div>
+                          <div className="mt-3 pt-2.5 border-t border-slate-100 flex items-center justify-between">
+                            <span className="text-[11px] text-slate-400 truncate max-w-[140px]">
+                              {spot.address || dest.name}
+                            </span>
+                            {spot.wikipedia && (
+                              <a
+                                href={spot.wikipedia}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="text-xs font-bold text-indigo-600 hover:text-indigo-800 flex items-center gap-1"
+                              >
+                                Wiki ↗
+                              </a>
+                            )}
+                          </div>
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+                )}
               </div>
-            ))}
+            )}
           </div>
-        </div>
-      )}
+        )}
 
-      {/* ─── MODAL: ATTRACTION DETAILS MODAL ─── */}
-      {selectedSpotModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 backdrop-blur-sm p-4">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            animate={{ opacity: 1, scale: 1 }}
-            className="bg-white rounded-3xl max-w-lg w-full overflow-hidden shadow-2xl border border-slate-200 flex flex-col max-h-[90vh]"
-          >
-            <div className="relative h-60 w-full bg-slate-900 shrink-0">
-              <img
-                src={selectedSpotModal.image || dest.coverImage}
-                alt={selectedSpotModal.name}
-                className="w-full h-full object-cover"
-              />
-              <button
-                onClick={() => setSelectedSpotModal(null)}
-                className="absolute top-3 right-3 w-8 h-8 rounded-full bg-black/50 text-white hover:bg-black/80 flex items-center justify-center transition-colors"
-              >
-                <X className="w-4 h-4" />
-              </button>
-              <div className="absolute bottom-3 left-4 px-3 py-1 rounded-full bg-blue-600 text-white font-bold text-xs">
-                {selectedSpotModal.category || 'Sight'}
-              </div>
-            </div>
+        {/* 3. ITINERARIES TAB */}
+        {activeTab === 'itineraries' && (() => {
+          const itinerariesList = (dest.itineraries && dest.itineraries.length > 0)
+            ? dest.itineraries
+            : [
+                {
+                  type: "2-Day Weekend Highlights",
+                  durationDays: 2,
+                  estimatedCost: 4800,
+                  days: [
+                    {
+                      day: 1,
+                      activities: (dest.topAttractions || []).slice(0, 3).map((a, idx) => ({
+                        time: idx === 0 ? "08:30 AM" : idx === 1 ? "01:00 PM" : "05:00 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: (idx + 1) * 60,
+                      }))
+                    },
+                    {
+                      day: 2,
+                      activities: (dest.topAttractions || []).slice(3, 6).map((a, idx) => ({
+                        time: idx === 0 ? "09:00 AM" : idx === 1 ? "01:30 PM" : "05:30 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: (idx + 1) * 75,
+                      }))
+                    }
+                  ]
+                },
+                {
+                  type: "4-Day Explorer & Hidden Gems",
+                  durationDays: 4,
+                  estimatedCost: 11500,
+                  days: [
+                    {
+                      day: 1,
+                      activities: (dest.topAttractions || []).slice(0, 3).map((a, idx) => ({
+                        time: idx === 0 ? "08:30 AM" : idx === 1 ? "01:00 PM" : "05:00 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: 100,
+                      }))
+                    },
+                    {
+                      day: 2,
+                      activities: (dest.topAttractions || []).slice(3, 6).map((a, idx) => ({
+                        time: idx === 0 ? "09:00 AM" : idx === 1 ? "01:30 PM" : "05:30 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: 150,
+                      }))
+                    },
+                    {
+                      day: 3,
+                      activities: (dest.topAttractions || []).slice(6, 9).map((a, idx) => ({
+                        time: idx === 0 ? "09:00 AM" : idx === 1 ? "02:00 PM" : "06:00 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: 120,
+                      }))
+                    },
+                    {
+                      day: 4,
+                      activities: (dest.topAttractions || []).slice(9, 12).map((a, idx) => ({
+                        time: idx === 0 ? "09:30 AM" : idx === 1 ? "01:30 PM" : "05:00 PM",
+                        activity: a.name,
+                        description: a.description,
+                        costEstimate: 200,
+                      }))
+                    }
+                  ]
+                }
+              ];
 
-            <div className="p-6 space-y-4 overflow-y-auto">
-              <div className="flex items-start justify-between gap-2">
-                <h3 className="text-xl font-bold text-slate-900">{selectedSpotModal.name}</h3>
-                <div className="flex items-center gap-1 text-amber-500 font-bold text-xs bg-amber-50 px-2.5 py-1 rounded-lg">
-                  <Star className="w-3.5 h-3.5 fill-amber-400" />
-                  <span>{selectedSpotModal.rating || 4.8}</span>
-                </div>
-              </div>
+          const activeItin = itinerariesList[activeItinerary] || itinerariesList[0];
 
-              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
-                {selectedSpotModal.description}
-              </p>
-
-              <div className="grid grid-cols-2 gap-3 p-3.5 bg-slate-50 rounded-xl text-xs">
-                <div>
-                  <span className="text-slate-400 font-medium">Recommended Time</span>
-                  <div className="font-bold text-slate-800 mt-0.5">{selectedSpotModal.duration || '1–2 hours'}</div>
-                </div>
-                <div>
-                  <span className="text-slate-400 font-medium">Entry Fee</span>
-                  <div className="font-bold text-slate-800 mt-0.5">{selectedSpotModal.entryFee || 'Free'}</div>
-                </div>
-              </div>
-
-              <div className="pt-2 flex items-center gap-3">
-                <button
-                  onClick={() => setSelectedSpotModal(null)}
-                  className="flex-1 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-bold text-xs hover:bg-slate-50 text-center"
-                >
-                  Close
-                </button>
-                <button
-                  onClick={() => {
-                    toast.success(`"${selectedSpotModal.name}" added to your trip!`);
-                    setSelectedSpotModal(null);
-                  }}
-                  className="flex-1 py-2.5 rounded-xl bg-blue-600 text-white font-bold text-xs hover:bg-blue-700 text-center shadow-sm"
-                >
-                  Add to My Trip
-                </button>
-              </div>
-            </div>
-          </motion.div>
-        </div>
-      )}
-
-      {/* ─── MODAL: FULL PHOTO LIGHTBOX ─── */}
-      {lightboxIndex !== null && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/95 p-4 select-none">
-          <button
-            onClick={() => setLightboxIndex(null)}
-            className="absolute top-5 right-5 text-white/80 hover:text-white p-2 rounded-full bg-white/10"
-          >
-            <X className="w-6 h-6" />
-          </button>
-
-          <button
-            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev - 1 + fullGallery.length) % fullGallery.length))}
-            className="absolute left-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg font-bold"
-          >
-            ‹
-          </button>
-
-          <button
-            onClick={() => setLightboxIndex(prev => (prev === null ? 0 : (prev + 1) % fullGallery.length))}
-            className="absolute right-4 top-1/2 -translate-y-1/2 p-3 rounded-full bg-white/10 hover:bg-white/20 text-white text-lg font-bold"
-          >
-            ›
-          </button>
-
-          <div className="max-w-4xl max-h-[80vh] flex flex-col items-center">
-            <img
-              src={fullGallery[lightboxIndex % fullGallery.length]}
-              alt="Gallery Preview"
-              className="max-h-[75vh] w-auto object-contain rounded-2xl shadow-2xl"
-            />
-            <div className="text-white text-xs font-bold mt-4">
-              Photo {(lightboxIndex % fullGallery.length) + 1} of {fullGallery.length} • {dest.name}
-            </div>
-          </div>
-        </div>
-      )}
-
-      {/* ─── MODAL: FULLSCREEN MAP MODAL ─── */}
-      {showFullMapModal && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 backdrop-blur-sm p-4">
-          <div className="bg-white rounded-3xl max-w-4xl w-full h-[80vh] overflow-hidden shadow-2xl flex flex-col">
-            <div className="p-4 bg-slate-900 text-white flex items-center justify-between">
-              <div className="flex items-center gap-2">
-                <MapIcon className="w-5 h-5 text-blue-400" />
-                <h3 className="font-bold text-sm">Interactive Map: {dest.name}</h3>
-              </div>
-              <button
-                onClick={() => setShowFullMapModal(false)}
-                className="text-white/80 hover:text-white p-1 rounded-lg"
-              >
-                <X className="w-5 h-5" />
-              </button>
-            </div>
-            <div className="flex-1 w-full relative">
-              <iframe
-                title={`${dest.name} Map`}
-                src={`https://www.openstreetmap.org/export/embed.html?bbox=${dest.coordinates.lng - 0.05}%2C${dest.coordinates.lat - 0.04}%2C${dest.coordinates.lng + 0.05}%2C${dest.coordinates.lat + 0.04}&layer=mapnik&marker=${dest.coordinates.lat}%2C${dest.coordinates.lng}`}
-                className="w-full h-full border-0"
-              />
-            </div>
-          </div>
-        </div>
-      )}
-
-    </div>
-  );
-}
-
-// ─── Master Catalog / All Destinations Grid View ───────────────────────────────
-
-function MasterDestinationsCatalog({
-  destinations,
-  loading,
-  error,
-  onSelect
-}: {
-  destinations: DestinationIndex[];
-  loading: boolean;
-  error: string | null;
-  onSelect: (slug: string) => void;
-}) {
-  const [search, setSearch] = React.useState('');
-  const [activeCategory, setActiveCategory] = React.useState('All');
-  const [activeBudget, setActiveBudget] = React.useState('All');
-  const [sortBy, setSortBy] = React.useState<'rating' | 'name'>('rating');
-
-  const filtered = React.useMemo(() => {
-    let result = [...destinations];
-    if (search.trim()) {
-      const q = search.toLowerCase();
-      result = result.filter(d =>
-        d.name.toLowerCase().includes(q) ||
-        d.category.toLowerCase().includes(q) ||
-        d.state.toLowerCase().includes(q) ||
-        (d.tags || []).some(t => t.toLowerCase().includes(q))
-      );
-    }
-    if (activeCategory !== 'All') {
-      result = result.filter(d => d.category === activeCategory || d.category?.startsWith(activeCategory));
-    }
-    if (activeBudget !== 'All') {
-      result = result.filter(d => d.budget === activeBudget);
-    }
-    result.sort((a, b) => {
-      if (sortBy === 'rating') return b.rating - a.rating;
-      return a.name.localeCompare(b.name);
-    });
-    return result;
-  }, [destinations, search, activeCategory, activeBudget, sortBy]);
-
-  return (
-    <div className="space-y-8 py-6">
-      {/* Header Banner */}
-      <div className="bg-gradient-to-r from-slate-900 to-indigo-950 rounded-3xl p-8 sm:p-12 text-white shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-6">
-        <div>
-          <span className="px-3 py-1 rounded-full bg-white/10 text-white text-xs font-bold uppercase tracking-wider mb-3 inline-block">
-            Tamil Nadu Travel Guide
-          </span>
-          <h1 className="text-3xl sm:text-5xl font-black">Explore All Destinations</h1>
-          <p className="text-white/70 text-sm sm:text-base mt-2 max-w-xl">
-            Choose any destination to view its complete TripAdvisor/Airbnb-style travel hub with photos, top attractions, itineraries, and map pins.
-          </p>
-        </div>
-
-        {/* Search Input */}
-        <div className="w-full md:w-80">
-          <div className="relative">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
-            <input
-              type="text"
-              placeholder="Search destinations in Tamil Nadu..."
-              value={search}
-              onChange={e => setSearch(e.target.value)}
-              className="w-full pl-10 pr-4 py-2.5 bg-white/10 text-white placeholder-white/50 rounded-xl border border-white/20 text-xs sm:text-sm focus:outline-none focus:bg-white/20"
-            />
-          </div>
-        </div>
-      </div>
-
-      {/* Category Filter Pills */}
-      <div className="flex items-center gap-2 overflow-x-auto scrollbar-hide pb-2">
-        {CATEGORIES.map(cat => {
-          const Icon = cat.icon;
-          const active = activeCategory === cat.id;
           return (
-            <button
-              key={cat.id}
-              onClick={() => setActiveCategory(cat.id)}
-              className={`flex items-center gap-2 px-4 py-2 rounded-xl text-xs font-bold transition-all shrink-0 ${
-                active
-                  ? 'bg-blue-600 text-white shadow-xs'
-                  : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
-              }`}
-            >
-              <Icon className="w-3.5 h-3.5" />
-              <span>{cat.label}</span>
-            </button>
-          );
-        })}
-      </div>
+            <div className="space-y-8">
+              {/* Itinerary Selection */}
+              <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-200">
+                <div>
+                  <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                    Curated Travel Routes & Day Plans
+                  </h2>
+                  <p className="text-slate-600 text-sm mt-1">
+                    Carefully sequenced schedules designed to minimize transit time and hit peak viewpoints at the ideal hours.
+                  </p>
+                </div>
 
-      {/* Results Grid */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-        {filtered.map(dest => (
-          <div
-            key={dest.slug}
-            onClick={() => onSelect(dest.slug)}
-            className="bg-white rounded-2xl border border-slate-200/90 shadow-xs overflow-hidden cursor-pointer hover:shadow-lg transition-all group flex flex-col justify-between"
-          >
-            <div className="relative h-52 w-full bg-slate-100 overflow-hidden">
-              <img
-                src={dest.coverImage}
-                alt={dest.name}
-                className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/40 backdrop-blur-md text-white text-[11px] font-bold">
-                {dest.category}
+                <div className="flex flex-wrap gap-2">
+                  {itinerariesList.map((itin, i) => (
+                    <button
+                      key={i}
+                      onClick={() => setActiveItinerary(i)}
+                      className={`px-5 py-2.5 rounded-2xl text-sm font-bold transition-all ${
+                        (activeItinerary === i || (!itinerariesList[activeItinerary] && i === 0))
+                          ? 'bg-indigo-600 text-white shadow-md'
+                          : 'bg-white border border-slate-200 text-slate-700 hover:bg-slate-50'
+                      }`}
+                    >
+                      {itin.type} ({itin.durationDays}D)
+                    </button>
+                  ))}
+                </div>
               </div>
-              <div className="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-black/60 backdrop-blur-md text-white text-xs font-bold flex items-center gap-1">
-                <Star className="w-3 h-3 text-amber-400 fill-amber-400" />
-                <span>{dest.rating}</span>
+
+              {/* Itinerary Banner Card */}
+              {activeItin && (
+                <div className="space-y-6">
+                  <div className="p-6 bg-gradient-to-r from-indigo-900 to-indigo-950 rounded-3xl text-white flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-md">
+                    <div>
+                      <div className="inline-block px-3 py-1 rounded-full bg-white/20 text-white text-xs font-bold uppercase tracking-wider mb-2">
+                        {activeItin.durationDays} Days Recommended Route
+                      </div>
+                      <h3 className="text-2xl font-black">{activeItin.type}</h3>
+                      <p className="text-white/80 text-sm mt-1 max-w-xl">
+                        Designed with morning scenic hikes, relaxing afternoon cultural pauses, and sunset viewpoints.
+                      </p>
+                    </div>
+
+                    <div className="sm:text-right shrink-0 bg-white/10 backdrop-blur-md px-6 py-4 rounded-2xl border border-white/10">
+                      <div className="text-xs uppercase font-bold text-white/70">Estimated Cost</div>
+                      <div className="text-2xl font-black text-white mt-0.5">
+                        ₹{typeof activeItin.estimatedCost === 'number' ? activeItin.estimatedCost.toLocaleString() : '5,000'}
+                      </div>
+                      <div className="text-[11px] text-white/60">per person (excl. transport)</div>
+                    </div>
+                  </div>
+
+                  {/* Day-by-Day Timeline */}
+                  <div className="space-y-6">
+                    {(activeItin.days || []).map((day) => (
+                      <div key={day.day} className="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs">
+                        <div className="bg-slate-900 px-6 py-4 flex items-center justify-between text-white">
+                          <h4 className="font-black text-base flex items-center gap-2.5">
+                            <span className="w-2.5 h-2.5 rounded-full bg-indigo-400" />
+                            Day {day.day}
+                          </h4>
+                          <span className="text-xs text-slate-300 font-medium">
+                            {day.activities?.length || 0} scheduled experiences
+                          </span>
+                        </div>
+
+                        <div className="divide-y divide-slate-100">
+                          {(day.activities || []).map((act, j) => (
+                            <div key={j} className="p-5 sm:p-6 hover:bg-slate-50 transition-colors flex flex-col sm:flex-row sm:items-start gap-4">
+                              <div className="shrink-0 w-28">
+                                <span className="inline-block px-3 py-1 rounded-xl bg-indigo-50 text-indigo-700 text-xs font-black uppercase tracking-wide">
+                                  {act.time}
+                                </span>
+                              </div>
+                              <div className="flex-1">
+                                <h5 className="font-bold text-slate-900 text-base">{act.activity}</h5>
+                                <p className="text-slate-600 text-sm mt-1.5 leading-relaxed">
+                                  {act.description}
+                                </p>
+                              </div>
+                              {typeof act.costEstimate === 'number' && act.costEstimate > 0 && (
+                                <div className="shrink-0 sm:text-right">
+                                  <span className="inline-block px-3 py-1 rounded-xl bg-emerald-50 text-emerald-800 text-xs font-bold border border-emerald-100">
+                                    ₹{act.costEstimate.toLocaleString()}
+                                  </span>
+                                </div>
+                              )}
+                            </div>
+                          ))}
+                        </div>
+                      </div>
+                    ))}
+                  </div>
+
+                  {/* Plan Trip CTA */}
+                  <div className="p-6 bg-indigo-50 rounded-3xl border border-indigo-100 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div>
+                      <h4 className="font-black text-indigo-950 text-base">Want to customize this itinerary?</h4>
+                      <p className="text-indigo-800 text-xs sm:text-sm mt-0.5">
+                        Our AI Travel Planner can adapt this plan to your exact dates, budget, and travel preferences.
+                      </p>
+                    </div>
+                    <div className="flex flex-wrap items-center gap-2.5 shrink-0">
+                      <button
+                        onClick={() => {
+                          if (typeof window !== 'undefined') window.print();
+                        }}
+                        className="inline-flex items-center gap-1.5 px-4 py-3 rounded-2xl border border-indigo-200 bg-white hover:bg-indigo-50 text-indigo-900 font-bold text-xs sm:text-sm shadow-xs transition-colors shrink-0"
+                        title="Print or export as PDF dossier"
+                      >
+                        <Printer className="w-4 h-4 text-indigo-600" />
+                        <span>Print Dossier (PDF)</span>
+                      </button>
+
+                      <Link
+                        href={`/itinerary?destination=${encodeURIComponent(dest.name)}`}
+                        className="inline-flex items-center gap-2 px-5 py-3 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-indigo-600/20 shrink-0"
+                      >
+                        <Sparkles className="w-4 h-4" />
+                        <span>Customize in AI Planner</span>
+                      </Link>
+                    </div>
+                  </div>
+                </div>
+              )}
+            </div>
+          );
+        })()}
+
+        {/* 4. TRAVEL COSTS & TRANSIT TAB */}
+        {activeTab === 'costs' && (() => {
+          const budgetEstimates = dest.tripBudgetEstimates || {
+            "2day": {
+              durationDays: 2,
+              accommodation: { min: 2000, max: 5500 },
+              food: { min: 800, max: 2000 },
+              activities: { min: 350, max: 1200 },
+              totalPerPerson: { min: 3150, max: 8700 }
+            },
+            "4day": {
+              durationDays: 4,
+              accommodation: { min: 4200, max: 12000 },
+              food: { min: 1600, max: 4200 },
+              activities: { min: 700, max: 2500 },
+              totalPerPerson: { min: 6500, max: 18700 }
+            },
+            "7day": {
+              durationDays: 7,
+              accommodation: { min: 7500, max: 22000 },
+              food: { min: 2800, max: 7500 },
+              activities: { min: 1400, max: 4500 },
+              totalPerPerson: { min: 11700, max: 34000 }
+            }
+          };
+
+          const cityTravel = dest.travelFromMajorCities || {
+            "Chennai": {
+              distanceKm: 420,
+              flight: { available: true, priceMin: 2600, duration: "1h 15m" },
+              train: { available: true, priceMin: 240, duration: "6h 30m" },
+              bus: { available: true, priceMin: 550, duration: "8h" },
+              cab: { available: true, priceMin: 6500, duration: "7h" }
+            },
+            "Bangalore": {
+              distanceKm: 380,
+              flight: { available: true, priceMin: 2800, duration: "1h 10m" },
+              train: { available: true, priceMin: 260, duration: "7h" },
+              bus: { available: true, priceMin: 650, duration: "7h 30m" },
+              cab: { available: true, priceMin: 6000, duration: "6h 30m" }
+            },
+            "Coimbatore": {
+              distanceKm: 180,
+              flight: { available: false, priceMin: 0, duration: "N/A" },
+              train: { available: true, priceMin: 110, duration: "3h 30m" },
+              bus: { available: true, priceMin: 190, duration: "4h" },
+              cab: { available: true, priceMin: 3200, duration: "3h 15m" }
+            },
+            "Madurai": {
+              distanceKm: 160,
+              flight: { available: false, priceMin: 0, duration: "N/A" },
+              train: { available: true, priceMin: 95, duration: "2h 45m" },
+              bus: { available: true, priceMin: 160, duration: "3h 15m" },
+              cab: { available: true, priceMin: 2800, duration: "2h 45m" }
+            }
+          };
+
+          return (
+            <div className="space-y-10">
+              {/* Trip Budgets */}
+              <div>
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 pb-4 border-b border-slate-200 mb-6">
+                  <div>
+                    <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                      Estimated Trip Budgets
+                    </h2>
+                    <p className="text-slate-600 text-sm mt-0.5">
+                      Realistic expense projections per person in Indian Rupees (₹).
+                    </p>
+                  </div>
+                  <span className="text-xs font-bold text-slate-500 bg-slate-100 px-3 py-1.5 rounded-full w-fit">
+                    Calculated for India Travel
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                  {Object.entries(budgetEstimates).map(([key, b]) => b && (
+                    <div
+                      key={key}
+                      className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs flex flex-col justify-between"
+                    >
+                      <div>
+                        <div className="inline-block px-3 py-1 rounded-full bg-indigo-50 text-indigo-700 font-black text-xs uppercase tracking-wider mb-3">
+                          {b.durationDays} Days Trip
+                        </div>
+                        <div className="text-2xl font-black text-slate-900">
+                          ₹{(b.totalPerPerson?.min || 0).toLocaleString()} – ₹{(b.totalPerPerson?.max || 0).toLocaleString()}
+                        </div>
+                        <div className="text-xs text-indigo-600 font-semibold mb-6">Estimated Cost / Person</div>
+
+                        <div className="space-y-3 pt-4 border-t border-slate-100 text-sm">
+                          <div className="flex justify-between items-center">
+                            <span className="text-slate-500">Accommodation</span>
+                            <span className="font-bold text-slate-800">₹{(b.accommodation?.min || 0).toLocaleString()}–{(b.accommodation?.max || 0).toLocaleString()}</span>
+                          </div>
+                          <div className="flex justify-between items-center">
+                            <span className="text-slate-500">Food & Dining</span>
+                            <span className="font-bold text-slate-800">₹{(b.food?.min || 0).toLocaleString()}–{(b.food?.max || 0).toLocaleString()}</span>
+                          </div>
+                          <div className="flex justify-between items-center">
+                            <span className="text-slate-500">Activities & Entry</span>
+                            <span className="font-bold text-slate-800">₹{(b.activities?.min || 0).toLocaleString()}–{(b.activities?.max || 0).toLocaleString()}</span>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Live Highway Route & Distance Engine (Powered by OSRM) */}
+              <div className="bg-gradient-to-r from-slate-900 to-indigo-950 p-6 sm:p-7 rounded-3xl text-white shadow-xl border border-indigo-500/20 space-y-5">
+                <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
+                  <div className="flex items-center gap-3">
+                    <div className="p-2.5 rounded-2xl bg-indigo-500/20 text-indigo-300">
+                      <Route className="w-5 h-5 text-indigo-400" />
+                    </div>
+                    <div>
+                      <div className="flex items-center gap-2">
+                        <span className="text-xs uppercase font-extrabold text-amber-400 tracking-wider">Live Highway Routing Engine</span>
+                        <span className="px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-300 text-[10px] font-bold border border-emerald-400/30">OSRM OpenStreetMap</span>
+                      </div>
+                      <h3 className="text-lg sm:text-xl font-black text-white mt-0.5">Real-time Road Route & Fuel Projection</h3>
+                    </div>
+                  </div>
+
+                  {/* Origin Selector */}
+                  <div className="flex items-center gap-2">
+                    <span className="text-xs text-slate-300 font-semibold">Origin:</span>
+                    <select
+                      value={selectedOriginCity}
+                      onChange={(e) => setSelectedOriginCity(e.target.value)}
+                      className="bg-slate-800 border border-slate-700 text-white font-bold text-xs sm:text-sm px-3 py-1.5 rounded-xl cursor-pointer outline-none focus:ring-2 focus:ring-indigo-500"
+                    >
+                      {MAJOR_ORIGINS.map(o => (
+                        <option key={o.city} value={o.city} className="bg-slate-900 text-white">{o.city}</option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
+                {osrmRoute ? (
+                  <div className="grid grid-cols-1 sm:grid-cols-4 gap-4">
+                    <div className="bg-white/10 rounded-2xl p-4 border border-white/10">
+                      <span className="text-[11px] font-bold uppercase text-white/60 block">Exact Highway Distance</span>
+                      <div className="text-2xl font-black text-white mt-1 flex items-baseline gap-1">
+                        <span>{osrmRoute.distanceKm}</span>
+                        <span className="text-xs font-normal text-white/70">km</span>
+                      </div>
+                      <span className="text-[10px] text-emerald-300 mt-1 block">Live OSRM Geometry</span>
+                    </div>
+
+                    <div className="bg-white/10 rounded-2xl p-4 border border-white/10">
+                      <span className="text-[11px] font-bold uppercase text-white/60 block">Estimated Driving Time</span>
+                      <div className="text-2xl font-black text-white mt-1 flex items-baseline gap-1">
+                        <span>{osrmRoute.durationHours}h {osrmRoute.durationMins}m</span>
+                      </div>
+                      <span className="text-[10px] text-white/60 mt-1 block">Optimal road routing</span>
+                    </div>
+
+                    <div className="bg-white/10 rounded-2xl p-4 border border-white/10">
+                      <span className="text-[11px] font-bold uppercase text-white/60 block">Fuel Cost (Avg ₹10/km)</span>
+                      <div className="text-2xl font-black text-amber-300 mt-1 flex items-baseline gap-1">
+                        <span>₹{Math.round(osrmRoute.distanceKm * 10).toLocaleString()}</span>
+                      </div>
+                      <span className="text-[10px] text-white/60 mt-1 block">For petrol/diesel car</span>
+                    </div>
+
+                    <div className="bg-white/10 rounded-2xl p-4 border border-white/10">
+                      <span className="text-[11px] font-bold uppercase text-white/60 block">Highway Corridors</span>
+                      <div className="text-base font-black text-indigo-300 mt-1 truncate">
+                        NH Corridors & Expressways
+                      </div>
+                      <span className="text-[10px] text-white/60 mt-1 block">Fastag electronic tolls</span>
+                    </div>
+                  </div>
+                ) : osrmLoading ? (
+                  <div className="py-6 text-center text-xs text-indigo-200 animate-pulse">
+                    Calculating live road route via OpenStreetMap...
+                  </div>
+                ) : (
+                  <div className="text-xs text-white/70">Select an origin city to calculate turn-by-turn road distance.</div>
+                )}
+              </div>
+
+              {/* Transit Connectivity */}
+              <div>
+                <h3 className="text-2xl font-black text-slate-900 mb-2">
+                  Connectivity & Travel Options from Major Cities
+                </h3>
+                <p className="text-slate-600 text-sm mb-6">
+                  Compare flight, train, government bus, and private taxi routes to {dest.name}.
+                </p>
+
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  {Object.entries(cityTravel).map(([city, info]) => (
+                    <div key={city} className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs">
+                      <div className="flex items-center justify-between pb-4 border-b border-slate-100 mb-4">
+                        <div className="flex items-center gap-2">
+                          <MapPin className="w-5 h-5 text-indigo-600" />
+                          <h4 className="font-black text-slate-900 text-lg">From {city}</h4>
+                        </div>
+                        <span className="text-xs font-bold text-slate-600 bg-slate-100 px-3 py-1 rounded-full">
+                          {info.distanceKm} km away
+                        </span>
+                      </div>
+
+                      <div className="grid grid-cols-2 gap-3 text-sm">
+                        {info.flight?.available ? (
+                          <div className="p-3.5 rounded-2xl bg-blue-50/70 border border-blue-100">
+                            <div className="flex items-center gap-2 text-blue-600 font-bold text-xs mb-1">
+                              <Plane className="w-4 h-4" /> Flight
+                            </div>
+                            <div className="font-black text-blue-950 text-base">
+                              ₹{(info.flight.priceMin || 0).toLocaleString()}
+                            </div>
+                            <div className="text-xs text-blue-700 mt-0.5">{info.flight.duration}</div>
+                          </div>
+                        ) : (
+                          <div className="p-3.5 rounded-2xl bg-slate-50 border border-slate-100 opacity-60">
+                            <div className="flex items-center gap-2 text-slate-400 font-bold text-xs mb-1">
+                              <Plane className="w-4 h-4" /> Flight
+                            </div>
+                            <div className="text-xs font-medium text-slate-500">Via nearby airport</div>
+                          </div>
+                        )}
+
+                        {info.train?.available && (
+                          <div className="p-3.5 rounded-2xl bg-emerald-50/70 border border-emerald-100">
+                            <div className="flex items-center gap-2 text-emerald-600 font-bold text-xs mb-1">
+                              <Train className="w-4 h-4" /> Train
+                            </div>
+                            <div className="font-black text-emerald-950 text-base">
+                              ₹{(info.train.priceMin || 0).toLocaleString()}
+                            </div>
+                            <div className="text-xs text-emerald-700 mt-0.5">{info.train.duration}</div>
+                          </div>
+                        )}
+
+                        {info.bus?.available && (
+                          <div className="p-3.5 rounded-2xl bg-orange-50/70 border border-orange-100">
+                            <div className="flex items-center gap-2 text-orange-600 font-bold text-xs mb-1">
+                              <Bus className="w-4 h-4" /> State Bus
+                            </div>
+                            <div className="font-black text-orange-950 text-base">
+                              ₹{(info.bus.priceMin || 0).toLocaleString()}
+                            </div>
+                            <div className="text-xs text-orange-700 mt-0.5">{info.bus.duration}</div>
+                          </div>
+                        )}
+
+                        {info.cab?.available && (
+                          <div className="p-3.5 rounded-2xl bg-purple-50/70 border border-purple-100">
+                            <div className="flex items-center gap-2 text-purple-600 font-bold text-xs mb-1">
+                              <Map className="w-4 h-4" /> Taxi / Cab
+                            </div>
+                            <div className="font-black text-purple-950 text-base">
+                              ₹{(info.cab.priceMin || 0).toLocaleString()}
+                            </div>
+                            <div className="text-xs text-purple-700 mt-0.5">{info.cab.duration}</div>
+                          </div>
+                        )}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+
+              {/* Budget Guidance Callout */}
+              <div className="p-6 bg-gradient-to-r from-amber-50 to-orange-50 rounded-3xl border border-amber-200 flex items-start gap-4">
+                <Info className="w-6 h-6 text-amber-600 shrink-0 mt-1" />
+                <div>
+                  <h4 className="font-black text-amber-950 text-base">Pro Budget Tip for {dest.state || 'India'}</h4>
+                  <p className="text-amber-900 text-sm mt-1 leading-relaxed">
+                    State Transport Corporations (HRTC, KSRTC, RSRTC, SETC &amp; ASTC) operate punctual, budget-friendly AC sleeper and deluxe buses connecting major rail hubs directly to mountain passes and coastal towns. Book Vande Bharat &amp; Express train berths 30–60 days in advance via IRCTC.
+                  </p>
+                </div>
+              </div>
+            </div>
+          );
+        })()}
+
+        {/* 5. FOOD & CULTURE TAB */}
+        {activeTab === 'food' && (
+          <div className="space-y-10">
+            {/* Local Delicacies */}
+            <div>
+              <div className="flex items-center justify-between pb-4 border-b border-slate-200 mb-6">
+                <div>
+                  <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                    Authentic Regional Delicacies
+                  </h2>
+                  <p className="text-slate-600 text-sm mt-0.5">
+                    Traditional flavors, breakfast staples, and iconic desserts unique to {dest.name}.
+                  </p>
+                </div>
+                <span className="text-xs font-bold text-orange-800 bg-orange-100 px-3 py-1.5 rounded-full">
+                  Must-Taste
+                </span>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {((dest.localFood && dest.localFood.length > 0)
+                  ? dest.localFood
+                  : ['Authentic Madras Degree Filter Coffee', 'Steaming Ghee Roast Dosa & Chutneys', 'Chettinad Pepper Chicken', 'Crispy Medu Vada with Sambar', 'Traditional South Indian Thali']
+                ).map((food, i) => (
+                  <div
+                    key={i}
+                    className="flex items-center gap-4 p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs"
+                  >
+                    <div className="w-10 h-10 rounded-2xl bg-orange-50 border border-orange-100 flex items-center justify-center shrink-0">
+                      <UtensilsCrossed className="w-5 h-5 text-orange-600" />
+                    </div>
+                    <span className="text-sm sm:text-base font-bold text-slate-900">{food}</span>
+                  </div>
+                ))}
               </div>
             </div>
 
-            <div className="p-5 flex-1 flex flex-col justify-between">
-              <div>
-                <h3 className="font-bold text-slate-900 text-lg group-hover:text-blue-600 transition-colors">
-                  {dest.name}
+            {/* Places to Eat & Stay */}
+            <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+              {/* Restaurants */}
+              <div className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs">
+                <h3 className="font-black text-slate-900 text-lg mb-4 flex items-center gap-2.5">
+                  <Utensils className="w-5 h-5 text-orange-600" />
+                  <span>Iconic Eateries & Mess</span>
                 </h3>
-                <p className="text-slate-600 text-xs sm:text-sm mt-1.5 line-clamp-2 leading-relaxed">
-                  {dest.description}
+                <div className="space-y-3">
+                  {((dest.restaurants && dest.restaurants.length > 0)
+                    ? dest.restaurants
+                    : [
+                        { name: 'Authentic Local Mess', cuisine: 'Traditional South Indian' },
+                        { name: 'Heritage Dining Room', cuisine: 'Regional Non-Veg & Veg' }
+                      ]
+                  ).map((r, i) => {
+                    const name = typeof r === 'string' ? r : r.name;
+                    const cuisine = typeof r === 'string' ? '' : r.cuisine;
+                    return (
+                      <div key={i} className="flex items-center justify-between p-3.5 bg-slate-50 rounded-2xl">
+                        <span className="font-bold text-slate-900 text-sm truncate pr-2">{name}</span>
+                        {cuisine && (
+                          <span className="text-xs font-semibold text-slate-500 bg-white px-2.5 py-1 rounded-lg border border-slate-200 shrink-0">
+                            {cuisine}
+                          </span>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+
+              {/* Hotels */}
+              <div className="bg-white rounded-3xl border border-slate-200/80 p-6 shadow-xs">
+                <h3 className="font-black text-slate-900 text-lg mb-4 flex items-center gap-2.5">
+                  <Hotel className="w-5 h-5 text-indigo-600" />
+                  <span>Curated Accommodations</span>
+                </h3>
+                <div className="space-y-3">
+                  {((dest.hotels && dest.hotels.length > 0)
+                    ? dest.hotels
+                    : [
+                        { name: 'Heritage Luxury Resort', price: '₹7,500/night' },
+                        { name: 'IRCTC Heritage Stay', price: '₹2,400/night' },
+                        { name: 'Comfort Boutique Homestay', price: '₹1,800/night' }
+                      ]
+                  ).map((h, i) => {
+                    const name = typeof h === 'string' ? h : h.name;
+                    const price = typeof h === 'string' ? '' : h.price;
+                    return (
+                      <div key={i} className="flex items-center justify-between p-3.5 bg-slate-50 rounded-2xl">
+                        <span className="font-bold text-slate-900 text-sm truncate pr-2">{name}</span>
+                        {price && (
+                          <span className="text-xs font-black text-indigo-700 bg-indigo-50 px-2.5 py-1 rounded-lg border border-indigo-100 shrink-0">
+                            {price}
+                          </span>
+                        )}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </div>
+
+            {/* Shopping & Crafts */}
+            <div>
+              <h3 className="text-lg font-black text-slate-900 mb-3">Authentic Crafts & Souvenirs</h3>
+              <div className="flex flex-wrap gap-2.5">
+                {((dest.shopping && dest.shopping.length > 0)
+                  ? dest.shopping
+                  : ['Handloom Silk & Cotton Textiles', 'Traditional Brass Statues & Lamps', 'Spices & Cold-Pressed Oils', 'Handmade Craft Souvenirs']
+                ).map((s, i) => (
+                  <span
+                    key={i}
+                    className="px-4 py-2 rounded-2xl bg-pink-50 text-pink-800 text-xs sm:text-sm font-bold border border-pink-100 flex items-center gap-2"
+                  >
+                    <span>🛍️</span> {s}
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Cultural Context */}
+            {dest.culture && (
+              <div className="p-6 bg-purple-50 rounded-3xl border border-purple-100">
+                <h3 className="font-black text-purple-950 text-lg mb-2">Culture, Heritage & Folklore</h3>
+                <p className="text-purple-900 text-sm sm:text-base leading-relaxed">
+                  {dest.culture}
+                </p>
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* 6. PRACTICAL TRAVEL GUIDE TAB */}
+        {activeTab === 'practical' && (
+          <div className="space-y-10">
+            {/* Connectivity Grid */}
+            <div>
+              <div className="pb-4 border-b border-slate-200 mb-6">
+                <h2 className="text-2xl sm:text-3xl font-black text-slate-900">
+                  Getting There & Regional Transit
+                </h2>
+                <p className="text-slate-600 text-sm mt-0.5">
+                  Nearest connectivity points for air, rail, and road travel.
                 </p>
               </div>
 
-              <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs text-slate-400">
-                <span>{dest.idealDuration}</span>
-                <span className="font-bold text-blue-600 group-hover:translate-x-0.5 transition-transform">
-                  Open Destination Hub →
-                </span>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+                {[
+                  { icon: Plane, label: 'Nearest Airport', value: dest.nearestAirport || 'Coimbatore / Chennai / Madurai International', color: 'text-blue-600 bg-blue-50' },
+                  { icon: Train, label: 'Railway Station', value: dest.nearestRailwayStation || 'Connected via Southern Railway', color: 'text-emerald-600 bg-emerald-50' },
+                  { icon: Bus, label: 'Central Bus Stand', value: dest.nearestBusStand || 'Central State Bus Station (SETC / TNSTC)', color: 'text-orange-600 bg-orange-50' },
+                ].map((t) => (
+                  <div key={t.label} className="p-6 bg-white rounded-3xl border border-slate-200/80 shadow-xs">
+                    <div className={`w-12 h-12 rounded-2xl flex items-center justify-center mb-3 ${t.color}`}>
+                      <t.icon className="w-6 h-6" />
+                    </div>
+                    <div className="text-xs uppercase font-bold text-slate-400 mb-1">{t.label}</div>
+                    <div className="text-sm sm:text-base font-bold text-slate-900 leading-snug">{t.value}</div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Local Transit Guide */}
+            <div className="p-6 bg-blue-50/80 rounded-3xl border border-blue-100 space-y-2">
+              <h3 className="font-black text-blue-950 text-lg">Local Transit & Getting Around</h3>
+              <p className="text-blue-900 text-sm sm:text-base leading-relaxed">
+                {dest.transport || 'Local auto-rickshaws, state buses, and tourist taxis provide convenient transport across the destination.'}
+              </p>
+            </div>
+
+            {/* Climate & Weather */}
+            <div className="p-6 bg-amber-50/80 rounded-3xl border border-amber-200 space-y-2">
+              <h3 className="font-black text-amber-950 text-lg">Climate & Best Time to Visit</h3>
+              <p className="text-amber-900 text-sm sm:text-base leading-relaxed">
+                {dest.weather || 'Pleasant weather during winter and post-monsoon months; ideal for sightseeing and outdoor exploration.'}
+              </p>
+            </div>
+
+            {/* Essential Travel Tips */}
+            <div>
+              <h3 className="text-xl font-black text-slate-900 mb-4">Essential Traveler Tips</h3>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                {((dest.travelTips && dest.travelTips.length > 0)
+                  ? dest.travelTips
+                  : [
+                      'Carry valid government photo ID (Aadhaar or Passport) for temple permits and forest entry checkposts.',
+                      'Dress conservatively covering shoulders and knees when visiting sacred temples.',
+                      'Carry cash as network connectivity can be intermittent in high-altitude ghat points.'
+                    ]
+                ).map((tip, i) => (
+                  <div key={i} className="flex gap-3.5 p-4 bg-white rounded-2xl border border-slate-200/80 shadow-xs">
+                    <Info className="w-5 h-5 text-indigo-600 shrink-0 mt-0.5" />
+                    <span className="text-sm text-slate-700 leading-relaxed">{tip}</span>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Packing List */}
+            <div>
+              <h3 className="text-xl font-black text-slate-900 mb-3">Recommended Packing Checklist</h3>
+              <div className="flex flex-wrap gap-2.5">
+                {((dest.packingTips && dest.packingTips.length > 0)
+                  ? dest.packingTips
+                  : ['Comfortable walking shoes', 'Cotton clothing for daytime', 'Sunscreen & sunglasses', 'Water bottle', 'Power bank']
+                ).map((item, i) => (
+                  <span
+                    key={i}
+                    className="px-4 py-2 rounded-2xl bg-white border border-slate-200 text-slate-800 text-sm font-semibold flex items-center gap-2 shadow-xs"
+                  >
+                    <Check className="w-4 h-4 text-emerald-600" />
+                    {item}
+                  </span>
+                ))}
               </div>
             </div>
           </div>
-        ))}
-      </div>
+        )}
+
+      </main>
+
+      {/* ─── BOTTOM FULL-WIDTH CTA ─── */}
+      <section className="max-w-6xl mx-auto px-4 sm:px-8 mt-12">
+        <div className="relative overflow-hidden rounded-3xl bg-gradient-to-r from-indigo-900 via-indigo-950 to-purple-950 p-8 sm:p-12 text-white shadow-xl flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+          <div className="space-y-2 max-w-xl">
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 text-indigo-200 text-xs font-bold uppercase tracking-wider">
+              <Sparkles className="w-3.5 h-3.5" /> AI Trip Planner
+            </div>
+            <h3 className="text-2xl sm:text-4xl font-black leading-tight">
+              Ready to explore {dest.name}?
+            </h3>
+            <p className="text-white/80 text-sm sm:text-base leading-relaxed">
+              Let ROAMIQ generate a personalized day-by-day travel plan with real budget estimates, local food stops, and route maps.
+            </p>
+          </div>
+
+          <Link
+            href={`/itinerary?destination=${encodeURIComponent(dest.name)}`}
+            className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-2xl bg-white text-indigo-950 hover:bg-indigo-50 font-black text-sm sm:text-base shadow-lg transition-all hover:scale-105 shrink-0"
+          >
+            <span>Plan My {dest.name} Trip</span>
+            <ArrowRight className="w-5 h-5" />
+          </Link>
+        </div>
+      </section>
+
+      {/* ─── SPOT DETAIL MODAL ─── */}
+      <AnimatePresence>
+        {selectedSpotForModal && (
+          <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6">
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              exit={{ opacity: 0 }}
+              onClick={() => setSelectedSpotForModal(null)}
+              className="absolute inset-0 bg-black/60 backdrop-blur-sm"
+            />
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95, y: 10 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 10 }}
+              className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-slate-100 overflow-hidden z-10 flex flex-col max-h-[90vh]"
+            >
+              {/* Header Image */}
+              <div className="relative h-64 sm:h-72 w-full bg-slate-900 shrink-0">
+                <img
+                  src={selectedSpotForModal.image || dest.coverImage}
+                  alt={selectedSpotForModal.name}
+                  className="w-full h-full object-cover"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-black/30" />
+                
+                {/* Close Button */}
+                <button
+                  onClick={() => setSelectedSpotForModal(null)}
+                  className="absolute top-4 right-4 p-2 rounded-full bg-black/50 text-white hover:bg-black/80 transition-colors"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+
+                {/* Badge & Rating on Image */}
+                <div className="absolute top-4 left-4 flex items-center gap-2">
+                  <span className="px-3 py-1 rounded-full bg-indigo-600/90 backdrop-blur-md text-white text-xs font-black uppercase tracking-wider">
+                    {selectedSpotForModal.category || 'Sight'}
+                  </span>
+                  {selectedSpotForModal.entryFee && (
+                    <span className="px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-md text-white text-xs font-bold">
+                      {selectedSpotForModal.entryFee}
+                    </span>
+                  )}
+                </div>
+
+                <div className="absolute bottom-4 left-4 right-4 text-white">
+                  <div className="flex items-center gap-2 mb-1">
+                    <div className="flex items-center gap-1 bg-black/40 backdrop-blur-md px-2.5 py-0.5 rounded-full text-xs font-bold">
+                      <Star className="w-3.5 h-3.5 text-amber-400 fill-amber-400" />
+                      {selectedSpotForModal.rating || 4.8}
+                    </div>
+                    {selectedSpotForModal.reviewCount && (
+                      <span className="text-xs text-white/80">
+                        ({selectedSpotForModal.reviewCount} traveler reviews)
+                      </span>
+                    )}
+                  </div>
+                  <h3 className="text-2xl sm:text-3xl font-black drop-shadow-sm">
+                    {selectedSpotForModal.name}
+                  </h3>
+                </div>
+              </div>
+
+              {/* Scrollable Content Body */}
+              <div className="p-6 overflow-y-auto space-y-6">
+                {selectedSpotForModal.location && (
+                  <div className="flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-600">
+                    <MapPin className="w-4 h-4 text-indigo-600 shrink-0" />
+                    <span>{selectedSpotForModal.location}</span>
+                  </div>
+                )}
+
+                {/* Quick Info Grid */}
+                <div className="grid grid-cols-2 sm:grid-cols-4 gap-3">
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div className="text-[10px] uppercase font-bold text-slate-400 mb-0.5">Recommended Time</div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900 flex items-center gap-1">
+                      <Clock className="w-3.5 h-3.5 text-indigo-500" />
+                      {selectedSpotForModal.duration || '1–2 hours'}
+                    </div>
+                  </div>
+
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div className="text-[10px] uppercase font-bold text-slate-400 mb-0.5">Entry Ticket</div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900 flex items-center gap-1">
+                      <IndianRupee className="w-3.5 h-3.5 text-emerald-500" />
+                      {selectedSpotForModal.entryFee || 'Free'}
+                    </div>
+                  </div>
+
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div className="text-[10px] uppercase font-bold text-slate-400 mb-0.5">Visiting Hours</div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900">
+                      {selectedSpotForModal.timings || '6:00 AM – 6:00 PM'}
+                    </div>
+                  </div>
+
+                  <div className="p-3 rounded-2xl bg-slate-50 border border-slate-100">
+                    <div className="text-[10px] uppercase font-bold text-slate-400 mb-0.5">Destination</div>
+                    <div className="text-xs sm:text-sm font-bold text-slate-900 truncate">
+                      {dest.name}
+                    </div>
+                  </div>
+                </div>
+
+                {/* Full Description */}
+                <div>
+                  <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">Overview & Significance</h4>
+                  <p className="text-slate-700 text-sm sm:text-base leading-relaxed">
+                    {selectedSpotForModal.description}
+                  </p>
+                </div>
+
+                {selectedSpotForModal.tips && (
+                  <div className="p-4 rounded-2xl bg-amber-50 border border-amber-200 text-xs sm:text-sm text-amber-900 space-y-1">
+                    <div className="font-bold flex items-center gap-1.5 text-amber-950">
+                      <Info className="w-4 h-4 text-amber-600" />
+                      <span>Insider Traveler Advice</span>
+                    </div>
+                    <p>{selectedSpotForModal.tips}</p>
+                  </div>
+                )}
+              </div>
+
+              {/* Footer Actions */}
+              <div className="p-4 sm:p-6 border-t border-slate-100 bg-slate-50/50 flex flex-wrap items-center justify-between gap-3 shrink-0">
+                <button
+                  onClick={() => toggleAudioGuide(selectedSpotForModal)}
+                  className={`px-4 py-2.5 rounded-xl border text-xs sm:text-sm font-bold flex items-center gap-2 transition-all ${
+                    playingAudioSpotId === (selectedSpotForModal.id || selectedSpotForModal.name)
+                      ? 'bg-amber-500 border-amber-600 text-white animate-pulse'
+                      : 'bg-indigo-50 border-indigo-200 text-indigo-700 hover:bg-indigo-100'
+                  }`}
+                >
+                  {playingAudioSpotId === (selectedSpotForModal.id || selectedSpotForModal.name) ? (
+                    <>
+                      <VolumeX className="w-4 h-4" />
+                      <span>Stop Audio Guide</span>
+                    </>
+                  ) : (
+                    <>
+                      <Volume2 className="w-4 h-4 text-indigo-600" />
+                      <span>Audio Guide 🎧</span>
+                    </>
+                  )}
+                </button>
+
+                <div className="flex items-center gap-3">
+                  <button
+                    onClick={() => setSelectedSpotForModal(null)}
+                    className="px-5 py-2.5 rounded-xl border border-slate-200 text-xs sm:text-sm font-bold text-slate-600 hover:bg-slate-100 transition-colors"
+                  >
+                    Close
+                  </button>
+                  <button
+                    onClick={() => {
+                      handleAddSpotToTrip(selectedSpotForModal);
+                      setSelectedSpotForModal(null);
+                    }}
+                    className="px-6 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-xs sm:text-sm font-bold shadow-md transition-all active:scale-95 flex items-center gap-2"
+                  >
+                    <span>+ Add to My Trip</span>
+                  </button>
+                </div>
+              </div>
+            </motion.div>
+          </div>
+        )}
+      </AnimatePresence>
+
+      {/* ─── FULLSCREEN PHOTO LIGHTBOX MODAL ─── */}
+      <AnimatePresence>
+        {lightboxIndex !== null && allGalleryPhotos[lightboxIndex] && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            className="fixed inset-0 z-50 bg-black/95 backdrop-blur-xl flex flex-col justify-between"
+            onClick={() => setLightboxIndex(null)}
+          >
+            {/* Top Bar */}
+            <div
+              className="flex items-center justify-between px-4 sm:px-8 py-4 border-b border-white/10 shrink-0"
+              onClick={(e) => e.stopPropagation()}
+            >
+              <div className="flex items-center gap-3 text-white">
+                <span className="px-2.5 py-1 rounded-md bg-white/10 text-xs font-mono font-bold">
+                  {lightboxIndex + 1} / {allGalleryPhotos.length}
+                </span>
+                <span className="font-bold text-sm sm:text-base truncate max-w-[200px] sm:max-w-md">
+                  {allGalleryPhotos[lightboxIndex].name}
+                </span>
+                {allGalleryPhotos[lightboxIndex].category && (
+                  <span className="hidden sm:inline px-2.5 py-0.5 rounded text-[10px] uppercase font-bold bg-indigo-500/30 text-indigo-300 border border-indigo-400/30">
+                    {allGalleryPhotos[lightboxIndex].category}
+                  </span>
+                )}
+              </div>
+
+              <div className="flex items-center gap-2">
+                <button
+                  onClick={() => setLightboxIndex(null)}
+                  className="p-2 rounded-full bg-white/10 hover:bg-white/20 text-white transition-colors"
+                  aria-label="Close lightbox"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+            </div>
+
+            {/* Center: Image & Chevrons */}
+            <div
+              className="relative flex-1 flex items-center justify-center p-4 min-h-0 select-none"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {lightboxIndex > 0 && (
+                <button
+                  onClick={() => setLightboxIndex((prev) => (prev !== null && prev > 0 ? prev - 1 : 0))}
+                  className="absolute left-4 sm:left-8 z-10 p-3 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 shadow-xl transition-all"
+                  aria-label="Previous photo"
+                >
+                  <ChevronLeft className="w-6 h-6" />
+                </button>
+              )}
+
+              <div className="max-w-5xl max-h-[72vh] w-full h-full flex items-center justify-center">
+                <img
+                  src={allGalleryPhotos[lightboxIndex].image}
+                  alt={allGalleryPhotos[lightboxIndex].name}
+                  className="max-h-[72vh] max-w-full object-contain rounded-2xl shadow-2xl border border-white/10"
+                  onError={(e) => {
+                    const target = e.currentTarget;
+                    if (!target.dataset.fallback) {
+                      target.dataset.fallback = 'true';
+                      target.src = '/images/destinations/madurai.jpg';
+                    }
+                  }}
+                />
+              </div>
+
+              {lightboxIndex < allGalleryPhotos.length - 1 && (
+                <button
+                  onClick={() => setLightboxIndex((prev) => (prev !== null && prev < allGalleryPhotos.length - 1 ? prev + 1 : prev))}
+                  className="absolute right-4 sm:right-8 z-10 p-3 rounded-full bg-black/60 hover:bg-black/90 text-white border border-white/20 shadow-xl transition-all"
+                  aria-label="Next photo"
+                >
+                  <ChevronRight className="w-6 h-6" />
+                </button>
+              )}
+            </div>
+
+            {/* Bottom: Thumbnail Strip */}
+            <div
+              className="p-4 border-t border-white/10 bg-black/50 overflow-x-auto scrollbar-hide flex items-center justify-start sm:justify-center gap-2 shrink-0"
+              onClick={(e) => e.stopPropagation()}
+            >
+              {allGalleryPhotos.map((photo, idx) => (
+                <button
+                  key={idx}
+                  onClick={() => setLightboxIndex(idx)}
+                  className={`relative w-14 h-11 rounded-lg overflow-hidden shrink-0 border-2 transition-all ${
+                    idx === lightboxIndex ? 'border-amber-400 scale-105 opacity-100 ring-2 ring-amber-400/50' : 'border-transparent opacity-50 hover:opacity-100'
+                  }`}
+                >
+                  <img src={photo.image} alt={photo.name} className="w-full h-full object-cover" />
+                </button>
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }
 
-// ─── Main Page Export ─────────────────────────────────────────────────────────
+// ─── Main Explore Page ────────────────────────────────────────────────────────
 
 export default function ExplorePage() {
   const searchParams = useSearchParams();
-  const router = useRouter();
+  const initialQuery = searchParams.get('q') || '';
+  const initialDest = searchParams.get('dest') || null;
 
   const { destinations, loading, error } = useDestinationIndex();
-
-  const destQuery = searchParams.get('dest');
-  const allQuery = searchParams.get('all');
-
-  // If ?all=true, show catalog; otherwise show destination hub (defaults to mahabalipuram)
-  const [selectedSlug, setSelectedSlug] = React.useState<string | null>(
-    allQuery === 'true' ? null : (destQuery || 'mahabalipuram')
-  );
+  const { favorites, toggleFavoriteDestination } = useUserStore();
+  const [search, setSearch] = React.useState(initialQuery);
+  const [activeState, setActiveState] = React.useState('All');
+  const [activeCategory, setActiveCategory] = React.useState('All');
+  const [activeBudget, setActiveBudget] = React.useState('All');
+  const [activePersona, setActivePersona] = React.useState('All');
+  const [selectedSlug, setSelectedSlug] = React.useState<string | null>(initialDest);
+  const [sortBy, setSortBy] = React.useState<'rating' | 'name' | 'adventureScore'>('rating');
 
   React.useEffect(() => {
-    const d = searchParams.get('dest');
-    const a = searchParams.get('all');
-    if (a === 'true') {
-      setSelectedSlug(null);
-    } else if (d) {
-      setSelectedSlug(d);
-    } else if (!destQuery && !a) {
-      setSelectedSlug('mahabalipuram');
+    const q = searchParams.get('q');
+    if (q !== null && q !== undefined) {
+      setSearch(q);
     }
-  }, [searchParams, destQuery]);
+    const d = searchParams.get('dest');
+    if (d) {
+      setSelectedSlug(d);
+    }
+  }, [searchParams]);
 
-  const handleSelectDestination = (slug: string) => {
+  // Synchronize browser history and URL params
+  const handleSelectDestination = (slug: string | null) => {
     setSelectedSlug(slug);
     if (typeof window !== 'undefined') {
       const url = new URL(window.location.href);
-      url.searchParams.set('dest', slug);
-      url.searchParams.delete('all');
+      if (slug) {
+        url.searchParams.set('dest', slug);
+      } else {
+        url.searchParams.delete('dest');
+      }
       window.history.pushState({}, '', url.toString());
     }
   };
 
-  const handleBackToDirectory = () => {
-    setSelectedSlug(null);
-    if (typeof window !== 'undefined') {
-      const url = new URL(window.location.href);
-      url.searchParams.delete('dest');
-      url.searchParams.set('all', 'true');
-      window.history.pushState({}, '', url.toString());
-    }
-  };
+  // Listen to browser Back/Forward buttons
+  React.useEffect(() => {
+    const onPopState = () => {
+      if (typeof window !== 'undefined') {
+        const url = new URL(window.location.href);
+        setSelectedSlug(url.searchParams.get('dest'));
+      }
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
 
-  // If a destination is selected (default 'mahabalipuram')
+  const availableStates = React.useMemo(() => {
+    const unique = Array.from(new Set(destinations.map(d => d.state).filter(Boolean))).sort();
+    return ['All', ...unique];
+  }, [destinations]);
+
+  // Filter logic
+  const filtered = React.useMemo(() => {
+    let result = [...destinations];
+
+    if (search.trim()) {
+      const q = search.toLowerCase();
+      result = result.filter(d =>
+        (d.name || '').toLowerCase().includes(q) ||
+        (d.state || '').toLowerCase().includes(q) ||
+        (d.tags || []).some(t => (t || '').toLowerCase().includes(q)) ||
+        (d.category || '').toLowerCase().includes(q)
+      );
+    }
+
+    if (activeState !== 'All') {
+      result = result.filter(d => d.state === activeState);
+    }
+
+    if (activeCategory !== 'All') {
+      result = result.filter(d => d.category === activeCategory || d.category?.startsWith(activeCategory));
+    }
+
+    if (activeBudget !== 'All') {
+      result = result.filter(d => d.budget === activeBudget);
+    }
+
+    if (activePersona === 'Family') result = result.filter(d => d.familyFriendly);
+    if (activePersona === 'Couples') result = result.filter(d => d.coupleFriendly);
+    if (activePersona === 'Solo') result = result.filter(d => d.soloFriendly);
+    if (activePersona === 'Adventure') result = result.filter(d => d.adventureScore >= 7);
+    if (activePersona === 'Hidden Gems') result = result.filter(d => d.hiddenGem);
+
+    result.sort((a, b) => {
+      if (sortBy === 'rating') return b.rating - a.rating;
+      if (sortBy === 'adventureScore') return b.adventureScore - a.adventureScore;
+      return a.name.localeCompare(b.name);
+    });
+
+    return result;
+  }, [destinations, search, activeState, activeCategory, activeBudget, activePersona, sortBy]);
+
+  const stats = React.useMemo(() => ({
+    total: destinations.length,
+    states: new Set(destinations.map(d => d.state)).size,
+    hiddenGems: destinations.filter(d => d.hiddenGem).length,
+    categories: new Set(destinations.map(d => d.category)).size,
+  }), [destinations]);
+
+  // If a destination is selected, render the immersive full-page destination hub
   if (selectedSlug) {
     return (
       <DestinationDetailView
         slug={selectedSlug}
-        allDestinations={destinations}
-        onSelectDestination={handleSelectDestination}
-        onBackToDirectory={handleBackToDirectory}
+        onBack={() => handleSelectDestination(null)}
       />
     );
   }
 
-  // Otherwise master directory
+  // Otherwise, render the master catalog & search directory
   return (
-    <div className="min-h-screen bg-[#f8fafc] px-4 sm:px-6">
-      <MasterDestinationsCatalog
-        destinations={destinations}
-        loading={loading}
-        error={error}
-        onSelect={handleSelectDestination}
-      />
+    <div className="min-h-screen bg-[#F6F8FC] pb-24">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 space-y-8">
+        {/* ─── Midnight Navy Spatial Hero ─── */}
+        <div className="relative rounded-[2rem] bg-gradient-to-br from-[#050B16] via-[#0B172E] to-[#0E2040] border border-white/10 overflow-hidden shadow-2xl shadow-[#0A1428]/20">
+          <div className="absolute -top-24 -right-20 w-80 h-80 bg-cyan-500/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-24 left-1/4 w-72 h-72 bg-amber-400/10 rounded-full blur-3xl pointer-events-none" />
+
+          <div className="relative z-10 px-6 sm:px-10 py-12 sm:py-14 text-center">
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              className="mb-8 flex flex-col items-center"
+            >
+              <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/[0.08] backdrop-blur-md text-cyan-300 text-[11px] font-bold uppercase tracking-widest mb-4 border border-white/10">
+                <Compass className="w-3.5 h-3.5" />
+                <span>All-India Curated Travel Atlas</span>
+              </div>
+              <h1 className="text-3xl sm:text-5xl lg:text-6xl font-black text-white mb-4 leading-tight tracking-tight">
+                Explore{' '}
+                <span className="bg-gradient-to-r from-cyan-300 via-cyan-400 to-amber-300 bg-clip-text text-transparent">
+                  Incredible India
+                </span>
+              </h1>
+              <p className="text-slate-300 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
+                From high-altitude Himalayan monasteries and North-East living root bridges to Chola heritage temples and Andaman reefs. Discover {stats.total} verified hubs across {stats.states} states &amp; UTs.
+              </p>
+            </motion.div>
+
+            {/* Stats Bar */}
+            <div className="flex justify-center gap-3 sm:gap-5 mb-8 flex-wrap">
+              {[
+                { label: 'Destinations', value: stats.total, color: 'text-cyan-300' },
+                { label: 'States & UTs', value: stats.states, color: 'text-white' },
+                { label: 'Hidden Gems', value: `${stats.hiddenGems}+`, color: 'text-amber-300' },
+                { label: 'Categories', value: stats.categories, color: 'text-emerald-300' },
+              ].map((s, idx) => (
+                <motion.div
+                  key={s.label}
+                  initial={{ opacity: 0, y: 14 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  transition={{ delay: 0.06 * idx }}
+                  className="text-center bg-white/[0.06] backdrop-blur-md px-5 py-3 rounded-2xl border border-white/10 min-w-[110px]"
+                >
+                  <div className={`text-2xl font-black ${s.color}`}>{s.value}</div>
+                  <div className="text-slate-400 text-[10px] uppercase tracking-widest font-bold mt-0.5">{s.label}</div>
+                </motion.div>
+              ))}
+            </div>
+
+            {/* Spatial Search Box */}
+            <div className="relative max-w-2xl mx-auto">
+              <Search className="absolute left-5 top-1/2 -translate-y-1/2 w-5 h-5 text-cyan-400" />
+              <input
+                type="text"
+                placeholder="Search hill stations, temples, waterfalls, states..."
+                value={search}
+                onChange={e => setSearch(e.target.value)}
+                className="w-full pl-13 pr-12 py-4 bg-white/95 text-[#0A1428] placeholder-slate-400 rounded-full border border-white/50 focus:outline-none focus:ring-2 focus:ring-cyan-400 shadow-2xl text-sm font-semibold"
+              />
+              {search && (
+                <button
+                  onClick={() => setSearch('')}
+                  className="absolute right-4 top-1/2 -translate-y-1/2 text-slate-400 hover:text-[#0A1428] p-1"
+                >
+                  <X className="w-4 h-4" />
+                </button>
+              )}
+            </div>
+          </div>
+        </div>
+
+        {/* ─── Filters & Grid Area ─── */}
+        <div>
+          {/* Category Pills Bar */}
+          <div className="flex items-center gap-2 overflow-x-auto scrollbar-none pb-3 mb-5">
+            {CATEGORIES.map(cat => {
+              const Icon = cat.icon;
+              const active = activeCategory === cat.id;
+              return (
+                <button
+                  key={cat.id}
+                  onClick={() => setActiveCategory(cat.id)}
+                  className={`flex items-center gap-2 px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition-all shrink-0 cursor-pointer ${
+                    active
+                      ? 'bg-[#0A1428] text-white shadow-md shadow-[#0A1428]/15'
+                      : 'bg-white text-slate-600 border border-slate-200/80 hover:border-cyan-400/50 hover:text-[#0A1428]'
+                  }`}
+                >
+                  <Icon className={`w-4 h-4 ${active ? 'text-cyan-400' : 'text-slate-400'}`} />
+                  <span>{cat.label}</span>
+                </button>
+              );
+            })}
+          </div>
+
+          {/* Secondary Filter Bar */}
+          <div className="flex flex-wrap items-center justify-between gap-4 mb-7 pb-4 border-b border-slate-200/80">
+            <div className="flex flex-wrap items-center gap-2">
+              <select
+                value={activeState}
+                onChange={e => setActiveState(e.target.value)}
+                className="bg-white border border-slate-200 text-[#0A1428] text-xs font-bold px-3.5 py-2 rounded-xl focus:outline-none focus:border-cyan-500 cursor-pointer shadow-2xs"
+              >
+                {availableStates.map(st => (
+                  <option key={st} value={st}>
+                    {st === 'All' ? `All India (${stats.states} States)` : st}
+                  </option>
+                ))}
+              </select>
+
+              <div className="flex items-center gap-1 bg-white border border-slate-200/80 p-1 rounded-2xl flex-wrap">
+                {['All', 'Hidden Gems', 'Family', 'Couples', 'Solo', 'Adventure'].map(p => (
+                  <button
+                    key={p}
+                    onClick={() => setActivePersona(p)}
+                    className={`px-3 py-1.5 rounded-xl text-xs font-bold transition-all cursor-pointer ${
+                      activePersona === p
+                        ? 'bg-[#0A1428] text-cyan-300 shadow-xs'
+                        : 'text-slate-500 hover:text-[#0A1428]'
+                    }`}
+                  >
+                    {p === 'Hidden Gems' ? '💎 Hidden Gems' : p}
+                  </button>
+                ))}
+              </div>
+
+              <select
+                value={activeBudget}
+                onChange={e => setActiveBudget(e.target.value)}
+                className="bg-white border border-slate-200 text-[#0A1428] text-xs font-bold px-3 py-2 rounded-xl focus:outline-none focus:border-cyan-500 cursor-pointer"
+              >
+                <option value="All">All Budgets</option>
+                <option value="Budget">Budget</option>
+                <option value="Mid-range">Mid-range</option>
+                <option value="Luxury">Luxury</option>
+              </select>
+            </div>
+
+            <div className="flex items-center gap-2">
+              <span className="text-xs text-slate-400 font-semibold">Sort by:</span>
+              <select
+                value={sortBy}
+                onChange={e => setSortBy(e.target.value as any)}
+                className="bg-white border border-slate-200 text-[#0A1428] text-xs font-bold px-3 py-2 rounded-xl focus:outline-none focus:border-cyan-500 cursor-pointer"
+              >
+                <option value="rating">Top Rated</option>
+                <option value="adventureScore">Adventure Score</option>
+                <option value="name">Alphabetical (A–Z)</option>
+              </select>
+            </div>
+          </div>
+
+          {/* Results Count Header */}
+          <div className="flex items-center justify-between mb-6">
+            <h2 className="font-black text-[#0A1428] text-base flex items-center gap-2 flex-wrap">
+              <span>
+                {filtered.length} Destination{filtered.length !== 1 ? 's' : ''}{' '}
+                {activeState !== 'All' ? `in ${activeState}` : 'across India'}
+              </span>
+              {activeCategory !== 'All' && (
+                <span className="text-xs font-bold text-cyan-700 bg-cyan-50 px-2.5 py-0.5 rounded-full border border-cyan-200">
+                  {activeCategory}
+                </span>
+              )}
+            </h2>
+
+            {(search || activeState !== 'All' || activeCategory !== 'All' || activeBudget !== 'All' || activePersona !== 'All') && (
+              <button
+                onClick={() => {
+                  setSearch('');
+                  setActiveState('All');
+                  setActiveCategory('All');
+                  setActiveBudget('All');
+                  setActivePersona('All');
+                }}
+                className="text-xs font-bold text-cyan-700 hover:underline flex items-center gap-1 cursor-pointer"
+              >
+                <X className="w-3.5 h-3.5" /> Clear all filters
+              </button>
+            )}
+          </div>
+
+          {/* Loading State */}
+          {loading && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              {Array.from({ length: 8 }).map((_, i) => (
+                <div key={i} className="h-80 rounded-3xl bg-slate-200/70 animate-pulse" />
+              ))}
+            </div>
+          )}
+
+          {/* Error State */}
+          {error && (
+            <div className="text-center py-20 spatial-card rounded-3xl p-8">
+              <div className="text-4xl mb-3">⚠️</div>
+              <h3 className="font-black text-[#0A1428] text-lg mb-1">Could not load destinations</h3>
+              <p className="text-slate-500 text-sm">{error}</p>
+            </div>
+          )}
+
+          {/* Empty State */}
+          {!loading && !error && filtered.length === 0 && (
+            <div className="text-center py-20 spatial-card rounded-3xl p-8">
+              <div className="text-5xl mb-4">🔍</div>
+              <h3 className="font-black text-[#0A1428] text-xl mb-2">No matching destinations</h3>
+              <p className="text-slate-500 text-sm max-w-sm mx-auto mb-6">
+                Try adjusting your search terms, changing the state, or clearing the active budget filters.
+              </p>
+              <button
+                onClick={() => {
+                  setSearch('');
+                  setActiveState('All');
+                  setActiveCategory('All');
+                  setActiveBudget('All');
+                  setActivePersona('All');
+                }}
+                className="px-6 py-2.5 rounded-2xl bg-[#0A1428] text-white font-bold text-sm shadow-md cursor-pointer"
+              >
+                Reset Filters
+              </button>
+            </div>
+          )}
+
+          {/* Destinations 3D Spatial Grid */}
+          {!loading && !error && filtered.length > 0 && (
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+              {filtered.map((dest, idx) => (
+                <SpatialDestinationCard
+                  key={dest.slug}
+                  dest={dest}
+                  index={idx}
+                  isFavorite={favorites?.destinations?.includes(dest.slug) || false}
+                  onToggleFavorite={toggleFavoriteDestination}
+                  onClick={() => handleSelectDestination(dest.slug)}
+                />
+              ))}
+            </div>
+          )}
+        </div>
+      </div>
     </div>
   );
 }

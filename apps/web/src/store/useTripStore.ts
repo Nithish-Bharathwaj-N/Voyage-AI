@@ -23,10 +23,69 @@ interface TripState {
   getReservationsForTrip: (tripId: string) => Reservation[];
 }
 
+const DEFAULT_TN_TRIPS: Trip[] = [
+  {
+    id: 'tn_trip_ooty',
+    title: 'Ooty & Nilgiri Mountain Railway Expedition',
+    destinationSlug: 'ooty',
+    coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fa%2Fa4%2FNMR_Train_on_viaduct_05-02-26_33.jpeg',
+    status: 'upcoming',
+    startDate: '2026-11-12T00:00:00.000Z',
+    endDate: '2026-11-16T00:00:00.000Z',
+    budget: 24500,
+    travelers: 2,
+    lastEdited: new Date().toISOString(),
+    notes: 'Scenic toy train journey, tea plantations, and Doddabetta Peak sunrise.',
+    tags: ['Western Ghats', 'Heritage Rail', 'Tea Estate']
+  },
+  {
+    id: 'tn_trip_madurai',
+    title: 'Madurai & Rameshwaram Coastal Heritage Trail',
+    destinationSlug: 'madurai',
+    coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Ff%2Ff4%2FMeenakshi_Amman_West_Tower.jpg%2F1920px-Meenakshi_Amman_West_Tower.jpg',
+    status: 'upcoming',
+    startDate: '2026-11-22T00:00:00.000Z',
+    endDate: '2026-11-26T00:00:00.000Z',
+    budget: 18000,
+    travelers: 3,
+    lastEdited: new Date().toISOString(),
+    notes: 'Meenakshi Amman temple darshan, Pamban bridge train crossing, and Dhanushkodi ghost town.',
+    tags: ['Temples', 'Coastal', 'Pilgrimage']
+  },
+  {
+    id: 'tn_trip_chettinad',
+    title: 'Chettinad Mansions & Culinary Heritage',
+    destinationSlug: 'chettinad',
+    coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F9%2F9d%2FChettinad_Mansion_Kanadukathan.jpg',
+    status: 'draft',
+    startDate: '2026-12-02T00:00:00.000Z',
+    endDate: '2026-12-05T00:00:00.000Z',
+    budget: 14000,
+    travelers: 2,
+    lastEdited: new Date().toISOString(),
+    notes: '1,000-window mansions, Athangudi handmade tiles, and royal banana leaf feasts.',
+    tags: ['Architecture', 'Food', 'Heritage']
+  },
+  {
+    id: 'tn_past_mahabs',
+    title: 'Mahabalipuram UNESCO Shore Temple & Coastal Trail',
+    destinationSlug: 'mahabalipuram',
+    coverImage: '/api/v1/explore/image-proxy?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F7%2F74%2FShore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg%2F1920px-Shore_Temple_-Mamallapuram_-Tamil_Nadu_-N-TN-C55.jpg',
+    status: 'completed',
+    startDate: '2026-09-28T00:00:00.000Z',
+    endDate: '2026-09-30T00:00:00.000Z',
+    budget: 9500,
+    travelers: 2,
+    lastEdited: new Date().toISOString(),
+    notes: '7th-century rock cut cave temples, Shore temple at sunrise, surfing at Kovalam.',
+    tags: ['UNESCO', 'Beach', 'Rock Art']
+  }
+];
+
 export const useTripStore = create<TripState>()(
   persist(
     (set, get) => ({
-      trips: [],
+      trips: DEFAULT_TN_TRIPS,
       reservations: [],
 
       addTrip: (trip) => {
