@@ -87,21 +87,13 @@ function createMockSupabaseClient() {
         notifySubscribers('SIGNED_IN', user);
         return { data: { user }, error: null };
       },
-      async signInWithOAuth({ provider, options }: any) {
-        const user = {
-          id: 'mock-oauth-id',
-          email: 'oauth-user@example.com',
-          user_metadata: { full_name: 'OAuth Explorer', name: 'OAuth Explorer' },
+      async signInWithOAuth() {
+        return {
+          data: { user: null },
+          error: {
+            message: 'Google OAuth is not configured in demo mode. Please sign in with Email/Password or click "Try as Demo User".',
+          },
         };
-        if (typeof window !== 'undefined') {
-          localStorage.setItem('supabase.auth.mock-user', JSON.stringify(user));
-          document.cookie = `sb-mock-session=${JSON.stringify(user)}; path=/`;
-          if (options?.redirectTo) {
-            window.location.href = options.redirectTo;
-          }
-        }
-        notifySubscribers('SIGNED_IN', user);
-        return { data: { user }, error: null };
       },
       async signOut() {
         if (typeof window !== 'undefined') {
