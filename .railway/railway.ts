@@ -1,7 +1,7 @@
 import { defineRailway, github, postgres, project, service, volume } from "railway/iac";
 
 export default defineRailway(() => {
-  const VoyageAI = github("Nithish-Bharathwaj-N/Voyage-AI");
+  const VoyageAI = github("Nithish-Bharathwaj-N/roamiq");
 
   const Postgres = postgres("Postgres", { region: "iad" });
   Postgres.deploy = { multiRegionConfig: { iad: { numReplicas: 1 } } };

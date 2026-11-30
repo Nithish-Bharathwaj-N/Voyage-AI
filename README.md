@@ -61,8 +61,8 @@ voyage-ai/
 
 1. **Clone the Repository**:
    ```bash
-   git clone https://github.com/Nithish-Bharathwaj-N/Voyage-AI.git
-   cd Voyage-AI
+   git clone https://github.com/Nithish-Bharathwaj-N/roamiq.git
+   cd roamiq
    ```
 
 2. **Install Dependencies**:
