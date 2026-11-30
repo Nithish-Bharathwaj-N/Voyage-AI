@@ -37,7 +37,7 @@ export function AuthLayout({
         </div>
 
         <div className="my-auto w-full max-w-md mx-auto py-8">
-          <div className="rounded-3xl bg-white/[0.04] backdrop-blur-xl border border-white/10 p-6 sm:p-8 shadow-2xl">
+          <div className="rounded-3xl bg-white/95 backdrop-blur-xl border border-white/20 p-6 sm:p-8 shadow-2xl text-slate-900">
             {children}
           </div>
         </div>
