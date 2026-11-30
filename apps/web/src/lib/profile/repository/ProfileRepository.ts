@@ -87,6 +87,20 @@ class ProfileRepository {
   }
 
   async getProfileStats(): Promise<ProfileStats> {
+    const profile = await this.getProfile();
+    const isDemo = profile.id === 'demo_explorer' || profile.id === 'demo-user-id';
+
+    if (!isDemo) {
+      return {
+        tripsCompleted: 0,
+        countriesVisited: 0,
+        destinationsSaved: 0,
+        collectionsCreated: 0,
+        planningStreak: 1,
+        travelScore: 100,
+      };
+    }
+
     const [trips, collections] = await Promise.all([
       tripRepository.listTrips().then((r: any) => (Array.isArray(r) ? r : r?.data || r?.trips || [])).catch(() => []),
       collectionRepository.getCollections().catch(() => []),
