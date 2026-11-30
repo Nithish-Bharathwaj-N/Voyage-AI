@@ -83,7 +83,7 @@ class ProfileRepository {
 
   async getProfileStats(): Promise<ProfileStats> {
     const [trips, collections] = await Promise.all([
-      tripRepository.getTrips().catch(() => []),
+      tripRepository.listTrips().then((r: any) => (Array.isArray(r) ? r : r?.data || r?.trips || [])).catch(() => []),
       collectionRepository.getCollections().catch(() => []),
     ]);
 
@@ -132,7 +132,7 @@ class ProfileRepository {
 
   async getActivityTimeline(): Promise<ActivityTimelineEvent[]> {
     const [trips, collections] = await Promise.all([
-      tripRepository.getTrips().catch(() => []),
+      tripRepository.listTrips().then((r: any) => (Array.isArray(r) ? r : r?.data || r?.trips || [])).catch(() => []),
       collectionRepository.getCollections().catch(() => []),
     ]);
 

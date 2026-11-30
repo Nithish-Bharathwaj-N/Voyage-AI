@@ -28,6 +28,9 @@ jobs:
       run: pnpm install --no-frozen-lockfile
       
     - name: Prisma Validate & Generate
+      env:
+        DATABASE_URL: "postgresql://postgres:postgres@localhost:5432/roamiq"
+        DIRECT_URL: "postgresql://postgres:postgres@localhost:5432/roamiq"
       run: |
         cd packages/db
         npx prisma validate
